@@ -1,5 +1,37 @@
 [
   {
+    "id": "82485122ed86",
+    "title": "屯門超市老鼠出沒 爬上切肉砧板 目擊者慨嘆：鼠不勝數｜有片",
+    "description": "",
+    "first_seen": "2026-11-28T18:34:48+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "屯門超市老鼠出沒 爬上切肉砧板 目擊者慨嘆：鼠不勝數｜有片",
+        "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPcFB2d3d0ZkdFQmdtbGxycDFjRzRHd3VveGtkQmdIazVGSUV2YjFDMGdwX05yOWJxTGpWQjE3cTVBREU5amRzOWNfQlJGSnZoMDVxaElLZ0JUaUFVWUg4VG5tb29GZ3lKX003NU0tcjQzakdtSnRPYzZPa21PRFRQV0FaUEdTa2UtV0NSLUhFTjMxQkhTN0NkaElsaXN1Tk5NNmx4YlZySG5Vb2ptZUFPNTdycU9SY00tVGc1c255VXlDSHQ4d2NRMUJPZ0ZCYnpjQlh1d1d1bG1veXVhaEFPazlyU05LSGY3djFycVkxeWpRdW9Eam1QSENDLUo1UjFfWDNJWTR3RmFpcFBjMnFQZkJVZWNNZGJRa2NYeWdTTWlPbHJoN25ZdVFPbDlWTzVULWhOZzZueDNnbGNnWFAzUU9fajhqeFVObWo3aEpTYnA3MHhoQTE4TnFQRHgtOW82bTAySFMyOXlacV9yNlVDaWR4N2ozZjhjV05ZNDRlLTk2N3ExMHFqLVhUQlR1UHM?oc=5",
+        "media": "香港01",
+        "published": "2026-11-28T18:34:48+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 5,
+    "topic": null,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [
+      "屯門"
+    ],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "屯門超市老鼠出沒 爬上切肉砧板 目擊者慨嘆：鼠不勝數｜有片",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-11-28T19:01:38.604230+00:00"
+  },
+  {
     "id": "f1c7e02a6cd0",
     "title": "父為子儲逾23萬現金 遭白蟻蛀蝕",
     "description": "",
@@ -177,6 +209,13 @@
         "media": "am730",
         "published": "2026-11-27T09:12:21+00:00",
         "tier": "media"
+      },
+      {
+        "title": "網上熱話｜女子街頭坑渠蓋放火龍果 掀餵老鼠疑雲(有片)",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Cako2bEpLSWNkbGw3UVVtYUcySm4ycFJQMXFBRXFLU3o3UzF6WVdMZzVYRXFncHR0NjVQVTBPWGdKbWd0cnIydjdfa3pQRDlDWEE?oc=5",
+        "media": "AM730",
+        "published": "2026-11-27T09:12:21+00:00",
+        "tier": "media"
       }
     ],
     "needs_resummary": false,
@@ -188,11 +227,11 @@
     "districts": [],
     "priority": "低",
     "priority_reason": "一般資訊",
-    "summary": "網上熱話｜女子街頭坑渠蓋放火龍果 掀餵老鼠疑雲(有片)",
+    "summary": "網上熱話｜女子街頭坑渠蓋放火龍果 掀餵老鼠疑雲(有片)（共 2 個來源報道）",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-11-28T16:57:50.044003+00:00"
+    "updated": "2026-11-28T19:01:38.604230+00:00"
   },
   {
     "id": "beb69d8b3423",
@@ -313,7 +352,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-11-28T16:57:50.044003+00:00"
+    "updated": "2026-11-28T19:01:38.604230+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -414,7 +453,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-11-28T16:57:50.044003+00:00"
+    "updated": "2026-11-28T19:01:38.604230+00:00"
   },
   {
     "id": "2f7460178350",
@@ -960,7 +999,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-11-28T16:57:50.044003+00:00"
+    "updated": "2026-11-28T19:01:38.604230+00:00"
   },
   {
     "id": "3aa74d8d93e3",
@@ -997,7 +1036,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-11-28T16:57:50.044003+00:00"
+    "updated": "2026-11-28T19:01:38.604230+00:00"
   },
   {
     "id": "520aafce1b9a",
@@ -1165,7 +1204,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-11-28T16:57:50.044003+00:00"
+    "updated": "2026-11-28T19:01:38.604230+00:00"
   },
   {
     "id": "a7bf1f4720aa",
@@ -1650,7 +1689,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-11-28T16:57:50.044003+00:00"
+    "updated": "2026-11-28T19:01:38.604230+00:00"
   },
   {
     "id": "e0fb8bf3ce30",
@@ -1694,7 +1733,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-11-28T16:57:50.044003+00:00"
+    "updated": "2026-11-28T19:01:38.604230+00:00"
   },
   {
     "id": "8d99d1709ab0",
@@ -2778,7 +2817,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-11-28T16:57:50.044003+00:00"
+    "updated": "2026-11-28T19:01:38.604230+00:00"
   },
   {
     "id": "cd3b3ab7fb8e",
@@ -4002,7 +4041,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-11-28T16:57:50.044003+00:00"
+    "updated": "2026-11-28T19:01:38.604230+00:00"
   },
   {
     "id": "15f79c166547",
