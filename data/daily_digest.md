@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-11-28）
 
-過去24小時共 26 個事件；高關注 9 個。
+過去24小時共 24 個事件；高關注 8 個。
 
 ## 【高】​食環署持續推展「雷霆行動」和「天羅行動」打擊鼠患 （附圖）
 - 類別：鼠患、政府政策及執法；地區：油尖旺、九龍城、元朗
@@ -58,13 +58,6 @@
 - 狀態：已發布
 - 來源：[TVB](https://news.google.com/rss/articles/CBMirwNBVV95cUxOUUhxb3hFeTV5UWhuZThNdXU1dkdfZXl4WDRaZTY4V1ZvSjlCMlNZR2J4LXFXMGpaWURwbUFhX3hSN25TLWFhWVFxa2xtSkJ6MEhub3hqeXVNeS04NXJ2bXdjSWtBc3hMUlhLTnI2ZW10Qy12SHVLUUxNeHhXV21wRHBQY2RaVWF6S0NGY1B3ZEYwRGNPaFNvY3ZfdlNnZVFYOHRVTmJrMGhWNnpKLWlCWlJkVmhLcU9hWEIyRkFhUDROa19PaGpfdHE4bU5sUk5SNXVUZ2pGNjhNR0k0dDBEX0tMN0VjQ19fZndHQnRENThBTWNxR1p4THBWV2FRd0NuSTBieW9wbWNWRHFPNFo2N1VCTEExX05qMDNRbXRiRTFuOV9aVmNVd1pjaTRPSkQxYjF6bFJOR1hndUdxUTNaQ2xNeVo0UmZNcnRCa0dYTFZJQkNaU0xhbXZHeXdJTVJMSTdaTVh2VWxOVlFzUWNmdVFkSDY2Qk1DTFhzUVhhV29MdFdfNk5PSFFmS2NCMFJpSk9FLTI0Q2RobEMxN0t1TkhsOTBIQ0pMRzZpSzVxcw?oc=5)
 
-## 【高】黃大仙酒樓天降老鼠 茶客「嚇餐飽」親述擊中手臂遺血迹
-- 類別：鼠患；地區：黃大仙
-- 摘要：黃大仙酒樓天降老鼠 茶客「嚇餐飽」親述擊中手臂遺血迹
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[星島頭條](https://news.google.com/rss/articles/CBMi8wJBVV95cUxQTUdJVE45dlN1RXk0LVVtNWdKc1V1WHppeVEyUkl1V0RIQm1zX3FnQkZXZW90ZS1CREowektwd3RDT0xZdENlQ3NkcktINlRGNnVhdkRUZHd4ZHJFX09tU1VUNHFJVTAwYWVySHE5cUd3NWNxYTk1MkllTFJOa0FHVUE2cFFfdU5WU1FqQkVqTGNIcWwwbEpUdlh0TUh5TlktSGQyZHJWc0tSSXVKT1N1LUF0Nk5mUzlNLW85bVd6c1BLaWZUclRJYTFzVWNLckctSEZlbDJUNWtSM1hpR0xkaHMyWDlsdEZIMjNPV0ZJSkFiY2E2elVpWFFvNC03MnVhNi1lMVI2VDEwMGdKdUpDTS1HSXprS2RvbUhhRHI2ZzVIX3NvYjZ2bHdOeXNPTXVkOUtpUDJGNkFWdEVncUFaWDA3Z2FYMFp0cXM0RlpYSUx6MW02N0pnSDl0Qi1XaTliT0g0UG1DT3JwSjEzekE0NXpScw?oc=5)
-
 ## 【低】食環署展開雷霆行動直搗巢穴精準滅鼠
 - 類別：鼠患、政府政策及執法；地區：未註明
 - 摘要：食環署展開雷霆行動直搗巢穴精準滅鼠（共 2 個來源報道）
@@ -113,13 +106,6 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[東方日報](https://news.google.com/rss/articles/CBMixAJBVV95cUxQc3BiOWdudTNNZkVKUUhtQUFxZXZhbjJ6Yk44MEhQdDdCU1VLQUZHZDdYRlRVbU9JaWZDbkt0dVJnTmlUZE04V0RuejZhbmVWdU81WEZkZWxUZXNPeWZNdEZyWFVOVklHQXpiN3JPSWhabTFfQkNxcFNMU1UyUDVWeXgya2RpRHdnV3REV2o5aEZZTHdYUm5oV3R0VklqV014SlZtMmQ0Uk5fbmx0MGx3ZEhfSkZqUjRsSVFvSU9lZXAzcmU0czQ0SjVVbkdNRm5rWFRlNnhCWkNkbC1DMmpnMmdWY2xiaEw2NzRHWW9jMGp6SUIxdjFFQXI4TVg1R3RCZk1xc2JhVlZ3U3VTUXlSRHhMOVhEeHFxRGkwdkN2SF9ybWlJUGJZS21TNHYxdVhEazBHOEdnM05oQTVDeHNVVGpiTVA?oc=5)
-
-## 【低】男子替兒存結婚積蓄 紙幣慘遭白蟻蛀蝕
-- 類別：白蟻及木材害蟲；地區：未註明
-- 摘要：男子替兒存結婚積蓄 紙幣慘遭白蟻蛀蝕
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNE5oNVYzVnI5QW9Xb3I3OEpUalNWaUh1WUdWdkRWZnF6UHcydy1TcENHTTNCY2VFLTZscUtzbGtKTHRtMS1LcjFkWXRiOHFEaDI2empIWmpHbDBOVkk1MzlXS0lmeW51Nnc2SU92MzJ0UDd6Z1VFZ3BOT0hXNlREYVBWX09MYlp4TWxJ?oc=5)
 
 ## 【低】網上熱話｜女子街頭坑渠蓋放火龍果 掀餵老鼠疑雲(有片)
 - 類別：鼠患；地區：未註明
