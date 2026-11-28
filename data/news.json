@@ -1,7 +1,30 @@
 {
-  "generated": "2026-11-28T20:56:34.970822+00:00",
-  "count": 151,
+  "generated": "2026-11-28T22:53:41.469696+00:00",
+  "count": 152,
   "items": [
+    {
+      "id": "d3928eab519e",
+      "title": "理大校園多處驚現鼠蹤 飯堂枱底有老鼠爬行 食客：食完有啲反胃",
+      "summary": "理大校園多處驚現鼠蹤 飯堂枱底有老鼠爬行 食客：食完有啲反胃",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-11-28T22:27:21+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "理大校園多處驚現鼠蹤 飯堂枱底有老鼠爬行 食客：食完有啲反胃",
+          "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxOZjlOc0hZNmF3WDRHYml0V0c4S3oxQmtzMTd4RU9faG01WWE5LVljY2RES3RCN2RxQjVaNHBZdFFSYVFDd3dmVTZjVS16R0JDMl9FSlk4MEg3dlB4cUlocHpveVpKd3JqbjBsaGhQck83Z3JTT3ZoUC1rbXRUME4tb1RfSDc4dEpwa1V3NzBWVTk4T0k1TzR5ZGg2bmRSNTRKaW5WUUxzSVpSVHh1VUhmcGNiSUpRdU9lakhSVjQ0b0RrbXRjem9xUy1GQ0xpZ0dNSnBrTkdNUk1yVEVSTGp1V3ZxWkVLdTBHcmN0MkY0YUJmWkdMQmRKRjNUeUFYdFVnclA1NENMZzA5RHVEUklzRW1STWwwNHRFazJlN3BEWnhhbmtrdWF4RjNjMFlTc2NQWTNYdEhFZDFOMllEY0JBYVU2ejQxdzcyM1U3dm9lWFJZMTh4NF81YzRCTHpoVUkyczl0dWc0Y25lZGNGMXM0amN5NzczaWdHMlU4dkN3Q3FkSkJiQXlCQzNvUjBEdmdHZi1NZk9WallOR1hnUDBYSXc3a0k?oc=5",
+          "media": "星島頭條",
+          "published": "2026-11-28T22:27:21+00:00",
+          "tier": "media"
+        }
+      ]
+    },
     {
       "id": "82aa5b3cd8da",
       "title": "理大校園餐廳驚現鼠蹤 老鼠橫行陪食 目擊者：食完反胃｜有片",
@@ -154,7 +177,7 @@
     {
       "id": "c288845f45c0",
       "title": "過去一周本港新增兩宗登革熱及一宗基孔肯雅熱個案 均屬外地傳入",
-      "summary": "過去一周本港新增兩宗登革熱及一宗基孔肯雅熱個案 均屬外地傳入（共 2 個來源報道）",
+      "summary": "過去一周本港新增兩宗登革熱及一宗基孔肯雅熱個案 均屬外地傳入（共 3 個來源報道）",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "蚊患及病媒疾病"
@@ -176,6 +199,13 @@
           "title": "過去一周增兩宗登革熱及一宗基孔肯雅熱個案 均屬外地傳入",
           "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxOd0U1WDJaVjVXVExkREFLODcwckpUOWFpV201WmRlTTJ6a1A2M252cC1qTnduTDhRWkRZOThpZDJxeV9xZGZ3Q2NMblBYWVBkNmloS1ZmN2xSelZzTHltSk5ZZnpHQWYwMHUzMnZ2XzJSeFlEcFNJanJPOHAtQUMtSVZfaXVzalFTMTI3RUs3R2xCd3NyTTBiT2ZjeHV2eWsyQ2FnUVFPSTB4dVhZT0ttczRNMGFVVU9oQTRxOHY4X0x1c0ZQWWdEOVU2MXpxaEpkdFYybXVqR0NYMS1GeG9XWnUzYTVNVFBJZWk5MW5OLTFmVUViRmpBbDRQS0YzWGxHa1NucWhsa3NnRWFWRkwxd2c4UnFoM2VXVlFaLW1WY3p2Rjh4S2tYaGhPS2gtcVZEaEF5QzhlUVJGMFVsdGxpYjdmTkNlejdqYVR4anJZNUg1T2NyMTNRc1RuUXpkUEpxZWVaMEtvWjRrTElEMHRPMFdRSkUxdU1jX2o3YWVMVU8wSU5aTEhGdi1HZHZlMGJwdzMtaktjOHQ2UzQ?oc=5",
           "media": "am730",
+          "published": "2026-11-27T10:29:52+00:00",
+          "tier": "media"
+        },
+        {
+          "title": "過去一周增兩宗登革熱及一宗基孔肯雅熱個案 均屬外地傳入",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2QklhTW1OWXNLX0FmUEZfRC1ZRHFyM0pVSzduYXBlVmdId2pRTGwySFc3UVlDTmxUTGtIUEMteW5rMzZjMEJORHRlZUZVNXAyWmc?oc=5",
+          "media": "AM730",
           "published": "2026-11-27T10:29:52+00:00",
           "tier": "media"
         }

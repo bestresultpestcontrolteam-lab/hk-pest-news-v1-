@@ -1,5 +1,35 @@
 [
   {
+    "id": "d3928eab519e",
+    "title": "理大校園多處驚現鼠蹤 飯堂枱底有老鼠爬行 食客：食完有啲反胃",
+    "description": "",
+    "first_seen": "2026-11-28T22:27:21+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "理大校園多處驚現鼠蹤 飯堂枱底有老鼠爬行 食客：食完有啲反胃",
+        "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxOZjlOc0hZNmF3WDRHYml0V0c4S3oxQmtzMTd4RU9faG01WWE5LVljY2RES3RCN2RxQjVaNHBZdFFSYVFDd3dmVTZjVS16R0JDMl9FSlk4MEg3dlB4cUlocHpveVpKd3JqbjBsaGhQck83Z3JTT3ZoUC1rbXRUME4tb1RfSDc4dEpwa1V3NzBWVTk4T0k1TzR5ZGg2bmRSNTRKaW5WUUxzSVpSVHh1VUhmcGNiSUpRdU9lakhSVjQ0b0RrbXRjem9xUy1GQ0xpZ0dNSnBrTkdNUk1yVEVSTGp1V3ZxWkVLdTBHcmN0MkY0YUJmWkdMQmRKRjNUeUFYdFVnclA1NENMZzA5RHVEUklzRW1STWwwNHRFazJlN3BEWnhhbmtrdWF4RjNjMFlTc2NQWTNYdEhFZDFOMllEY0JBYVU2ejQxdzcyM1U3dm9lWFJZMTh4NF81YzRCTHpoVUkyczl0dWc0Y25lZGNGMXM0amN5NzczaWdHMlU4dkN3Q3FkSkJiQXlCQzNvUjBEdmdHZi1NZk9WallOR1hnUDBYSXc3a0k?oc=5",
+        "media": "星島頭條",
+        "published": "2026-11-28T22:27:21+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": null,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "理大校園多處驚現鼠蹤 飯堂枱底有老鼠爬行 食客：食完有啲反胃",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-11-28T22:53:41.469696+00:00"
+  },
+  {
     "id": "82aa5b3cd8da",
     "title": "理大校園餐廳驚現鼠蹤 老鼠橫行陪食 目擊者：食完反胃｜有片",
     "description": "",
@@ -210,6 +240,13 @@
         "media": "am730",
         "published": "2026-11-27T10:29:52+00:00",
         "tier": "media"
+      },
+      {
+        "title": "過去一周增兩宗登革熱及一宗基孔肯雅熱個案 均屬外地傳入",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2QklhTW1OWXNLX0FmUEZfRC1ZRHFyM0pVSzduYXBlVmdId2pRTGwySFc3UVlDTmxUTGtIUEMteW5rMzZjMEJORHRlZUZVNXAyWmc?oc=5",
+        "media": "AM730",
+        "published": "2026-11-27T10:29:52+00:00",
+        "tier": "media"
       }
     ],
     "needs_resummary": false,
@@ -221,11 +258,11 @@
     "districts": [],
     "priority": "高",
     "priority_reason": "登革熱、基孔肯雅熱",
-    "summary": "過去一周本港新增兩宗登革熱及一宗基孔肯雅熱個案 均屬外地傳入（共 2 個來源報道）",
+    "summary": "過去一周本港新增兩宗登革熱及一宗基孔肯雅熱個案 均屬外地傳入（共 3 個來源報道）",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-11-27T11:01:51.440125+00:00"
+    "updated": "2026-11-28T22:53:41.469696+00:00"
   },
   {
     "id": "8d99d1709ab0",
@@ -421,7 +458,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-11-28T20:56:34.970822+00:00"
+    "updated": "2026-11-28T22:53:41.469696+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -522,7 +559,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-11-28T20:56:34.970822+00:00"
+    "updated": "2026-11-28T22:53:41.469696+00:00"
   },
   {
     "id": "2f7460178350",
@@ -735,7 +772,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-11-28T13:09:50.137667+00:00"
+    "updated": "2026-11-28T22:53:41.469696+00:00"
   },
   {
     "id": "b275ba94590d",
@@ -871,7 +908,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-11-28T20:56:34.970822+00:00"
+    "updated": "2026-11-28T22:53:41.469696+00:00"
   },
   {
     "id": "33f4cfd8934b",
@@ -1075,7 +1112,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-11-28T20:56:34.970822+00:00"
+    "updated": "2026-11-28T22:53:41.469696+00:00"
   },
   {
     "id": "3aa74d8d93e3",
@@ -1112,7 +1149,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-11-28T20:56:34.970822+00:00"
+    "updated": "2026-11-28T22:53:41.469696+00:00"
   },
   {
     "id": "520aafce1b9a",
@@ -1280,7 +1317,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-11-28T20:56:34.970822+00:00"
+    "updated": "2026-11-28T22:53:41.469696+00:00"
   },
   {
     "id": "a7bf1f4720aa",
@@ -1672,7 +1709,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-11-28T16:57:50.044003+00:00"
+    "updated": "2026-11-28T22:53:41.469696+00:00"
   },
   {
     "id": "6f1a150bdad0",
@@ -1765,7 +1802,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-11-28T20:56:34.970822+00:00"
+    "updated": "2026-11-28T22:53:41.469696+00:00"
   },
   {
     "id": "e0fb8bf3ce30",
@@ -1809,7 +1846,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-11-28T20:56:34.970822+00:00"
+    "updated": "2026-11-28T22:53:41.469696+00:00"
   },
   {
     "id": "8d99d1709ab0",
@@ -2893,7 +2930,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-11-28T20:56:34.970822+00:00"
+    "updated": "2026-11-28T22:53:41.469696+00:00"
   },
   {
     "id": "cd3b3ab7fb8e",
@@ -4117,7 +4154,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-11-28T20:56:34.970822+00:00"
+    "updated": "2026-11-28T22:53:41.469696+00:00"
   },
   {
     "id": "15f79c166547",
