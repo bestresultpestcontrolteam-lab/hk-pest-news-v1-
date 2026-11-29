@@ -1,13 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-11-30）
 
-過去24小時共 20 個事件；高關注 5 個。
-
-## 【高】過去一周本港新增兩宗登革熱及一宗基孔肯雅熱個案 均屬外地傳入
-- 類別：蚊患及病媒疾病；地區：未註明
-- 摘要：過去一周本港新增兩宗登革熱及一宗基孔肯雅熱個案 均屬外地傳入（共 3 個來源報道）
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[香港電台新聞網](https://news.google.com/rss/articles/CBMib0FVX3lxTFBNWG1ndnNrSllEcjhQUF9JT2ZnODVfQzNHRzlrQXlweXVKMXFKNHNVWWZLNS1tTWhlZnVDcWVvMENYcGJmSzJqV25XTU5ETi02UFVCSG02Y0lVa3VySG4tZ0NPSTJZdExqVDdhaFYybw?oc=5)；[am730](https://news.google.com/rss/articles/CBMimwNBVV95cUxOd0U1WDJaVjVXVExkREFLODcwckpUOWFpV201WmRlTTJ6a1A2M252cC1qTnduTDhRWkRZOThpZDJxeV9xZGZ3Q2NMblBYWVBkNmloS1ZmN2xSelZzTHltSk5ZZnpHQWYwMHUzMnZ2XzJSeFlEcFNJanJPOHAtQUMtSVZfaXVzalFTMTI3RUs3R2xCd3NyTTBiT2ZjeHV2eWsyQ2FnUVFPSTB4dVhZT0ttczRNMGFVVU9oQTRxOHY4X0x1c0ZQWWdEOVU2MXpxaEpkdFYybXVqR0NYMS1GeG9XWnUzYTVNVFBJZWk5MW5OLTFmVUViRmpBbDRQS0YzWGxHa1NucWhsa3NnRWFWRkwxd2c4UnFoM2VXVlFaLW1WY3p2Rjh4S2tYaGhPS2gtcVZEaEF5QzhlUVJGMFVsdGxpYjdmTkNlejdqYVR4anJZNUg1T2NyMTNRc1RuUXpkUEpxZWVaMEtvWjRrTElEMHRPMFdRSkUxdU1jX2o3YWVMVU8wSU5aTEhGdi1HZHZlMGJwdzMtaktjOHQ2UzQ?oc=5)；[AM730](https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2QklhTW1OWXNLX0FmUEZfRC1ZRHFyM0pVSzduYXBlVmdId2pRTGwySFc3UVlDTmxUTGtIUEMteW5rMzZjMEJORHRlZUZVNXAyWmc?oc=5)
+過去24小時共 19 個事件；高關注 4 個。
 
 ## 【高】本港增兩宗登革熱及一宗基孔肯雅熱 均為外地輸入個案
 - 類別：蚊患及病媒疾病；地區：未註明
