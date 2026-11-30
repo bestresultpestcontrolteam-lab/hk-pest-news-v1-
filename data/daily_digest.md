@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-01）
 
-過去24小時共 18 個事件；高關注 5 個。
+過去24小時共 17 個事件；高關注 5 個。
 
 ## 【高】本港增兩宗登革熱及一宗基孔肯雅熱 均為外地輸入個案
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -36,13 +36,6 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[TVB](https://news.google.com/rss/articles/CBMirwNBVV95cUxOUUhxb3hFeTV5UWhuZThNdXU1dkdfZXl4WDRaZTY4V1ZvSjlCMlNZR2J4LXFXMGpaWURwbUFhX3hSN25TLWFhWVFxa2xtSkJ6MEhub3hqeXVNeS04NXJ2bXdjSWtBc3hMUlhLTnI2ZW10Qy12SHVLUUxNeHhXV21wRHBQY2RaVWF6S0NGY1B3ZEYwRGNPaFNvY3ZfdlNnZVFYOHRVTmJrMGhWNnpKLWlCWlJkVmhLcU9hWEIyRkFhUDROa19PaGpfdHE4bU5sUk5SNXVUZ2pGNjhNR0k0dDBEX0tMN0VjQ19fZndHQnRENThBTWNxR1p4THBWV2FRd0NuSTBieW9wbWNWRHFPNFo2N1VCTEExX05qMDNRbXRiRTFuOV9aVmNVd1pjaTRPSkQxYjF6bFJOR1hndUdxUTNaQ2xNeVo0UmZNcnRCa0dYTFZJQkNaU0xhbXZHeXdJTVJMSTdaTVh2VWxOVlFzUWNmdVFkSDY2Qk1DTFhzUVhhV29MdFdfNk5PSFFmS2NCMFJpSk9FLTI0Q2RobEMxN0t1TkhsOTBIQ0pMRzZpSzVxcw?oc=5)
-
-## 【中】正論：老鼠為患已失控清潔香港淪笑柄｜評論｜港澳｜on.cc東網
-- 類別：鼠患；地區：未註明
-- 摘要：正論：老鼠為患已失控清潔香港淪笑柄｜評論｜港澳｜on.cc東網（共 2 個來源報道）
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[on.cc東網](https://news.google.com/rss/articles/CBMikwFBVV95cUxQNWsweTk2dl9vUzVSS2xzNTBwd1BSYXMyTzMzck5MRTRHRnc1VzgyX3lzQ2tVWkNMME1wQjFKZ0d6MWYzcEdjMWxjSW1Gek9oZUNPdDYyT0VEUDFzQ1F5a2dNRHZ2Q1lnMDBTRklDSGo4c3FVSk9pMGdQcnNuMk00U2YwejVyOG94RzZjLWZMMGRQWDQ?oc=5)；[東方日報](https://news.google.com/rss/articles/CBMizgJBVV95cUxPWGRDM1NOb1BpWFJoOWtTc19HZ1hBNG0xTUtfa1pxUzhITlhteGpaelNLd0tCalJ0aUdLX1RnenlTaENvZHdjWlZOalpGcDlCYTVXSFpyWjJiYmRzVlpYOG5xcld3anBjSVlaVWw2SE4zcm40MTAtelZqMnVFU1cxYzdUeUNETkdyQTZqcElLS19ZYWJZYVNJRXpuWkM0V2tQYnp6RWNNbDllUlhPVFZJUDJxdXJhQnEzckZicnZ2ZDBaMWV0elIyWktkWWpSRjhkMXcySHRITWtISFA5S1NDcEh5WmdPWS1YYXpLdFhFV1JUbUpUdUFkdnpTcFR3UDNGZkpKZUQ5cVNveXdKUFY1WXBIaFpJME9vaUxoSVFfMG40TFlBNHplOGZBSXM1emNvQm9odFNJaFJ1T0JNVXI0Z0RscjRMb1ZqM1FTRUt3?oc=5)
 
 ## 【中】食安中心公布十月份食物安全報告
 - 類別：技術及藥劑、政府政策及執法；地區：未註明
