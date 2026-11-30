@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-11-30）
 
-過去24小時共 19 個事件；高關注 5 個。
+過去24小時共 18 個事件；高關注 5 個。
 
 ## 【高】本港增兩宗登革熱及一宗基孔肯雅熱 均為外地輸入個案
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -50,13 +50,6 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202611/30/P2026112700513.htm)
-
-## 【低】鼠蹤四現 食環署今年暫檢獲14.2萬隻老鼠
-- 類別：鼠患、政府政策及執法；地區：未註明
-- 摘要：鼠蹤四現 食環署今年暫檢獲14.2萬隻老鼠（共 3 個來源報道）
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[am730](https://news.google.com/rss/articles/CBMiqAJBVV95cUxPQlg1bVVrNVNmd2djY1l2WEN2NUVUaHhZWFNNR2gyNmpMc0wxTWhKdkFMSjVFVDY0Z3RjSHZIaGxGX090Z1ZkT0ljUnBHX0V4c1FwRVdVZDh0WHFYS2FUTFNKczNiZUxRNS0ya2Y4SUkwMWZQNWI0MzQyeHVIcElMRDBETkUwVUM4QlE3a0k2dnN3OVVqZU1RN0ppLUNYaDBxMHJneWcyNGl1VTgzY2o0SFBnLXhnaEloMWRpMTBaWkVoMkwxbVpsaHctalNJQkVvQ281TU0yZGdvNGhiSUxYSnExVjBLamNxdVk4bEh4TnpVS3A2ZGpWeGo2b3NqcjRFR0J4QjNHNmVsUEd2dFhnekNGTEdMazhWdk1OOE55Y29KODNsNVhYUA?oc=5)；[Now 新聞](https://news.google.com/rss/articles/CBMiYkFVX3lxTE03UktFYW1NbGRuTThCQ0trdGh5enl1TFh2djRqdDlRVHRYUjljRG14Nm5HWUFKbEtCcVo4N1lyWW9oaUJJOWxnaFBkZ3Nfdk5CLTZ5NS01ckd0NGFhRk5XV1Bn?oc=5)；[AM730](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5uUFB3aVRKVXZIMktpUVpXMW1jZUdjOTZpck5rZ2ZtNUdkMlVSd0hjb0ZuSVNLQ1d2eThidDVVUzZYdDZpY2JxcmJ2WXpuMEpmbEE?oc=5)
 
 ## 【低】理大校園餐廳驚現鼠蹤 老鼠橫行陪食 目擊者：食完反胃｜有片
 - 類別：鼠患；地區：未註明
