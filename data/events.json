@@ -1,5 +1,37 @@
 [
   {
+    "id": "00b1ce7bbeee",
+    "title": "黃大仙老鼠爬管潛單位 求自保門窗緊閉",
+    "description": "",
+    "first_seen": "2026-12-01T19:47:19+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "黃大仙老鼠爬管潛單位 求自保門窗緊閉",
+        "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNOHFONDBTRGJJREhxaGw3LV92TUl2R1lxTW9KOGNDdTZQSGpYeE5OUkJ1MFJya09ybERJbUVPdmhEMHRFQVNNVG9vNHNJUXQ2dThzY0p1b04wS1FiU2l2X0JqUDlQYk9GckxIYXZESTE5XzExU2ZaZ0dhUGJISjdZaldnbVUzS1lucGlZNldmd19NRVQ1RjJWbldUMlhGbXVkZVJtcHctQk9jdkFGMGVGbGwyVzNFLXdMblJfRG51OU5EVjZZOXJ4b3RBaVVISEttTjJpS3pFdjd4SEtIWkd5Q05NVXN6WHNwamlUeTB6d2Z1Y0sxckFhOGUybDJMS05xcU5MbEhFdUNueHNSUzJRcXl1MTJsMV9mbXlkX0xRdXZRMW9BODJjNzNZRzIyM0VxY2YyV2NxTHpLYjgwTTNPQ3hBX1VCREs0LUd3SlR2bkRTRFVZWGM2WFdzZ0x3NjhYR1MxSEtpTm43dVpTYmtPMQ?oc=5",
+        "media": "東方日報",
+        "published": "2026-12-01T19:47:19+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 5,
+    "topic": null,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [
+      "黃大仙"
+    ],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "黃大仙老鼠爬管潛單位 求自保門窗緊閉",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-01T20:11:18.101908+00:00"
+  },
+  {
     "id": "eb555d36b123",
     "title": "姪女房間床底驚現大量蟑螂 舅舅崩潰求救 附6招家居滅蟲方法",
     "description": "",
@@ -59,7 +91,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-01T16:20:10.043721+00:00"
+    "updated": "2026-12-01T20:11:18.101908+00:00"
   },
   {
     "id": "d715adde1ad9",
@@ -233,7 +265,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-01T16:20:10.043721+00:00"
+    "updated": "2026-12-01T20:11:18.101908+00:00"
   },
   {
     "id": "5c1d7e12d182",
@@ -657,7 +689,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-01T16:20:10.043721+00:00"
+    "updated": "2026-12-01T20:11:18.101908+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -758,7 +790,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-01T16:20:10.043721+00:00"
+    "updated": "2026-12-01T20:11:18.101908+00:00"
   },
   {
     "id": "2f7460178350",
@@ -1348,7 +1380,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-01T16:20:10.043721+00:00"
+    "updated": "2026-12-01T20:11:18.101908+00:00"
   },
   {
     "id": "520aafce1b9a",
@@ -2001,7 +2033,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-01T16:20:10.043721+00:00"
+    "updated": "2026-12-01T20:11:18.101908+00:00"
   },
   {
     "id": "e0fb8bf3ce30",
@@ -2045,7 +2077,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-01T16:20:10.043721+00:00"
+    "updated": "2026-12-01T20:11:18.101908+00:00"
   },
   {
     "id": "8d99d1709ab0",
@@ -2221,7 +2253,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-01T16:20:10.043721+00:00"
+    "updated": "2026-12-01T20:11:18.101908+00:00"
   },
   {
     "id": "0a1dc2439536",
@@ -3129,7 +3161,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-01T16:20:10.043721+00:00"
+    "updated": "2026-12-01T20:11:18.101908+00:00"
   },
   {
     "id": "cd3b3ab7fb8e",
@@ -3887,7 +3919,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-01T14:16:19.267066+00:00"
+    "updated": "2026-12-01T20:11:18.101908+00:00"
   },
   {
     "id": "714e47d43198",
@@ -4353,7 +4385,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-01T16:20:10.043721+00:00"
+    "updated": "2026-12-01T20:11:18.101908+00:00"
   },
   {
     "id": "15f79c166547",
