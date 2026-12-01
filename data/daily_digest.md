@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-01）
 
-過去24小時共 19 個事件；高關注 5 個。
+過去24小時共 18 個事件；高關注 5 個。
 
 ## 【高】本港增兩宗登革熱及一宗基孔肯雅熱 均為外地輸入個案
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -36,13 +36,6 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[TVB](https://news.google.com/rss/articles/CBMirwNBVV95cUxOUUhxb3hFeTV5UWhuZThNdXU1dkdfZXl4WDRaZTY4V1ZvSjlCMlNZR2J4LXFXMGpaWURwbUFhX3hSN25TLWFhWVFxa2xtSkJ6MEhub3hqeXVNeS04NXJ2bXdjSWtBc3hMUlhLTnI2ZW10Qy12SHVLUUxNeHhXV21wRHBQY2RaVWF6S0NGY1B3ZEYwRGNPaFNvY3ZfdlNnZVFYOHRVTmJrMGhWNnpKLWlCWlJkVmhLcU9hWEIyRkFhUDROa19PaGpfdHE4bU5sUk5SNXVUZ2pGNjhNR0k0dDBEX0tMN0VjQ19fZndHQnRENThBTWNxR1p4THBWV2FRd0NuSTBieW9wbWNWRHFPNFo2N1VCTEExX05qMDNRbXRiRTFuOV9aVmNVd1pjaTRPSkQxYjF6bFJOR1hndUdxUTNaQ2xNeVo0UmZNcnRCa0dYTFZJQkNaU0xhbXZHeXdJTVJMSTdaTVh2VWxOVlFzUWNmdVFkSDY2Qk1DTFhzUVhhV29MdFdfNk5PSFFmS2NCMFJpSk9FLTI0Q2RobEMxN0t1TkhsOTBIQ0pMRzZpSzVxcw?oc=5)
-
-## 【中】食安中心公布十月份食物安全報告
-- 類別：技術及藥劑、政府政策及執法；地區：未註明
-- 摘要：食物環境衞生署食物安全中心（中心）今日（十一月三十日）公布上月食物安全報告，結果顯示在約六千三百個檢測的食物樣本中（包括網購食品），除較早前公布的十三個樣本外，其餘樣本全部通過檢測，整體合格率為百分之九十九點八。 中…
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202611/30/P2026112700513.htm)
 
 ## 【低】理大校園餐廳驚現鼠蹤 老鼠橫行陪食 目擊者：食完反胃｜有片
 - 類別：鼠患；地區：未註明

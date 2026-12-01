@@ -1,0 +1,32 @@
+[
+  {
+    "id": "07e58e022ed3",
+    "title": "登革熱疫情升溫 上月173死創單月最高",
+    "description": "",
+    "first_seen": "2026-11-01T07:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "登革熱疫情升溫 上月173死創單月最高",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQejNwSEtTVkJCNktiaXBRNmFfWDRxQTI5UTJCa3haTmZrZXBMQ1IyNHY1UlR2SGJBTDE1TWwxR1VjSHd1WjNJcmRzbnlfYVlDcG9XRnlLV3Z1N0h3TkZlaF9WQ3FUbnNMa2ZoZFFCSlViM2ZVQXVHWUt2VzVSc2kzVHFmTl92amY1M2ZOTGZpcw?oc=5",
+        "media": "on.cc東網",
+        "published": "2026-11-01T07:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": null,
+    "categories": [
+      "蚊患及病媒疾病"
+    ],
+    "districts": [],
+    "priority": "高",
+    "priority_reason": "登革熱",
+    "summary": "登革熱疫情升溫 上月173死創單月最高",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-11-17T08:17:20.268577+00:00"
+  }
+]
