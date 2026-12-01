@@ -1,7 +1,57 @@
 {
-  "generated": "2026-11-30T23:22:18.433653+00:00",
-  "count": 149,
+  "generated": "2026-12-01T01:56:56.164109+00:00",
+  "count": 151,
   "items": [
+    {
+      "id": "1995dd7ee9f1",
+      "title": "黃大仙下邨老鼠沿外牆水渠 極速爬行潛入開窗單位 網民：瞓覺記得關好窗",
+      "summary": "黃大仙下邨老鼠沿外牆水渠 極速爬行潛入開窗單位 網民：瞓覺記得關好窗",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [
+        "黃大仙"
+      ],
+      "first_seen": "2026-12-01T01:45:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "黃大仙下邨老鼠沿外牆水渠 極速爬行潛入開窗單位 網民：瞓覺記得關好窗",
+          "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxNelYtMUhJenlfLV82c3NZbEY3Nmp4S29IaG8waDN0Qlo0bnhWQkVjdUZGRUJ0X19QYnEyVWQxbHppcExXT2JTM2RRTEkzdDlfTk0ySGlvZ092N1F3YTRGcUFfeklQdkVZZFlETE00MTNmNG9MdWNza1RXRmFkUEtqcnFteVdCNTJzRzR6WWJlVHVsRWNwTkNGXzh6SXlNejJSUkpPdVFTWFM4aXIxWXJxeEpyV2NObFMyN3NpRnFwX3MtZkZZTG5SZVpOS0wyOWY2OGpoS2paNk5HWUFGTEZuOTBhclNQbjRKQTdaTTZBMWZmU2dzQWdybXlUSjdRWjZuaVlQNTRSa1Z2ZDZVV1IxWEp2TndYWmU4cUR0X2FfQUFkYmhFVFRqSGVXbHg3YXFyekZYM29OcmlkQ3dFbFRmV1UwMFBtTzlUaXhPTTJRX0ZjaFJGaFpxWkp2bXpJTGV5VHJndENiMHhpdUU1TXd4TnVlNEdaZTVyaldadTFxc2RIclRqYUNzeW5OYzVaQ00wN0tBR19MdkJMWEowME92d0ttbUNNRS1qbGxmQVF5d0oxa21KZmlNY3RMRQ?oc=5",
+          "media": "TVB",
+          "published": "2026-12-01T01:45:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "d715adde1ad9",
+      "title": "黃大仙下邨老鼠爬水管入屋 街坊「咩窗都唔敢開」",
+      "summary": "黃大仙下邨老鼠爬水管入屋 街坊「咩窗都唔敢開」",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [
+        "黃大仙"
+      ],
+      "first_seen": "2026-12-01T00:45:13+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "黃大仙下邨老鼠爬水管入屋 街坊「咩窗都唔敢開」",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSmx6b0g0Z2lpQVNJRnlLYnVpS3c4OHZaZnA2ZDRrTnJtazkzVVpDMGViWXNsNlBNcHRiTFlyWVlNRGpUOExvckM4b3dhdHpDWFNkN1dEV1pKMUJaV1JPZ1ZNb1dKUjNyRW5kYi02VzZLLWlEVjA2cWl4N01UWjRhODB6Y29aYnhpVER3?oc=5",
+          "media": "on.cc東網",
+          "published": "2026-12-01T00:45:13+00:00",
+          "tier": "media"
+        }
+      ]
+    },
     {
       "id": "b86d50157818",
       "title": "食安中心公布十月份食物安全報告",
