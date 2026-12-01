@@ -59,7 +59,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-01T10:44:27.886705+00:00"
+    "updated": "2026-12-01T14:16:19.267066+00:00"
   },
   {
     "id": "d715adde1ad9",
@@ -657,7 +657,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-01T10:44:27.886705+00:00"
+    "updated": "2026-12-01T14:16:19.267066+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -758,7 +758,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-01T10:44:27.886705+00:00"
+    "updated": "2026-12-01T14:16:19.267066+00:00"
   },
   {
     "id": "2f7460178350",
@@ -971,7 +971,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-01T04:11:42.282604+00:00"
+    "updated": "2026-12-01T14:16:19.267066+00:00"
   },
   {
     "id": "b275ba94590d",
@@ -1348,7 +1348,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-01T10:44:27.886705+00:00"
+    "updated": "2026-12-01T14:16:19.267066+00:00"
   },
   {
     "id": "520aafce1b9a",
@@ -2001,7 +2001,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-01T10:44:27.886705+00:00"
+    "updated": "2026-12-01T14:16:19.267066+00:00"
   },
   {
     "id": "e0fb8bf3ce30",
@@ -2045,7 +2045,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-01T10:44:27.886705+00:00"
+    "updated": "2026-12-01T14:16:19.267066+00:00"
   },
   {
     "id": "8d99d1709ab0",
@@ -2221,7 +2221,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-01T10:44:27.886705+00:00"
+    "updated": "2026-12-01T14:16:19.267066+00:00"
   },
   {
     "id": "0a1dc2439536",
@@ -3129,7 +3129,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-01T10:44:27.886705+00:00"
+    "updated": "2026-12-01T14:16:19.267066+00:00"
   },
   {
     "id": "cd3b3ab7fb8e",
@@ -3887,7 +3887,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-01T10:44:27.886705+00:00"
+    "updated": "2026-12-01T14:16:19.267066+00:00"
   },
   {
     "id": "714e47d43198",
@@ -4353,7 +4353,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-01T10:44:27.886705+00:00"
+    "updated": "2026-12-01T14:16:19.267066+00:00"
   },
   {
     "id": "15f79c166547",
@@ -5142,35 +5142,5 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-11-17T08:17:20.268577+00:00"
-  },
-  {
-    "id": "97eb3370e424",
-    "title": "蟑螂「學」會如何救人",
-    "description": "",
-    "first_seen": "2026-11-01T11:56:40+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "蟑螂「學」會如何救人",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZnRNQ3NsZVdsY0FPNlB3TkNBdmpxMVNvMENXcXNmODM1b1lNSTNuS2pzektmTU05Z01TdVNGNl9DWlBnZDEtdjh4eHhuTWdGTU5uU2thVlRZVDh0STFNMHY3UW1GNVJlLTZja2lLaEUyMUxwTUtENzVVbmViTkhmdkJULVM1RkdRV1Q4dEV0bW1xZXRObUdPdWYtYzZOTkwwZ3RtNGxHbnJNYnN2VUdJRWxMcWFlcG8xQW02VUQzZ2pvWElfU2loNklaMGt2UWNjM29UMEhFLWNWUQ?oc=5",
-        "media": "信報財經月刊",
-        "published": "2026-11-01T11:56:40+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 3,
-    "topic": null,
-    "categories": [
-      "蟑螂及室內害蟲"
-    ],
-    "districts": [],
-    "priority": "低",
-    "priority_reason": "一般資訊",
-    "summary": "蟑螂「學」會如何救人",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-11-25T01:26:59.488910+00:00"
   }
 ]
