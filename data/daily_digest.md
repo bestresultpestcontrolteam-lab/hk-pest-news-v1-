@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-03）
 
-過去24小時共 19 個事件；高關注 5 個。
+過去24小時共 18 個事件；高關注 5 個。
 
 ## 【高】本港增兩宗登革熱及一宗基孔肯雅熱 均為外地輸入個案
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -85,13 +85,6 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[Now 新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTFB5b2JfZmxfSFhZNjV4SkNTNFJfb0otSUdwZGtEMjBqenN6VFdFM25Nd2hyT1cxdUtNaG83Vkt0dXFidkRJT1M1YzdfV3pINnloM2NhLVBXRFI4ZkZ5UEo3a20tMzZpUHlycXFKQUY5SQ?oc=5)
-
-## 【低】黃大仙老鼠爬管潛單位 求自保門窗緊閉
-- 類別：鼠患；地區：黃大仙
-- 摘要：黃大仙老鼠爬管潛單位 求自保門窗緊閉
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[東方日報](https://news.google.com/rss/articles/CBMi8AJBVV95cUxNOHFONDBTRGJJREhxaGw3LV92TUl2R1lxTW9KOGNDdTZQSGpYeE5OUkJ1MFJya09ybERJbUVPdmhEMHRFQVNNVG9vNHNJUXQ2dThzY0p1b04wS1FiU2l2X0JqUDlQYk9GckxIYXZESTE5XzExU2ZaZ0dhUGJISjdZaldnbVUzS1lucGlZNldmd19NRVQ1RjJWbldUMlhGbXVkZVJtcHctQk9jdkFGMGVGbGwyVzNFLXdMblJfRG51OU5EVjZZOXJ4b3RBaVVISEttTjJpS3pFdjd4SEtIWkd5Q05NVXN6WHNwamlUeTB6d2Z1Y0sxckFhOGUybDJMS05xcU5MbEhFdUNueHNSUzJRcXl1MTJsMV9mbXlkX0xRdXZRMW9BODJjNzNZRzIyM0VxY2YyV2NxTHpLYjgwTTNPQ3hBX1VCREs0LUd3SlR2bkRTRFVZWGM2WFdzZ0x3NjhYR1MxSEtpTm43dVpTYmtPMQ?oc=5)
 
 ## 【低】黃大仙下邨老鼠沿外牆水渠 極速爬行潛入開窗單位 網民：瞓覺記得關好窗
 - 類別：鼠患；地區：黃大仙
