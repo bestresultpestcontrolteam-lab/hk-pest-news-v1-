@@ -1,7 +1,79 @@
 {
-  "generated": "2026-12-02T08:43:45.302025+00:00",
-  "count": 151,
+  "generated": "2026-12-02T12:18:58.826810+00:00",
+  "count": 154,
   "items": [
+    {
+      "id": "b86bbb39b806",
+      "title": "立法會主席、民政及文化體育和衞生事務委員會主席就前廳交流會的發言（只有中文）（附圖）",
+      "summary": "下稿代立法會秘書處發出： 以下是立法會主席李慧琼博士、民政及文化體育事務委員會主席鄧家彪和衞生事務委員會主席林哲玄醫生今日（十二月二日）就前廳交流會，於立法會綜合大樓會見傳媒的發言： 立法會主席李慧琼博士：各位傳媒朋…",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患",
+        "政府政策及執法"
+      ],
+      "priority": "高",
+      "priority_reason": "學校",
+      "districts": [],
+      "first_seen": "2026-12-02T10:45:00+00:00",
+      "tier": "official",
+      "sources": [
+        {
+          "title": "立法會主席、民政及文化體育和衞生事務委員會主席就前廳交流會的發言（只有中文）（附圖）",
+          "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200637.htm",
+          "media": "政府新聞公報 RSS",
+          "published": "2026-12-02T10:45:00+00:00",
+          "tier": "official"
+        }
+      ]
+    },
+    {
+      "id": "5c4f2d4bb5cd",
+      "title": "Nanoimprinting creates hydrophobic metasurfaces inspired by mosquito eyes",
+      "summary": "Nanoimprinting creates hydrophobic metasurfaces inspired by mosquito eyes",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-02T10:33:44+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "Nanoimprinting creates hydrophobic metasurfaces inspired by mosquito eyes",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mSTNJdTN5c3FNZnRDU0ZBOFVGN2d6Zkp0bWRZRWVUOGdZdHVjRFVnbTZ0OTZ1eF84dDU4OENNc1FhV180SXBWWTh0VVJqT0lkaDhraHRIbVZYMnRkRDFRSFZ5dUZ4WGJCc1FEZDZuOA?oc=5",
+          "media": "Nanowerk",
+          "published": "2026-12-02T10:33:44+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "b09312af3c4b",
+      "title": "政務司副司長主持地區治理專組第十四次會議（附圖）",
+      "summary": "政務司副司長卓永興今日（十二月二日）主持「地區治理專組」第十四次會議，按照「地區治理領導委員會」交付的工作，統籌各部門就地區關注的議題制定具體落實措施，並持續檢視工作進度和績效。 卓永興表示：「在『領導委員會』及『專…",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "高",
+      "priority_reason": "街市",
+      "districts": [
+        "中西區"
+      ],
+      "first_seen": "2026-12-02T08:52:00+00:00",
+      "tier": "official",
+      "sources": [
+        {
+          "title": "政務司副司長主持地區治理專組第十四次會議（附圖）",
+          "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200408.htm",
+          "media": "政府新聞公報 RSS",
+          "published": "2026-12-02T08:52:00+00:00",
+          "tier": "official"
+        }
+      ]
+    },
     {
       "id": "b574ba2bab55",
       "title": "國家藥監局將驅蚊酯納入化妝品禁用原料目錄 新增三項准用染髮劑",
