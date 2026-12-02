@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-02）
 
-過去24小時共 18 個事件；高關注 4 個。
+過去24小時共 17 個事件；高關注 4 個。
 
 ## 【高】本港增兩宗登革熱及一宗基孔肯雅熱 均為外地輸入個案
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -85,13 +85,6 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[TVB](https://news.google.com/rss/articles/CBMiuwNBVV95cUxNelYtMUhJenlfLV82c3NZbEY3Nmp4S29IaG8waDN0Qlo0bnhWQkVjdUZGRUJ0X19QYnEyVWQxbHppcExXT2JTM2RRTEkzdDlfTk0ySGlvZ092N1F3YTRGcUFfeklQdkVZZFlETE00MTNmNG9MdWNza1RXRmFkUEtqcnFteVdCNTJzRzR6WWJlVHVsRWNwTkNGXzh6SXlNejJSUkpPdVFTWFM4aXIxWXJxeEpyV2NObFMyN3NpRnFwX3MtZkZZTG5SZVpOS0wyOWY2OGpoS2paNk5HWUFGTEZuOTBhclNQbjRKQTdaTTZBMWZmU2dzQWdybXlUSjdRWjZuaVlQNTRSa1Z2ZDZVV1IxWEp2TndYWmU4cUR0X2FfQUFkYmhFVFRqSGVXbHg3YXFyekZYM29OcmlkQ3dFbFRmV1UwMFBtTzlUaXhPTTJRX0ZjaFJGaFpxWkp2bXpJTGV5VHJndENiMHhpdUU1TXd4TnVlNEdaZTVyaldadTFxc2RIclRqYUNzeW5OYzVaQ00wN0tBR19MdkJMWEowME92d0ttbUNNRS1qbGxmQVF5d0oxa21KZmlNY3RMRQ?oc=5)
-
-## 【低】黃大仙下邨老鼠爬水管入屋 街坊「咩窗都唔敢開」
-- 類別：鼠患；地區：黃大仙
-- 摘要：黃大仙下邨老鼠爬水管入屋 街坊「咩窗都唔敢開」
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSmx6b0g0Z2lpQVNJRnlLYnVpS3c4OHZaZnA2ZDRrTnJtazkzVVpDMGViWXNsNlBNcHRiTFlyWVlNRGpUOExvckM4b3dhdHpDWFNkN1dEV1pKMUJaV1JPZ1ZNb1dKUjNyRW5kYi02VzZLLWlEVjA2cWl4N01UWjRhODB6Y29aYnhpVER3?oc=5)
 
 ## 【低】報章要聞｜星島：食環署雷霆行動滅鼠／大公：國醫大師推動中西醫協作治腫瘤
 - 類別：鼠患、政府政策及執法；地區：未註明
