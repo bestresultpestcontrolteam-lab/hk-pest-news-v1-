@@ -1,6 +1,6 @@
-# 香港蟲害管理新聞每日摘要（2026-12-02）
+# 香港蟲害管理新聞每日摘要（2026-12-03）
 
-過去24小時共 20 個事件；高關注 5 個。
+過去24小時共 19 個事件；高關注 5 個。
 
 ## 【高】本港增兩宗登革熱及一宗基孔肯雅熱 均為外地輸入個案
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -127,13 +127,6 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[TVB](https://news.google.com/rss/articles/CBMi8wJBVV95cUxQZnFVamlvMlk5R3BwU3Rnd2FRSHlvRWJPdkxIeXRMR2pPNlVNeFpDOFl3V25SaURnWVVudDdiaHhoM2dTWE1nYzJvN2FtZkVoMEtBSTRON21UeWdNUWxxclRmb3NOWUFwdVZOZ0NZQ01KbjBGRWVZSzkyTXpjN2tfMS0zczZwZkk5TTdwb01uQW1kcjFJREoyMWI2ZkJaTEZ3LVJfcC1QY1RRQjY1UFczeWQ4cWJvT0NzbFlsMW5wUUdOYkNsU2dVME5neVJUb202Vko4NVZMWDFfMnhVR2piN2lEYjNGbE05aVAzVXBZbUZPMF80UlBfRzdPNkphUVV4M3VQX3Y4X1h3X05yczR5V0U1QVFxWlVLR2tUdmNHcXZKQWV5MUF4Q2pQRFJOQWtoSV8zS3ZqdF9hQWZONGdWVm9la2VsbUFocVB5dURzbFloUE14QVhtSjlYSEhMYW13dDRNb2JoeEo2V21WOWNNOWxJZw?oc=5)
-
-## 【低】港人乘快運航班由東京返港遇「機艙老鼠」 損失近16萬元財物
-- 類別：鼠患；地區：未註明
-- 摘要：港人乘快運航班由東京返港遇「機艙老鼠」 損失近16萬元財物
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[TVB](https://news.google.com/rss/articles/CBMi6gJBVV95cUxPekJKZWNCajRBUjlwSkNBT2hhNVQtX3JONmltZkJhbEgtUmVUTWY5QXg0TFF0eGdRY1VBaS1wYW9nbFgtYm9UYVR6VVVOeGozcDYxS2xDeDdsMkJPWmNUMndtU1NxeFh3Si1oSHB6TXBKUFlYOVZzUWQxNXE5QU10a3JJY19qc2RxOWlCcnp5cHdacTN4MElyQk1Yc0VoMDJOckNuek5aV3ViWjVnbFJ1aXNVbm1WNmZOTThTMTJ0N01yenpIcU1XMVdwS2lUNFhCMW16eDh1WXctcC1TT3dTWGd0cnE3NkVvWTRORDV0dUNkdFFNY0pQVm95TFk2Y01DTUc1MUU0MmRZYVl4T2VYSVk5bS00Y21OLThRcF9MNzdBOTVEMUdXSk1MYWhGQ1pQNmtrcTBXTEVvQ0V6NF9fclozNzVFNFQ5V2J6SFc0NWkyWjhJTS1HcmNfeU1oY2FsdjdTbERXd2xrQQ?oc=5)
 
 ## 【低】食環署稱過去一周加強滅鼠 捕捉過百隻老鼠
 - 類別：鼠患、政府政策及執法；地區：未註明
