@@ -1,7 +1,30 @@
 {
-  "generated": "2026-12-02T02:21:29.769971+00:00",
-  "count": 151,
+  "generated": "2026-12-02T06:14:34.034779+00:00",
+  "count": 153,
   "items": [
+    {
+      "id": "b574ba2bab55",
+      "title": "國家藥監局將驅蚊酯納入化妝品禁用原料目錄 新增三項准用染髮劑",
+      "summary": "國家藥監局將驅蚊酯納入化妝品禁用原料目錄 新增三項准用染髮劑",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "技術及藥劑"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-02T02:28:23+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "國家藥監局將驅蚊酯納入化妝品禁用原料目錄 新增三項准用染髮劑",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5b2JfZmxfSFhZNjV4SkNTNFJfb0otSUdwZGtEMjBqenN6VFdFM25Nd2hyT1cxdUtNaG83Vkt0dXFidkRJT1M1YzdfV3pINnloM2NhLVBXRFI4ZkZ5UEo3a20tMzZpUHlycXFKQUY5SQ?oc=5",
+          "media": "Now 新聞",
+          "published": "2026-12-02T02:28:23+00:00",
+          "tier": "media"
+        }
+      ]
+    },
     {
       "id": "00b1ce7bbeee",
       "title": "黃大仙老鼠爬管潛單位 求自保門窗緊閉",
@@ -71,6 +94,31 @@
           "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxNelYtMUhJenlfLV82c3NZbEY3Nmp4S29IaG8waDN0Qlo0bnhWQkVjdUZGRUJ0X19QYnEyVWQxbHppcExXT2JTM2RRTEkzdDlfTk0ySGlvZ092N1F3YTRGcUFfeklQdkVZZFlETE00MTNmNG9MdWNza1RXRmFkUEtqcnFteVdCNTJzRzR6WWJlVHVsRWNwTkNGXzh6SXlNejJSUkpPdVFTWFM4aXIxWXJxeEpyV2NObFMyN3NpRnFwX3MtZkZZTG5SZVpOS0wyOWY2OGpoS2paNk5HWUFGTEZuOTBhclNQbjRKQTdaTTZBMWZmU2dzQWdybXlUSjdRWjZuaVlQNTRSa1Z2ZDZVV1IxWEp2TndYWmU4cUR0X2FfQUFkYmhFVFRqSGVXbHg3YXFyekZYM29OcmlkQ3dFbFRmV1UwMFBtTzlUaXhPTTJRX0ZjaFJGaFpxWkp2bXpJTGV5VHJndENiMHhpdUU1TXd4TnVlNEdaZTVyaldadTFxc2RIclRqYUNzeW5OYzVaQ00wN0tBR19MdkJMWEowME92d0ttbUNNRS1qbGxmQVF5d0oxa21KZmlNY3RMRQ?oc=5",
           "media": "TVB",
           "published": "2026-12-01T01:45:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "0165a10a6a49",
+      "title": "黃大仙下邨老鼠爬水渠跳窗入屋 網民驚呼：嚇死人！",
+      "summary": "黃大仙下邨老鼠爬水渠跳窗入屋 網民驚呼：嚇死人！",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [
+        "黃大仙"
+      ],
+      "first_seen": "2026-12-01T01:31:21+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "黃大仙下邨老鼠爬水渠跳窗入屋 網民驚呼：嚇死人！",
+          "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPc05wVG9aSkwycWZZaHNRQlN4eXlrcVRvYS1OeVM1ZlpXZktnYnQ1ODc4eVFjRVUybVBxWXV5bVA3a1p6cXJ3NkMySFJYZXhvVEdad3VSZ1VFRC1fVlczWnZRNmV6bXNCaXJUbHVjU3FGLXdUWGZvbW9Odm10MnpMQTBKTXZHcEloQTlnSzkya3BiWEVJYzFwNFowZWdabW0wSUNwRmRSUHU1cW9OZmJ1SjhKbk5sVWhhdm5wVjRJaHVwTTNkRGRUeFZJOUlFcmcydC1BRkR0cUFUNjVEaFJFSXRKa21BZEF6UmJ0bnd0NW95ZTJOSzJVdlhwSWlQcjVOal9BV3QzMFpONUUwN2R6cjNVakJDMVRkTV8zbHVSSVNyU0RzOThRZVRCbDk3VjUyQzI4cm1falpWVXJ4dVdmQVN0amhlQXNOaWc1OGhheFI?oc=5",
+          "media": "TVB",
+          "published": "2026-12-01T01:31:21+00:00",
           "tier": "media"
         }
       ]
