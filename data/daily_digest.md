@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-03）
 
-過去24小時共 19 個事件；高關注 5 個。
+過去24小時共 18 個事件；高關注 5 個。
 
 ## 【高】本港增兩宗登革熱及一宗基孔肯雅熱 均為外地輸入個案
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -92,13 +92,6 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[TVB](https://news.google.com/rss/articles/CBMiuwNBVV95cUxNelYtMUhJenlfLV82c3NZbEY3Nmp4S29IaG8waDN0Qlo0bnhWQkVjdUZGRUJ0X19QYnEyVWQxbHppcExXT2JTM2RRTEkzdDlfTk0ySGlvZ092N1F3YTRGcUFfeklQdkVZZFlETE00MTNmNG9MdWNza1RXRmFkUEtqcnFteVdCNTJzRzR6WWJlVHVsRWNwTkNGXzh6SXlNejJSUkpPdVFTWFM4aXIxWXJxeEpyV2NObFMyN3NpRnFwX3MtZkZZTG5SZVpOS0wyOWY2OGpoS2paNk5HWUFGTEZuOTBhclNQbjRKQTdaTTZBMWZmU2dzQWdybXlUSjdRWjZuaVlQNTRSa1Z2ZDZVV1IxWEp2TndYWmU4cUR0X2FfQUFkYmhFVFRqSGVXbHg3YXFyekZYM29OcmlkQ3dFbFRmV1UwMFBtTzlUaXhPTTJRX0ZjaFJGaFpxWkp2bXpJTGV5VHJndENiMHhpdUU1TXd4TnVlNEdaZTVyaldadTFxc2RIclRqYUNzeW5OYzVaQ00wN0tBR19MdkJMWEowME92d0ttbUNNRS1qbGxmQVF5d0oxa21KZmlNY3RMRQ?oc=5)
-
-## 【低】黃大仙下邨老鼠爬水渠跳窗入屋 網民驚呼：嚇死人！
-- 類別：鼠患；地區：黃大仙
-- 摘要：黃大仙下邨老鼠爬水渠跳窗入屋 網民驚呼：嚇死人！
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[TVB](https://news.google.com/rss/articles/CBMi0AJBVV95cUxPc05wVG9aSkwycWZZaHNRQlN4eXlrcVRvYS1OeVM1ZlpXZktnYnQ1ODc4eVFjRVUybVBxWXV5bVA3a1p6cXJ3NkMySFJYZXhvVEdad3VSZ1VFRC1fVlczWnZRNmV6bXNCaXJUbHVjU3FGLXdUWGZvbW9Odm10MnpMQTBKTXZHcEloQTlnSzkya3BiWEVJYzFwNFowZWdabW0wSUNwRmRSUHU1cW9OZmJ1SjhKbk5sVWhhdm5wVjRJaHVwTTNkRGRUeFZJOUlFcmcydC1BRkR0cUFUNjVEaFJFSXRKa21BZEF6UmJ0bnd0NW95ZTJOSzJVdlhwSWlQcjVOal9BV3QzMFpONUUwN2R6cjNVakJDMVRkTV8zbHVSSVNyU0RzOThRZVRCbDk3VjUyQzI4cm1falpWVXJ4dVdmQVN0amhlQXNOaWc1OGhheFI?oc=5)
 
 ## 【低】黃大仙下邨老鼠爬水管入屋 街坊「咩窗都唔敢開」
 - 類別：鼠患；地區：黃大仙

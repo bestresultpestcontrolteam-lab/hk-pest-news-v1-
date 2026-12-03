@@ -120,7 +120,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-03T02:33:07.515433+00:00"
+    "updated": "2026-12-03T06:31:39.145837+00:00"
   },
   {
     "id": "00b1ce7bbeee",
@@ -214,7 +214,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-03T02:33:07.515433+00:00"
+    "updated": "2026-12-03T06:31:39.145837+00:00"
   },
   {
     "id": "0165a10a6a49",
@@ -844,7 +844,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-03T02:33:07.515433+00:00"
+    "updated": "2026-12-03T06:31:39.145837+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -945,7 +945,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-03T02:33:07.515433+00:00"
+    "updated": "2026-12-03T06:31:39.145837+00:00"
   },
   {
     "id": "2f7460178350",
@@ -1535,7 +1535,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-03T02:33:07.515433+00:00"
+    "updated": "2026-12-03T06:31:39.145837+00:00"
   },
   {
     "id": "520aafce1b9a",
@@ -2095,7 +2095,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-03T02:33:07.515433+00:00"
+    "updated": "2026-12-03T06:31:39.145837+00:00"
   },
   {
     "id": "6f1a150bdad0",
@@ -2188,7 +2188,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-03T02:33:07.515433+00:00"
+    "updated": "2026-12-03T06:31:39.145837+00:00"
   },
   {
     "id": "e0fb8bf3ce30",
@@ -2232,7 +2232,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-03T02:33:07.515433+00:00"
+    "updated": "2026-12-03T06:31:39.145837+00:00"
   },
   {
     "id": "8d99d1709ab0",
@@ -2408,7 +2408,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-03T02:33:07.515433+00:00"
+    "updated": "2026-12-03T06:31:39.145837+00:00"
   },
   {
     "id": "0a1dc2439536",
@@ -3316,7 +3316,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-03T02:33:07.515433+00:00"
+    "updated": "2026-12-03T06:31:39.145837+00:00"
   },
   {
     "id": "cd3b3ab7fb8e",
@@ -4074,7 +4074,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-03T00:03:38.203732+00:00"
+    "updated": "2026-12-03T06:31:39.145837+00:00"
   },
   {
     "id": "714e47d43198",
@@ -4540,7 +4540,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-03T02:33:07.515433+00:00"
+    "updated": "2026-12-03T06:31:39.145837+00:00"
   },
   {
     "id": "15f79c166547",
@@ -5207,37 +5207,5 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-11-27T01:29:26.433707+00:00"
-  },
-  {
-    "id": "3dd1d19b2ce8",
-    "title": "有片〡屯門食肆驚見老鼠天花橫行 嚇煞食客：以後都唔敢食",
-    "description": "",
-    "first_seen": "2026-11-03T04:21:00+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "有片〡屯門食肆驚見老鼠天花橫行 嚇煞食客：以後都唔敢食",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzeUprVUNjMkt6UGZYQ3pQUnJZeDNxZHM2RmxrbTZvRVp0dVVqZmIycTdQeEdHSVI1Z1JBSUJ5RDZ2V1VFYzJjazRoenpZbFdWeWdnQXZ2dHRoRkRtb0lhY3dqcEp2QXBIRVR4SXdaNG4?oc=5",
-        "media": "香港商报",
-        "published": "2026-11-03T04:21:00+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 5,
-    "topic": "鼠患",
-    "categories": [
-      "鼠患"
-    ],
-    "districts": [
-      "屯門"
-    ],
-    "priority": "高",
-    "priority_reason": "食肆",
-    "summary": "有片〡屯門食肆驚見老鼠天花橫行 嚇煞食客：以後都唔敢食",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-11-20T22:55:53.070552+00:00"
   }
 ]
