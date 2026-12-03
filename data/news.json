@@ -1,7 +1,33 @@
 {
-  "generated": "2026-12-03T06:31:39.145837+00:00",
-  "count": 152,
+  "generated": "2026-12-03T10:50:16.285595+00:00",
+  "count": 151,
   "items": [
+    {
+      "id": "f52beef5bf40",
+      "title": "（有片）來點知識｜蚊患竟改寫港島布局？富豪為何集中在半山？跑馬地差點成為市中心？",
+      "summary": "（有片）來點知識｜蚊患竟改寫港島布局？富豪為何集中在半山？跑馬地差點成為市中心？",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [
+        "中西區",
+        "灣仔"
+      ],
+      "first_seen": "2026-12-03T07:40:07+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "（有片）來點知識｜蚊患竟改寫港島布局？富豪為何集中在半山？跑馬地差點成為市中心？",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05UTREZFdzOXFJUVhGRkpaR29UYmVMbndaTmFvQ0JoOHpIRzNlaVRTb1VKcXN0ZGRZNzlabmpMOG9VVnR2Y0EzREcyam5DdlRKTTBxN3N6VHZ1ZUdMMlVlanNtU2t4b3JaUl9saXkxNllFbTE1WFhB?oc=5",
+          "media": "香港文匯報",
+          "published": "2026-12-03T07:40:07+00:00",
+          "tier": "media"
+        }
+      ]
+    },
     {
       "id": "b86bbb39b806",
       "title": "立法會主席、民政及文化體育和衞生事務委員會主席就前廳交流會的發言（只有中文）（附圖）",
@@ -3039,6 +3065,29 @@
       ]
     },
     {
+      "id": "79f46f26e6ad",
+      "title": "茶樓天降老鼠 食客被擊中留血漬",
+      "summary": "茶樓天降老鼠 食客被擊中留血漬",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-11-10T08:00:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "茶樓天降老鼠 食客被擊中留血漬",
+          "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOTVQwUThaUVFKYl9HYWhPQ2JrYnV0b3BsTEZIWXpJRndFUDV5ZWZ2bXZxNVZrb1A3amp2bFJVN3QwTzBoUFRGN2FuZlhGaFVIZm1Sb194d2xObkFEa0V5d1FOdDlxV1F5RXR0dWMwNGpWTVBZWDY4OUl6WHdlWGFWa2YzYUVRQTVWcjROUFp0NXZjemRUVi10ZGNTVFNvLXhzQ1ZfWEFCMDhqci1ybzFSUkI1cUdWUmU5aWF4Q0tFZ1VlWDEzUnJ1S2NoSTJGVDJUdDBEeU5ic25kRUNDLUdETDI2YmpkZGx6cUVCdHZyN3UwZ2xHQ2FvZUxsR3p3NlJQbm1oOHpScUo0OHRoRWhDN3hWc241c3FQbzgzWUtVczdGWEJHbnVjak9xa2F1TXBnZDFrcVdPN1hDLW9aUUo5U2FRM19aS0VsaGo1TDZn?oc=5",
+          "media": "東方日報",
+          "published": "2026-11-10T08:00:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
       "id": "181901f2efb6",
       "title": "香港鼠患攻陷多區！老鼠闖廚房報食環1原因拒處理？專家教自救4招",
       "summary": "香港鼠患攻陷多區！老鼠闖廚房報食環1原因拒處理？專家教自救4招",
@@ -3961,76 +4010,6 @@
           "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxQYUFFNVdDenRJUVR2WDZVbGVDcTlDSE1DOFlPa1ZQaTdBRzBXajMxeXJjRWdvb000ZG1MUGpQVTFtb2JQblpiUUZrV21FQXBpX2lGWUptZ2ZUdjh1ZXZxSU03N3kxcjZTWXp2MjViZmJKVWQ0MWUzaGloRGx4Uzl2S1pLbE9mTlE5YlpmYWRPWEI5cmd1MWNKWjBHb3l6WGJDVHpaYTNURGpXQ1Y0QXhDcVRQbkM2Q3VsbGZpM292RWEzTTktZi10cERyYk5rMmlUN3oxek85N1k2cG5CajhFSWFQZm1fbEt6QzlXY1pUX1E2SjNZZ0RKQllIQkRxWEFmUklsd0JXa3FmNGd3UWE0a1pleXhwRmh4Mi1uLU9NSm1uTi1NWFVlU013QXNac3N4TmlaWlU4VXVxcFgzYmhvNHVfbWpJd2k5bGw3TXFUa21ORjF3S0JGYWh6ak9nb1RNbkNYZmcta05FRi1QSzFERmZ2TUFobzduMmRRV2FvNTBvY2Ntb0RpeVZEbkxpVk42WVZoYW5UOE1HVVlTbjlTZGh5am15NHo3aFpfNjR3?oc=5",
           "media": "星島頭條",
           "published": "2026-11-04T08:00:00+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "aaabe5ce207e",
-      "title": "外賣米線「附送」曱甴蛋 譚仔三哥遭檢控",
-      "summary": "外賣米線「附送」曱甴蛋 譚仔三哥遭檢控",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "蟑螂及室內害蟲",
-        "政府政策及執法"
-      ],
-      "priority": "高",
-      "priority_reason": "檢控",
-      "districts": [],
-      "first_seen": "2026-11-03T08:00:00+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "外賣米線「附送」曱甴蛋 譚仔三哥遭檢控",
-          "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPbl9xdF9scUoyVlMxUTBWLWZKekY0NXg2RzhHN0NnSlVDQVFtX3I3OUtVZkZ3aGMtbkdNOUl3T0F1YWJpdEZoRVJDRzdOak5MQjBxVG90SGo4eF9FRUdqT1VzUlF4eEF1MG1hY3NhcE96cjVLN3pRV2tFZ0tKMmlZLWJEbklvZDNoUHM5c3BBUU5QWTVCMExNUnlnTGxhRjF6Vm5DTFhSS1FWcHhSSm1qM2JqXzVSdnhsY0daLTh6RVFhZzFHa0dkY1VEVG9vR2hUbkNkWTNtRlBtdl8wbllCUTl1aUZUYWtObjNXUkpaSnZQdXlIcUJFNm1CdUZDOWpOc1BXS0dSOUtqUDlfeVFqcVRmbTFTSlhGUFBkLURMeENCTk44NmxiOW1tUDdQQlBSdllDbEl3NVM2STNZS0c2cGNuQWpOSGgyME0wLUpSZFNPamZrMWowLUZkazB2WmxFVDIwc1RIT0tGZDBFclQ2Ym40TTNjUjVlc1NwY0hB?oc=5",
-          "media": "東方日報",
-          "published": "2026-11-03T08:00:00+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "09c5fb6f2bb9",
-      "title": "陸「床蝨地圖」爆紅！600多家飯店被點名20萬網友圍觀",
-      "summary": "陸「床蝨地圖」爆紅！600多家飯店被點名20萬網友圍觀",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "蟑螂及室內害蟲"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [],
-      "first_seen": "2026-11-03T08:00:00+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "陸「床蝨地圖」爆紅！600多家飯店被點名20萬網友圍觀",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03U2E3SDE5U2MxcGhRaEZoR3JzNFRheDZ3Mmo1T3JwMUdwVFZkUTZ6Y1E5VnJDV3BIeHoySTNtcWFKeUxITXo1UmVCLUZCcVlvaW1RcmZVc3VHQdIBX0FVX3lxTFBzOE4xVWFEdnZBR1d5ZWw0amRLSHBjWlBrS1BMZ1FNdlI3cklXUDNHRzdPV0p1RnJVUmxnQlJZeldjbWdKd0Q4UWRValQ2VUIwY25OclQ3VUZ4b09CRVo4?oc=5",
-          "media": "經濟日報",
-          "published": "2026-11-03T08:00:00+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "fbc564408c3e",
-      "title": "高海寧三姊弟躲蟑螂：站在書檯拿皮帶「對峙」",
-      "summary": "高海寧三姊弟躲蟑螂：站在書檯拿皮帶「對峙」",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "蟑螂及室內害蟲"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [],
-      "first_seen": "2026-11-03T08:00:00+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "高海寧三姊弟躲蟑螂：站在書檯拿皮帶「對峙」",
-          "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOMFc2aVNiTjFfbmNMYWNNOEJ3NXRXRkRWTG55QkRRcnp3enR1LVp4dFJzQnJ5NTJIUlN6bnlaQmdkQ2NKMHlySnE4Ui1YcU9SM241XzVXUFNoS3d4TE5LckdFYjJJYmNOVnQ1ekEyUkZpd0dGaktyWkNtWVpLa0F2SW1OYlBSam42S29SbE5QeG5YYlZqRG5fWTBPZERQSl9aM0NwUzdYQXRzWE5icGtuaElPQUtuTWsyY2I1bkhOaDZrZDRraFBaVHNhN3hXLUxPOEYwckgzZWtFUVhmV1h1WldIX0RmR292NVozdjJrMnBlZ0FZNHNGMVY0Y0VFSEo2bGJvNWJVM1FDUkJnMVUwTU0tR1p4dUhDS0VEaXpSMFJiSElqdlE?oc=5",
-          "media": "香港01",
-          "published": "2026-11-03T08:00:00+00:00",
           "tier": "media"
         }
       ]
