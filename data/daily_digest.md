@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-03）
 
-過去24小時共 20 個事件；高關注 5 個。
+過去24小時共 17 個事件；高關注 3 個。
 
 ## 【高】本港增兩宗登革熱及一宗基孔肯雅熱 均為外地輸入個案
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -15,20 +15,6 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[信報網站](https://news.google.com/rss/articles/CBMisAJBVV95cUxOdGFiN1hpSmRIanJHTjRwRnBjR05jMVpTc0JJMTA2OV8xemNGTHZhd0kwbVRUdERuc013TXd1UEM2dFJDNUxNRlRjTGJwQjdoS3R4M0FkTE9GbTh6aFJJT2Y3YWtNbXQyY0R1MXRyTGhaSnBCMVQ2TmJOdEYta0lMYlNnM294RHM4U2t0cWMwWEo1QVc4dVRGMTlnd2hxbl9sMnZwQmVhRGR4NV9PMlcxZmVWbTM4cG93VHVQQlVuNHpienMzeGhTY1F3OEFPVVZ2amFZUmpUQnJVaGRXMDlVWUc4Z05rWWd1WnhyRWR5VU5mT2VCWmRUNXVHS3RzZHNQeXlrREU5c2VZUldtZm1YVGdwNmlKVkpHWTE4SU1COHVTX2d6X09NOGI3RW9ET3pB?oc=5)；[i-CABLE](https://news.google.com/rss/articles/CBMi4wJBVV95cUxQcTFEN3pkRmdidjY0TzlWbXdMSlRHWUVxSFhxRV9HWVBic3pTZmpfb2w3Q3BaWnRGNGRNNXBXbGhLVDNVbFBUcFA4UkRWU25RdWpvek02dnpOZ2QzcWo0QmM0YTRKOXplRGhXTzUwakFBdlJFN2IxOF9ZNk9nNmJDZ3lVbktjSFQtRGlQSm5VbmRDNkRVLV9rLWtZTE83RTdRSjNfNFl5dFFnU1BIU01ET1FDN291SkRXbWx0NEoyelFNWlVQODZ6NGU3aHlueG1qeWhQdUZCdEpzNk9fc1VRcHJBVVEzbUhQX0NPRllqNlVDczVMRkhsN3czbHpYeWtMYldaMWplU0Vfa0lMeG9fbnpjcmZJOU1RaFoza3M5MXNtdFlZV1JaSzBXMUhVU0hEVDNkMS1MS2FpaUs3OERqUW1mcEZ4dy1va3B2TVpXb0NRMDRuWmpSenZXdElOMVVZOTZr?oc=5)
-
-## 【高】立法會主席、民政及文化體育和衞生事務委員會主席就前廳交流會的發言（只有中文）（附圖）
-- 類別：鼠患、政府政策及執法；地區：未註明
-- 摘要：下稿代立法會秘書處發出： 以下是立法會主席李慧琼博士、民政及文化體育事務委員會主席鄧家彪和衞生事務委員會主席林哲玄醫生今日（十二月二日）就前廳交流會，於立法會綜合大樓會見傳媒的發言： 立法會主席李慧琼博士：各位傳媒朋…
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/02/P2026120200637.htm)
-
-## 【高】政務司副司長主持地區治理專組第十四次會議（附圖）
-- 類別：鼠患；地區：中西區
-- 摘要：政務司副司長卓永興今日（十二月二日）主持「地區治理專組」第十四次會議，按照「地區治理領導委員會」交付的工作，統籌各部門就地區關注的議題制定具體落實措施，並持續檢視工作進度和績效。 卓永興表示：「在『領導委員會』及『專…
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/02/P2026120200408.htm)
 
 ## 【高】蚊患｜71歲翁內地回港後證染基孔肯雅熱 另錄兩宗登革熱個案患者均曾外遊
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -78,13 +64,6 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[香港文匯報](https://news.google.com/rss/articles/CBMid0FVX3lxTE05UTREZFdzOXFJUVhGRkpaR29UYmVMbndaTmFvQ0JoOHpIRzNlaVRTb1VKcXN0ZGRZNzlabmpMOG9VVnR2Y0EzREcyam5DdlRKTTBxN3N6VHZ1ZUdMMlVlanNtU2t4b3JaUl9saXkxNllFbTE1WFhB?oc=5)
-
-## 【低】Nanoimprinting creates hydrophobic metasurfaces inspired by mosquito eyes
-- 類別：蚊患及病媒疾病；地區：未註明
-- 摘要：Nanoimprinting creates hydrophobic metasurfaces inspired by mosquito eyes
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[Nanowerk](https://news.google.com/rss/articles/CBMib0FVX3lxTE1mSTNJdTN5c3FNZnRDU0ZBOFVGN2d6Zkp0bWRZRWVUOGdZdHVjRFVnbTZ0OTZ1eF84dDU4OENNc1FhV180SXBWWTh0VVJqT0lkaDhraHRIbVZYMnRkRDFRSFZ5dUZ4WGJCc1FEZDZuOA?oc=5)
 
 ## 【低】國家藥監局將驅蚊酯納入化妝品禁用原料目錄 新增三項准用染髮劑
 - 類別：技術及藥劑；地區：未註明
