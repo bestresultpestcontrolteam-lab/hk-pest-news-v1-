@@ -1,7 +1,61 @@
 {
-  "generated": "2026-12-04T09:23:16.004905+00:00",
-  "count": 149,
+  "generated": "2026-12-04T11:09:45.065795+00:00",
+  "count": 152,
   "items": [
+    {
+      "id": "71fb69325595",
+      "title": "增3宗外地傳入登革熱 患者潛伏期曾到馬爾代夫、菲律賓及越南",
+      "summary": "增3宗外地傳入登革熱 患者潛伏期曾到馬爾代夫、菲律賓及越南",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病"
+      ],
+      "priority": "高",
+      "priority_reason": "登革熱",
+      "districts": [],
+      "first_seen": "2026-12-04T10:11:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "增3宗外地傳入登革熱 患者潛伏期曾到馬爾代夫、菲律賓及越南",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KZkxXZVpoLUI4RXpUdjY0ZGJzb0syVkMxZjBGUEhmQ3JhRFM0NUxRNUdrc2puTGQ1dnFmRXVJeldBdzdBX3JGS19INWZRSzRYMlJrSHVEbnR2Qy1GQjRualVmbk1nRXh5VVBPQzVvSQ?oc=5",
+          "media": "香港電台新聞網",
+          "published": "2026-12-04T10:11:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "8d99d1709ab0",
+      "title": "蚊傳疾病登革熱和基孔肯雅熱的最新情況",
+      "summary": "衞生署衞生防護中心（中心）今日（十二月四日）公布登革熱和基孔肯雅熱的最新情況。中心提醒市民不論是身處本港或前往受蚊傳疾病影響的地區，均應採取適當防蚊措施，避免被蚊叮咬，以預防感染蚊傳疾病。 登革熱 ——— 由十一月二…（共 2 個來源報道）",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病",
+        "政府政策及執法"
+      ],
+      "priority": "高",
+      "priority_reason": "登革熱、基孔肯雅熱、本地個案",
+      "districts": [],
+      "first_seen": "2026-12-04T09:30:00+00:00",
+      "tier": "official",
+      "sources": [
+        {
+          "title": "蚊傳疾病登革熱和基孔肯雅熱的最新情況",
+          "url": "https://www.info.gov.hk/gia/general/202612/04/P2026120400368.htm",
+          "media": "政府新聞公報 RSS",
+          "published": "2026-12-04T09:30:00+00:00",
+          "tier": "official"
+        },
+        {
+          "title": "蚊傳疾病登革熱和基孔肯雅熱的最新情況",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLNk5PeUptUHduZTdpS1FHTmxHREVRZkxHSUVHbEtjSjYwRnF0UU1kMnp5d2t4MUpvRWZjZ0xXWTU0MHZPUG5TNDRndGtyM3lfaWpWWHlfa3RnYk5FZ1VucVlIRDRWcGN3VEhKYS1tZ2NxUQ?oc=5",
+          "media": "香港政府資訊中心",
+          "published": "2026-12-04T09:30:48+00:00",
+          "tier": "official"
+        }
+      ]
+    },
     {
       "id": "d8a5ce52e29d",
       "title": "結業潮︱火炭AEON $12蚊店結業限時7日全場半價 1公斤裝白米低至$6/蟑螂公仔$10",
@@ -3925,6 +3979,29 @@
           "title": "大窩口港鐵站老鼠狂飈跑樓梯 女子驚呼：黐線㗎(有片)",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zS05UZUdKZWJMVjBwdnpZN0pURkl3WE5jTWhiU0hFNlptLUZRYzNxVEdWd09jc2hJaC1UblIwM0ctazZ5aWlTZUJNNTZjZU9jaUE?oc=5",
           "media": "am730",
+          "published": "2026-11-05T08:00:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "9457a5aabf46",
+      "title": "「床蝨地圖」小程序走紅 600多間酒店遭標記 香港豪華酒店都中招？｜網絡熱話",
+      "summary": "「床蝨地圖」小程序走紅 600多間酒店遭標記 香港豪華酒店都中招？｜網絡熱話",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蟑螂及室內害蟲"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-11-05T08:00:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "「床蝨地圖」小程序走紅 600多間酒店遭標記 香港豪華酒店都中招？｜網絡熱話",
+          "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxOekp1Z09qSnpJOUFSbUNQVTJxMFZERjJIVFZrd2k2cjd5WEthTWhabEJIc2d3TUxfRjFkdzhmY0E3NUFseDdlT3FDTnVwZlJlVHNoelFqT2MzTzVaemJUZndETDVMRVBmOEJySkIxdDlyd0JtVzJ1U0R4d2hqV1lZSk1DNFlTakw3eUVRblVUeEZ4WWg5eEMyWW1yUS1ZcW9FNDhhd0dkd1BNNTByX2FGUnFvSk03eDA1UElmMkd5cTJPZjVZWjZDVEt2cVFxOEY2cVh1UktrU201Q3d3UGJWZDZ0TjVIenhBT24zTW01dlM1eFdaRUd0cDd3MWR5b3R6aHk1Q2E5S2U2S3BvbENNTDJZT3MtT1pqSEdtNHFQc1NuZHJzcWUyUzJDOHJJOUV0SG5rWFVlMWtpRmVpQmlzbHRBQmtGc3BjcVVVbEE4bC1RRWotTTlXamRhR1Z5QW9sX096UUIzLUhzVlJldlVLQ1N0dVdXUV9oS0ZBQWN6OHFFZ21vVmUzX3FGMkJJbE5GejZqcU10Q0ppNmdYNDJQX2l3TEZHOGc?oc=5",
+          "media": "TVB",
           "published": "2026-11-05T08:00:00+00:00",
           "tier": "media"
         }

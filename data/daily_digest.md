@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-04）
 
-過去24小時共 18 個事件；高關注 3 個。
+過去24小時共 19 個事件；高關注 5 個。
 
 ## 【高】本港增兩宗登革熱及一宗基孔肯雅熱 均為外地輸入個案
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -9,12 +9,26 @@
 - 狀態：已發布
 - 來源：[on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxObF9oTkpJUUNWbTdpY2c3WUgxY1g4WE9fa1I0ZGYzdGJGSVBxZHJiX01MN2h5cnpYNkNZTGJFYUVPYVctRHhLazFpWmVIalJCOWdvR0N5NHJTclJqRUpMLVQzTmdzVzBPRVg3YjVneDBIZVlXTWJnZmpvOWxQNVFJZnJxV0dtLXp5TUo0?oc=5)；[RTHK News](https://news.google.com/rss/articles/CBMib0FVX3lxTE80eEstVm1BR1VvaFdGZjBvVmM0cXowNy1YU1FZNmNodEkwbmZqUTJ0T2pWUlFQWXJQWDFxN0N0X3ptQlZRMXRTMkR1SFIzQWZWZ3dwdy1aLXRoeWFlbUNqMkowWnlwN0xKMXg2UVZmQQ?oc=5)；[TVB](https://news.google.com/rss/articles/CBMi2wJBVV95cUxPUzBreFlJM1B3YUdwU1NLaGoxRlN5dDVCRWs0YWNudVNCSkZiS2l1UEhCYTNUVVdSeVhMZG5objF4a0pxc0lzZ3c4c3VCUk5IbkpWUXNqS01KUXdqQllwUEJjbXVfcjU2T0tYME9lZm41RTE0UjdjUjNKYVpsT1lNMWExdHBxckppdXljb1F3WDJKREloZFFRMkxOS2l2NGNlVDhtRmtveXpLbThpa1BCZWhBLXNhdVU3TExJZHY4djdlT2htOWdlUG1seFQ1UEVQeG1SRXlod09aQXdEOHVxOTFaU1FFMzZDa1VRTkM3SlI3ZDY5YUhXRHVPSHQ3V0VfMGFZYVhjWXVwQzVyNEJBY2RhOEU2M01sRlZfS19PMTdjR2RWTGJpMWdqUDN5MVNoeFdndDVvYlpfUzRtUU12Unk0YjZRNnlWMGhCTFlsalBnSEpMc1FoMTVRSQ?oc=5)
 
+## 【高】蚊傳疾病登革熱和基孔肯雅熱的最新情況
+- 類別：蚊患及病媒疾病、政府政策及執法；地區：未註明
+- 摘要：衞生署衞生防護中心（中心）今日（十二月四日）公布登革熱和基孔肯雅熱的最新情況。中心提醒市民不論是身處本港或前往受蚊傳疾病影響的地區，均應採取適當防蚊措施，避免被蚊叮咬，以預防感染蚊傳疾病。 登革熱 ——— 由十一月二…（共 2 個來源報道）
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/04/P2026120400368.htm)；[香港政府資訊中心](https://news.google.com/rss/articles/CBMickFVX3lxTFBLNk5PeUptUHduZTdpS1FHTmxHREVRZkxHSUVHbEtjSjYwRnF0UU1kMnp5d2t4MUpvRWZjZ0xXWTU0MHZPUG5TNDRndGtyM3lfaWpWWHlfa3RnYk5FZ1VucVlIRDRWcGN3VEhKYS1tZ2NxUQ?oc=5)
+
 ## 【高】鼠患丨食環署9月底至今累計提出196宗檢控
 - 類別：鼠患、政府政策及執法；地區：未註明
 - 摘要：鼠患丨食環署9月底至今累計提出196宗檢控（共 2 個來源報道）
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[信報網站](https://news.google.com/rss/articles/CBMisAJBVV95cUxOdGFiN1hpSmRIanJHTjRwRnBjR05jMVpTc0JJMTA2OV8xemNGTHZhd0kwbVRUdERuc013TXd1UEM2dFJDNUxNRlRjTGJwQjdoS3R4M0FkTE9GbTh6aFJJT2Y3YWtNbXQyY0R1MXRyTGhaSnBCMVQ2TmJOdEYta0lMYlNnM294RHM4U2t0cWMwWEo1QVc4dVRGMTlnd2hxbl9sMnZwQmVhRGR4NV9PMlcxZmVWbTM4cG93VHVQQlVuNHpienMzeGhTY1F3OEFPVVZ2amFZUmpUQnJVaGRXMDlVWUc4Z05rWWd1WnhyRWR5VU5mT2VCWmRUNXVHS3RzZHNQeXlrREU5c2VZUldtZm1YVGdwNmlKVkpHWTE4SU1COHVTX2d6X09NOGI3RW9ET3pB?oc=5)；[i-CABLE](https://news.google.com/rss/articles/CBMi4wJBVV95cUxQcTFEN3pkRmdidjY0TzlWbXdMSlRHWUVxSFhxRV9HWVBic3pTZmpfb2w3Q3BaWnRGNGRNNXBXbGhLVDNVbFBUcFA4UkRWU25RdWpvek02dnpOZ2QzcWo0QmM0YTRKOXplRGhXTzUwakFBdlJFN2IxOF9ZNk9nNmJDZ3lVbktjSFQtRGlQSm5VbmRDNkRVLV9rLWtZTE83RTdRSjNfNFl5dFFnU1BIU01ET1FDN291SkRXbWx0NEoyelFNWlVQODZ6NGU3aHlueG1qeWhQdUZCdEpzNk9fc1VRcHJBVVEzbUhQX0NPRllqNlVDczVMRkhsN3czbHpYeWtMYldaMWplU0Vfa0lMeG9fbnpjcmZJOU1RaFoza3M5MXNtdFlZV1JaSzBXMUhVU0hEVDNkMS1MS2FpaUs3OERqUW1mcEZ4dy1va3B2TVpXb0NRMDRuWmpSenZXdElOMVVZOTZr?oc=5)
+
+## 【高】增3宗外地傳入登革熱 患者潛伏期曾到馬爾代夫、菲律賓及越南
+- 類別：蚊患及病媒疾病；地區：未註明
+- 摘要：增3宗外地傳入登革熱 患者潛伏期曾到馬爾代夫、菲律賓及越南
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[香港電台新聞網](https://news.google.com/rss/articles/CBMib0FVX3lxTE9KZkxXZVpoLUI4RXpUdjY0ZGJzb0syVkMxZjBGUEhmQ3JhRFM0NUxRNUdrc2puTGQ1dnFmRXVJeldBdzdBX3JGS19INWZRSzRYMlJrSHVEbnR2Qy1GQjRualVmbk1nRXh5VVBPQzVvSQ?oc=5)
 
 ## 【高】蚊患｜71歲翁內地回港後證染基孔肯雅熱 另錄兩宗登革熱個案患者均曾外遊
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -65,13 +79,6 @@
 - 狀態：已發布
 - 來源：[am730](https://news.google.com/rss/articles/CBMicEFVX3lxTE1BVVVJY25iUmtqSENOWURZT05ZTTNOWl9tS2lTaUhjN2ZYNVoyYTROdUtpRHNhVXo4WEhWbVZ4ZkhPdjd6X1hGbmVFUnItTWdvU1djV1BGM1J5N21zM1VvMEtBUWxfTmFOYnZUeko2RkQ?oc=5)
 
-## 【低】（有片）來點知識｜蚊患竟改寫港島布局？富豪為何集中在半山？跑馬地差點成為市中心？
-- 類別：蚊患及病媒疾病；地區：中西區、灣仔
-- 摘要：（有片）來點知識｜蚊患竟改寫港島布局？富豪為何集中在半山？跑馬地差點成為市中心？
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[香港文匯報](https://news.google.com/rss/articles/CBMid0FVX3lxTE05UTREZFdzOXFJUVhGRkpaR29UYmVMbndaTmFvQ0JoOHpIRzNlaVRTb1VKcXN0ZGRZNzlabmpMOG9VVnR2Y0EzREcyam5DdlRKTTBxN3N6VHZ1ZUdMMlVlanNtU2t4b3JaUl9saXkxNllFbTE1WFhB?oc=5)
-
 ## 【低】國家藥監局將驅蚊酯納入化妝品禁用原料目錄 新增三項准用染髮劑
 - 類別：技術及藥劑；地區：未註明
 - 摘要：國家藥監局將驅蚊酯納入化妝品禁用原料目錄 新增三項准用染髮劑
@@ -121,9 +128,9 @@
 - 狀態：已發布
 - 來源：[星島頭條](https://news.google.com/rss/articles/CBMivwNBVV95cUxOMUtQTkRnRlVZUm9veloyQnZYN0xTbWcwZ3lWNW15bExFWDMtVzBwYW1Jc1FGV3V2MjIxYlRYajdHQU8xSzlqdjlNNU8xNlBISkpPVUV3dFBENVNQNzVDQldlV29QblFSRURsbmFlSUQ1SjRXTl9KSDY3c2hVY0JxemU1Mk1nNzNQV2laNVNBajlHcnZZeVZQbGFBMzdrNF81blc4R2JEWDFlMWJVTUpMcHpXQkxmVE85Y21tZFBCMzd4RTJtcm5USllJT19CUW1Ubk5vRGN4NnBCS0RvZzVZdEk3WTEwdW5fWkJRMFBhZWFYNnBVTDJyUkVNQkhnaUE0Um9JbUtCRWdxYk5vem51dHdZSkVUSDNFUktXd056eURTNHFTclVlZ05XcWtiRmw1Wnp3dmdrRUxTYVByVVBXZTdqRHhteUVTVWdwZW9RYUE0Ti1ocC1sbmVrd0swQ3R5cWRfM0NHc3IweFMtcE55OUV2cmVXRHgyTS0wenJaaElyTDVTQmxGVWlSWlh6eGg4elptY0JOb19OQ0RGcjJ6d0VUYjF2U3NpdVJNNEt0aHV2TzRRa3RlSmszNmliU2s?oc=5)
 
-## 【低】茶樓天降老鼠 食客被擊中留血漬
-- 類別：鼠患；地區：未註明
-- 摘要：茶樓天降老鼠 食客被擊中留血漬
+## 【低】「床蝨地圖」小程序走紅 600多間酒店遭標記 香港豪華酒店都中招？｜網絡熱話
+- 類別：蟑螂及室內害蟲；地區：未註明
+- 摘要：「床蝨地圖」小程序走紅 600多間酒店遭標記 香港豪華酒店都中招？｜網絡熱話
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
-- 來源：[東方日報](https://news.google.com/rss/articles/CBMizgJBVV95cUxOTVQwUThaUVFKYl9HYWhPQ2JrYnV0b3BsTEZIWXpJRndFUDV5ZWZ2bXZxNVZrb1A3amp2bFJVN3QwTzBoUFRGN2FuZlhGaFVIZm1Sb194d2xObkFEa0V5d1FOdDlxV1F5RXR0dWMwNGpWTVBZWDY4OUl6WHdlWGFWa2YzYUVRQTVWcjROUFp0NXZjemRUVi10ZGNTVFNvLXhzQ1ZfWEFCMDhqci1ybzFSUkI1cUdWUmU5aWF4Q0tFZ1VlWDEzUnJ1S2NoSTJGVDJUdDBEeU5ic25kRUNDLUdETDI2YmpkZGx6cUVCdHZyN3UwZ2xHQ2FvZUxsR3p3NlJQbm1oOHpScUo0OHRoRWhDN3hWc241c3FQbzgzWUtVczdGWEJHbnVjak9xa2F1TXBnZDFrcVdPN1hDLW9aUUo5U2FRM19aS0VsaGo1TDZn?oc=5)
+- 來源：[TVB](https://news.google.com/rss/articles/CBMipwNBVV95cUxOekp1Z09qSnpJOUFSbUNQVTJxMFZERjJIVFZrd2k2cjd5WEthTWhabEJIc2d3TUxfRjFkdzhmY0E3NUFseDdlT3FDTnVwZlJlVHNoelFqT2MzTzVaemJUZndETDVMRVBmOEJySkIxdDlyd0JtVzJ1U0R4d2hqV1lZSk1DNFlTakw3eUVRblVUeEZ4WWg5eEMyWW1yUS1ZcW9FNDhhd0dkd1BNNTByX2FGUnFvSk03eDA1UElmMkd5cTJPZjVZWjZDVEt2cVFxOEY2cVh1UktrU201Q3d3UGJWZDZ0TjVIenhBT24zTW01dlM1eFdaRUd0cDd3MWR5b3R6aHk1Q2E5S2U2S3BvbENNTDJZT3MtT1pqSEdtNHFQc1NuZHJzcWUyUzJDOHJJOUV0SG5rWFVlMWtpRmVpQmlzbHRBQmtGc3BjcVVVbEE4bC1RRWotTTlXamRhR1Z5QW9sX096UUIzLUhzVlJldlVLQ1N0dVdXUV9oS0ZBQWN6OHFFZ21vVmUzX3FGMkJJbE5GejZqcU10Q0ppNmdYNDJQX2l3TEZHOGc?oc=5)
