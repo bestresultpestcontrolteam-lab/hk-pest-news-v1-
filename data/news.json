@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T20:59:18.011634+00:00",
+  "generated": "2026-12-04T23:03:44.190141+00:00",
   "count": 153,
   "items": [
     {
@@ -3584,7 +3584,7 @@
     {
       "id": "844fa568eb90",
       "title": "食環署嚴打商場鼠患重申嚴重違規可封舖- 香港",
-      "summary": "食環署嚴打商場鼠患重申嚴重違規可封舖- 香港",
+      "summary": "食環署嚴打商場鼠患重申嚴重違規可封舖- 香港（共 2 個來源報道）",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患",
@@ -3601,6 +3601,13 @@
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51UUljQzUxTkJWU0ItXzJGMDdoM0ZfMHJiMXBKNDNtempOU2Y2Umt4a0cyZGhGeXN5NGtSZ0xZNjJaOFJKd25uOGhZOTN4MUdiX2lSVTFvdDU5RUU4ckZzUUFRNHBucUlmS1czdzQxaWtBbUJQb1ZV?oc=5",
           "media": "香港文匯報",
           "published": "2026-11-06T20:21:18+00:00",
+          "tier": "media"
+        },
+        {
+          "title": "食環署嚴打商場鼠患 重申嚴重違規可封舖",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4zcG5xekRjWjBnYm5WaHpRVzVjajc5MzNZZjBsZlZydW04TzRRMlYzN0pFTGRSc2lXU2VUWVVOd0ItaGtuSVV2cG5UakozTlBFTjJQSkwtOXZKWTNrTUk3elYzY3RDTzk4c2hUWTVEVWRmRkx1QmFN?oc=5",
+          "media": "香港文匯報",
+          "published": "2026-11-07T08:00:00+00:00",
           "tier": "media"
         }
       ]

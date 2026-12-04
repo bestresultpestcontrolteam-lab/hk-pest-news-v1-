@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-05）
 
-過去24小時共 19 個事件；高關注 5 個。
+過去24小時共 20 個事件；高關注 6 個。
 
 ## 【高】蚊傳疾病登革熱和基孔肯雅熱的最新情況
 - 類別：蚊患及病媒疾病、政府政策及執法；地區：未註明
@@ -15,6 +15,13 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxObF9oTkpJUUNWbTdpY2c3WUgxY1g4WE9fa1I0ZGYzdGJGSVBxZHJiX01MN2h5cnpYNkNZTGJFYUVPYVctRHhLazFpWmVIalJCOWdvR0N5NHJTclJqRUpMLVQzTmdzVzBPRVg3YjVneDBIZVlXTWJnZmpvOWxQNVFJZnJxV0dtLXp5TUo0?oc=5)；[RTHK News](https://news.google.com/rss/articles/CBMib0FVX3lxTE80eEstVm1BR1VvaFdGZjBvVmM0cXowNy1YU1FZNmNodEkwbmZqUTJ0T2pWUlFQWXJQWDFxN0N0X3ptQlZRMXRTMkR1SFIzQWZWZ3dwdy1aLXRoeWFlbUNqMkowWnlwN0xKMXg2UVZmQQ?oc=5)；[TVB](https://news.google.com/rss/articles/CBMi2wJBVV95cUxPUzBreFlJM1B3YUdwU1NLaGoxRlN5dDVCRWs0YWNudVNCSkZiS2l1UEhCYTNUVVdSeVhMZG5objF4a0pxc0lzZ3c4c3VCUk5IbkpWUXNqS01KUXdqQllwUEJjbXVfcjU2T0tYME9lZm41RTE0UjdjUjNKYVpsT1lNMWExdHBxckppdXljb1F3WDJKREloZFFRMkxOS2l2NGNlVDhtRmtveXpLbThpa1BCZWhBLXNhdVU3TExJZHY4djdlT2htOWdlUG1seFQ1UEVQeG1SRXlod09aQXdEOHVxOTFaU1FFMzZDa1VRTkM3SlI3ZDY5YUhXRHVPSHQ3V0VfMGFZYVhjWXVwQzVyNEJBY2RhOEU2M01sRlZfS19PMTdjR2RWTGJpMWdqUDN5MVNoeFdndDVvYlpfUzRtUU12Unk0YjZRNnlWMGhCTFlsalBnSEpMc1FoMTVRSQ?oc=5)
+
+## 【高】食環署嚴打商場鼠患重申嚴重違規可封舖- 香港
+- 類別：鼠患、政府政策及執法；地區：未註明
+- 摘要：食環署嚴打商場鼠患重申嚴重違規可封舖- 香港（共 2 個來源報道）
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[香港文匯報](https://news.google.com/rss/articles/CBMid0FVX3lxTE51UUljQzUxTkJWU0ItXzJGMDdoM0ZfMHJiMXBKNDNtempOU2Y2Umt4a0cyZGhGeXN5NGtSZ0xZNjJaOFJKd25uOGhZOTN4MUdiX2lSVTFvdDU5RUU4ckZzUUFRNHBucUlmS1czdzQxaWtBbUJQb1ZV?oc=5)；[香港文匯報](https://news.google.com/rss/articles/CBMid0FVX3lxTE4zcG5xekRjWjBnYm5WaHpRVzVjajc5MzNZZjBsZlZydW04TzRRMlYzN0pFTGRSc2lXU2VUWVVOd0ItaGtuSVV2cG5UakozTlBFTjJQSkwtOXZKWTNrTUk3elYzY3RDTzk4c2hUWTVEVWRmRkx1QmFN?oc=5)
 
 ## 【高】鼠患丨食環署9月底至今累計提出196宗檢控
 - 類別：鼠患、政府政策及執法；地區：未註明
