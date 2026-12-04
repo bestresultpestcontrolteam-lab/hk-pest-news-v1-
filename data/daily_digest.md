@@ -1,6 +1,13 @@
 # 香港蟲害管理新聞每日摘要（2026-12-05）
 
-過去24小時共 18 個事件；高關注 5 個。
+過去24小時共 19 個事件；高關注 5 個。
+
+## 【高】蚊傳疾病登革熱和基孔肯雅熱的最新情況
+- 類別：蚊患及病媒疾病、政府政策及執法；地區：未註明
+- 摘要：衞生署衞生防護中心（中心）今日（十二月四日）公布登革熱和基孔肯雅熱的最新情況。中心提醒市民不論是身處本港或前往受蚊傳疾病影響的地區，均應採取適當防蚊措施，避免被蚊叮咬，以預防感染蚊傳疾病。 登革熱 ——— 由十一月二…（共 3 個來源報道）
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/04/P2026120400368.htm)；[香港政府資訊中心](https://news.google.com/rss/articles/CBMickFVX3lxTFBLNk5PeUptUHduZTdpS1FHTmxHREVRZkxHSUVHbEtjSjYwRnF0UU1kMnp5d2t4MUpvRWZjZ0xXWTU0MHZPUG5TNDRndGtyM3lfaWpWWHlfa3RnYk5FZ1VucVlIRDRWcGN3VEhKYS1tZ2NxUQ?oc=5)；[www.info.gov.hk](https://news.google.com/rss/articles/CBMic0FVX3lxTFBYU1V6NUZPeE1mUnRYTFZ4LUoxODFXYUY3cmRkbG9KSzhQWjE5dm5mWW9IMEFrN0tiVzMyZU04bzFSUTNYcGlkXzJhSmhxVV81RWVXN3hLQXNVY2NkZ05fTTB2X29XMEI5MkFLaEJud2JfeEU?oc=5)
 
 ## 【高】本港增兩宗登革熱及一宗基孔肯雅熱 均為外地輸入個案
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -8,13 +15,6 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxObF9oTkpJUUNWbTdpY2c3WUgxY1g4WE9fa1I0ZGYzdGJGSVBxZHJiX01MN2h5cnpYNkNZTGJFYUVPYVctRHhLazFpWmVIalJCOWdvR0N5NHJTclJqRUpMLVQzTmdzVzBPRVg3YjVneDBIZVlXTWJnZmpvOWxQNVFJZnJxV0dtLXp5TUo0?oc=5)；[RTHK News](https://news.google.com/rss/articles/CBMib0FVX3lxTE80eEstVm1BR1VvaFdGZjBvVmM0cXowNy1YU1FZNmNodEkwbmZqUTJ0T2pWUlFQWXJQWDFxN0N0X3ptQlZRMXRTMkR1SFIzQWZWZ3dwdy1aLXRoeWFlbUNqMkowWnlwN0xKMXg2UVZmQQ?oc=5)；[TVB](https://news.google.com/rss/articles/CBMi2wJBVV95cUxPUzBreFlJM1B3YUdwU1NLaGoxRlN5dDVCRWs0YWNudVNCSkZiS2l1UEhCYTNUVVdSeVhMZG5objF4a0pxc0lzZ3c4c3VCUk5IbkpWUXNqS01KUXdqQllwUEJjbXVfcjU2T0tYME9lZm41RTE0UjdjUjNKYVpsT1lNMWExdHBxckppdXljb1F3WDJKREloZFFRMkxOS2l2NGNlVDhtRmtveXpLbThpa1BCZWhBLXNhdVU3TExJZHY4djdlT2htOWdlUG1seFQ1UEVQeG1SRXlod09aQXdEOHVxOTFaU1FFMzZDa1VRTkM3SlI3ZDY5YUhXRHVPSHQ3V0VfMGFZYVhjWXVwQzVyNEJBY2RhOEU2M01sRlZfS19PMTdjR2RWTGJpMWdqUDN5MVNoeFdndDVvYlpfUzRtUU12Unk0YjZRNnlWMGhCTFlsalBnSEpMc1FoMTVRSQ?oc=5)
-
-## 【高】蚊傳疾病登革熱和基孔肯雅熱的最新情況
-- 類別：蚊患及病媒疾病、政府政策及執法；地區：未註明
-- 摘要：衞生署衞生防護中心（中心）今日（十二月四日）公布登革熱和基孔肯雅熱的最新情況。中心提醒市民不論是身處本港或前往受蚊傳疾病影響的地區，均應採取適當防蚊措施，避免被蚊叮咬，以預防感染蚊傳疾病。 登革熱 ——— 由十一月二…（共 2 個來源報道）
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/04/P2026120400368.htm)；[香港政府資訊中心](https://news.google.com/rss/articles/CBMickFVX3lxTFBLNk5PeUptUHduZTdpS1FHTmxHREVRZkxHSUVHbEtjSjYwRnF0UU1kMnp5d2t4MUpvRWZjZ0xXWTU0MHZPUG5TNDRndGtyM3lfaWpWWHlfa3RnYk5FZ1VucVlIRDRWcGN3VEhKYS1tZ2NxUQ?oc=5)
 
 ## 【高】鼠患丨食環署9月底至今累計提出196宗檢控
 - 類別：鼠患、政府政策及執法；地區：未註明
@@ -106,6 +106,13 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[TVB](https://news.google.com/rss/articles/CBMi8wJBVV95cUxQZnFVamlvMlk5R3BwU3Rnd2FRSHlvRWJPdkxIeXRMR2pPNlVNeFpDOFl3V25SaURnWVVudDdiaHhoM2dTWE1nYzJvN2FtZkVoMEtBSTRON21UeWdNUWxxclRmb3NOWUFwdVZOZ0NZQ01KbjBGRWVZSzkyTXpjN2tfMS0zczZwZkk5TTdwb01uQW1kcjFJREoyMWI2ZkJaTEZ3LVJfcC1QY1RRQjY1UFczeWQ4cWJvT0NzbFlsMW5wUUdOYkNsU2dVME5neVJUb202Vko4NVZMWDFfMnhVR2piN2lEYjNGbE05aVAzVXBZbUZPMF80UlBfRzdPNkphUVV4M3VQX3Y4X1h3X05yczR5V0U1QVFxWlVLR2tUdmNHcXZKQWV5MUF4Q2pQRFJOQWtoSV8zS3ZqdF9hQWZONGdWVm9la2VsbUFocVB5dURzbFloUE14QVhtSjlYSEhMYW13dDRNb2JoeEo2V21WOWNNOWxJZw?oc=5)
+
+## 【低】濱崎真緒搭飛機回港遇「機艙老鼠」 發文稱失手錶及首飾盒約值15萬元
+- 類別：鼠患；地區：未註明
+- 摘要：濱崎真緒搭飛機回港遇「機艙老鼠」 發文稱失手錶及首飾盒約值15萬元
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[am730](https://news.google.com/rss/articles/CBMitwNBVV95cUxPdURwN1ZHOXJZVzJhTWc5UjBxWGprMWxnQ1FjQ21mcHN0bXZkX1J1Q24tY2dmWEVfb3lPam01R3ByRFNJa3IxZXQ1X1YzZHh4UzFzLVF5MlIwNHJuRUF0UExIUFg1dEhrQXJjaFY0Z0RwdDFyS3dTSzEtTDdaczlUMnhwR2VESHJ0MUFLeElKcUdzSXl4RWsxUFFjWEZ1RzFXVmNKQkJKMDlCa0t5VktaTXJkSUR5MUIzX1JmSzNnYW9lSnIwV0pGRF9FODJvRTg3NThiQjlpNGM4Tko5QmdLR25MV2J6UmVXZUhpaFlORTVhU2w4aVFPRWhKNVR2Ym5KQUQ3UmZROTVNVVNBLUpMQUZ6enpMblRsQXZzS2NXMnlGT0ViWDZoODh4dzBGdTVYTFJWUndGdW41aDZ4MjhCdGZSeURTYVh4MHYxN1F1NmhkaF8zeUNCcWVudUNyOFZRQzUzS1hxaGo5VC1zUkFjZ0xGN09aWUhZT0FjcDZQWVN6aUd2UjVMSG9JZ01BVE03TmQxVnN3OGxLQ2o4YUtBT0Y3MXZsRW9lZExzcDAyNXNoRktGU05B?oc=5)
 
 ## 【低】食環署稱過去一周加強滅鼠 捕捉過百隻老鼠
 - 類別：鼠患、政府政策及執法；地區：未註明

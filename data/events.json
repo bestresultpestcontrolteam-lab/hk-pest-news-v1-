@@ -49,6 +49,13 @@
         "media": "香港政府資訊中心",
         "published": "2026-12-04T09:30:48+00:00",
         "tier": "official"
+      },
+      {
+        "title": "蚊傳疾病登革熱和基孔肯雅熱的最新情況",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYU1V6NUZPeE1mUnRYTFZ4LUoxODFXYUY3cmRkbG9KSzhQWjE5dm5mWW9IMEFrN0tiVzMyZU04bzFSUTNYcGlkXzJhSmhxVV81RWVXN3hLQXNVY2NkZ05fTTB2X29XMEI5MkFLaEJud2JfeEU?oc=5",
+        "media": "www.info.gov.hk",
+        "published": "2026-12-04T12:08:06+00:00",
+        "tier": "official"
       }
     ],
     "needs_resummary": false,
@@ -61,11 +68,11 @@
     "districts": [],
     "priority": "高",
     "priority_reason": "登革熱、基孔肯雅熱、本地個案",
-    "summary": "衞生署衞生防護中心（中心）今日（十二月四日）公布登革熱和基孔肯雅熱的最新情況。中心提醒市民不論是身處本港或前往受蚊傳疾病影響的地區，均應採取適當防蚊措施，避免被蚊叮咬，以預防感染蚊傳疾病。 登革熱 ——— 由十一月二…（共 2 個來源報道）",
+    "summary": "衞生署衞生防護中心（中心）今日（十二月四日）公布登革熱和基孔肯雅熱的最新情況。中心提醒市民不論是身處本港或前往受蚊傳疾病影響的地區，均應採取適當防蚊措施，避免被蚊叮咬，以預防感染蚊傳疾病。 登革熱 ——— 由十一月二…（共 3 個來源報道）",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-04T11:09:45.065795+00:00"
+    "updated": "2026-12-04T20:59:18.011634+00:00"
   },
   {
     "id": "d8a5ce52e29d",
@@ -97,7 +104,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-04T19:18:36.501005+00:00"
+    "updated": "2026-12-04T20:59:18.011634+00:00"
   },
   {
     "id": "c4bc8710b081",
@@ -283,7 +290,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-04T19:18:36.501005+00:00"
+    "updated": "2026-12-04T20:59:18.011634+00:00"
   },
   {
     "id": "00b1ce7bbeee",
@@ -377,7 +384,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-04T19:18:36.501005+00:00"
+    "updated": "2026-12-04T20:59:18.011634+00:00"
   },
   {
     "id": "0165a10a6a49",
@@ -1007,7 +1014,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-04T19:18:36.501005+00:00"
+    "updated": "2026-12-04T20:59:18.011634+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -1108,7 +1115,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-04T19:18:36.501005+00:00"
+    "updated": "2026-12-04T20:59:18.011634+00:00"
   },
   {
     "id": "2f7460178350",
@@ -1565,6 +1572,36 @@
     "updated": "2026-11-25T05:20:19.250195+00:00"
   },
   {
+    "id": "4d3198573232",
+    "title": "濱崎真緒搭飛機回港遇「機艙老鼠」 發文稱失手錶及首飾盒約值15萬元",
+    "description": "",
+    "first_seen": "2026-11-25T03:02:12+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "濱崎真緒搭飛機回港遇「機艙老鼠」 發文稱失手錶及首飾盒約值15萬元",
+        "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxPdURwN1ZHOXJZVzJhTWc5UjBxWGprMWxnQ1FjQ21mcHN0bXZkX1J1Q24tY2dmWEVfb3lPam01R3ByRFNJa3IxZXQ1X1YzZHh4UzFzLVF5MlIwNHJuRUF0UExIUFg1dEhrQXJjaFY0Z0RwdDFyS3dTSzEtTDdaczlUMnhwR2VESHJ0MUFLeElKcUdzSXl4RWsxUFFjWEZ1RzFXVmNKQkJKMDlCa0t5VktaTXJkSUR5MUIzX1JmSzNnYW9lSnIwV0pGRF9FODJvRTg3NThiQjlpNGM4Tko5QmdLR25MV2J6UmVXZUhpaFlORTVhU2w4aVFPRWhKNVR2Ym5KQUQ3UmZROTVNVVNBLUpMQUZ6enpMblRsQXZzS2NXMnlGT0ViWDZoODh4dzBGdTVYTFJWUndGdW41aDZ4MjhCdGZSeURTYVh4MHYxN1F1NmhkaF8zeUNCcWVudUNyOFZRQzUzS1hxaGo5VC1zUkFjZ0xGN09aWUhZT0FjcDZQWVN6aUd2UjVMSG9JZ01BVE03TmQxVnN3OGxLQ2o4YUtBT0Y3MXZsRW9lZExzcDAyNXNoRktGU05B?oc=5",
+        "media": "am730",
+        "published": "2026-11-25T03:02:12+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": "鼠患",
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "濱崎真緒搭飛機回港遇「機艙老鼠」 發文稱失手錶及首飾盒約值15萬元",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-04T20:59:18.011634+00:00"
+  },
+  {
     "id": "9333d7047ad7",
     "title": "前AV女優濱崎真緒乘航班回港遇「機艙老鼠」 失15萬元首飾及手錶",
     "description": "",
@@ -1698,7 +1735,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-04T19:18:36.501005+00:00"
+    "updated": "2026-12-04T20:59:18.011634+00:00"
   },
   {
     "id": "520aafce1b9a",
@@ -2395,7 +2432,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-04T19:18:36.501005+00:00"
+    "updated": "2026-12-04T20:59:18.011634+00:00"
   },
   {
     "id": "8d99d1709ab0",
@@ -3479,7 +3516,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-04T19:18:36.501005+00:00"
+    "updated": "2026-12-04T20:59:18.011634+00:00"
   },
   {
     "id": "cd3b3ab7fb8e",
@@ -3980,7 +4017,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-04T15:19:57.330637+00:00"
+    "updated": "2026-12-04T20:59:18.011634+00:00"
   },
   {
     "id": "ffc4b8f52068",
@@ -4267,7 +4304,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-04T19:18:36.501005+00:00"
+    "updated": "2026-12-04T20:59:18.011634+00:00"
   },
   {
     "id": "714e47d43198",
@@ -4733,7 +4770,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-04T19:18:36.501005+00:00"
+    "updated": "2026-12-04T20:59:18.011634+00:00"
   },
   {
     "id": "15f79c166547",
