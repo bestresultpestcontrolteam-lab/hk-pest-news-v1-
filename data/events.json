@@ -1,5 +1,35 @@
 [
   {
+    "id": "c4bc8710b081",
+    "title": "水曱甴",
+    "description": "",
+    "first_seen": "2026-12-03T23:00:22+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "水曱甴",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BVVVJY25iUmtqSENOWURZT05ZTTNOWl9tS2lTaUhjN2ZYNVoyYTROdUtpRHNhVXo4WEhWbVZ4ZkhPdjd6X1hGbmVFUnItTWdvU1djV1BGM1J5N21zM1VvMEtBUWxfTmFOYnZUeko2RkQ?oc=5",
+        "media": "am730",
+        "published": "2026-12-03T23:00:22+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": null,
+    "categories": [
+      "蟑螂及室內害蟲"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "水曱甴",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-04T02:28:31.484490+00:00"
+  },
+  {
     "id": "f52beef5bf40",
     "title": "（有片）來點知識｜蚊患竟改寫港島布局？富豪為何集中在半山？跑馬地差點成為市中心？",
     "description": "",
@@ -153,7 +183,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-03T23:55:37.662414+00:00"
+    "updated": "2026-12-04T02:28:31.484490+00:00"
   },
   {
     "id": "00b1ce7bbeee",
@@ -247,7 +277,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-03T23:55:37.662414+00:00"
+    "updated": "2026-12-04T02:28:31.484490+00:00"
   },
   {
     "id": "0165a10a6a49",
@@ -877,7 +907,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-03T23:55:37.662414+00:00"
+    "updated": "2026-12-04T02:28:31.484490+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -978,7 +1008,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-03T23:55:37.662414+00:00"
+    "updated": "2026-12-04T02:28:31.484490+00:00"
   },
   {
     "id": "2f7460178350",
@@ -1568,7 +1598,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-03T23:55:37.662414+00:00"
+    "updated": "2026-12-04T02:28:31.484490+00:00"
   },
   {
     "id": "520aafce1b9a",
@@ -2221,7 +2251,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-03T23:55:37.662414+00:00"
+    "updated": "2026-12-04T02:28:31.484490+00:00"
   },
   {
     "id": "e0fb8bf3ce30",
@@ -2265,7 +2295,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-03T23:55:37.662414+00:00"
+    "updated": "2026-12-04T02:28:31.484490+00:00"
   },
   {
     "id": "8d99d1709ab0",
@@ -3349,7 +3379,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-03T23:55:37.662414+00:00"
+    "updated": "2026-12-04T02:28:31.484490+00:00"
   },
   {
     "id": "cd3b3ab7fb8e",
@@ -3850,7 +3880,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-03T23:55:37.662414+00:00"
+    "updated": "2026-12-04T02:28:31.484490+00:00"
   },
   {
     "id": "ffc4b8f52068",
@@ -4137,7 +4167,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-03T18:08:31.997050+00:00"
+    "updated": "2026-12-04T02:28:31.484490+00:00"
   },
   {
     "id": "714e47d43198",
@@ -4603,7 +4633,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-03T23:55:37.662414+00:00"
+    "updated": "2026-12-04T02:28:31.484490+00:00"
   },
   {
     "id": "15f79c166547",

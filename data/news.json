@@ -1,7 +1,30 @@
 {
-  "generated": "2026-12-03T23:55:37.662414+00:00",
-  "count": 151,
+  "generated": "2026-12-04T02:28:31.484490+00:00",
+  "count": 152,
   "items": [
+    {
+      "id": "c4bc8710b081",
+      "title": "水曱甴",
+      "summary": "水曱甴",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蟑螂及室內害蟲"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-03T23:00:22+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "水曱甴",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BVVVJY25iUmtqSENOWURZT05ZTTNOWl9tS2lTaUhjN2ZYNVoyYTROdUtpRHNhVXo4WEhWbVZ4ZkhPdjd6X1hGbmVFUnItTWdvU1djV1BGM1J5N21zM1VvMEtBUWxfTmFOYnZUeko2RkQ?oc=5",
+          "media": "am730",
+          "published": "2026-12-03T23:00:22+00:00",
+          "tier": "media"
+        }
+      ]
+    },
     {
       "id": "f52beef5bf40",
       "title": "（有片）來點知識｜蚊患竟改寫港島布局？富豪為何集中在半山？跑馬地差點成為市中心？",
