@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-05）
 
-過去24小時共 20 個事件；高關注 6 個。
+過去24小時共 19 個事件；高關注 6 個。
 
 ## 【高】蚊傳疾病登革熱和基孔肯雅熱的最新情況
 - 類別：蚊患及病媒疾病、政府政策及執法；地區：未註明
@@ -71,13 +71,6 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[香港經濟日報HKET](https://news.google.com/rss/articles/CBMixgNBVV95cUxNWTk0UktkaV9qVFJzZ0lxa1dncG1sYlZoUUFjaVJPRE11cVJIZVhQRDRwUGw4U3Bkd1NJUDhJb2lnd0hXQmMyVjY4Ym0tUFdSLWJ2MW9FQ1RXY2lmaGZ2dVppR1NNcVhYWFFuOHZoLUhvRkFRU01iYXI5cGtiQmlOcnZXMDN4YXljVTUybFB6OGdlbDdQLUpjU1Y3QXo5YlJvRzQ2bTNIanU0Q1dwc19yT0tuNHpZRk0zWVlUV3dOcmwzcGdsbkF4TkJjY0pnSHd6alNXMkhrcTFzX2ljZWRjSTdkYVMwdXlTdTViczA1ampOUTZ0RzJNVmRkb2V0d3JCZnlsRFdobmJWT1VkbjlsSzRvY1hjci1kNjM0U0ZHMU5oc2l2RkVJMGJOVk90aGFOeUV4MERzWFJmWmxzLWprVVdYVE1SRU44ZW43b2RWX0RqblNDbFViY25jZUl3eXpWaEZCaTRvWUVNS3E5ZWsxblRqUXlEcENsYTVHa3dfMHo0N2hueVZTQmVsT0hEUXdaTmpnYjVwZHU0bmZzTmRxYUE3RzRtd1E5cWRrY3VsVGUwYlBTNlpBSGpmcDBVc1MzNkJfb2ln?oc=5)
-
-## 【低】水曱甴
-- 類別：蟑螂及室內害蟲；地區：未註明
-- 摘要：水曱甴
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[am730](https://news.google.com/rss/articles/CBMicEFVX3lxTE1BVVVJY25iUmtqSENOWURZT05ZTTNOWl9tS2lTaUhjN2ZYNVoyYTROdUtpRHNhVXo4WEhWbVZ4ZkhPdjd6X1hGbmVFUnItTWdvU1djV1BGM1J5N21zM1VvMEtBUWxfTmFOYnZUeko2RkQ?oc=5)
 
 ## 【低】國家藥監局將驅蚊酯納入化妝品禁用原料目錄 新增三項准用染髮劑
 - 類別：技術及藥劑；地區：未註明
