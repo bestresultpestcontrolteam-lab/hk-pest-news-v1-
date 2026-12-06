@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T16:57:48.902337+00:00",
-  "count": 137,
+  "generated": "2026-12-06T19:02:31.769369+00:00",
+  "count": 136,
   "items": [
     {
       "id": "71fb69325595",
@@ -3615,29 +3615,6 @@
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4zcG5xekRjWjBnYm5WaHpRVzVjajc5MzNZZjBsZlZydW04TzRRMlYzN0pFTGRSc2lXU2VUWVVOd0ItaGtuSVV2cG5UakozTlBFTjJQSkwtOXZKWTNrTUk3elYzY3RDTzk4c2hUWTVEVWRmRkx1QmFN?oc=5",
           "media": "香港文匯報",
           "published": "2026-11-07T08:00:00+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "b76f09756214",
-      "title": "食環擴巡商場食肆 打擊鼠患",
-      "summary": "食環擴巡商場食肆 打擊鼠患",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患"
-      ],
-      "priority": "高",
-      "priority_reason": "商場、食肆",
-      "districts": [],
-      "first_seen": "2026-11-06T18:26:26+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "食環擴巡商場食肆 打擊鼠患",
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPLTdoVkhwWlNyTU9xNWlBeGxNZU12OGloT0tTa3pGR241YUVYN2dhd09mU2pHMklGVmxmMUkyQk1RekFPUHZ3bjVsWHpmTzdSZF90czJhZ1pMUXpiZzlOeEZVODlFdW4yWlh2QlBfbTZ5RTZHbUJ5eTZ1SlIwb3ZnTmYzS2dVMEtQMjF6UVBOV01TSnR3a0ZnMVltX2Jfa3ZTOXYwMVNISjRIU25XdUYzTXdkVTZUV1dfTmZlT2xYUGpjZzZJcEpDSjJHTWVpOGlTU3hPUHNzLThUMUZZSFpJNkZNc1VoaG0tdmZ4Q0sxYzlJVlJOb2c?oc=5",
-          "media": "信報網站",
-          "published": "2026-11-06T18:26:26+00:00",
           "tier": "media"
         }
       ]

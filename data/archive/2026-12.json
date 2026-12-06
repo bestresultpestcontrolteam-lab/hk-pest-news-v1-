@@ -952,5 +952,35 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-11-20T01:17:09.908732+00:00"
+  },
+  {
+    "id": "b76f09756214",
+    "title": "食環擴巡商場食肆 打擊鼠患",
+    "description": "",
+    "first_seen": "2026-11-06T18:26:26+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "食環擴巡商場食肆 打擊鼠患",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPLTdoVkhwWlNyTU9xNWlBeGxNZU12OGloT0tTa3pGR241YUVYN2dhd09mU2pHMklGVmxmMUkyQk1RekFPUHZ3bjVsWHpmTzdSZF90czJhZ1pMUXpiZzlOeEZVODlFdW4yWlh2QlBfbTZ5RTZHbUJ5eTZ1SlIwb3ZnTmYzS2dVMEtQMjF6UVBOV01TSnR3a0ZnMVltX2Jfa3ZTOXYwMVNISjRIU25XdUYzTXdkVTZUV1dfTmZlT2xYUGpjZzZJcEpDSjJHTWVpOGlTU3hPUHNzLThUMUZZSFpJNkZNc1VoaG0tdmZ4Q0sxYzlJVlJOb2c?oc=5",
+        "media": "信報網站",
+        "published": "2026-11-06T18:26:26+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": null,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [],
+    "priority": "高",
+    "priority_reason": "商場、食肆",
+    "summary": "食環擴巡商場食肆 打擊鼠患",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-11-17T08:17:20.268577+00:00"
   }
 ]

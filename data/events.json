@@ -290,7 +290,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-06T16:57:48.902337+00:00"
+    "updated": "2026-12-06T19:02:31.769369+00:00"
   },
   {
     "id": "00b1ce7bbeee",
@@ -384,7 +384,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-06T16:57:48.902337+00:00"
+    "updated": "2026-12-06T19:02:31.769369+00:00"
   },
   {
     "id": "0165a10a6a49",
@@ -1014,7 +1014,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-06T16:57:48.902337+00:00"
+    "updated": "2026-12-06T19:02:31.769369+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -1115,7 +1115,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-06T16:57:48.902337+00:00"
+    "updated": "2026-12-06T19:02:31.769369+00:00"
   },
   {
     "id": "2f7460178350",
@@ -2302,7 +2302,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-06T16:57:48.902337+00:00"
+    "updated": "2026-12-06T19:02:31.769369+00:00"
   },
   {
     "id": "6f1a150bdad0",
@@ -2395,7 +2395,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-06T16:57:48.902337+00:00"
+    "updated": "2026-12-06T19:02:31.769369+00:00"
   },
   {
     "id": "e0fb8bf3ce30",
@@ -2439,7 +2439,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-06T16:57:48.902337+00:00"
+    "updated": "2026-12-06T19:02:31.769369+00:00"
   },
   {
     "id": "8d99d1709ab0",
@@ -3523,7 +3523,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-06T16:57:48.902337+00:00"
+    "updated": "2026-12-06T19:02:31.769369+00:00"
   },
   {
     "id": "cd3b3ab7fb8e",
@@ -4024,7 +4024,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-06T16:57:48.902337+00:00"
+    "updated": "2026-12-06T19:02:31.769369+00:00"
   },
   {
     "id": "ffc4b8f52068",
@@ -4311,7 +4311,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-06T16:57:48.902337+00:00"
+    "updated": "2026-12-06T19:02:31.769369+00:00"
   },
   {
     "id": "714e47d43198",
@@ -4679,35 +4679,5 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-12-04T23:03:44.190141+00:00"
-  },
-  {
-    "id": "b76f09756214",
-    "title": "食環擴巡商場食肆 打擊鼠患",
-    "description": "",
-    "first_seen": "2026-11-06T18:26:26+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "食環擴巡商場食肆 打擊鼠患",
-        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPLTdoVkhwWlNyTU9xNWlBeGxNZU12OGloT0tTa3pGR241YUVYN2dhd09mU2pHMklGVmxmMUkyQk1RekFPUHZ3bjVsWHpmTzdSZF90czJhZ1pMUXpiZzlOeEZVODlFdW4yWlh2QlBfbTZ5RTZHbUJ5eTZ1SlIwb3ZnTmYzS2dVMEtQMjF6UVBOV01TSnR3a0ZnMVltX2Jfa3ZTOXYwMVNISjRIU25XdUYzTXdkVTZUV1dfTmZlT2xYUGpjZzZJcEpDSjJHTWVpOGlTU3hPUHNzLThUMUZZSFpJNkZNc1VoaG0tdmZ4Q0sxYzlJVlJOb2c?oc=5",
-        "media": "信報網站",
-        "published": "2026-11-06T18:26:26+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 3,
-    "topic": null,
-    "categories": [
-      "鼠患"
-    ],
-    "districts": [],
-    "priority": "高",
-    "priority_reason": "商場、食肆",
-    "summary": "食環擴巡商場食肆 打擊鼠患",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-11-17T08:17:20.268577+00:00"
   }
 ]
