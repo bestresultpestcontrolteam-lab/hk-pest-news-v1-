@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T11:00:18.810942+00:00",
-  "count": 138,
+  "generated": "2026-12-06T13:09:45.674867+00:00",
+  "count": 137,
   "items": [
     {
       "id": "71fb69325595",
@@ -3639,37 +3639,6 @@
           "media": "信報網站",
           "published": "2026-11-06T18:26:26+00:00",
           "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "2338ab4c535b",
-      "title": "​食環署展開「天羅行動」第三階段 嚴厲打擊食物業處所鼠患及加強巡查商場垃圾處理設施",
-      "summary": "​食環署展開「天羅行動」第三階段 嚴厲打擊食物業處所鼠患及加強巡查商場垃圾處理設施（共 2 個來源報道）",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患",
-        "政府政策及執法"
-      ],
-      "priority": "高",
-      "priority_reason": "商場",
-      "districts": [],
-      "first_seen": "2026-11-06T11:28:01+00:00",
-      "tier": "official",
-      "sources": [
-        {
-          "title": "​食環署展開「天羅行動」第三階段 嚴厲打擊食物業處所鼠患及加強巡查商場垃圾處理設施",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBhQlJkZW02ZEdTUU1WYlgyQmFfVWhBelk3V1Bxai0yWWs0U2ZvWVdCTzNWejh0aGVUSUg1QjdORUFGWm5FWjNRREZLQ0p5NUxUWmJ5ZFA5Z2dmakxrRHFoT2dQYzFjSEdpdnVrZEJTY0I2c0U?oc=5",
-          "media": "www.info.gov.hk",
-          "published": "2026-11-06T11:28:01+00:00",
-          "tier": "official"
-        },
-        {
-          "title": "​食環署展開「天羅行動」第三階段 嚴厲打擊食物業處所鼠患及加強巡查商場垃圾處理設施",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ibHVWZHlNWXAweDk4dXFPVDhlRGlKVXZ2S1RsRE1JV0Nsb3R5MWhqN3dDYzVQVXJSQ0lsQVNmYnc4SkhwVmJtZmk0NWxTd1BHWHNyYno4b2wwUWdHaDZnYTQ4Y1RmUlo1MzNxOWlyZFpVZw?oc=5",
-          "media": "香港政府資訊中心",
-          "published": "2026-11-06T08:00:00+00:00",
-          "tier": "official"
         }
       ]
     }
