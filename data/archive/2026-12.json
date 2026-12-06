@@ -845,5 +845,74 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-11-17T08:17:20.268577+00:00"
+  },
+  {
+    "id": "9b550392bc10",
+    "title": "鼠患丨食環署9月底至今累計提出196宗檢控",
+    "description": "",
+    "first_seen": "2026-11-06T10:03:07+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "鼠患丨食環署9月底至今累計提出196宗檢控",
+        "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOdGFiN1hpSmRIanJHTjRwRnBjR05jMVpTc0JJMTA2OV8xemNGTHZhd0kwbVRUdERuc013TXd1UEM2dFJDNUxNRlRjTGJwQjdoS3R4M0FkTE9GbTh6aFJJT2Y3YWtNbXQyY0R1MXRyTGhaSnBCMVQ2TmJOdEYta0lMYlNnM294RHM4U2t0cWMwWEo1QVc4dVRGMTlnd2hxbl9sMnZwQmVhRGR4NV9PMlcxZmVWbTM4cG93VHVQQlVuNHpienMzeGhTY1F3OEFPVVZ2amFZUmpUQnJVaGRXMDlVWUc4Z05rWWd1WnhyRWR5VU5mT2VCWmRUNXVHS3RzZHNQeXlrREU5c2VZUldtZm1YVGdwNmlKVkpHWTE4SU1COHVTX2d6X09NOGI3RW9ET3pB?oc=5",
+        "media": "信報網站",
+        "published": "2026-11-06T10:03:07+00:00",
+        "tier": "media"
+      },
+      {
+        "title": "食環署9月底巡查超市、食肆等打擊鼠患 提196宗檢控",
+        "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQcTFEN3pkRmdidjY0TzlWbXdMSlRHWUVxSFhxRV9HWVBic3pTZmpfb2w3Q3BaWnRGNGRNNXBXbGhLVDNVbFBUcFA4UkRWU25RdWpvek02dnpOZ2QzcWo0QmM0YTRKOXplRGhXTzUwakFBdlJFN2IxOF9ZNk9nNmJDZ3lVbktjSFQtRGlQSm5VbmRDNkRVLV9rLWtZTE83RTdRSjNfNFl5dFFnU1BIU01ET1FDN291SkRXbWx0NEoyelFNWlVQODZ6NGU3aHlueG1qeWhQdUZCdEpzNk9fc1VRcHJBVVEzbUhQX0NPRllqNlVDczVMRkhsN3czbHpYeWtMYldaMWplU0Vfa0lMeG9fbnpjcmZJOU1RaFoza3M5MXNtdFlZV1JaSzBXMUhVU0hEVDNkMS1MS2FpaUs3OERqUW1mcEZ4dy1va3B2TVpXb0NRMDRuWmpSenZXdElOMVVZOTZr?oc=5",
+        "media": "i-CABLE",
+        "published": "2026-11-06T11:06:01+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": null,
+    "categories": [
+      "鼠患",
+      "政府政策及執法"
+    ],
+    "districts": [],
+    "priority": "高",
+    "priority_reason": "檢控",
+    "summary": "鼠患丨食環署9月底至今累計提出196宗檢控（共 2 個來源報道）",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-06T07:23:44.453860+00:00"
+  },
+  {
+    "id": "15f79c166547",
+    "title": "因應部分食物業處所及商場衞生和鼠患 食環署展開專項巡查執法",
+    "description": "",
+    "first_seen": "2026-11-06T09:11:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "因應部分食物業處所及商場衞生和鼠患 食環署展開專項巡查執法",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HWG5QNDZnYkhkeFlycm83YnkwV1ViZHo2ZTc4WFZmQWRDZVZqZjNrVUJDY0dYMmswWkx6T3M2b0xvTDVBR2tWMjJqNzBmSDJ6M3hxallFZGwyaHM4UkNZdURpd3RxLWF4S2ZHbnpQbw?oc=5",
+        "media": "RTHK News",
+        "published": "2026-11-06T09:11:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": null,
+    "categories": [
+      "鼠患",
+      "政府政策及執法"
+    ],
+    "districts": [],
+    "priority": "高",
+    "priority_reason": "商場",
+    "summary": "因應部分食物業處所及商場衞生和鼠患 食環署展開專項巡查執法",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-11-17T08:17:20.268577+00:00"
   }
 ]
