@@ -1,7 +1,30 @@
 {
-  "generated": "2026-12-07T13:33:37.148412+00:00",
-  "count": 137,
+  "generated": "2026-12-07T15:18:51.529787+00:00",
+  "count": 138,
   "items": [
+    {
+      "id": "0e98c7d4e851",
+      "title": "Groups urge bee relocation over insecticide as urban sightings surge.",
+      "summary": "Groups urge bee relocation over insecticide as urban sightings surge.",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "技術及藥劑"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-07T12:52:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "Groups urge bee relocation over insecticide as urban sightings surge.",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONnNGMHFETXA0U2xISlk5S29LcUNuMEtGTjhVTGp3UGxLdUEzRXZwd0dEeGJBeTdqeW9CVE9EbWlHeHFZZ1l3UXRKYk5XUUNqTXl1WExCX1RzMDFGdXB0M0VLd2FhcDlfdndxblNGSlhicmlvNnlvRFI2MG1ibEMza0NFbnpyaS1zRzk3dFBpdnFabERua2c?oc=5",
+          "media": "TVB",
+          "published": "2026-12-07T12:52:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
     {
       "id": "c806d417a601",
       "title": "網上熱話｜30歲中三學歷男友慘遭裁員欲轉行做殮房服務員月薪$29K 女友質疑：曱甴都驚點搬屍體？",
