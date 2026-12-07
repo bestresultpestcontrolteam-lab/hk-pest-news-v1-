@@ -350,7 +350,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-07T07:46:42.463138+00:00"
+    "updated": "2026-12-07T09:38:59.344608+00:00"
   },
   {
     "id": "00b1ce7bbeee",
@@ -444,7 +444,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-07T07:46:42.463138+00:00"
+    "updated": "2026-12-07T09:38:59.344608+00:00"
   },
   {
     "id": "0165a10a6a49",
@@ -1074,7 +1074,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-07T07:46:42.463138+00:00"
+    "updated": "2026-12-07T09:38:59.344608+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -1175,7 +1175,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-07T07:46:42.463138+00:00"
+    "updated": "2026-12-07T09:38:59.344608+00:00"
   },
   {
     "id": "2f7460178350",
@@ -2506,7 +2506,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-07T07:46:42.463138+00:00"
+    "updated": "2026-12-07T09:38:59.344608+00:00"
   },
   {
     "id": "8d99d1709ab0",
@@ -3590,7 +3590,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-07T07:46:42.463138+00:00"
+    "updated": "2026-12-07T09:38:59.344608+00:00"
   },
   {
     "id": "cd3b3ab7fb8e",
@@ -4091,7 +4091,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-07T07:46:42.463138+00:00"
+    "updated": "2026-12-07T09:38:59.344608+00:00"
   },
   {
     "id": "ffc4b8f52068",
@@ -4378,7 +4378,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-07T07:46:42.463138+00:00"
+    "updated": "2026-12-07T09:38:59.344608+00:00"
   },
   {
     "id": "714e47d43198",
@@ -4708,36 +4708,5 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-11-24T17:12:27.308665+00:00"
-  },
-  {
-    "id": "a89e22c27355",
-    "title": "食環署嚴打商場鼠患 重申嚴重違規可封舖",
-    "description": "",
-    "first_seen": "2026-11-07T08:00:00+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "食環署嚴打商場鼠患 重申嚴重違規可封舖",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51UUljQzUxTkJWU0ItXzJGMDdoM0ZfMHJiMXBKNDNtempOU2Y2Umt4a0cyZGhGeXN5NGtSZ0xZNjJaOFJKd25uOGhZOTN4MUdiX2lSVTFvdDU5RUU4ckZzUUFRNHBucUlmS1czdzQxaWtBbUJQb1ZV?oc=5",
-        "media": "香港文匯報",
-        "published": "2026-11-07T08:00:00+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 3,
-    "topic": "鼠患",
-    "categories": [
-      "鼠患",
-      "政府政策及執法"
-    ],
-    "districts": [],
-    "priority": "高",
-    "priority_reason": "商場",
-    "summary": "食環署嚴打商場鼠患 重申嚴重違規可封舖",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-12-07T07:46:42.463138+00:00"
   }
 ]
