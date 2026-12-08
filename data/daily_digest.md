@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-09）
 
-過去24小時共 13 個事件；高關注 1 個。
+過去24小時共 14 個事件；高關注 1 個。
 
 ## 【高】本港增兩宗登革熱及一宗基孔肯雅熱 均為外地輸入個案
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -92,3 +92,10 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[星島頭條](https://news.google.com/rss/articles/CBMivwNBVV95cUxOMUtQTkRnRlVZUm9veloyQnZYN0xTbWcwZ3lWNW15bExFWDMtVzBwYW1Jc1FGV3V2MjIxYlRYajdHQU8xSzlqdjlNNU8xNlBISkpPVUV3dFBENVNQNzVDQldlV29QblFSRURsbmFlSUQ1SjRXTl9KSDY3c2hVY0JxemU1Mk1nNzNQV2laNVNBajlHcnZZeVZQbGFBMzdrNF81blc4R2JEWDFlMWJVTUpMcHpXQkxmVE85Y21tZFBCMzd4RTJtcm5USllJT19CUW1Ubk5vRGN4NnBCS0RvZzVZdEk3WTEwdW5fWkJRMFBhZWFYNnBVTDJyUkVNQkhnaUE0Um9JbUtCRWdxYk5vem51dHdZSkVUSDNFUktXd056eURTNHFTclVlZ05XcWtiRmw1Wnp3dmdrRUxTYVByVVBXZTdqRHhteUVTVWdwZW9RYUE0Ti1ocC1sbmVrd0swQ3R5cWRfM0NHc3IweFMtcE55OUV2cmVXRHgyTS0wenJaaElyTDVTQmxGVWlSWlh6eGg4elptY0JOb19OQ0RGcjJ6d0VUYjF2U3NpdVJNNEt0aHV2TzRRa3RlSmszNmliU2s?oc=5)
+
+## 【低】黃大仙茶樓天花板突降老鼠 擊中茶客遺血漬遭職員冷對待
+- 類別：鼠患；地區：黃大仙
+- 摘要：黃大仙茶樓天花板突降老鼠 擊中茶客遺血漬遭職員冷對待
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQalFwNUctc0JxMXNIUlg5VmVkcTNqdFJNWTg1bjlPNTM1WkhJM2lUMzB3T2pDUWtJQmx1N0k2QUNZZGJNNTJnam0zSVB0T2lKcTNMSkpudmhKSF9SQU42NUlaWHU4aXJUZ0lRVGVxRTNBbW9DSFJqNFdJTFQ3Q0RYY044b2puWExHWm9v?oc=5)

@@ -449,7 +449,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-08T21:01:46.457465+00:00"
+    "updated": "2026-12-08T23:10:03.352538+00:00"
   },
   {
     "id": "00b1ce7bbeee",
@@ -543,7 +543,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-08T21:01:46.457465+00:00"
+    "updated": "2026-12-08T23:10:03.352538+00:00"
   },
   {
     "id": "0165a10a6a49",
@@ -1173,7 +1173,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-08T21:01:46.457465+00:00"
+    "updated": "2026-12-08T23:10:03.352538+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -1274,7 +1274,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-08T21:01:46.457465+00:00"
+    "updated": "2026-12-08T23:10:03.352538+00:00"
   },
   {
     "id": "2f7460178350",
@@ -2612,7 +2612,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-08T21:01:46.457465+00:00"
+    "updated": "2026-12-08T23:10:03.352538+00:00"
   },
   {
     "id": "8d99d1709ab0",
@@ -3696,7 +3696,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-08T21:01:46.457465+00:00"
+    "updated": "2026-12-08T23:10:03.352538+00:00"
   },
   {
     "id": "cd3b3ab7fb8e",
@@ -4197,7 +4197,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-08T21:01:46.457465+00:00"
+    "updated": "2026-12-08T23:10:03.352538+00:00"
   },
   {
     "id": "ffc4b8f52068",
@@ -4484,7 +4484,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-08T21:01:46.457465+00:00"
+    "updated": "2026-12-08T23:10:03.352538+00:00"
   },
   {
     "id": "714e47d43198",
@@ -4711,6 +4711,38 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-11-27T13:26:34.665760+00:00"
+  },
+  {
+    "id": "abfa90f121d8",
+    "title": "黃大仙茶樓天花板突降老鼠 擊中茶客遺血漬遭職員冷對待",
+    "description": "",
+    "first_seen": "2026-11-09T08:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "黃大仙茶樓天花板突降老鼠 擊中茶客遺血漬遭職員冷對待",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQalFwNUctc0JxMXNIUlg5VmVkcTNqdFJNWTg1bjlPNTM1WkhJM2lUMzB3T2pDUWtJQmx1N0k2QUNZZGJNNTJnam0zSVB0T2lKcTNMSkpudmhKSF9SQU42NUlaWHU4aXJUZ0lRVGVxRTNBbW9DSFJqNFdJTFQ3Q0RYY044b2puWExHWm9v?oc=5",
+        "media": "on.cc東網",
+        "published": "2026-11-09T08:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 5,
+    "topic": null,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [
+      "黃大仙"
+    ],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "黃大仙茶樓天花板突降老鼠 擊中茶客遺血漬遭職員冷對待",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-08T23:10:03.352538+00:00"
   },
   {
     "id": "ce5ada3293ee",
