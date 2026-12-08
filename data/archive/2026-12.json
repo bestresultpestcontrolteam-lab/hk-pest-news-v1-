@@ -1083,5 +1083,37 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-11-24T17:12:27.308665+00:00"
+  },
+  {
+    "id": "abfa90f121d8",
+    "title": "黃大仙茶樓天花板突降老鼠 擊中茶客遺血漬遭職員冷對待",
+    "description": "",
+    "first_seen": "2026-11-08T19:52:20+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "黃大仙茶樓天花板突降老鼠 擊中茶客遺血漬遭職員冷對待",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQalFwNUctc0JxMXNIUlg5VmVkcTNqdFJNWTg1bjlPNTM1WkhJM2lUMzB3T2pDUWtJQmx1N0k2QUNZZGJNNTJnam0zSVB0T2lKcTNMSkpudmhKSF9SQU42NUlaWHU4aXJUZ0lRVGVxRTNBbW9DSFJqNFdJTFQ3Q0RYY044b2puWExHWm9v?oc=5",
+        "media": "on.cc東網",
+        "published": "2026-11-08T19:52:20+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 5,
+    "topic": null,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [
+      "黃大仙"
+    ],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "黃大仙茶樓天花板突降老鼠 擊中茶客遺血漬遭職員冷對待",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-11-17T08:17:20.268577+00:00"
   }
 ]
