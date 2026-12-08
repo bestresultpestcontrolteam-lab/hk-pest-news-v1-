@@ -387,7 +387,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-08T09:21:23.000758+00:00"
+    "updated": "2026-12-08T11:09:23.597729+00:00"
   },
   {
     "id": "00b1ce7bbeee",
@@ -481,7 +481,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-08T09:21:23.000758+00:00"
+    "updated": "2026-12-08T11:09:23.597729+00:00"
   },
   {
     "id": "0165a10a6a49",
@@ -1111,7 +1111,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-08T09:21:23.000758+00:00"
+    "updated": "2026-12-08T11:09:23.597729+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -1212,7 +1212,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-08T09:21:23.000758+00:00"
+    "updated": "2026-12-08T11:09:23.597729+00:00"
   },
   {
     "id": "2f7460178350",
@@ -1688,6 +1688,13 @@
         "media": "Sing Tao Daily 星島日報加拿大",
         "published": "2026-11-25T01:55:41+00:00",
         "tier": "media"
+      },
+      {
+        "title": "濱崎真緒乘航班回港遇「機艙老鼠」 發文稱失手錶及首飾盒 已報警處理",
+        "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxNWEdEdm9GcXR1VnByMHhLNGFKRzlaR0NuOFg1Wm1xLTl3MUZpY1NBNkVqeUhpLURneU5uTFlEYllEdlpha0tDNFhmN2VOUlZnWjEtR0txdENGejByUzgzcGpfT0ZtdnVYaTlISTZRM2RsRVZrNlg3M2k5cDl5cTBhTXFwNkc5X19ybVdJSGdUYWJUbmY3dk9Na0lSWWtOdGRxdXVwdEx4YmhFeUlKNzZHNUpOTkhIZ2hEemV3OWFadllfWThZdEpMQzZPTWlOZmJ1b21QSExJUjJXVVcycDA5dE9XczlNR29IVFl4N0piMHFZSVR5YjZEUGRtSjV6TE1tNWdzRFJxMF9NcjFYMHNGZ3BUWjZkeDFJSWhwSXdmeWlmd1JjeXlHTFh6RTNKQ3RQdU1VSEpacWcxRWRMTXdrNjZoNE5TWHg1WC0tbXJwMUhnNW5rYlhPcndUU2ZSVENXSElYWFZRNW9wS0h3WFZkSUl1V25ZQ3Vfa2swcjNUUXN3NldZVm9jT2tsZXc0NUVoMmNXR3BudmtuejZMaEoyQmMtTXY0ek5ndzhKLVlWU3hHd09JcXQ4Sk1ON2E?oc=5",
+        "media": "星島頭條",
+        "published": "2026-11-25T08:00:00+00:00",
+        "tier": "media"
       }
     ],
     "needs_resummary": false,
@@ -1699,11 +1706,11 @@
     "districts": [],
     "priority": "低",
     "priority_reason": "一般資訊",
-    "summary": "濱崎真緒搭飛機回港遇「機艙老鼠」 發文稱失手錶及首飾盒約值15萬元（共 2 個來源報道）",
+    "summary": "濱崎真緒搭飛機回港遇「機艙老鼠」 發文稱失手錶及首飾盒約值15萬元（共 3 個來源報道）",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-06T22:55:59.559581+00:00"
+    "updated": "2026-12-08T11:09:23.597729+00:00"
   },
   {
     "id": "9333d7047ad7",
@@ -2543,7 +2550,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-08T09:21:23.000758+00:00"
+    "updated": "2026-12-08T11:09:23.597729+00:00"
   },
   {
     "id": "8d99d1709ab0",
@@ -3627,7 +3634,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-08T09:21:23.000758+00:00"
+    "updated": "2026-12-08T11:09:23.597729+00:00"
   },
   {
     "id": "cd3b3ab7fb8e",
@@ -4128,7 +4135,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-08T09:21:23.000758+00:00"
+    "updated": "2026-12-08T11:09:23.597729+00:00"
   },
   {
     "id": "ffc4b8f52068",
@@ -4415,7 +4422,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-08T09:21:23.000758+00:00"
+    "updated": "2026-12-08T11:09:23.597729+00:00"
   },
   {
     "id": "714e47d43198",
