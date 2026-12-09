@@ -510,7 +510,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-09T13:50:37.816800+00:00"
+    "updated": "2026-12-09T15:51:46.370321+00:00"
   },
   {
     "id": "00b1ce7bbeee",
@@ -604,7 +604,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-09T13:50:37.816800+00:00"
+    "updated": "2026-12-09T15:51:46.370321+00:00"
   },
   {
     "id": "0165a10a6a49",
@@ -1234,7 +1234,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-09T13:50:37.816800+00:00"
+    "updated": "2026-12-09T15:51:46.370321+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -1335,7 +1335,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-09T13:50:37.816800+00:00"
+    "updated": "2026-12-09T15:51:46.370321+00:00"
   },
   {
     "id": "2f7460178350",
@@ -2673,7 +2673,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-09T13:50:37.816800+00:00"
+    "updated": "2026-12-09T15:51:46.370321+00:00"
   },
   {
     "id": "8d99d1709ab0",
@@ -3757,7 +3757,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-09T13:50:37.816800+00:00"
+    "updated": "2026-12-09T15:51:46.370321+00:00"
   },
   {
     "id": "cd3b3ab7fb8e",
@@ -4577,39 +4577,6 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-09T13:50:37.816800+00:00"
-  },
-  {
-    "id": "714e47d43198",
-    "title": "黃大仙酒樓天降老鼠｜食環署：衞生欠佳已提檢控 發消除蟲鼠通知",
-    "description": "",
-    "first_seen": "2026-11-09T14:59:27+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "黃大仙酒樓天降老鼠｜食環署：衞生欠佳已提檢控 發消除蟲鼠通知",
-        "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxQLXhXcmpwQ1NvSm9WYndSS0RFVHdQYy1LYnk2YmFfcjA3UVctTHZvVjBVOERTbGJubDluTWZSbnFHWnI2VmZIS0o4c2k1ZS1TVGpUVWI0RTBBZ1YyQ0QzZFlEbmxWeWpQLW54SWpKM0pnZXlOcW5PQ2txSjVxS1dDQ25WdTVoOG5qMnJBdHNjWVhqUmpuZ2VvSUJXSi15bW9WLUZmd0NibUd1NVByREY2WXRZek9nZ3kyU1VMekk2V194dW40ckQtTGZZYWJkTHVfMXNRZTlIcXdJU0pmRFltU1Zyc0c4bnZ1bEJURVJSN2k3bHBQNzJiZjZNdWhtSUlxZ2J4OU8yV25rcktsVE5WQTRFOFZnTEVFa2prSl9BM0VEQ1g2azRFczJScW9ya2tOVGlqT2VwZk5Pem1HbWZ0bFp1WWpwMWJtVFdPNi1Tc2Q1T3VuX2VYNlk5bDR1VVpJdE9zNTVuenBkdnp4enJVSzJaaS1acFluWnlfcTVvVGdJSElIVG83VkIzMHFqczA5a1JnLUsySmNfYmFZcGp3RzdoYXZyUQ?oc=5",
-        "media": "香港01",
-        "published": "2026-11-09T14:59:27+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 8,
-    "topic": null,
-    "categories": [
-      "鼠患",
-      "政府政策及執法"
-    ],
-    "districts": [
-      "黃大仙"
-    ],
-    "priority": "高",
-    "priority_reason": "檢控、消除蟲鼠通知、酒樓",
-    "summary": "黃大仙酒樓天降老鼠｜食環署：衞生欠佳已提檢控 發消除蟲鼠通知",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-11-17T08:17:20.268577+00:00"
+    "updated": "2026-12-09T15:51:46.370321+00:00"
   }
 ]
