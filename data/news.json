@@ -1,7 +1,30 @@
 {
-  "generated": "2026-12-09T19:15:04.124145+00:00",
-  "count": 133,
+  "generated": "2026-12-09T21:17:58.375976+00:00",
+  "count": 134,
   "items": [
+    {
+      "id": "f7bfa04f9567",
+      "title": "蕩失路亂竄 老鼠仔搵窿捐",
+      "summary": "蕩失路亂竄 老鼠仔搵窿捐",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-09T19:37:59+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "蕩失路亂竄 老鼠仔搵窿捐",
+          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQalpTRlRtdUw4eUhnQ3NhbDNkWmZBek9aTllveG9fUEhGdkFTWWh6QlRGb0xwMjl6SFVGMDA4UXVabXl4RnpXZVEzc2tPSzhtazZPaFd0X1N1YWJRVXduZlBpN1l4d3NJT0hPU1poUnNWbU9uYU9va1JUTjFmNDJJUDFyRkUweDJOcUx1UjN3MER6bkxfTFpLM2NnSEU3MmJSMHYzTUd0TDQzeUdzQ0lITE5YcWlDSU5DdjREemFQYWNTUjZFNXk4aDJFMFU3YmN1TVpJbUlWdWgyMTgwb2wzb053LU1MQ1ZYc2I0dnpYTEhmMkJLcS16QXlSR2xGeHhkT2k2cURoOTBKRzB6RHIzdXpiNGFsR0lIUjhIXzFIS0RsbDZEZUg2MFVR?oc=5",
+          "media": "東方日報",
+          "published": "2026-12-09T19:37:59+00:00",
+          "tier": "media"
+        }
+      ]
+    },
     {
       "id": "33616a23d0a0",
       "title": "天氣轉冷市民應注意健康",
