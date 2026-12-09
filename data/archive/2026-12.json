@@ -1154,5 +1154,200 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-11-17T08:17:20.268577+00:00"
+  },
+  {
+    "id": "c39f40ebe71a",
+    "title": "黃大仙酒樓天降老鼠 擊中食客手臂留血跡 職員嚇到即刻彈開",
+    "description": "",
+    "first_seen": "2026-11-09T08:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "黃大仙酒樓天降老鼠 擊中食客手臂留血跡 職員嚇到即刻彈開",
+        "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxPVjR2bDhpOVZ2dDI3MmZfRG53Tk5EbTdFb2FzWnp0ZlhoMWVuVGp4NWlVanBra0pQc1p6UmJ0SDFFeGpJOTdYX1pyVFdXUEpsaWp0X2pydi1IMDN4YWVoSEJsT1RnYmsydjU0V3VQTnFGdFlnVEVyQXM3Ry1XWW91NnMtX050emhFQktmTUM0TldqbVRmSUhtN0M5VWdTRVpuVk9tTXhTQTl6ZXVqVGhLcEhKZkl2anBQc3d5Nkc2YWNsZDlEWGVoUDFUZ2tYRUsteTN6MV84UjhSeTZ6eXZEQVRrM0poOTN4Z3F3UDQzVmE2QUVPbTROcU1NdHJidjJ1WlFJdi1aajdTOUMwVGtzVTBULXZ1UlIzalRMd3dydnRfbXI0OU5VbnNFY0xEWmlNZVBsM2JQd1BndDh6S1F3NWd2YVJaYlotblltYkZyVmM4SkJCeDc1aUFYU1FHOTNxa24yVUpJQVhzOWNCaVNHRkdPZ0EzaktwbzlDRVhDeVZCNjJIRVFnQmZvbmRQeTJJVWVkWUpwYko?oc=5",
+        "media": "香港01",
+        "published": "2026-11-09T08:00:00+00:00",
+        "tier": "media"
+      },
+      {
+        "title": "黃大仙茶樓天降老鼠 擊中食客留下血跡",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5CQ1B5Y2ZGS0JpU2NPT2d1VVlxcjlBRzB2OEowM01oeTZaSy1KTV8zVTZLQ0QtVnR4RTVOXzJiUkZLM3dKUERuWDJWWlBLa0hVc0E?oc=5",
+        "media": "am730",
+        "published": "2026-11-09T08:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 5,
+    "topic": "鼠患",
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [
+      "黃大仙"
+    ],
+    "priority": "高",
+    "priority_reason": "酒樓",
+    "summary": "黃大仙酒樓天降老鼠 擊中食客手臂留血跡 職員嚇到即刻彈開（共 2 個來源報道）",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-11-19T02:08:27.418371+00:00"
+  },
+  {
+    "id": "ba15812958b8",
+    "title": "富國島團中招！越南8日遊「2人染登革熱」 新北也爆本土個案",
+    "description": "",
+    "first_seen": "2026-11-09T08:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "富國島團中招！越南8日遊「2人染登革熱」 新北也爆本土個案",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1EOVYwYThLRW9neUl3QnkzSFdFMG02TDlTQkp5TmRpT0k3R3hya3RpWkFjYmowNVV3eUJaRnBTc09tYnBzMFdYNlhINVJfbDQ?oc=5",
+        "media": "TVBS新聞網",
+        "published": "2026-11-09T08:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": "蚊患及病媒疾病",
+    "categories": [
+      "蚊患及病媒疾病"
+    ],
+    "districts": [],
+    "priority": "高",
+    "priority_reason": "登革熱",
+    "summary": "富國島團中招！越南8日遊「2人染登革熱」 新北也爆本土個案",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-11-21T05:03:39.240464+00:00"
+  },
+  {
+    "id": "534cd6ceb732",
+    "title": "尖沙咀海旁觀景台淪「老鼠觀光區」 拍攝者稱目測20隻以上遊走 (有片)",
+    "description": "",
+    "first_seen": "2026-11-09T08:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "尖沙咀海旁觀景台淪「老鼠觀光區」 拍攝者稱目測20隻以上遊走 (有片)",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1USXhvX201OW4tUGNNTk80dkpmUU84aUtwT0l2Q1VHbi1EVlp2WWR0QzYyRklDcGpUY2V0SHNpdTM0OTF6QVhrMjZKa2M0eE9GY1E?oc=5",
+        "media": "am730",
+        "published": "2026-11-09T08:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 5,
+    "topic": "鼠患",
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [
+      "油尖旺"
+    ],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "尖沙咀海旁觀景台淪「老鼠觀光區」 拍攝者稱目測20隻以上遊走 (有片)",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-11-23T09:33:28.297187+00:00"
+  },
+  {
+    "id": "7ed270c28fec",
+    "title": "台大女星寵物屍體做標本 閨房養蜘蛛、蟑螂：我覺得可愛",
+    "description": "",
+    "first_seen": "2026-11-09T08:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "台大女星寵物屍體做標本 閨房養蜘蛛、蟑螂：我覺得可愛",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE16Z2tZaURfUmIwV1hLdXlLQWdMNUNOZHV0M0dRTk9PYlZURnYxXzUyUjFtWXNNb1Byc2hOX2pYQnFqYlBLRUdLaDhmcVNkSW1zdUcxWDdsQWpJdzY3T2xPWU93?oc=5",
+        "media": "TVBS新聞",
+        "published": "2026-11-09T08:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": "蟑螂及室內害蟲",
+    "categories": [
+      "蟑螂及室內害蟲"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "台大女星寵物屍體做標本 閨房養蜘蛛、蟑螂：我覺得可愛",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-11-25T19:02:25.122093+00:00"
+  },
+  {
+    "id": "dc1b05dfb47a",
+    "title": "黃大仙酒樓天降老鼠 茶客「嚇餐飽」親述擊中手臂遺血迹",
+    "description": "",
+    "first_seen": "2026-11-09T08:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "黃大仙酒樓天降老鼠 茶客「嚇餐飽」親述擊中手臂遺血迹",
+        "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQTUdJVE45dlN1RXk0LVVtNWdKc1V1WHppeVEyUkl1V0RIQm1zX3FnQkZXZW90ZS1CREowektwd3RDT0xZdENlQ3NkcktINlRGNnVhdkRUZHd4ZHJFX09tU1VUNHFJVTAwYWVySHE5cUd3NWNxYTk1MkllTFJOa0FHVUE2cFFfdU5WU1FqQkVqTGNIcWwwbEpUdlh0TUh5TlktSGQyZHJWc0tSSXVKT1N1LUF0Nk5mUzlNLW85bVd6c1BLaWZUclRJYTFzVWNLckctSEZlbDJUNWtSM1hpR0xkaHMyWDlsdEZIMjNPV0ZJSkFiY2E2elVpWFFvNC03MnVhNi1lMVI2VDEwMGdKdUpDTS1HSXprS2RvbUhhRHI2ZzVIX3NvYjZ2bHdOeXNPTXVkOUtpUDJGNkFWdEVncUFaWDA3Z2FYMFp0cXM0RlpYSUx6MW02N0pnSDl0Qi1XaTliT0g0UG1DT3JwSjEzekE0NXpScw?oc=5",
+        "media": "星島頭條",
+        "published": "2026-11-09T08:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 5,
+    "topic": null,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [
+      "黃大仙"
+    ],
+    "priority": "高",
+    "priority_reason": "酒樓",
+    "summary": "黃大仙酒樓天降老鼠 茶客「嚇餐飽」親述擊中手臂遺血迹",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-11-27T13:26:34.665760+00:00"
+  },
+  {
+    "id": "abfa90f121d8",
+    "title": "黃大仙茶樓天花板突降老鼠 擊中茶客遺血漬遭職員冷對待",
+    "description": "",
+    "first_seen": "2026-11-09T08:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "黃大仙茶樓天花板突降老鼠 擊中茶客遺血漬遭職員冷對待",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQalFwNUctc0JxMXNIUlg5VmVkcTNqdFJNWTg1bjlPNTM1WkhJM2lUMzB3T2pDUWtJQmx1N0k2QUNZZGJNNTJnam0zSVB0T2lKcTNMSkpudmhKSF9SQU42NUlaWHU4aXJUZ0lRVGVxRTNBbW9DSFJqNFdJTFQ3Q0RYY044b2puWExHWm9v?oc=5",
+        "media": "on.cc東網",
+        "published": "2026-11-09T08:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 5,
+    "topic": null,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [
+      "黃大仙"
+    ],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "黃大仙茶樓天花板突降老鼠 擊中茶客遺血漬遭職員冷對待",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-08T23:10:03.352538+00:00"
   }
 ]
