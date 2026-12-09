@@ -510,7 +510,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-09T10:02:04.346212+00:00"
+    "updated": "2026-12-09T11:50:06.779427+00:00"
   },
   {
     "id": "00b1ce7bbeee",
@@ -604,7 +604,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-09T10:02:04.346212+00:00"
+    "updated": "2026-12-09T11:50:06.779427+00:00"
   },
   {
     "id": "0165a10a6a49",
@@ -1234,7 +1234,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-09T10:02:04.346212+00:00"
+    "updated": "2026-12-09T11:50:06.779427+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -1335,7 +1335,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-09T10:02:04.346212+00:00"
+    "updated": "2026-12-09T11:50:06.779427+00:00"
   },
   {
     "id": "2f7460178350",
@@ -2536,7 +2536,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-09T10:02:04.346212+00:00"
+    "updated": "2026-12-09T11:50:06.779427+00:00"
   },
   {
     "id": "6f1a150bdad0",
@@ -2673,7 +2673,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-09T10:02:04.346212+00:00"
+    "updated": "2026-12-09T11:50:06.779427+00:00"
   },
   {
     "id": "8d99d1709ab0",
@@ -3757,7 +3757,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-09T10:02:04.346212+00:00"
+    "updated": "2026-12-09T11:50:06.779427+00:00"
   },
   {
     "id": "cd3b3ab7fb8e",
@@ -4258,7 +4258,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-09T10:02:04.346212+00:00"
+    "updated": "2026-12-09T11:50:06.779427+00:00"
   },
   {
     "id": "ffc4b8f52068",
@@ -4577,7 +4577,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-09T10:02:04.346212+00:00"
+    "updated": "2026-12-09T11:50:06.779427+00:00"
   },
   {
     "id": "714e47d43198",
@@ -4607,36 +4607,6 @@
     "priority": "高",
     "priority_reason": "檢控、消除蟲鼠通知、酒樓",
     "summary": "黃大仙酒樓天降老鼠｜食環署：衞生欠佳已提檢控 發消除蟲鼠通知",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-11-17T08:17:20.268577+00:00"
-  },
-  {
-    "id": "e0c68e8e1ee2",
-    "title": "內地潮興食「曱甴粉」增肌 專家：風險超高制唔過",
-    "description": "",
-    "first_seen": "2026-11-09T11:17:38+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "內地潮興食「曱甴粉」增肌 專家：風險超高制唔過",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRFhlSUFad1VkbFlldVVwWHM1d013Z3dOZ0FfdGt6bndlTkFVVHoxM0hOSl9BQ00xVzhHNzh4aWpLNlJnUzQ4T1ZVR1dMN0tTdVA0cWIyNzNQWXdUczY1emplVnYxNmRmdTZ5MzNBWG5FaDg2cmJzOE5EN3JrSXpta0hZd0M4Ymo3aFhZ?oc=5",
-        "media": "on.cc東網",
-        "published": "2026-11-09T11:17:38+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 3,
-    "topic": null,
-    "categories": [
-      "蟑螂及室內害蟲"
-    ],
-    "districts": [],
-    "priority": "低",
-    "priority_reason": "一般資訊",
-    "summary": "內地潮興食「曱甴粉」增肌 專家：風險超高制唔過",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",

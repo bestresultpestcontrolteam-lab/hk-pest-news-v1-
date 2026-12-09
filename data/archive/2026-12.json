@@ -1349,5 +1349,35 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-12-08T23:10:03.352538+00:00"
+  },
+  {
+    "id": "e0c68e8e1ee2",
+    "title": "內地潮興食「曱甴粉」增肌 專家：風險超高制唔過",
+    "description": "",
+    "first_seen": "2026-11-09T11:17:38+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "內地潮興食「曱甴粉」增肌 專家：風險超高制唔過",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRFhlSUFad1VkbFlldVVwWHM1d013Z3dOZ0FfdGt6bndlTkFVVHoxM0hOSl9BQ00xVzhHNzh4aWpLNlJnUzQ4T1ZVR1dMN0tTdVA0cWIyNzNQWXdUczY1emplVnYxNmRmdTZ5MzNBWG5FaDg2cmJzOE5EN3JrSXpta0hZd0M4Ymo3aFhZ?oc=5",
+        "media": "on.cc東網",
+        "published": "2026-11-09T11:17:38+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": null,
+    "categories": [
+      "蟑螂及室內害蟲"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "內地潮興食「曱甴粉」增肌 專家：風險超高制唔過",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-11-17T08:17:20.268577+00:00"
   }
 ]
