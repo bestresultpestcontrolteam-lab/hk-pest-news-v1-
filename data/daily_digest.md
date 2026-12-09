@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-09）
 
-過去24小時共 14 個事件；高關注 1 個。
+過去24小時共 15 個事件；高關注 1 個。
 
 ## 【高】本港增兩宗登革熱及一宗基孔肯雅熱 均為外地輸入個案
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -50,6 +50,13 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[星島頭條](https://news.google.com/rss/articles/CBMiyANBVV95cUxQU1B6QnFIV0w1ekZPOUFlS1oxYmdJTnNHUDFLSWZGYm40ckNUdVU5RlFjY25EOGtsRVVjSVNEVHBOV00wdWQ4MTZtYmdLZXZrWEJBeUYyZmpMMG90d3YwdktEdWM0M3FyLVh2alMxZUNaZFpqMmtDWDhGam1sVVhnbHByemFEd1dKOWJPdFZmUXNRWkItb2ctbm1ZN25UUk1EZWx1ZFhpZXhoaDhDQ2J5V2c0YWZpVlZ6RnVzay13eFJhMjhfbENOT19vSUlmSm1ycHVCaWRuRl93bFo4RGd2UjJRUkdRQ0J3QWVMQzMyalFZb3lwN2Z2emZyN1RZTU5fbWxwRVFoYUNzMDFHdjNDT3VYd2hoU2ZodkU3cmoySVlDX1pHbjl3Tnd1SnRfVDhnZjRNTWdsS3VtZ3NVYlM1cEphOGJTUUxsREJFcG10RTNibUNla0pJX0dicEFaUGdGTGtmWmVzdnk5N096NEdZOHRUcmdvT2NhSktsM2ZJVUNDaDFLSUFtUjhIQ1JvTHlnbGtrQzFiSDFYa2x0ZlNURTBSVzJ5am1VaE5YODJRS3pJQ3NWZHljdkxTc1Z5Z3dLWUNLdGJsTk8?oc=5)
+
+## 【低】白晝街頭「老鼠橫行」 圍板垃圾堆成溫床
+- 類別：鼠患；地區：未註明
+- 摘要：白晝街頭「老鼠橫行」 圍板垃圾堆成溫床
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOXVrWVhCSUtHbFdtaWtBZXlMWG9lTWNTMHhoTXc3S0RtMloxTXFLOE1oOWItZUFJQ09uY1Y5T2hydVBmSFExQUlvWnA4XzBteEt3RnhBNm56VTNEeExpT3d6eF9ldVJTb3pXd19GaFBZNFl6UVpaTlpyeXVJRVg1LXAzYlhTQ0FGSERn?oc=5)
 
 ## 【低】國家藥監局將驅蚊酯納入化妝品禁用原料目錄 新增三項准用染髮劑
 - 類別：技術及藥劑；地區：未註明

@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T23:10:03.352538+00:00",
-  "count": 139,
+  "generated": "2026-12-09T01:31:17.151751+00:00",
+  "count": 140,
   "items": [
     {
       "id": "f7947964ae7e",
@@ -46,6 +46,29 @@
           "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxQU1B6QnFIV0w1ekZPOUFlS1oxYmdJTnNHUDFLSWZGYm40ckNUdVU5RlFjY25EOGtsRVVjSVNEVHBOV00wdWQ4MTZtYmdLZXZrWEJBeUYyZmpMMG90d3YwdktEdWM0M3FyLVh2alMxZUNaZFpqMmtDWDhGam1sVVhnbHByemFEd1dKOWJPdFZmUXNRWkItb2ctbm1ZN25UUk1EZWx1ZFhpZXhoaDhDQ2J5V2c0YWZpVlZ6RnVzay13eFJhMjhfbENOT19vSUlmSm1ycHVCaWRuRl93bFo4RGd2UjJRUkdRQ0J3QWVMQzMyalFZb3lwN2Z2emZyN1RZTU5fbWxwRVFoYUNzMDFHdjNDT3VYd2hoU2ZodkU3cmoySVlDX1pHbjl3Tnd1SnRfVDhnZjRNTWdsS3VtZ3NVYlM1cEphOGJTUUxsREJFcG10RTNibUNla0pJX0dicEFaUGdGTGtmWmVzdnk5N096NEdZOHRUcmdvT2NhSktsM2ZJVUNDaDFLSUFtUjhIQ1JvTHlnbGtrQzFiSDFYa2x0ZlNURTBSVzJ5am1VaE5YODJRS3pJQ3NWZHljdkxTc1Z5Z3dLWUNLdGJsTk8?oc=5",
           "media": "星島頭條",
           "published": "2026-12-08T19:15:04+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "e920152911a9",
+      "title": "白晝街頭「老鼠橫行」 圍板垃圾堆成溫床",
+      "summary": "白晝街頭「老鼠橫行」 圍板垃圾堆成溫床",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-08T18:50:07+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "白晝街頭「老鼠橫行」 圍板垃圾堆成溫床",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOXVrWVhCSUtHbFdtaWtBZXlMWG9lTWNTMHhoTXc3S0RtMloxTXFLOE1oOWItZUFJQ09uY1Y5T2hydVBmSFExQUlvWnA4XzBteEt3RnhBNm56VTNEeExpT3d6eF9ldVJTb3pXd19GaFBZNFl6UVpaTlpyeXVJRVg1LXAzYlhTQ0FGSERn?oc=5",
+          "media": "on.cc東網",
+          "published": "2026-12-08T18:50:07+00:00",
           "tier": "media"
         }
       ]

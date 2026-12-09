@@ -62,6 +62,36 @@
     "updated": "2026-12-08T21:01:46.457465+00:00"
   },
   {
+    "id": "e920152911a9",
+    "title": "白晝街頭「老鼠橫行」 圍板垃圾堆成溫床",
+    "description": "",
+    "first_seen": "2026-12-08T18:50:07+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "白晝街頭「老鼠橫行」 圍板垃圾堆成溫床",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOXVrWVhCSUtHbFdtaWtBZXlMWG9lTWNTMHhoTXc3S0RtMloxTXFLOE1oOWItZUFJQ09uY1Y5T2hydVBmSFExQUlvWnA4XzBteEt3RnhBNm56VTNEeExpT3d6eF9ldVJTb3pXd19GaFBZNFl6UVpaTlpyeXVJRVg1LXAzYlhTQ0FGSERn?oc=5",
+        "media": "on.cc東網",
+        "published": "2026-12-08T18:50:07+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": null,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "白晝街頭「老鼠橫行」 圍板垃圾堆成溫床",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-09T01:31:17.151751+00:00"
+  },
+  {
     "id": "0e98c7d4e851",
     "title": "Groups urge bee relocation over insecticide as urban sightings surge.",
     "description": "",
@@ -449,7 +479,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-08T23:10:03.352538+00:00"
+    "updated": "2026-12-09T01:31:17.151751+00:00"
   },
   {
     "id": "00b1ce7bbeee",
@@ -543,7 +573,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-08T23:10:03.352538+00:00"
+    "updated": "2026-12-09T01:31:17.151751+00:00"
   },
   {
     "id": "0165a10a6a49",
@@ -1173,7 +1203,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-08T23:10:03.352538+00:00"
+    "updated": "2026-12-09T01:31:17.151751+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -1274,7 +1304,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-08T23:10:03.352538+00:00"
+    "updated": "2026-12-09T01:31:17.151751+00:00"
   },
   {
     "id": "2f7460178350",
@@ -2612,7 +2642,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-08T23:10:03.352538+00:00"
+    "updated": "2026-12-09T01:31:17.151751+00:00"
   },
   {
     "id": "8d99d1709ab0",
@@ -3696,7 +3726,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-08T23:10:03.352538+00:00"
+    "updated": "2026-12-09T01:31:17.151751+00:00"
   },
   {
     "id": "cd3b3ab7fb8e",
@@ -4197,7 +4227,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-08T23:10:03.352538+00:00"
+    "updated": "2026-12-09T01:31:17.151751+00:00"
   },
   {
     "id": "ffc4b8f52068",
@@ -4484,7 +4514,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-08T23:10:03.352538+00:00"
+    "updated": "2026-12-09T01:31:17.151751+00:00"
   },
   {
     "id": "714e47d43198",
