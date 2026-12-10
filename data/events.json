@@ -49,6 +49,13 @@
         "media": "香港政府資訊中心",
         "published": "2026-12-10T09:06:25+00:00",
         "tier": "official"
+      },
+      {
+        "title": "十一月份全港白紋伊蚊誘蚊器指數進一步回落",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1iSzYyM1RFNEl2VmhtTHBGVHJUQXR1M3ZuNU5MdUZ3OG5aNEtWcTFhdExWSEVoZTRnOGw0d0ZVU3FqMmpMVjhMeHRyYjFPUTB2REsyV0VaNUtlRzNKajJyTkdXbGY1ZWpjZTBkcTBrcnloa28?oc=5",
+        "media": "www.info.gov.hk",
+        "published": "2026-12-10T14:55:06+00:00",
+        "tier": "official"
       }
     ],
     "needs_resummary": false,
@@ -62,11 +69,11 @@
     "districts": [],
     "priority": "高",
     "priority_reason": "登革熱、基孔肯雅熱、學校",
-    "summary": "食物環境衞生署（食環署）今日（十二月十日）公布，十一月份全港白紋伊蚊誘蚊器指數為百分之二點一，較十月份的百分之二點九為低，反映食環署及相關政府部門加緊採取防蚊及滅蚊行動，令本月的整體蚊患情況較上月進一步改善。 十一月…（共 2 個來源報道）",
+    "summary": "食物環境衞生署（食環署）今日（十二月十日）公布，十一月份全港白紋伊蚊誘蚊器指數為百分之二點一，較十月份的百分之二點九為低，反映食環署及相關政府部門加緊採取防蚊及滅蚊行動，令本月的整體蚊患情況較上月進一步改善。 十一月…（共 3 個來源報道）",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-10T10:14:10.212150+00:00"
+    "updated": "2026-12-10T19:39:17.256882+00:00"
   },
   {
     "id": "f7bfa04f9567",
@@ -703,7 +710,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-10T17:47:43.477707+00:00"
+    "updated": "2026-12-10T19:39:17.256882+00:00"
   },
   {
     "id": "0165a10a6a49",
@@ -1333,7 +1340,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-10T17:47:43.477707+00:00"
+    "updated": "2026-12-10T19:39:17.256882+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -1434,7 +1441,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-10T17:47:43.477707+00:00"
+    "updated": "2026-12-10T19:39:17.256882+00:00"
   },
   {
     "id": "2f7460178350",
@@ -2772,7 +2779,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-10T17:47:43.477707+00:00"
+    "updated": "2026-12-10T19:39:17.256882+00:00"
   },
   {
     "id": "8d99d1709ab0",
@@ -3856,7 +3863,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-10T17:47:43.477707+00:00"
+    "updated": "2026-12-10T19:39:17.256882+00:00"
   },
   {
     "id": "cd3b3ab7fb8e",
@@ -4232,6 +4239,38 @@
     "updated": "2026-11-18T22:44:25.670546+00:00"
   },
   {
+    "id": "2cc8b2b45724",
+    "title": "網傳大埔太和商場有老鼠 躺平零郁動 網民：揀緊去邊開餐｜有片",
+    "description": "",
+    "first_seen": "2026-11-11T08:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "網傳大埔太和商場有老鼠 躺平零郁動 網民：揀緊去邊開餐｜有片",
+        "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPcVpBclNpOUFpRGFzWDg5Z3JCbnU4ZU5vSXdEWkxMTjFES3ZSbnVBemFZZkxwT2F3VnJMREw0WnNaMHh3VWx1U1BfRVhNeEtlZkV5WmZiZXJPZ3Vkdk0xenNuLXRxYlVwSS11X3JidEIxek11Mm84Ti1vOTM5RlNzc0xIQzFPVVI3ZndkaHNhdDRQM1pucy05cmtfYmg0bkNQOWxjVjhKV0wzc3REQnVYNW5XZTdRc1UtUXJwaVo3aThkaGJZY1FoUHFFU3Zvd2dhaTlGVXFDcE1JaUFrcldDZnB0NkpoQVBhS05sUFNRR0luVGIwTTFwUE80YXFiU1QwNWxsSzlXWkx1WmJIM2lobjNFOWRuMDdjOGQ1NnpGdWIzZ0pHWDZjQW94Wm5xcnlmM2ZiUnJhT0JWVnFvb28xRG9HMXk3SFZ3Zk51RzlMR0Jta2E5ZF85dTBRY0xnN1JESFVWM3Nnem1hT283R3lrN045Mi12SUNKeXFDSk4zQWFMZ19hczZFVERNSkdBLThqMHNnTlJVMVNSZGs?oc=5",
+        "media": "香港01",
+        "published": "2026-11-11T08:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 5,
+    "topic": "鼠患",
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [
+      "大埔"
+    ],
+    "priority": "高",
+    "priority_reason": "商場",
+    "summary": "網傳大埔太和商場有老鼠 躺平零郁動 網民：揀緊去邊開餐｜有片",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-10T19:39:17.256882+00:00"
+  },
+  {
     "id": "2b0c5bbe7777",
     "title": "大埔商場大堂老鼠伏地僵持 圍觀市民舉機狂影 網民：隔籬街市老鼠天堂",
     "description": "",
@@ -4357,38 +4396,6 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-09T11:50:06.779427+00:00"
-  },
-  {
-    "id": "ffc4b8f52068",
-    "title": "有片｜大埔太和商場驚現老鼠 伏在地上一動不動 女學生舉機拍攝",
-    "description": "",
-    "first_seen": "2026-11-10T18:00:29+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "有片｜大埔太和商場驚現老鼠 伏在地上一動不動 女學生舉機拍攝",
-        "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxNMXZTTE5NUGszek5nUHdoRXozWHRBMnNRQVNLSnBITXp2MGVqTG9WaUtJZzFnbm9GOGFZZ0YtbF9lR0RGVjQ3TDBqbzE3MlpNelFpYkVzNzUzaVRLSk1IalpZQW5VMVpqS2FmZmNIaHNITWE2WDJxZjJ1UFliMnRGYmVpRnJ6eDFVZzVKT1JZanZzcl9sMS0tMXFfYkRxUG91OERBM2plRDRPbHFMaURVMk00V1ZpYTZfdjc4S2hwaWN1SW1VSHRSenZrSWRwS3RRLTFjcURja0UydWw2SXNEem9WZHhJQmZsd1NIb29idWdUeERSVC1oYnFLalNBNjgtaWhrM2dDMnhDVFRNeTVPeEFuNV9OYU4xMkhjck5WUEpLYm9UaDltbFVaM1RwSmx4Z1ZDOVFRcFYteU5BblozNTVmTUFaWi1XeFAyZVVmdmw1d2RtNGF3VWxnSV9PMURXVkZUaFZtRklZVTY5ZU4tbEtYTG41Q0p5bGd5MUcydmFPNG1NTkVqbFRCQVZVX1o0TkF5SERXdEt1ZVI0V09VS1ZZZTc?oc=5",
-        "media": "星島頭條",
-        "published": "2026-11-10T18:00:29+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 5,
-    "topic": null,
-    "categories": [
-      "鼠患"
-    ],
-    "districts": [
-      "大埔"
-    ],
-    "priority": "高",
-    "priority_reason": "商場",
-    "summary": "有片｜大埔太和商場驚現老鼠 伏在地上一動不動 女學生舉機拍攝",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-11-17T06:33:00.168405+00:00"
+    "updated": "2026-12-10T19:39:17.256882+00:00"
   }
 ]

@@ -1,6 +1,13 @@
 # 香港蟲害管理新聞每日摘要（2026-12-11）
 
-過去24小時共 8 個事件；高關注 2 個。
+過去24小時共 10 個事件；高關注 3 個。
+
+## 【高】十一月份全港白紋伊蚊誘蚊器指數進一步回落
+- 類別：蚊患及病媒疾病、技術及藥劑、政府政策及執法；地區：未註明
+- 摘要：食物環境衞生署（食環署）今日（十二月十日）公布，十一月份全港白紋伊蚊誘蚊器指數為百分之二點一，較十月份的百分之二點九為低，反映食環署及相關政府部門加緊採取防蚊及滅蚊行動，令本月的整體蚊患情況較上月進一步改善。 十一月…（共 3 個來源報道）
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/10/P2026121000394.htm)；[香港政府資訊中心](https://news.google.com/rss/articles/CBMickFVX3lxTE13MXpacW1weGNWZllORnpiSUMxeUhQWUhsY0lleWJiQzEtTWI5cV9HWXJsQ2h5ZFo2a2cxSENHRHl2LS1KRUJBSVRteEZOUUdwaHQ0cGxQZHVZajl1c0stZ0hwaW52WU1lZUFVSmRzQ0Z1dw?oc=5)；[www.info.gov.hk](https://news.google.com/rss/articles/CBMic0FVX3lxTE1iSzYyM1RFNEl2VmhtTHBGVHJUQXR1M3ZuNU5MdUZ3OG5aNEtWcTFhdExWSEVoZTRnOGw0d0ZVU3FqMmpMVjhMeHRyYjFPUTB2REsyV0VaNUtlRzNKajJyTkdXbGY1ZWpjZTBkcTBrcnloa28?oc=5)
 
 ## 【高】本港增兩宗登革熱及一宗基孔肯雅熱 均為外地輸入個案
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -9,12 +16,12 @@
 - 狀態：已發布
 - 來源：[on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxObF9oTkpJUUNWbTdpY2c3WUgxY1g4WE9fa1I0ZGYzdGJGSVBxZHJiX01MN2h5cnpYNkNZTGJFYUVPYVctRHhLazFpWmVIalJCOWdvR0N5NHJTclJqRUpMLVQzTmdzVzBPRVg3YjVneDBIZVlXTWJnZmpvOWxQNVFJZnJxV0dtLXp5TUo0?oc=5)；[RTHK News](https://news.google.com/rss/articles/CBMib0FVX3lxTE80eEstVm1BR1VvaFdGZjBvVmM0cXowNy1YU1FZNmNodEkwbmZqUTJ0T2pWUlFQWXJQWDFxN0N0X3ptQlZRMXRTMkR1SFIzQWZWZ3dwdy1aLXRoeWFlbUNqMkowWnlwN0xKMXg2UVZmQQ?oc=5)；[TVB](https://news.google.com/rss/articles/CBMi2wJBVV95cUxPUzBreFlJM1B3YUdwU1NLaGoxRlN5dDVCRWs0YWNudVNCSkZiS2l1UEhCYTNUVVdSeVhMZG5objF4a0pxc0lzZ3c4c3VCUk5IbkpWUXNqS01KUXdqQllwUEJjbXVfcjU2T0tYME9lZm41RTE0UjdjUjNKYVpsT1lNMWExdHBxckppdXljb1F3WDJKREloZFFRMkxOS2l2NGNlVDhtRmtveXpLbThpa1BCZWhBLXNhdVU3TExJZHY4djdlT2htOWdlUG1seFQ1UEVQeG1SRXlod09aQXdEOHVxOTFaU1FFMzZDa1VRTkM3SlI3ZDY5YUhXRHVPSHQ3V0VfMGFZYVhjWXVwQzVyNEJBY2RhOEU2M01sRlZfS19PMTdjR2RWTGJpMWdqUDN5MVNoeFdndDVvYlpfUzRtUU12Unk0YjZRNnlWMGhCTFlsalBnSEpMc1FoMTVRSQ?oc=5)
 
-## 【高】十一月份全港白紋伊蚊誘蚊器指數進一步回落
-- 類別：蚊患及病媒疾病、技術及藥劑、政府政策及執法；地區：未註明
-- 摘要：食物環境衞生署（食環署）今日（十二月十日）公布，十一月份全港白紋伊蚊誘蚊器指數為百分之二點一，較十月份的百分之二點九為低，反映食環署及相關政府部門加緊採取防蚊及滅蚊行動，令本月的整體蚊患情況較上月進一步改善。 十一月…（共 2 個來源報道）
+## 【高】網傳大埔太和商場有老鼠 躺平零郁動 網民：揀緊去邊開餐｜有片
+- 類別：鼠患；地區：大埔
+- 摘要：網傳大埔太和商場有老鼠 躺平零郁動 網民：揀緊去邊開餐｜有片
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
-- 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/10/P2026121000394.htm)；[香港政府資訊中心](https://news.google.com/rss/articles/CBMickFVX3lxTE13MXpacW1weGNWZllORnpiSUMxeUhQWUhsY0lleWJiQzEtTWI5cV9HWXJsQ2h5ZFo2a2cxSENHRHl2LS1KRUJBSVRteEZOUUdwaHQ0cGxQZHVZajl1c0stZ0hwaW52WU1lZUFVSmRzQ0Z1dw?oc=5)
+- 來源：[香港01](https://news.google.com/rss/articles/CBMimwNBVV95cUxPcVpBclNpOUFpRGFzWDg5Z3JCbnU4ZU5vSXdEWkxMTjFES3ZSbnVBemFZZkxwT2F3VnJMREw0WnNaMHh3VWx1U1BfRVhNeEtlZkV5WmZiZXJPZ3Vkdk0xenNuLXRxYlVwSS11X3JidEIxek11Mm84Ti1vOTM5RlNzc0xIQzFPVVI3ZndkaHNhdDRQM1pucy05cmtfYmg0bkNQOWxjVjhKV0wzc3REQnVYNW5XZTdRc1UtUXJwaVo3aThkaGJZY1FoUHFFU3Zvd2dhaTlGVXFDcE1JaUFrcldDZnB0NkpoQVBhS05sUFNRR0luVGIwTTFwUE80YXFiU1QwNWxsSzlXWkx1WmJIM2lobjNFOWRuMDdjOGQ1NnpGdWIzZ0pHWDZjQW94Wm5xcnlmM2ZiUnJhT0JWVnFvb28xRG9HMXk3SFZ3Zk51RzlMR0Jta2E5ZF85dTBRY0xnN1JESFVWM3Nnem1hT283R3lrN045Mi12SUNKeXFDSk4zQWFMZ19hczZFVERNSkdBLThqMHNnTlJVMVNSZGs?oc=5)
 
 ## 【低】網傳國泰航班有床蝨 網民紛爆中招經歷 即睇防蝨自保手冊
 - 類別：蟑螂及室內害蟲；地區：未註明
@@ -57,3 +64,10 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[TVB](https://news.google.com/rss/articles/CBMiqwJBVV95cUxOSGtEUHdLcUNmU21YcUMyMjd4akZfd3lxTlVLejliT1huNk5Pd3RTQkNzbGNqV1luamw5MW9kcnFiZnNSZmt1XzdtZFB5M0RWQXZUSDRpWUxUOElGazY0WFAtbnZGRzBHVUFVYi1DOWk1T2xaSGZTdW1pYjQzazA3by11SnpHNThpNF9odkpqcDZZTXRseFZiZVpTQWpVTzBTZFRHeXhZTmR5TkxEUlAzUThZbTlxS1hmamRHdGFpUzh6bGxDVm4waDlHZm1SM1pfM1hZVFpWaVBWVXB5dWo1dmEzRy1KVk1vNzRUV2lNUUNEcC1iT0pXREhESGxTYjF6Z0dVMERYQjgtUVd3RHNIdjZ2eF9nVmNsdUs2SzRoNURNMUxlOUFYa0NNSQ?oc=5)
+
+## 【低】油尖旺捕鼠量冠全港 直擊食環署蟲鼠組「油炸鬼 + AI」滅鼠行動 | 星島申訴王
+- 類別：鼠患、政府政策及執法；地區：油尖旺
+- 摘要：油尖旺捕鼠量冠全港 直擊食環署蟲鼠組「油炸鬼 + AI」滅鼠行動 | 星島申訴王
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[星島頭條](https://news.google.com/rss/articles/CBMivwNBVV95cUxOMUtQTkRnRlVZUm9veloyQnZYN0xTbWcwZ3lWNW15bExFWDMtVzBwYW1Jc1FGV3V2MjIxYlRYajdHQU8xSzlqdjlNNU8xNlBISkpPVUV3dFBENVNQNzVDQldlV29QblFSRURsbmFlSUQ1SjRXTl9KSDY3c2hVY0JxemU1Mk1nNzNQV2laNVNBajlHcnZZeVZQbGFBMzdrNF81blc4R2JEWDFlMWJVTUpMcHpXQkxmVE85Y21tZFBCMzd4RTJtcm5USllJT19CUW1Ubk5vRGN4NnBCS0RvZzVZdEk3WTEwdW5fWkJRMFBhZWFYNnBVTDJyUkVNQkhnaUE0Um9JbUtCRWdxYk5vem51dHdZSkVUSDNFUktXd056eURTNHFTclVlZ05XcWtiRmw1Wnp3dmdrRUxTYVByVVBXZTdqRHhteUVTVWdwZW9RYUE0Ti1ocC1sbmVrd0swQ3R5cWRfM0NHc3IweFMtcE55OUV2cmVXRHgyTS0wenJaaElyTDVTQmxGVWlSWlh6eGg4elptY0JOb19OQ0RGcjJ6d0VUYjF2U3NpdVJNNEt0aHV2TzRRa3RlSmszNmliU2s?oc=5)

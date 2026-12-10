@@ -1770,5 +1770,37 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-11-17T06:33:00.168405+00:00"
+  },
+  {
+    "id": "ffc4b8f52068",
+    "title": "有片｜大埔太和商場驚現老鼠 伏在地上一動不動 女學生舉機拍攝",
+    "description": "",
+    "first_seen": "2026-11-10T18:00:29+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "有片｜大埔太和商場驚現老鼠 伏在地上一動不動 女學生舉機拍攝",
+        "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxNMXZTTE5NUGszek5nUHdoRXozWHRBMnNRQVNLSnBITXp2MGVqTG9WaUtJZzFnbm9GOGFZZ0YtbF9lR0RGVjQ3TDBqbzE3MlpNelFpYkVzNzUzaVRLSk1IalpZQW5VMVpqS2FmZmNIaHNITWE2WDJxZjJ1UFliMnRGYmVpRnJ6eDFVZzVKT1JZanZzcl9sMS0tMXFfYkRxUG91OERBM2plRDRPbHFMaURVMk00V1ZpYTZfdjc4S2hwaWN1SW1VSHRSenZrSWRwS3RRLTFjcURja0UydWw2SXNEem9WZHhJQmZsd1NIb29idWdUeERSVC1oYnFLalNBNjgtaWhrM2dDMnhDVFRNeTVPeEFuNV9OYU4xMkhjck5WUEpLYm9UaDltbFVaM1RwSmx4Z1ZDOVFRcFYteU5BblozNTVmTUFaWi1XeFAyZVVmdmw1d2RtNGF3VWxnSV9PMURXVkZUaFZtRklZVTY5ZU4tbEtYTG41Q0p5bGd5MUcydmFPNG1NTkVqbFRCQVZVX1o0TkF5SERXdEt1ZVI0V09VS1ZZZTc?oc=5",
+        "media": "星島頭條",
+        "published": "2026-11-10T18:00:29+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 5,
+    "topic": null,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [
+      "大埔"
+    ],
+    "priority": "高",
+    "priority_reason": "商場",
+    "summary": "有片｜大埔太和商場驚現老鼠 伏在地上一動不動 女學生舉機拍攝",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-11-17T06:33:00.168405+00:00"
   }
 ]
