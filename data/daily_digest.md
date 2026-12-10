@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-10）
 
-過去24小時共 12 個事件；高關注 2 個。
+過去24小時共 12 個事件；高關注 1 個。
 
 ## 【高】本港增兩宗登革熱及一宗基孔肯雅熱 均為外地輸入個案
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -9,12 +9,12 @@
 - 狀態：已發布
 - 來源：[on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxObF9oTkpJUUNWbTdpY2c3WUgxY1g4WE9fa1I0ZGYzdGJGSVBxZHJiX01MN2h5cnpYNkNZTGJFYUVPYVctRHhLazFpWmVIalJCOWdvR0N5NHJTclJqRUpMLVQzTmdzVzBPRVg3YjVneDBIZVlXTWJnZmpvOWxQNVFJZnJxV0dtLXp5TUo0?oc=5)；[RTHK News](https://news.google.com/rss/articles/CBMib0FVX3lxTE80eEstVm1BR1VvaFdGZjBvVmM0cXowNy1YU1FZNmNodEkwbmZqUTJ0T2pWUlFQWXJQWDFxN0N0X3ptQlZRMXRTMkR1SFIzQWZWZ3dwdy1aLXRoeWFlbUNqMkowWnlwN0xKMXg2UVZmQQ?oc=5)；[TVB](https://news.google.com/rss/articles/CBMi2wJBVV95cUxPUzBreFlJM1B3YUdwU1NLaGoxRlN5dDVCRWs0YWNudVNCSkZiS2l1UEhCYTNUVVdSeVhMZG5objF4a0pxc0lzZ3c4c3VCUk5IbkpWUXNqS01KUXdqQllwUEJjbXVfcjU2T0tYME9lZm41RTE0UjdjUjNKYVpsT1lNMWExdHBxckppdXljb1F3WDJKREloZFFRMkxOS2l2NGNlVDhtRmtveXpLbThpa1BCZWhBLXNhdVU3TExJZHY4djdlT2htOWdlUG1seFQ1UEVQeG1SRXlod09aQXdEOHVxOTFaU1FFMzZDa1VRTkM3SlI3ZDY5YUhXRHVPSHQ3V0VfMGFZYVhjWXVwQzVyNEJBY2RhOEU2M01sRlZfS19PMTdjR2RWTGJpMWdqUDN5MVNoeFdndDVvYlpfUzRtUU12Unk0YjZRNnlWMGhCTFlsalBnSEpMc1FoMTVRSQ?oc=5)
 
-## 【高】天氣轉冷市民應注意健康
-- 類別：技術及藥劑、政府政策及執法；地區：未註明
-- 摘要：衞生署今日（十二月九日）表示，由於本港氣溫將顯著下降，市民特別是重點人群包括長者、長期病患者、戶外工作人士、孕婦、嬰幼兒和兒童應採取適當措施，保障健康。 長者和長期病患者 ———————— 一般而言，長者皮下脂肪較少…
+## 【中】尖沙咀文化中心鼠群夜遊覓食｜康文署兩周接5投訴 正加強滅鼠
+- 類別：鼠患；地區：油尖旺
+- 摘要：尖沙咀文化中心鼠群夜遊覓食｜康文署兩周接5投訴 正加強滅鼠
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
-- 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/09/P2026120900360.htm)
+- 來源：[香港01](https://news.google.com/rss/articles/CBMimgNBVV95cUxOSW12YjB0NTRqYUVEYU5wOFN2RjY4UkRpSUtOZTJyTml0d1JPSFZhZWxQbEpVZWpOQ05VdVg3QmlDMHFteFREbGtlSjViZEhsLWhrQ0JxVXNMN0NralhRdjhRekxEVnBfa2t5NTA4ak1GRVVxOW9PM1ZpV3BHbm42S3ItdVRzX0d2bUdBNDJZSVBPVEx5RFFhTDMxVmh5ZUV5MnFsSGpBQ0h2RzJjNTJNV3dKdVB4QnFobF9QWGxOWHpMZlBfTGZVMmRPNWxDN1pNWG92YW51anBHR2tNWHRhbDE4b2ZTeEYyZlBaM0xUdG5wakRYM3JtZExmMExzM01CODM5TXhNeVhvcHliRUstVF9wUzVoNFlZNllsMDM1LTBZemxiVnVhRVRySmVEWXR4eGN2YlJSRVB3TVk3Y2R0dU83UGlUeHVVNTF5bTV0Ml9rR3dBTjU0U0lrX2E5OVJWNGtKY3dfY1JTYWt0MzAwRlk4THRBNHB5RzNsUTl1MWlZekZOSE15RlBLVjcxNXBnU09JRnptMWRBZw?oc=5)
 
 ## 【低】鼠患｜食環署推展兩大行動滅鼠 至今已發現282個鼠洞 捕捉161隻活鼠
 - 類別：鼠患、政府政策及執法；地區：未註明

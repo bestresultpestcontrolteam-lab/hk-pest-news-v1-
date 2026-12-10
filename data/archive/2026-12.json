@@ -1483,5 +1483,65 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-11-17T08:17:20.268577+00:00"
+  },
+  {
+    "id": "181901f2efb6",
+    "title": "香港鼠患攻陷多區！老鼠闖廚房報食環1原因拒處理？專家教自救4招",
+    "description": "",
+    "first_seen": "2026-11-10T05:51:33+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "香港鼠患攻陷多區！老鼠闖廚房報食環1原因拒處理？專家教自救4招",
+        "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxNUWtYMVEyYjJxcnFIVEF1ZlFxV0FxRnhoSjRHWkk1SWhmb09PMVVyYm05OURMSl9iNHU4YVM4aXQwazF4V0FOOVFzX1R3RTg1TXh5cnNtMzJ3NGhOUDRvRGJiLVZDbzVtaThVYVowdlFObDl3NlhJNktETExlWEUxUHJEbG9Wd2dQWFNsNi02N05OUXhZeDBFNUZHUHItWklvR2lOVjJpYUREV0JNdFVQT3FFekxFNVByN1ZWY0k0d0dsR0xvRGp3WUdpVEFGRVFkNGFzRUttQ2FtR21ZUjg0OURqM0VfWi1SakJuMndWVktlaWhGZ3l1TndpWG93VV8zemFpZkpYdmRXRlFQb1RuZWVOUHVBLUMtMDhDUndyN0dCb1FmanhyU01lRWNUaW00OVZHTHU0ckstSUpicGNxNVZNdkxQOG9FdElmWmYwdlVOMTVUYW1WQ3lTaGJrc3lGTkJ4V3Q1cXF2NWV1UWZnUWtiWDlfVk10SHNMcjJmV3N5dVN6b1l0V0VCNmV1cEJTVDRMTlFndW5IM3U3R2NoZGI2RllBUWM?oc=5",
+        "media": "香港01",
+        "published": "2026-11-10T05:51:33+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 8,
+    "topic": "鼠患",
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "香港鼠患攻陷多區！老鼠闖廚房報食環1原因拒處理？專家教自救4招",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-11-17T08:17:20.268577+00:00"
+  },
+  {
+    "id": "2516b31084fd",
+    "title": "台北4星酒店驚現床蝨！港女崩潰：全部吸滿我嘅血 投訴反被屈「自己帶入」｜附蟲蟲9大藏身點",
+    "description": "",
+    "first_seen": "2026-11-10T05:00:16+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "台北4星酒店驚現床蝨！港女崩潰：全部吸滿我嘅血 投訴反被屈「自己帶入」｜附蟲蟲9大藏身點",
+        "url": "https://news.google.com/rss/articles/CBMijgRBVV95cUxNbFJLa2pwSkVWdl9zUWwwNWpFVzg5T1A3TUR4WWRRX2U1amtWQWctY0JWWXAzbEx3ejVpcnU4cFFfcGZVY3p4YkxmZWdJOFFaU3JxdWgtcDZ5Z1RSdkpMUmVld3p3cTlsUzE4dVlqeVIxZGJSXzRSdU5ybWlEbVlUTzdFUnQ5OUpxaHI2aHA4VFg2eFJiOWlyQkpHOHRBNE5EcHdCakV1cnEtdVpWMW1rSzR0dHJiSmxkUTJCNmpiYzc4ODJtcXBjaXkxN3QtNWd6Rktkd0VMalNSTlFiTjBFNmtQVC1GWkdJS2p2cGF1TkpQOXNpal9WVWs5a2hCWnRMTWwtNlBpbENObWRwWVZqWkpQTG9XNmNWd1BoQ19EWTZjNXoyYTBPcFVDLUtTZkJOUzR2TjRxRTlFWm1LdnBoeFhmeHZDcE1Mbl8ydWpVdEF2TDZ2MmcwTmZNZ0JuMllGcFpnYzRGSi1FeDAtV1FYRGVtMlRoNlBtNGI1ZTlMbWdIc2E4SENabmxfOFBHbFk1V09WTVFjbWZneWZ4YVQxT2RlclYyNzBla29STUV4Q25jVVhHTHg1R1AzdGtqZ1Bwb1ZLcGpjcFl5NXdJTDd5NGg5VzZWOXQ3cmk5Rnk3UUpSY1RXd1d1UE44Zm84T0RtMC1EYW56Y2hicmFfVTVIOWdoUmczZ0Eyc1poSEF3?oc=5",
+        "media": "星島頭條",
+        "published": "2026-11-10T05:00:16+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": "蟑螂及室內害蟲",
+    "categories": [
+      "蟑螂及室內害蟲"
+    ],
+    "districts": [],
+    "priority": "中",
+    "priority_reason": "投訴",
+    "summary": "台北4星酒店驚現床蝨！港女崩潰：全部吸滿我嘅血 投訴反被屈「自己帶入」｜附蟲蟲9大藏身點",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-11-17T08:17:20.268577+00:00"
   }
 ]
