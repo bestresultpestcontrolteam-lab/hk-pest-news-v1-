@@ -1,6 +1,6 @@
-# 香港蟲害管理新聞每日摘要（2026-12-10）
+# 香港蟲害管理新聞每日摘要（2026-12-11）
 
-過去24小時共 10 個事件；高關注 2 個。
+過去24小時共 8 個事件；高關注 2 個。
 
 ## 【高】本港增兩宗登革熱及一宗基孔肯雅熱 均為外地輸入個案
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -16,13 +16,6 @@
 - 狀態：已發布
 - 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/10/P2026121000394.htm)；[香港政府資訊中心](https://news.google.com/rss/articles/CBMickFVX3lxTE13MXpacW1weGNWZllORnpiSUMxeUhQWUhsY0lleWJiQzEtTWI5cV9HWXJsQ2h5ZFo2a2cxSENHRHl2LS1KRUJBSVRteEZOUUdwaHQ0cGxQZHVZajl1c0stZ0hwaW52WU1lZUFVSmRzQ0Z1dw?oc=5)
 
-## 【低】鼠患｜食環署推展兩大行動滅鼠 至今已發現282個鼠洞 捕捉161隻活鼠
-- 類別：鼠患、政府政策及執法；地區：未註明
-- 摘要：鼠患｜食環署推展兩大行動滅鼠 至今已發現282個鼠洞 捕捉161隻活鼠（共 2 個來源報道）
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[香港經濟日報HKET](https://news.google.com/rss/articles/CBMiwANBVV95cUxPMWlQcWp0RlpwTDNVdmJ1b3RtNUJZeHFZU3FndmdUbHh3bDgwcHpzRWU0Y0NWeVBXRFlxbmJrV0tHdHphZnRzRkpQc0JaZ015enRpSnBJZkNmdk5aV2czNDlZTC1sTjlFM296azgzYkp0clJITmswZGVDQmFLZG0tZENKT2dBMTk1MG9ZTEtJdG5HRFRXWmJ4MDNOczBLVFhUQkhfY05rYjB0T0J6R1hjVlRUVlhFNkRDbTdfVGhjcEQ5Vll6TnplWUI0SWM1OUZRQWtPX3c4aFpWRVA1cWdPZks5Z0VSaS1HclVfMm5pNWF2bzBGb2dmNDY0NmZnTk9nRzYydmZPQ1dRUE5HVmZDR2t6VHBqX0Nia2kwRjBtRk1wc2ZQWjJpS2VhUVZXQU02R0hDSUtTY2FzeUJ4aGRvRkY5dFlLdmotUlZRZUtVSDRORVVRQ1h5TEtiRE5YYVJzT0c2ZXE5U1BobzA3ZXBZS2NPREtSV2FwbmFqbjFVWktMT1FhTWU0VnNGS1pFdmw4cWVnQjg4N3V3R2s5a3ZoNUNicWtOVHB4QlZQSUNveEJ4aFRsbzFYQW8wZXp6cWxJ?oc=5)；[www.881903.com](https://news.google.com/rss/articles/CBMiWEFVX3lxTE10TU15VGZfMVJqV0RNeENuX0hJbUx4UXNCRmFHOVpfcTljc1g1eUtvVkdYZVZRYzkzS1RmNGgtdllxZWdwdUlQSG1SZ1FKTGpCcjlpZ2pLdmM?oc=5)
-
 ## 【低】網傳國泰航班有床蝨 網民紛爆中招經歷 即睇防蝨自保手冊
 - 類別：蟑螂及室內害蟲；地區：未註明
 - 摘要：網傳國泰航班有床蝨 網民紛爆中招經歷 即睇防蝨自保手冊
@@ -36,13 +29,6 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[東方日報](https://news.google.com/rss/articles/CBMiqgJBVV95cUxQalpTRlRtdUw4eUhnQ3NhbDNkWmZBek9aTllveG9fUEhGdkFTWWh6QlRGb0xwMjl6SFVGMDA4UXVabXl4RnpXZVEzc2tPSzhtazZPaFd0X1N1YWJRVXduZlBpN1l4d3NJT0hPU1poUnNWbU9uYU9va1JUTjFmNDJJUDFyRkUweDJOcUx1UjN3MER6bkxfTFpLM2NnSEU3MmJSMHYzTUd0TDQzeUdzQ0lITE5YcWlDSU5DdjREemFQYWNTUjZFNXk4aDJFMFU3YmN1TVpJbUlWdWgyMTgwb2wzb053LU1MQ1ZYc2I0dnpYTEhmMkJLcS16QXlSR2xGeHhkT2k2cURoOTBKRzB6RHIzdXpiNGFsR0lIUjhIXzFIS0RsbDZEZUg2MFVR?oc=5)
-
-## 【低】國家藥監局將驅蚊酯納入化妝品禁用原料目錄 新增三項准用染髮劑
-- 類別：技術及藥劑；地區：未註明
-- 摘要：國家藥監局將驅蚊酯納入化妝品禁用原料目錄 新增三項准用染髮劑
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[Now 新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTFB5b2JfZmxfSFhZNjV4SkNTNFJfb0otSUdwZGtEMjBqenN6VFdFM25Nd2hyT1cxdUtNaG83Vkt0dXFidkRJT1M1YzdfV3pINnloM2NhLVBXRFI4ZkZ5UEo3a20tMzZpUHlycXFKQUY5SQ?oc=5)
 
 ## 【低】黃大仙下邨老鼠沿外牆水渠 極速爬行潛入開窗單位 網民：瞓覺記得關好窗
 - 類別：鼠患；地區：黃大仙

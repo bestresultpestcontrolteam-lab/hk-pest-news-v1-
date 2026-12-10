@@ -1738,5 +1738,37 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-11-17T06:33:00.168405+00:00"
+  },
+  {
+    "id": "2cc8b2b45724",
+    "title": "網傳大埔太和商場有老鼠 躺平零郁動 網民：揀緊去邊開餐｜有片",
+    "description": "",
+    "first_seen": "2026-11-10T16:12:21+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "網傳大埔太和商場有老鼠 躺平零郁動 網民：揀緊去邊開餐｜有片",
+        "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPcVpBclNpOUFpRGFzWDg5Z3JCbnU4ZU5vSXdEWkxMTjFES3ZSbnVBemFZZkxwT2F3VnJMREw0WnNaMHh3VWx1U1BfRVhNeEtlZkV5WmZiZXJPZ3Vkdk0xenNuLXRxYlVwSS11X3JidEIxek11Mm84Ti1vOTM5RlNzc0xIQzFPVVI3ZndkaHNhdDRQM1pucy05cmtfYmg0bkNQOWxjVjhKV0wzc3REQnVYNW5XZTdRc1UtUXJwaVo3aThkaGJZY1FoUHFFU3Zvd2dhaTlGVXFDcE1JaUFrcldDZnB0NkpoQVBhS05sUFNRR0luVGIwTTFwUE80YXFiU1QwNWxsSzlXWkx1WmJIM2lobjNFOWRuMDdjOGQ1NnpGdWIzZ0pHWDZjQW94Wm5xcnlmM2ZiUnJhT0JWVnFvb28xRG9HMXk3SFZ3Zk51RzlMR0Jta2E5ZF85dTBRY0xnN1JESFVWM3Nnem1hT283R3lrN045Mi12SUNKeXFDSk4zQWFMZ19hczZFVERNSkdBLThqMHNnTlJVMVNSZGs?oc=5",
+        "media": "香港01",
+        "published": "2026-11-10T16:12:21+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 5,
+    "topic": null,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [
+      "大埔"
+    ],
+    "priority": "高",
+    "priority_reason": "商場",
+    "summary": "網傳大埔太和商場有老鼠 躺平零郁動 網民：揀緊去邊開餐｜有片",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-11-17T06:33:00.168405+00:00"
   }
 ]
