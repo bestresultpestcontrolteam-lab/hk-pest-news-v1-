@@ -634,7 +634,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-09T23:18:25.406787+00:00"
+    "updated": "2026-12-10T01:51:39.038141+00:00"
   },
   {
     "id": "0165a10a6a49",
@@ -1264,7 +1264,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-09T23:18:25.406787+00:00"
+    "updated": "2026-12-10T01:51:39.038141+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -1365,7 +1365,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-09T23:18:25.406787+00:00"
+    "updated": "2026-12-10T01:51:39.038141+00:00"
   },
   {
     "id": "2f7460178350",
@@ -2703,7 +2703,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-09T23:18:25.406787+00:00"
+    "updated": "2026-12-10T01:51:39.038141+00:00"
   },
   {
     "id": "8d99d1709ab0",
@@ -3787,7 +3787,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-09T23:18:25.406787+00:00"
+    "updated": "2026-12-10T01:51:39.038141+00:00"
   },
   {
     "id": "cd3b3ab7fb8e",
@@ -4569,44 +4569,5 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-11-17T08:17:20.268577+00:00"
-  },
-  {
-    "id": "c410d18c52c7",
-    "title": "報章要聞｜東方：尖沙咀海旁老鼠亂竄遊客嚇到走／明報：教局稱學普拼輸入負擔小",
-    "description": "",
-    "first_seen": "2026-11-10T00:28:00+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "報章要聞｜東方：尖沙咀海旁老鼠亂竄遊客嚇到走／明報：教局稱學普拼輸入負擔小",
-        "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxQMldQRU54SXhyRWJtQi12c1B4b1NGR3EzXzd5a0tqeXpYcFFlUXRSWlNPZVR5SmJHakp6LUNSZi1uaGRsaWE2YkJVLS15NFZJOUxRQzFzdDZuT3dNMHZQV0lvY1F3OGswREZvdF9WNktPYmp2T0plQVRMdlY2cXpJd0toRjJqRG10MzF5UFFjUlBmWVdNRk5sLXNWYnZNVkF1bHd4NDFZYVF3bnEwT0ZPOVJvd1ZaOFBuZjI0VjNObzZWdW5VM1RiYTg4TTVtV1gybWtmZnBkNWZTS1JfdE14ekNsVS1vRUtrYVQ4b1BzMUFjSC04UmFFOGNadU5LQmx0aWhvcTlzT0hFdDB0WHlBMURjbG9JalVPYmtsQUw1YTU1NEU3VTJmc29PcTZ6cFZoaEFDMzRZSlRZSXl4R3NYZDhnMWljNDNIVDFHdEF3MnZSRjJNYlM1c09CbS1mUXF5dXlSZGZNZkVHMU5tX01TNFJOSFczVmZDeHdlMlotc0pCOThra2x6WXFrQnl6akxKc3RmM1F0UF9ycVF1YUpxanNodXpPbFRUVjRsS1JRUTduZDFxd3JDejNuYUI5T3AwVHFxcG5icUEzWFJhVXpIR1lzdw?oc=5",
-        "media": "TVB",
-        "published": "2026-11-10T00:28:00+00:00",
-        "tier": "media"
-      },
-      {
-        "title": "尖沙咀海旁淪老鼠竇 20隻亂竄遊客嚇到走",
-        "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxQcFpQZXFmSWRaWThxOWZvVFlRWHBEdGNIYm1yUk1NRGtTcXA1YVpBSDBqdURjdVpwYWc0VlB0SHdfMDF0bUc5bUdkU1FMRWJPWjBGNXJ2d21kekVEY0ViQ0oyQUY5Tm9lemFyRERMUUY2Uy1ablZkbFgycGp1NU1yNmxRM1RFWmpZdl9PSE9KbF8yeW1VMmhPWE9UNkhzcllWaU5uNFlQbkRTN1duUDhMUmZmLTdPM0d0SWhDZV9wN3lnNEMyOGV6bDFjbDJPbmsxWUhnVXBvV1E1clhqZzltanhqY19kMTZPZ21xZEQtc2RkQmlLeXlRV3podE9oTlhWNmxXdUtycEpxTHg3czFqQ0JEVkQwSHRkdkZHempGekFhYmYxcWdSNjNwYVFiV3FOTlpuQWVzYzE4aFhTbjRwNTFkNE1ROU90NHBEbkQ5Rk5UUUVXQzN5NW04bW9nZzQyX3RTY1FiMFJxNWlweTVwREFCdlk?oc=5",
-        "media": "東方日報",
-        "published": "2026-11-10T08:00:00+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 5,
-    "topic": "鼠患",
-    "categories": [
-      "鼠患"
-    ],
-    "districts": [
-      "油尖旺"
-    ],
-    "priority": "低",
-    "priority_reason": "一般資訊",
-    "summary": "報章要聞｜東方：尖沙咀海旁老鼠亂竄遊客嚇到走／明報：教局稱學普拼輸入負擔小（共 2 個來源報道）",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-12-09T23:18:25.406787+00:00"
   }
 ]
