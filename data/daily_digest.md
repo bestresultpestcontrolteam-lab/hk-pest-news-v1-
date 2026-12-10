@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-10）
 
-過去24小時共 9 個事件；高關注 1 個。
+過去24小時共 10 個事件；高關注 2 個。
 
 ## 【高】本港增兩宗登革熱及一宗基孔肯雅熱 均為外地輸入個案
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -8,6 +8,13 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxObF9oTkpJUUNWbTdpY2c3WUgxY1g4WE9fa1I0ZGYzdGJGSVBxZHJiX01MN2h5cnpYNkNZTGJFYUVPYVctRHhLazFpWmVIalJCOWdvR0N5NHJTclJqRUpMLVQzTmdzVzBPRVg3YjVneDBIZVlXTWJnZmpvOWxQNVFJZnJxV0dtLXp5TUo0?oc=5)；[RTHK News](https://news.google.com/rss/articles/CBMib0FVX3lxTE80eEstVm1BR1VvaFdGZjBvVmM0cXowNy1YU1FZNmNodEkwbmZqUTJ0T2pWUlFQWXJQWDFxN0N0X3ptQlZRMXRTMkR1SFIzQWZWZ3dwdy1aLXRoeWFlbUNqMkowWnlwN0xKMXg2UVZmQQ?oc=5)；[TVB](https://news.google.com/rss/articles/CBMi2wJBVV95cUxPUzBreFlJM1B3YUdwU1NLaGoxRlN5dDVCRWs0YWNudVNCSkZiS2l1UEhCYTNUVVdSeVhMZG5objF4a0pxc0lzZ3c4c3VCUk5IbkpWUXNqS01KUXdqQllwUEJjbXVfcjU2T0tYME9lZm41RTE0UjdjUjNKYVpsT1lNMWExdHBxckppdXljb1F3WDJKREloZFFRMkxOS2l2NGNlVDhtRmtveXpLbThpa1BCZWhBLXNhdVU3TExJZHY4djdlT2htOWdlUG1seFQ1UEVQeG1SRXlod09aQXdEOHVxOTFaU1FFMzZDa1VRTkM3SlI3ZDY5YUhXRHVPSHQ3V0VfMGFZYVhjWXVwQzVyNEJBY2RhOEU2M01sRlZfS19PMTdjR2RWTGJpMWdqUDN5MVNoeFdndDVvYlpfUzRtUU12Unk0YjZRNnlWMGhCTFlsalBnSEpMc1FoMTVRSQ?oc=5)
+
+## 【高】十一月份全港白紋伊蚊誘蚊器指數進一步回落
+- 類別：蚊患及病媒疾病、技術及藥劑、政府政策及執法；地區：未註明
+- 摘要：食物環境衞生署（食環署）今日（十二月十日）公布，十一月份全港白紋伊蚊誘蚊器指數為百分之二點一，較十月份的百分之二點九為低，反映食環署及相關政府部門加緊採取防蚊及滅蚊行動，令本月的整體蚊患情況較上月進一步改善。 十一月…（共 2 個來源報道）
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/10/P2026121000394.htm)；[香港政府資訊中心](https://news.google.com/rss/articles/CBMickFVX3lxTE13MXpacW1weGNWZllORnpiSUMxeUhQWUhsY0lleWJiQzEtTWI5cV9HWXJsQ2h5ZFo2a2cxSENHRHl2LS1KRUJBSVRteEZOUUdwaHQ0cGxQZHVZajl1c0stZ0hwaW52WU1lZUFVSmRzQ0Z1dw?oc=5)
 
 ## 【低】鼠患｜食環署推展兩大行動滅鼠 至今已發現282個鼠洞 捕捉161隻活鼠
 - 類別：鼠患、政府政策及執法；地區：未註明

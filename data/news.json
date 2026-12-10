@@ -1,7 +1,39 @@
 {
-  "generated": "2026-12-10T08:07:09.796776+00:00",
-  "count": 127,
+  "generated": "2026-12-10T10:14:10.212150+00:00",
+  "count": 128,
   "items": [
+    {
+      "id": "e677bfb1f294",
+      "title": "十一月份全港白紋伊蚊誘蚊器指數進一步回落",
+      "summary": "食物環境衞生署（食環署）今日（十二月十日）公布，十一月份全港白紋伊蚊誘蚊器指數為百分之二點一，較十月份的百分之二點九為低，反映食環署及相關政府部門加緊採取防蚊及滅蚊行動，令本月的整體蚊患情況較上月進一步改善。 十一月…（共 2 個來源報道）",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病",
+        "技術及藥劑",
+        "政府政策及執法"
+      ],
+      "priority": "高",
+      "priority_reason": "登革熱、基孔肯雅熱、學校",
+      "districts": [],
+      "first_seen": "2026-12-10T09:00:00+00:00",
+      "tier": "official",
+      "sources": [
+        {
+          "title": "十一月份全港白紋伊蚊誘蚊器指數進一步回落",
+          "url": "https://www.info.gov.hk/gia/general/202612/10/P2026121000394.htm",
+          "media": "政府新聞公報 RSS",
+          "published": "2026-12-10T09:00:00+00:00",
+          "tier": "official"
+        },
+        {
+          "title": "十一月份全港白紋伊蚊誘蚊器指數進一步回落",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE13MXpacW1weGNWZllORnpiSUMxeUhQWUhsY0lleWJiQzEtTWI5cV9HWXJsQ2h5ZFo2a2cxSENHRHl2LS1KRUJBSVRteEZOUUdwaHQ0cGxQZHVZajl1c0stZ0hwaW52WU1lZUFVSmRzQ0Z1dw?oc=5",
+          "media": "香港政府資訊中心",
+          "published": "2026-12-10T09:06:25+00:00",
+          "tier": "official"
+        }
+      ]
+    },
     {
       "id": "f7bfa04f9567",
       "title": "蕩失路亂竄 老鼠仔搵窿捐",
