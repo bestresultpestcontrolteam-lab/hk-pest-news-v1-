@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T19:39:17.256882+00:00",
-  "count": 127,
+  "generated": "2026-12-10T21:29:54.224081+00:00",
+  "count": 128,
   "items": [
     {
       "id": "91b190879463",
@@ -2269,6 +2269,31 @@
           "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxOTHF2Tl9ZcTNNZzlwUE9JVkdRM1RVbng0djlRX3Q1NTJQQzdFQU8xc0o1eTRFaFNTSHpsSTF0TjVXd0M5bFRuWkh4WDBwaEFGWVdPQW8yZEF0akFJNmUyT29JRWZkRnRFeURZWllMZnBlMW5jRmpUYllaMTNHbl9fWlZfcEJ4emMzajQ2UXpXOEpncnlMR1hQQXRET2NyY2k5Q0twNF93aUdGcS1UUERuejcwcG53WlVKWWc2ckQ2RTZCWHh4cklVbFM3US05TzFEM1NYaDR1djhXOXQyR0dMSDhud08zcFdTNEtjSUpjYUo0SHFoTXVKekhUcl9KWk1xWnNnSFl5YVFWS0JGZUVVbXEySGZXZ0gxN1FqMHRVSWlxNW1iM09UamVENEV0SUVSR0d2RTdmcE1aYkd5bENfZ2lGZWwxcjlRTlpqcmpKZ2dPSHZmZS1WY1V2cll3dDFOdUFuUUJ0Rk9KakxuTGdkendacmppREk5cE9NNHJIY29MUlQ0WEpDSHZXNXhxYTU0blBrTGtEWnJBNENtMC0za003SkhhQmZXNEVtZXAyZWNkTkxIVjlSZkVWNm80QQ?oc=5",
           "media": "香港01",
           "published": "2026-11-20T08:55:36+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "bab5ca6690c2",
+      "title": "港鐵尖沙咀站扶手電梯旁發現老鼠 網民關注車站衛生情況",
+      "summary": "港鐵尖沙咀站扶手電梯旁發現老鼠 網民關注車站衛生情況",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [
+        "油尖旺"
+      ],
+      "first_seen": "2026-11-20T08:00:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "港鐵尖沙咀站扶手電梯旁發現老鼠 網民關注車站衛生情況",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNko5M2VwV2Q3SkZLeDZKNE9OZEdtQjlpa3I2YVZHWkR6ZzJzckVvYWVaR0VpV0htT3oyM29ZWjJiWG1zMzliUl9pS0diR0hTRGJaNWtJdHE1R0R1amdacXhmQ0p6TjlKaVdTOVpHMlJpSTZuZmUzRnZJUW5VU2pfT1BiN3hzcjNHMkhYQkg0UkVZWVpw?oc=5",
+          "media": "星島日報美國版",
+          "published": "2026-11-20T08:00:00+00:00",
           "tier": "media"
         }
       ]

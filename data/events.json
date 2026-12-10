@@ -710,7 +710,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-10T19:39:17.256882+00:00"
+    "updated": "2026-12-10T21:29:54.224081+00:00"
   },
   {
     "id": "0165a10a6a49",
@@ -1340,7 +1340,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-10T19:39:17.256882+00:00"
+    "updated": "2026-12-10T21:29:54.224081+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -1441,7 +1441,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-10T19:39:17.256882+00:00"
+    "updated": "2026-12-10T21:29:54.224081+00:00"
   },
   {
     "id": "2f7460178350",
@@ -2859,6 +2859,38 @@
     "updated": "2026-11-20T09:13:00.418457+00:00"
   },
   {
+    "id": "bab5ca6690c2",
+    "title": "港鐵尖沙咀站扶手電梯旁發現老鼠 網民關注車站衛生情況",
+    "description": "",
+    "first_seen": "2026-11-20T08:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "港鐵尖沙咀站扶手電梯旁發現老鼠 網民關注車站衛生情況",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNko5M2VwV2Q3SkZLeDZKNE9OZEdtQjlpa3I2YVZHWkR6ZzJzckVvYWVaR0VpV0htT3oyM29ZWjJiWG1zMzliUl9pS0diR0hTRGJaNWtJdHE1R0R1amdacXhmQ0p6TjlKaVdTOVpHMlJpSTZuZmUzRnZJUW5VU2pfT1BiN3hzcjNHMkhYQkg0UkVZWVpw?oc=5",
+        "media": "星島日報美國版",
+        "published": "2026-11-20T08:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 5,
+    "topic": "鼠患",
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [
+      "油尖旺"
+    ],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "港鐵尖沙咀站扶手電梯旁發現老鼠 網民關注車站衛生情況",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-10T21:29:54.224081+00:00"
+  },
+  {
     "id": "a93d5703f864",
     "title": "甘肅「死城」爆紅！全城僅5架的士連老鼠都冇 網民讚：適合躺平",
     "description": "",
@@ -3863,7 +3895,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-10T19:39:17.256882+00:00"
+    "updated": "2026-12-10T21:29:54.224081+00:00"
   },
   {
     "id": "cd3b3ab7fb8e",
