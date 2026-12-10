@@ -1706,5 +1706,37 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-12-10T05:54:52.411393+00:00"
+  },
+  {
+    "id": "335172a5ef04",
+    "title": "尖沙咀文化中心廣場現鼠蹤 康文署急急「補鑊」加強滅鼠",
+    "description": "",
+    "first_seen": "2026-11-10T13:44:06+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "尖沙咀文化中心廣場現鼠蹤 康文署急急「補鑊」加強滅鼠",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRHE4dm1LYlNWMDVyeWVNbTNRZFk2Y0VZWnVTUkJoLWJzWDhaMnVWNGpOOG16VHFSamlObEp0c3hfdkpLeUpZa2E1anZnQ0NpR1NYM3U1NU9iS09BTjd5WFZGclZQMUdGai1LM3VqVDZhSmZ5SnBMQ2ZWT0k2ZVNpbEdhVzZnYTRFSFlF?oc=5",
+        "media": "on.cc東網",
+        "published": "2026-11-10T13:44:06+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 5,
+    "topic": null,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [
+      "油尖旺"
+    ],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "尖沙咀文化中心廣場現鼠蹤 康文署急急「補鑊」加強滅鼠",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-11-17T06:33:00.168405+00:00"
   }
 ]

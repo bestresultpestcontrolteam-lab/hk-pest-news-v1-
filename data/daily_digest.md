@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-10）
 
-過去24小時共 9 個事件；高關注 2 個。
+過去24小時共 10 個事件；高關注 2 個。
 
 ## 【高】本港增兩宗登革熱及一宗基孔肯雅熱 均為外地輸入個案
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -22,6 +22,13 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[香港經濟日報HKET](https://news.google.com/rss/articles/CBMiwANBVV95cUxPMWlQcWp0RlpwTDNVdmJ1b3RtNUJZeHFZU3FndmdUbHh3bDgwcHpzRWU0Y0NWeVBXRFlxbmJrV0tHdHphZnRzRkpQc0JaZ015enRpSnBJZkNmdk5aV2czNDlZTC1sTjlFM296azgzYkp0clJITmswZGVDQmFLZG0tZENKT2dBMTk1MG9ZTEtJdG5HRFRXWmJ4MDNOczBLVFhUQkhfY05rYjB0T0J6R1hjVlRUVlhFNkRDbTdfVGhjcEQ5Vll6TnplWUI0SWM1OUZRQWtPX3c4aFpWRVA1cWdPZks5Z0VSaS1HclVfMm5pNWF2bzBGb2dmNDY0NmZnTk9nRzYydmZPQ1dRUE5HVmZDR2t6VHBqX0Nia2kwRjBtRk1wc2ZQWjJpS2VhUVZXQU02R0hDSUtTY2FzeUJ4aGRvRkY5dFlLdmotUlZRZUtVSDRORVVRQ1h5TEtiRE5YYVJzT0c2ZXE5U1BobzA3ZXBZS2NPREtSV2FwbmFqbjFVWktMT1FhTWU0VnNGS1pFdmw4cWVnQjg4N3V3R2s5a3ZoNUNicWtOVHB4QlZQSUNveEJ4aFRsbzFYQW8wZXp6cWxJ?oc=5)；[www.881903.com](https://news.google.com/rss/articles/CBMiWEFVX3lxTE10TU15VGZfMVJqV0RNeENuX0hJbUx4UXNCRmFHOVpfcTljc1g1eUtvVkdYZVZRYzkzS1RmNGgtdllxZWdwdUlQSG1SZ1FKTGpCcjlpZ2pLdmM?oc=5)
+
+## 【低】網傳國泰航班有床蝨 網民紛爆中招經歷 即睇防蝨自保手冊
+- 類別：蟑螂及室內害蟲；地區：未註明
+- 摘要：網傳國泰航班有床蝨 網民紛爆中招經歷 即睇防蝨自保手冊
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[星島頭條](https://news.google.com/rss/articles/CBMihANBVV95cUxOZ2pKVDNCUFRhcExHeXNCTmtfcExxN0lHeFVzU2pQM3lKSTE5NGMxNmNaYlFGMkhmUUNFWkhCWndLRjJpSGw0ZnJnb0hyRTE0LWR0UjlwcVAyUlR4SmlEYl9jVUdWS3VFYzJKdndYWktxQ3lBX2U1UWNMZHdBNUxSWjE0OU56dmM0SkVMSkxPRFAweTBGU3dxYWRPUnZSR3RzaDdxOS1sSW9wb2ZGV05IVHVJanNxM19TczIxUEtLRVhkWWFrRzNueGMyZ0phTEs1MG9FdGNCWFY1d3g4YWZNVlo4Z2p3aFRrRmNvZ1lzb2Y4U2JxVnpzdVB1VFFzcUdJaGZzelFkUnRwYmRlSUZFN01yZTBoZHpMS040MnpwNWM4NDdGU1pmUmpKNEVUbUhoTExZYTFrdzc2amtjU3FncDA4U0dLWXJqYWEzY2wyQzNJVk5PNzQ5QlJvUWJPR1VacHJFdDVycFR4Nmc2eDJXcUgtOGNOTHlzT3Q4ZnFqbXdtSmRR?oc=5)
 
 ## 【低】蕩失路亂竄 老鼠仔搵窿捐
 - 類別：鼠患；地區：未註明
