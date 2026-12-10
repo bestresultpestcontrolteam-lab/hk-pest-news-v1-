@@ -1451,5 +1451,37 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-12-10T01:51:39.038141+00:00"
+  },
+  {
+    "id": "685947a99bc1",
+    "title": "尖沙咀文化中心鼠群夜遊覓食｜康文署兩周接5投訴 正加強滅鼠",
+    "description": "",
+    "first_seen": "2026-11-10T02:54:02+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "尖沙咀文化中心鼠群夜遊覓食｜康文署兩周接5投訴 正加強滅鼠",
+        "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxOSW12YjB0NTRqYUVEYU5wOFN2RjY4UkRpSUtOZTJyTml0d1JPSFZhZWxQbEpVZWpOQ05VdVg3QmlDMHFteFREbGtlSjViZEhsLWhrQ0JxVXNMN0NralhRdjhRekxEVnBfa2t5NTA4ak1GRVVxOW9PM1ZpV3BHbm42S3ItdVRzX0d2bUdBNDJZSVBPVEx5RFFhTDMxVmh5ZUV5MnFsSGpBQ0h2RzJjNTJNV3dKdVB4QnFobF9QWGxOWHpMZlBfTGZVMmRPNWxDN1pNWG92YW51anBHR2tNWHRhbDE4b2ZTeEYyZlBaM0xUdG5wakRYM3JtZExmMExzM01CODM5TXhNeVhvcHliRUstVF9wUzVoNFlZNllsMDM1LTBZemxiVnVhRVRySmVEWXR4eGN2YlJSRVB3TVk3Y2R0dU83UGlUeHVVNTF5bTV0Ml9rR3dBTjU0U0lrX2E5OVJWNGtKY3dfY1JTYWt0MzAwRlk4THRBNHB5RzNsUTl1MWlZekZOSE15RlBLVjcxNXBnU09JRnptMWRBZw?oc=5",
+        "media": "香港01",
+        "published": "2026-11-10T02:54:02+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 5,
+    "topic": "鼠患",
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [
+      "油尖旺"
+    ],
+    "priority": "中",
+    "priority_reason": "投訴",
+    "summary": "尖沙咀文化中心鼠群夜遊覓食｜康文署兩周接5投訴 正加強滅鼠",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-11-17T08:17:20.268577+00:00"
   }
 ]
