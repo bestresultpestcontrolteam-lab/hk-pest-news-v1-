@@ -5,7 +5,7 @@ import argparse, json, os
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from . import fetch, classify as C, dedupe as D, summarize as S
+from . import fetch, classify as C, dedupe as D, summarize as S, mapdata
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -142,6 +142,8 @@ def main():
     (DATA / "news.js").write_text("window.NEWS_DATA = " + json.dumps(payload, ensure_ascii=False) + ";",
                                   encoding="utf-8")
     write_digest(active, now)
+    mp = mapdata.update_map_data(pub, now)
+    print(f"6b. 地圖資料：商場周邊鼠患新聞 {mp['count']} 則（保留一年）")
     save_json(DATA / "last_run.json", {"time": now.isoformat(), "fetched": len(raw), "kept": len(kept),
                                        "new_events": added, "merged": merged, "diagnosis": diag, "samples": samples, "errors": errors,
                                        "drafts_pending": sum(e.get("status") == "draft" for e in active)})
