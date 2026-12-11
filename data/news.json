@@ -1,7 +1,30 @@
 {
-  "generated": "2026-12-11T15:46:11.496936+00:00",
-  "count": 126,
+  "generated": "2026-12-11T17:43:23.925286+00:00",
+  "count": 127,
   "items": [
+    {
+      "id": "aa2677f3113b",
+      "title": "國泰航空台北返港航班疑有床蝨咬乘客 國泰指檢查沒發現蟲害跡象",
+      "summary": "國泰航空台北返港航班疑有床蝨咬乘客 國泰指檢查沒發現蟲害跡象",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蟑螂及室內害蟲"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-11T15:10:37+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "國泰航空台北返港航班疑有床蝨咬乘客 國泰指檢查沒發現蟲害跡象",
+          "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxQd3Q2dUo4UHlBZXFoeXpLMGNMN0puaGZFNVdUSzd2c0JFbmFWbTdQa2xZaElkTlFsZW9Tbkx6NjliZ2k3YnJEZ2VTWHhfdXVrQXZZU05va09lTXlIYUlwTjVmSXBhb2tYclAybjA5WnRjbzFRMVFjU1NWUTRKeXpFSHMwOE9wYkxJV0wzVFM2dFRwZUoyZXFPNElRWWVaaHlVQ2JzNUVkYkgzeDJzRFNqMEJ4aUx2dnNpODV3WXI1WWZNTk9Vc2VfR3FvdmZlOWFJVXpfQnNfVm52ZXhneVQ1V0tlby1HaUhCU0lieE1mV1l3UUpicER4VDVhWXc3NzFRY3pCTFhCWDdjLWVpLXVpcW41dVJkWEo5QnB0OWVYSkhxWVJVTDB5RGt0c0ZsalgzcUw2bUVnQmFHdFRLeThYSWY4NW5zUjRuR2xKbGxmMTdEdWhLTjBUMnU2TG9JMTBzR001SHhOOHNDREFlU2N6RmJLbDc0cXhUU0tDc2dLVEN6LXA0NHhrYlN0YU1nUHFMNmM1QzZ6N1dfTldrdjJfdWJXaDNtQ0ZrZVFhaTcwbUtralVwV08zcE56RUpMaXRTcGhoVEdKdC1jRDB1cEF2NEZtNA?oc=5",
+          "media": "香港01",
+          "published": "2026-12-11T15:10:37+00:00",
+          "tier": "media"
+        }
+      ]
+    },
     {
       "id": "f9db177b0445",
       "title": "衞生署過去一周錄得兩宗外地傳入登革熱個案 兩人曾到越南",

@@ -1,6 +1,6 @@
-# 香港蟲害管理新聞每日摘要（2026-12-11）
+# 香港蟲害管理新聞每日摘要（2026-12-12）
 
-過去24小時共 12 個事件；高關注 5 個。
+過去24小時共 13 個事件；高關注 5 個。
 
 ## 【高】十一月份全港白紋伊蚊誘蚊器指數進一步回落
 - 類別：蚊患及病媒疾病、技術及藥劑、政府政策及執法；地區：未註明
@@ -36,6 +36,13 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMFpLeUFRdkg2ODNtUFI4U0lqN09XUHFzT0lwSVNQZFIxSnNtT2Z2VTZJM2g3MlZvNnhxZ2FPMk4zbE94UV9GQm9qTkR3aEFxVnplVEw1WWNOLTJ5cGhUcDBTdkFzN0E3SW1PUEhZM3dxVl9YenYwQUN4WklSMWtOb0V3RjdLdDZ3MG5J?oc=5)
+
+## 【低】國泰航空台北返港航班疑有床蝨咬乘客 國泰指檢查沒發現蟲害跡象
+- 類別：蟑螂及室內害蟲；地區：未註明
+- 摘要：國泰航空台北返港航班疑有床蝨咬乘客 國泰指檢查沒發現蟲害跡象
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[香港01](https://news.google.com/rss/articles/CBMi0wNBVV95cUxQd3Q2dUo4UHlBZXFoeXpLMGNMN0puaGZFNVdUSzd2c0JFbmFWbTdQa2xZaElkTlFsZW9Tbkx6NjliZ2k3YnJEZ2VTWHhfdXVrQXZZU05va09lTXlIYUlwTjVmSXBhb2tYclAybjA5WnRjbzFRMVFjU1NWUTRKeXpFSHMwOE9wYkxJV0wzVFM2dFRwZUoyZXFPNElRWWVaaHlVQ2JzNUVkYkgzeDJzRFNqMEJ4aUx2dnNpODV3WXI1WWZNTk9Vc2VfR3FvdmZlOWFJVXpfQnNfVm52ZXhneVQ1V0tlby1HaUhCU0lieE1mV1l3UUpicER4VDVhWXc3NzFRY3pCTFhCWDdjLWVpLXVpcW41dVJkWEo5QnB0OWVYSkhxWVJVTDB5RGt0c0ZsalgzcUw2bUVnQmFHdFRLeThYSWY4NW5zUjRuR2xKbGxmMTdEdWhLTjBUMnU2TG9JMTBzR001SHhOOHNDREFlU2N6RmJLbDc0cXhUU0tDc2dLVEN6LXA0NHhrYlN0YU1nUHFMNmM1QzZ6N1dfTldrdjJfdWJXaDNtQ0ZrZVFhaTcwbUtralVwV08zcE56RUpMaXRTcGhoVEdKdC1jRDB1cEF2NEZtNA?oc=5)
 
 ## 【低】東莞老鼠「擰開瓶蓋」偷吃零食影片瘋傳 網友笑瘋：該送牠去上學
 - 類別：鼠患；地區：未註明
