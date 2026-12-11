@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-12）
 
-過去24小時共 14 個事件；高關注 4 個。
+過去24小時共 13 個事件；高關注 4 個。
 
 ## 【高】本港增兩宗登革熱及一宗基孔肯雅熱 均為外地輸入個案
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -85,13 +85,6 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[TVB](https://news.google.com/rss/articles/CBMi8wJBVV95cUxQZnFVamlvMlk5R3BwU3Rnd2FRSHlvRWJPdkxIeXRMR2pPNlVNeFpDOFl3V25SaURnWVVudDdiaHhoM2dTWE1nYzJvN2FtZkVoMEtBSTRON21UeWdNUWxxclRmb3NOWUFwdVZOZ0NZQ01KbjBGRWVZSzkyTXpjN2tfMS0zczZwZkk5TTdwb01uQW1kcjFJREoyMWI2ZkJaTEZ3LVJfcC1QY1RRQjY1UFczeWQ4cWJvT0NzbFlsMW5wUUdOYkNsU2dVME5neVJUb202Vko4NVZMWDFfMnhVR2piN2lEYjNGbE05aVAzVXBZbUZPMF80UlBfRzdPNkphUVV4M3VQX3Y4X1h3X05yczR5V0U1QVFxWlVLR2tUdmNHcXZKQWV5MUF4Q2pQRFJOQWtoSV8zS3ZqdF9hQWZONGdWVm9la2VsbUFocVB5dURzbFloUE14QVhtSjlYSEhMYW13dDRNb2JoeEo2V21WOWNNOWxJZw?oc=5)
-
-## 【低】港鐵尖沙咀站扶手電梯旁發現老鼠 網民關注車站衛生情況
-- 類別：鼠患；地區：油尖旺
-- 摘要：港鐵尖沙咀站扶手電梯旁發現老鼠 網民關注車站衛生情況
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[星島日報美國版](https://news.google.com/rss/articles/CBMilAFBVV95cUxNNko5M2VwV2Q3SkZLeDZKNE9OZEdtQjlpa3I2YVZHWkR6ZzJzckVvYWVaR0VpV0htT3oyM29ZWjJiWG1zMzliUl9pS0diR0hTRGJaNWtJdHE1R0R1amdacXhmQ0p6TjlKaVdTOVpHMlJpSTZuZmUzRnZJUW5VU2pfT1BiN3hzcjNHMkhYQkg0UkVZWVpw?oc=5)
 
 ## 【低】食環署稱過去一周加強滅鼠 捕捉過百隻老鼠
 - 類別：鼠患、政府政策及執法；地區：未註明
