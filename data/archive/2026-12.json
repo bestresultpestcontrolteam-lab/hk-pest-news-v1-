@@ -1835,5 +1835,68 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-12-10T19:39:17.256882+00:00"
+  },
+  {
+    "id": "954fa5129b41",
+    "title": "網傳太和廣場驚現老鼠 伏在地上不動聲色 網民笑謔：選擇困難症",
+    "description": "",
+    "first_seen": "2026-11-11T03:27:56+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "網傳太和廣場驚現老鼠 伏在地上不動聲色 網民笑謔：選擇困難症",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaUNXVlhfeE9tRVlHY0FoODhoTWZTMHhYWHBoZDd2SThzTHBqLWE2c1JYb3hVTE1RWjlHMms2OGFoZVBLSXAtSjAtV2pnM1VPLXZiSXlGS1F0Z2VhRGdQWW1vLS00dHpEaTV3eVRLMThUUWFCcTROUHhTZmd3Y0c3azlKd09fVnVHeVpR?oc=5",
+        "media": "on.cc東網",
+        "published": "2026-11-11T03:27:56+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": null,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "網傳太和廣場驚現老鼠 伏在地上不動聲色 網民笑謔：選擇困難症",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-11-17T06:33:00.168405+00:00"
+  },
+  {
+    "id": "dfc540c767ca",
+    "title": "香港多區連環鼠蹤！黃大仙酒樓天降老鼠擊中食客 食環署檢控兼向附近發5張通知",
+    "description": "",
+    "first_seen": "2026-11-11T02:42:54+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "香港多區連環鼠蹤！黃大仙酒樓天降老鼠擊中食客 食環署檢控兼向附近發5張通知",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tVWdiUjBPWEpJbnVELXdZSU4tajdUNFZXVEZNN28xWl9hN1R5aGtaY3Z2VnM3WUh6b3Q2RWw5QUR6aExiQWJleXQ5ak56NWxINEhNckdxaDdKZHRLZERPOA?oc=5",
+        "media": "Now 新聞",
+        "published": "2026-11-11T02:42:54+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 5,
+    "topic": "鼠患",
+    "categories": [
+      "鼠患",
+      "政府政策及執法"
+    ],
+    "districts": [
+      "黃大仙"
+    ],
+    "priority": "高",
+    "priority_reason": "檢控、酒樓",
+    "summary": "香港多區連環鼠蹤！黃大仙酒樓天降老鼠擊中食客 食環署檢控兼向附近發5張通知",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-11-17T06:33:00.168405+00:00"
   }
 ]
