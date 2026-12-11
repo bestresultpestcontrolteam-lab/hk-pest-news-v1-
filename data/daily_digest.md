@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-11）
 
-過去24小時共 11 個事件；高關注 3 個。
+過去24小時共 13 個事件；高關注 4 個。
 
 ## 【高】十一月份全港白紋伊蚊誘蚊器指數進一步回落
 - 類別：蚊患及病媒疾病、技術及藥劑、政府政策及執法；地區：未註明
@@ -22,6 +22,20 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[香港01](https://news.google.com/rss/articles/CBMimwNBVV95cUxPcVpBclNpOUFpRGFzWDg5Z3JCbnU4ZU5vSXdEWkxMTjFES3ZSbnVBemFZZkxwT2F3VnJMREw0WnNaMHh3VWx1U1BfRVhNeEtlZkV5WmZiZXJPZ3Vkdk0xenNuLXRxYlVwSS11X3JidEIxek11Mm84Ti1vOTM5RlNzc0xIQzFPVVI3ZndkaHNhdDRQM1pucy05cmtfYmg0bkNQOWxjVjhKV0wzc3REQnVYNW5XZTdRc1UtUXJwaVo3aThkaGJZY1FoUHFFU3Zvd2dhaTlGVXFDcE1JaUFrcldDZnB0NkpoQVBhS05sUFNRR0luVGIwTTFwUE80YXFiU1QwNWxsSzlXWkx1WmJIM2lobjNFOWRuMDdjOGQ1NnpGdWIzZ0pHWDZjQW94Wm5xcnlmM2ZiUnJhT0JWVnFvb28xRG9HMXk3SFZ3Zk51RzlMR0Jta2E5ZF85dTBRY0xnN1JESFVWM3Nnem1hT283R3lrN045Mi12SUNKeXFDSk4zQWFMZ19hczZFVERNSkdBLThqMHNnTlJVMVNSZGs?oc=5)
+
+## 【高】香港多區連環鼠蹤！黃大仙酒樓天降老鼠擊中食客 食環署檢控兼向附近發5張通知
+- 類別：鼠患、政府政策及執法；地區：黃大仙
+- 摘要：香港多區連環鼠蹤！黃大仙酒樓天降老鼠擊中食客 食環署檢控兼向附近發5張通知
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[Now 新聞](https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tVWdiUjBPWEpJbnVELXdZSU4tajdUNFZXVEZNN28xWl9hN1R5aGtaY3Z2VnM3WUh6b3Q2RWw5QUR6aExiQWJleXQ5ak56NWxINEhNckdxaDdKZHRLZERPOA?oc=5)
+
+## 【低】東莞老鼠「擰開瓶蓋」偷吃零食影片瘋傳 網友笑瘋：該送牠去上學
+- 類別：鼠患；地區：未註明
+- 摘要：東莞老鼠「擰開瓶蓋」偷吃零食影片瘋傳 網友笑瘋：該送牠去上學
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[香港01](https://news.google.com/rss/articles/CBMiswNBVV95cUxOWnh6b29vcTktOGoyeUtGLXZiODhUeWI2LWEydVlNVTJCNEpQV1hGNDRnem45ckhCdjNtei1mWm1MRWI3M3JIanBRMFFNOFZGb0xRczB1MEl6U0tJd2FNZDA5WmRPU0NsZnBKWUxzbzBjWUwwZk9jejY0YWMwRHRqNUkwd0RZa1BtNTlqN25RYmtOLUVURWZVWGZSWVNKM1ZNbFJtZGRoY2VlRFhpN19HcjRiY2hJcmRLbnhYVUEyaWN3aEpMa0s5bS1landPM1hpV2FQSHAwN2owaFR2ZUlJVDUybUtyTm5xN3g5Ry1lNVZnYlItaEFGdTk2RzZTN19oQ1dmTnp1VjNDUzlMUzNaZ2RsVG1sYU1rV3RUTWpTRUV6Wl9hbERuQTU4MVVzS2UwX2ZDa2ozQ2w4M3VoMjFlQXRQNnZTRUEzTkM5RXg4UVhPQ205TmdPMk1BUVh6bHk3OFhxem9VVVB3NXB0UjIzX2NGT3BlU2sydmhfVGZiMVdZcGs5VFhrdnM1Ny1kTGlNZjdQX1Y2ZEZlS0N2cjhIU09Lb1JxaVJEMkxkUlpQc1I1a1U?oc=5)
 
 ## 【低】每日雜誌｜美景樓搭棚3年未拆疑發霉鬆散危危乎業主歎大維修後滲水鼠患加劇憂被追收10萬工程費
 - 類別：鼠患；地區：未註明
