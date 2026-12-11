@@ -1,7 +1,30 @@
 {
-  "generated": "2026-12-11T19:35:45.622592+00:00",
+  "generated": "2026-12-11T21:20:58.273764+00:00",
   "count": 127,
   "items": [
+    {
+      "id": "d30ff6224587",
+      "title": "行人路擺多袋垃圾變老鼠飯堂 兩鼠出沒覓食 狂奔竄往店舖｜有片",
+      "summary": "行人路擺多袋垃圾變老鼠飯堂 兩鼠出沒覓食 狂奔竄往店舖｜有片",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-11T20:38:44+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "行人路擺多袋垃圾變老鼠飯堂 兩鼠出沒覓食 狂奔竄往店舖｜有片",
+          "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxOWnAzVVgtcEdlVnVaRXVnNjhCZ2FuNUZFaG1OczZMOGZCaE9fMmpsWnludzZ6UnVWcVNMZU9yTW9SMU5EM2NkR19ua3NyU2RNcDB6LTJWeG43RHBGQkVxcnVNZjJOM0FES3g2MGNrNlQ0Y1g2VGdQdENSTFRZazdZNmdwaWRWYldDZTRoMklSUE1FeHdfa3hWTG5NNkJGb2RwMUVSajVLeDIxa2g5ekRFNjN0WmVmWUs3ZXNUX1B4Z2FjVWpNYzdRVGVjT0lYekRfNVBSRzQ5TW5LWThZT25qLWtUX1lFQmF5aEhVMEdVeDFQSHp5eVJnbXQ1Vm8tZ0w3eGlvM3E1VUZBOXFCWEMwYy1WOVpYcmpiQ2NNczRlQU1oelgxdXpwNWF1SjlpN08tLVlETFVod2ROajRPYjdUN0R3U2RGUW9PVk9fT3JzTnFjSDBGaWhXMEp6ci1YTlhLV3dVSDQ4OGF3NTEzbGpQZlg3RG1QV0tLdHpEREJ6c0dRUHVwbmhEanRJMzdyT3A4dzhfd2Q3X1g1RVh0bHpiVmVOay1jdw?oc=5",
+          "media": "香港01",
+          "published": "2026-12-11T20:38:44+00:00",
+          "tier": "media"
+        }
+      ]
+    },
     {
       "id": "aa2677f3113b",
       "title": "國泰航空台北返港航班疑有床蝨咬乘客 國泰指檢查沒發現蟲害跡象",
@@ -3366,29 +3389,6 @@
           "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxOUGxvdVliTFl1T3o5RTY1Z3pSWDYwelg0Q3J5dFhOa29YN0tDR05hUzVRVkZrUmRkZHpUR3psd19wSEhOdXo3dG4wMjI1cDVmRjIzbHZ3WC12ZEMwRzRudTFtNWQzY1UtOFJiM2NwRTBlVDNrY3QyR0xCNUdjOEI5cWsxNUhmR1pTWXBPWmcxR0xfUDhjWlEtWHdKTFpwV3ZRcTRDZUpkbFNVR0hRSUZQUTQwX09OZVV0Sk5ZdzJJNHRxZTZubGxnaDFzVnhZWGJRN0ZUYkFEd01lLUlQeU5VNXpwQ210Rk5YOVR3bmdDN0hjTjJZNnU0Q2FVbjBWZVNKWXpxcjJVeXlsbHVkejh0OU52MF9NNzRvM1FYODBHaWJKZ25WZUFrdlkxSXJ3TWllYUtwQ3pWa19ScmN6bzRiZzVtU1BoVmpsVXBqSmkydElua3YyOTJTdmQ5WmVkOUZpTzBFSVNudHBYcEo1bHVXVzd6RTNTOTRNSUdtYWU4cmJVVEQwR3l6Uy1EOXpNY19LVWVITTZSZVFwQ0JDVzgzdGVucS0tanM5bkJwd01tOHFkMGJtSGlXc3p2SFdlaUx1Nm5QYkRHSzh2RFBoUmc5eUZReHZhUVpkUTV6bDFUTQ?oc=5",
           "media": "星島頭條",
           "published": "2026-11-11T23:45:00+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "dd384a540bdd",
-      "title": "商場驚現老鼠伏地 網民揣測：或挑食肆",
-      "summary": "商場驚現老鼠伏地 網民揣測：或挑食肆",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患"
-      ],
-      "priority": "高",
-      "priority_reason": "商場、食肆",
-      "districts": [],
-      "first_seen": "2026-11-11T19:44:58+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "商場驚現老鼠伏地 網民揣測：或挑食肆",
-          "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPYzQ3bW5UVGRSclF3RjEtVGZlNU9vOFBPZGRyTlZfenpHd0ZuQ0NzS0pUakhESTFDTlE3d2xzTTRnT1ItWUJ5eFJ6MUpfXzRBcUZIRDBSaGZnUnNZS3hIa3dlbnczdE9WWGItSm1zeTA2dEFrQlNBTlVpNmJScGdSV3dIMndST1J3QjREWXR3SzROVW9rV29XUmxJbU1FYVU4MndpYVpDa3ltUXhTbjNralNfY2tTNE1LS3Fnc1pMaUtpMDNadzRIUEoxbVZVb1BkUTZpQXNkbmdtVFZhLWlBRTliNE0zMFZIZUJ2T1VoVURoYTBQd3pWamNuN0JfRTluYllRTnNtU0Z1Tkg4TEVfZU91ZVpJXzFzYnN6YkZScmhNQ0JqcU50cXUwUE9jZ1hCNGVsazFqd2dHbnpVMThuenVNZzVFZDhNaUw5NHgzay03andCRjJ3OTJoVmFPQkx5M3Zwai16TXZhZEViSURJaUZ3?oc=5",
-          "media": "東方日報",
-          "published": "2026-11-11T19:44:58+00:00",
           "tier": "media"
         }
       ]

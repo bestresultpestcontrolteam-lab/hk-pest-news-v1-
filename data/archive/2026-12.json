@@ -2096,5 +2096,35 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-11-18T22:44:25.670546+00:00"
+  },
+  {
+    "id": "dd384a540bdd",
+    "title": "商場驚現老鼠伏地 網民揣測：或挑食肆",
+    "description": "",
+    "first_seen": "2026-11-11T19:44:58+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "商場驚現老鼠伏地 網民揣測：或挑食肆",
+        "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPYzQ3bW5UVGRSclF3RjEtVGZlNU9vOFBPZGRyTlZfenpHd0ZuQ0NzS0pUakhESTFDTlE3d2xzTTRnT1ItWUJ5eFJ6MUpfXzRBcUZIRDBSaGZnUnNZS3hIa3dlbnczdE9WWGItSm1zeTA2dEFrQlNBTlVpNmJScGdSV3dIMndST1J3QjREWXR3SzROVW9rV29XUmxJbU1FYVU4MndpYVpDa3ltUXhTbjNralNfY2tTNE1LS3Fnc1pMaUtpMDNadzRIUEoxbVZVb1BkUTZpQXNkbmdtVFZhLWlBRTliNE0zMFZIZUJ2T1VoVURoYTBQd3pWamNuN0JfRTluYllRTnNtU0Z1Tkg4TEVfZU91ZVpJXzFzYnN6YkZScmhNQ0JqcU50cXUwUE9jZ1hCNGVsazFqd2dHbnpVMThuenVNZzVFZDhNaUw5NHgzay03andCRjJ3OTJoVmFPQkx5M3Zwai16TXZhZEViSURJaUZ3?oc=5",
+        "media": "東方日報",
+        "published": "2026-11-11T19:44:58+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": null,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [],
+    "priority": "高",
+    "priority_reason": "商場、食肆",
+    "summary": "商場驚現老鼠伏地 網民揣測：或挑食肆",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-11-17T06:33:00.168405+00:00"
   }
 ]
