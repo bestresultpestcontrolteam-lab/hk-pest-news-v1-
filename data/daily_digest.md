@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-11）
 
-過去24小時共 12 個事件；高關注 4 個。
+過去24小時共 13 個事件；高關注 5 個。
 
 ## 【高】十一月份全港白紋伊蚊誘蚊器指數進一步回落
 - 類別：蚊患及病媒疾病、技術及藥劑、政府政策及執法；地區：未註明
@@ -22,6 +22,13 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/11/P2026121100364.htm)；[香港政府資訊中心](https://news.google.com/rss/articles/CBMickFVX3lxTE5jdUloazZQbDNlLXpoT29PU2FWZmdSQVF6Rno3aFg2Wml5TUxXNHM1dTY3UHQ4aVV6QVk2V04yYm1iZEpSMVUyclR4akVrYjdsNWM3aGZta1pyYWloQjVBSXZQWkpidDJKSmVFTTExTWlwUQ?oc=5)
+
+## 【高】衞生署過去一周錄得兩宗外地傳入登革熱個案 兩人曾到越南
+- 類別：蚊患及病媒疾病、政府政策及執法；地區：未註明
+- 摘要：衞生署過去一周錄得兩宗外地傳入登革熱個案 兩人曾到越南
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[香港電台新聞網](https://news.google.com/rss/articles/CBMib0FVX3lxTE9SRXV3R19TakZpbHdJbkZIMHdJM0IzaE1kS1hFclBZSnlVTm4tSXhWcEpEZTc0aWpGRDZxZXRtdDlFVUs2OEJaV1R2TUxOMjAybFpXVDhLa2JXZ3dmcml5MVNFNk5Xa1JZQVhHUnVKaw?oc=5)
 
 ## 【高】再錄兩宗傳入登革熱 患者均曾到訪越南
 - 類別：蚊患及病媒疾病；地區：未註明

@@ -1,5 +1,36 @@
 [
   {
+    "id": "f9db177b0445",
+    "title": "衞生署過去一周錄得兩宗外地傳入登革熱個案 兩人曾到越南",
+    "description": "",
+    "first_seen": "2026-12-11T11:23:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "衞生署過去一周錄得兩宗外地傳入登革熱個案 兩人曾到越南",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9SRXV3R19TakZpbHdJbkZIMHdJM0IzaE1kS1hFclBZSnlVTm4tSXhWcEpEZTc0aWpGRDZxZXRtdDlFVUs2OEJaV1R2TUxOMjAybFpXVDhLa2JXZ3dmcml5MVNFNk5Xa1JZQVhHUnVKaw?oc=5",
+        "media": "香港電台新聞網",
+        "published": "2026-12-11T11:23:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": "蚊患及病媒疾病",
+    "categories": [
+      "蚊患及病媒疾病",
+      "政府政策及執法"
+    ],
+    "districts": [],
+    "priority": "高",
+    "priority_reason": "登革熱",
+    "summary": "衞生署過去一周錄得兩宗外地傳入登革熱個案 兩人曾到越南",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-11T11:44:36.658830+00:00"
+  },
+  {
     "id": "d078674904d8",
     "title": "再錄兩宗傳入登革熱 患者均曾到訪越南",
     "description": "",
@@ -95,7 +126,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-11T09:58:14.749096+00:00"
+    "updated": "2026-12-11T11:44:36.658830+00:00"
   },
   {
     "id": "e76eeefb0241",
@@ -838,7 +869,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-11T09:58:14.749096+00:00"
+    "updated": "2026-12-11T11:44:36.658830+00:00"
   },
   {
     "id": "0165a10a6a49",
@@ -1468,7 +1499,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-11T09:58:14.749096+00:00"
+    "updated": "2026-12-11T11:44:36.658830+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -1569,7 +1600,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-11T09:58:14.749096+00:00"
+    "updated": "2026-12-11T11:44:36.658830+00:00"
   },
   {
     "id": "2f7460178350",
@@ -4023,7 +4054,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-11T09:58:14.749096+00:00"
+    "updated": "2026-12-11T11:44:36.658830+00:00"
   },
   {
     "id": "cd3b3ab7fb8e",
