@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T14:23:05.450546+00:00",
+  "generated": "2026-12-11T14:25:55.403352+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -70,323 +70,8 @@
       "lng": 114.25161
     }
   ],
-  "count": 39,
+  "count": 9,
   "items": [
-    {
-      "key": "e61c10efb8c6|olympian-city-1",
-      "id": "e61c10efb8c6",
-      "type": "sighting",
-      "mall_id": "olympian-city-1",
-      "mall_name": "奧海城一期",
-      "lat": 22.31803,
-      "lng": 114.15858,
-      "matched_keyword": "櫻桃街",
-      "title": "（有片）大角咀「老鼠樂園」原來是櫻桃街小園地？記者直擊多隻老鼠「跑酷」",
-      "summary": "（有片）大角咀「老鼠樂園」原來是櫻桃街小園地？記者直擊多隻老鼠「跑酷」",
-      "date": "2026-10-23T07:00:00+00:00",
-      "media": "香港文匯報",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFNkw3UHE4dTZoT3A2bUkzNkN2Umd6U2g0VGtDemg0RVg5NTVwdHEtMXZGY2d4dThWVWt6NDJUOXhlOXRvXzdCTXNuVWlwLUdHeGdHeXg0bjBKNEZDUTRMX0xDNnhUdVlubG1JUk5qLURPOG9aWWg4?oc=5",
-      "sources": [
-        {
-          "media": "香港文匯報",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFNkw3UHE4dTZoT3A2bUkzNkN2Umd6U2g0VGtDemg0RVg5NTVwdHEtMXZGY2d4dThWVWt6NDJUOXhlOXRvXzdCTXNuVWlwLUdHeGdHeXg0bjBKNEZDUTRMX0xDNnhUdVlubG1JUk5qLURPOG9aWWg4?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "e61c10efb8c6|olympian-city-2",
-      "id": "e61c10efb8c6",
-      "type": "sighting",
-      "mall_id": "olympian-city-2",
-      "mall_name": "奧海城二期",
-      "lat": 22.3172,
-      "lng": 114.1618,
-      "matched_keyword": "櫻桃街",
-      "title": "（有片）大角咀「老鼠樂園」原來是櫻桃街小園地？記者直擊多隻老鼠「跑酷」",
-      "summary": "（有片）大角咀「老鼠樂園」原來是櫻桃街小園地？記者直擊多隻老鼠「跑酷」",
-      "date": "2026-10-23T07:00:00+00:00",
-      "media": "香港文匯報",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFNkw3UHE4dTZoT3A2bUkzNkN2Umd6U2g0VGtDemg0RVg5NTVwdHEtMXZGY2d4dThWVWt6NDJUOXhlOXRvXzdCTXNuVWlwLUdHeGdHeXg0bjBKNEZDUTRMX0xDNnhUdVlubG1JUk5qLURPOG9aWWg4?oc=5",
-      "sources": [
-        {
-          "media": "香港文匯報",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFNkw3UHE4dTZoT3A2bUkzNkN2Umd6U2g0VGtDemg0RVg5NTVwdHEtMXZGY2d4dThWVWt6NDJUOXhlOXRvXzdCTXNuVWlwLUdHeGdHeXg0bjBKNEZDUTRMX0xDNnhUdVlubG1JUk5qLURPOG9aWWg4?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "e61c10efb8c6|olympian-city-3",
-      "id": "e61c10efb8c6",
-      "type": "sighting",
-      "mall_id": "olympian-city-3",
-      "mall_name": "奧海城三期",
-      "lat": 22.31578,
-      "lng": 114.16354,
-      "matched_keyword": "櫻桃街",
-      "title": "（有片）大角咀「老鼠樂園」原來是櫻桃街小園地？記者直擊多隻老鼠「跑酷」",
-      "summary": "（有片）大角咀「老鼠樂園」原來是櫻桃街小園地？記者直擊多隻老鼠「跑酷」",
-      "date": "2026-10-23T07:00:00+00:00",
-      "media": "香港文匯報",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFNkw3UHE4dTZoT3A2bUkzNkN2Umd6U2g0VGtDemg0RVg5NTVwdHEtMXZGY2d4dThWVWt6NDJUOXhlOXRvXzdCTXNuVWlwLUdHeGdHeXg0bjBKNEZDUTRMX0xDNnhUdVlubG1JUk5qLURPOG9aWWg4?oc=5",
-      "sources": [
-        {
-          "media": "香港文匯報",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFNkw3UHE4dTZoT3A2bUkzNkN2Umd6U2g0VGtDemg0RVg5NTVwdHEtMXZGY2d4dThWVWt6NDJUOXhlOXRvXzdCTXNuVWlwLUdHeGdHeXg0bjBKNEZDUTRMX0xDNnhUdVlubG1JUk5qLURPOG9aWWg4?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "9f049c9651c8|olympian-city-1",
-      "id": "9f049c9651c8",
-      "type": "sighting",
-      "mall_id": "olympian-city-1",
-      "mall_name": "奧海城一期",
-      "lat": 22.31803,
-      "lng": 114.15858,
-      "matched_keyword": "櫻桃街",
-      "title": "櫻桃街公園現鼠患食署要求承辦商治理- 香港仔",
-      "summary": "櫻桃街公園現鼠患食署要求承辦商治理- 香港仔",
-      "date": "2026-10-21T07:00:00+00:00",
-      "media": "香港文匯報",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WaVU0bEFoZFhrRFB0UjVUY3RRT0NseEthQ3p6Nl9qZ29TQUF1VXBUaHBLdnp3cGtKc2o2UzdpTDRucDRVUWZ4ZjB2cXNmTDE2ZDJESmJoSzIzQmsxRFROLTZ1dGpLT29COG5iYUNBRXhFVjdYSUw2RWR6TXg?oc=5",
-      "sources": [
-        {
-          "media": "香港文匯報",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WaVU0bEFoZFhrRFB0UjVUY3RRT0NseEthQ3p6Nl9qZ29TQUF1VXBUaHBLdnp3cGtKc2o2UzdpTDRucDRVUWZ4ZjB2cXNmTDE2ZDJESmJoSzIzQmsxRFROLTZ1dGpLT29COG5iYUNBRXhFVjdYSUw2RWR6TXg?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "9f049c9651c8|olympian-city-2",
-      "id": "9f049c9651c8",
-      "type": "sighting",
-      "mall_id": "olympian-city-2",
-      "mall_name": "奧海城二期",
-      "lat": 22.3172,
-      "lng": 114.1618,
-      "matched_keyword": "櫻桃街",
-      "title": "櫻桃街公園現鼠患食署要求承辦商治理- 香港仔",
-      "summary": "櫻桃街公園現鼠患食署要求承辦商治理- 香港仔",
-      "date": "2026-10-21T07:00:00+00:00",
-      "media": "香港文匯報",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WaVU0bEFoZFhrRFB0UjVUY3RRT0NseEthQ3p6Nl9qZ29TQUF1VXBUaHBLdnp3cGtKc2o2UzdpTDRucDRVUWZ4ZjB2cXNmTDE2ZDJESmJoSzIzQmsxRFROLTZ1dGpLT29COG5iYUNBRXhFVjdYSUw2RWR6TXg?oc=5",
-      "sources": [
-        {
-          "media": "香港文匯報",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WaVU0bEFoZFhrRFB0UjVUY3RRT0NseEthQ3p6Nl9qZ29TQUF1VXBUaHBLdnp3cGtKc2o2UzdpTDRucDRVUWZ4ZjB2cXNmTDE2ZDJESmJoSzIzQmsxRFROLTZ1dGpLT29COG5iYUNBRXhFVjdYSUw2RWR6TXg?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "9f049c9651c8|olympian-city-3",
-      "id": "9f049c9651c8",
-      "type": "sighting",
-      "mall_id": "olympian-city-3",
-      "mall_name": "奧海城三期",
-      "lat": 22.31578,
-      "lng": 114.16354,
-      "matched_keyword": "櫻桃街",
-      "title": "櫻桃街公園現鼠患食署要求承辦商治理- 香港仔",
-      "summary": "櫻桃街公園現鼠患食署要求承辦商治理- 香港仔",
-      "date": "2026-10-21T07:00:00+00:00",
-      "media": "香港文匯報",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WaVU0bEFoZFhrRFB0UjVUY3RRT0NseEthQ3p6Nl9qZ29TQUF1VXBUaHBLdnp3cGtKc2o2UzdpTDRucDRVUWZ4ZjB2cXNmTDE2ZDJESmJoSzIzQmsxRFROLTZ1dGpLT29COG5iYUNBRXhFVjdYSUw2RWR6TXg?oc=5",
-      "sources": [
-        {
-          "media": "香港文匯報",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WaVU0bEFoZFhrRFB0UjVUY3RRT0NseEthQ3p6Nl9qZ29TQUF1VXBUaHBLdnp3cGtKc2o2UzdpTDRucDRVUWZ4ZjB2cXNmTDE2ZDJESmJoSzIzQmsxRFROLTZ1dGpLT29COG5iYUNBRXhFVjdYSUw2RWR6TXg?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "142e6c13fad0|olympian-city-1",
-      "id": "142e6c13fad0",
-      "type": "sighting",
-      "mall_id": "olympian-city-1",
-      "mall_name": "奧海城一期",
-      "lat": 22.31803,
-      "lng": 114.15858,
-      "matched_keyword": "櫻桃街",
-      "title": "櫻桃街公園鼠患｜食環署再巡揭鼠蹤向承辦商發消除蟲鼠通知- 香港",
-      "summary": "櫻桃街公園鼠患｜食環署再巡揭鼠蹤向承辦商發消除蟲鼠通知- 香港",
-      "date": "2026-10-20T07:00:00+00:00",
-      "media": "香港文匯報",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81ZEtDeEhMcldzcXFpT0dINXdvWVQxODlZaGxweHdtdHhzX1VmdlBqTV9tWm1FVVZDb0ZTQUtldWxnY1Y2ME52TzQzdGlJdm5BTWVxZml4cDc5Z0ZlOVd2N1liTjdLNzBScXhhMkZOT1RMYUVIMVZz?oc=5",
-      "sources": [
-        {
-          "media": "香港文匯報",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81ZEtDeEhMcldzcXFpT0dINXdvWVQxODlZaGxweHdtdHhzX1VmdlBqTV9tWm1FVVZDb0ZTQUtldWxnY1Y2ME52TzQzdGlJdm5BTWVxZml4cDc5Z0ZlOVd2N1liTjdLNzBScXhhMkZOT1RMYUVIMVZz?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "142e6c13fad0|olympian-city-2",
-      "id": "142e6c13fad0",
-      "type": "sighting",
-      "mall_id": "olympian-city-2",
-      "mall_name": "奧海城二期",
-      "lat": 22.3172,
-      "lng": 114.1618,
-      "matched_keyword": "櫻桃街",
-      "title": "櫻桃街公園鼠患｜食環署再巡揭鼠蹤向承辦商發消除蟲鼠通知- 香港",
-      "summary": "櫻桃街公園鼠患｜食環署再巡揭鼠蹤向承辦商發消除蟲鼠通知- 香港",
-      "date": "2026-10-20T07:00:00+00:00",
-      "media": "香港文匯報",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81ZEtDeEhMcldzcXFpT0dINXdvWVQxODlZaGxweHdtdHhzX1VmdlBqTV9tWm1FVVZDb0ZTQUtldWxnY1Y2ME52TzQzdGlJdm5BTWVxZml4cDc5Z0ZlOVd2N1liTjdLNzBScXhhMkZOT1RMYUVIMVZz?oc=5",
-      "sources": [
-        {
-          "media": "香港文匯報",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81ZEtDeEhMcldzcXFpT0dINXdvWVQxODlZaGxweHdtdHhzX1VmdlBqTV9tWm1FVVZDb0ZTQUtldWxnY1Y2ME52TzQzdGlJdm5BTWVxZml4cDc5Z0ZlOVd2N1liTjdLNzBScXhhMkZOT1RMYUVIMVZz?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "142e6c13fad0|olympian-city-3",
-      "id": "142e6c13fad0",
-      "type": "sighting",
-      "mall_id": "olympian-city-3",
-      "mall_name": "奧海城三期",
-      "lat": 22.31578,
-      "lng": 114.16354,
-      "matched_keyword": "櫻桃街",
-      "title": "櫻桃街公園鼠患｜食環署再巡揭鼠蹤向承辦商發消除蟲鼠通知- 香港",
-      "summary": "櫻桃街公園鼠患｜食環署再巡揭鼠蹤向承辦商發消除蟲鼠通知- 香港",
-      "date": "2026-10-20T07:00:00+00:00",
-      "media": "香港文匯報",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81ZEtDeEhMcldzcXFpT0dINXdvWVQxODlZaGxweHdtdHhzX1VmdlBqTV9tWm1FVVZDb0ZTQUtldWxnY1Y2ME52TzQzdGlJdm5BTWVxZml4cDc5Z0ZlOVd2N1liTjdLNzBScXhhMkZOT1RMYUVIMVZz?oc=5",
-      "sources": [
-        {
-          "media": "香港文匯報",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81ZEtDeEhMcldzcXFpT0dINXdvWVQxODlZaGxweHdtdHhzX1VmdlBqTV9tWm1FVVZDb0ZTQUtldWxnY1Y2ME52TzQzdGlJdm5BTWVxZml4cDc5Z0ZlOVd2N1liTjdLNzBScXhhMkZOT1RMYUVIMVZz?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "71f3a173c161|olympian-city-1",
-      "id": "71f3a173c161",
-      "type": "inspection",
-      "mall_id": "olympian-city-1",
-      "mall_name": "奧海城一期",
-      "lat": 22.31803,
-      "lng": 114.15858,
-      "matched_keyword": "櫻桃街",
-      "title": "櫻桃街公園鼠患｜食環署：巡查見鼠跡鼠洞 責成承辦商2周內處理",
-      "summary": "櫻桃街公園鼠患｜食環署：巡查見鼠跡鼠洞 責成承辦商2周內處理",
-      "date": "2026-10-20T07:00:00+00:00",
-      "media": "香港01",
-      "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPcS1MNlNXVnEtbXE1NkVBNmRvSTlwZlJjRE5lRlBfN0VneFdidHlRdzhzUXE1MEdDT3VnV2hHbWZid0xtT202Uk1nTTNCZ3Jaa05Yd19DZ2lJdGlqZFg5ZUt5QVV5ckFId3BpdVItWTNkV1A3b0tJYzhMaUN6WF9FdHNWMmd0UjV3dTVUV2didWJCM19mSWpzRi1LQXZPU2NwWFhIOHBDeFp5d3IxV05FdzNnVVQwdTk0ekR5MU4wMXdOdHRhNnJaVWwtS3B3WjZhbVNUZjhwVmJieTZMZFpmVFNWNm5TTXhRNk5sM01sdlIwMm1JV3JjV0RBQ0M0dFhPb1hMTDZyVWs0Z0Z0WGtpWTc3R0RJSzVaQzhleXdiV3lxcEZUakcyNmxyNDRMVVJuYW9DTHczTzBMVE9nTU9DSjZIdWhTdHNxckt0clVyUUJkb25jS2lWMk1DbjlPcW9CLXlORkpZOVR0SWRYdjRGbWlNSjRVUGtKSkFBZXVOMXZPd3ZQTThjalE0R09RSUYxczZncnh3N3JIN2s?oc=5",
-      "sources": [
-        {
-          "media": "香港01",
-          "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPcS1MNlNXVnEtbXE1NkVBNmRvSTlwZlJjRE5lRlBfN0VneFdidHlRdzhzUXE1MEdDT3VnV2hHbWZid0xtT202Uk1nTTNCZ3Jaa05Yd19DZ2lJdGlqZFg5ZUt5QVV5ckFId3BpdVItWTNkV1A3b0tJYzhMaUN6WF9FdHNWMmd0UjV3dTVUV2didWJCM19mSWpzRi1LQXZPU2NwWFhIOHBDeFp5d3IxV05FdzNnVVQwdTk0ekR5MU4wMXdOdHRhNnJaVWwtS3B3WjZhbVNUZjhwVmJieTZMZFpmVFNWNm5TTXhRNk5sM01sdlIwMm1JV3JjV0RBQ0M0dFhPb1hMTDZyVWs0Z0Z0WGtpWTc3R0RJSzVaQzhleXdiV3lxcEZUakcyNmxyNDRMVVJuYW9DTHczTzBMVE9nTU9DSjZIdWhTdHNxckt0clVyUUJkb25jS2lWMk1DbjlPcW9CLXlORkpZOVR0SWRYdjRGbWlNSjRVUGtKSkFBZXVOMXZPd3ZQTThjalE0R09RSUYxczZncnh3N3JIN2s?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "71f3a173c161|olympian-city-2",
-      "id": "71f3a173c161",
-      "type": "inspection",
-      "mall_id": "olympian-city-2",
-      "mall_name": "奧海城二期",
-      "lat": 22.3172,
-      "lng": 114.1618,
-      "matched_keyword": "櫻桃街",
-      "title": "櫻桃街公園鼠患｜食環署：巡查見鼠跡鼠洞 責成承辦商2周內處理",
-      "summary": "櫻桃街公園鼠患｜食環署：巡查見鼠跡鼠洞 責成承辦商2周內處理",
-      "date": "2026-10-20T07:00:00+00:00",
-      "media": "香港01",
-      "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPcS1MNlNXVnEtbXE1NkVBNmRvSTlwZlJjRE5lRlBfN0VneFdidHlRdzhzUXE1MEdDT3VnV2hHbWZid0xtT202Uk1nTTNCZ3Jaa05Yd19DZ2lJdGlqZFg5ZUt5QVV5ckFId3BpdVItWTNkV1A3b0tJYzhMaUN6WF9FdHNWMmd0UjV3dTVUV2didWJCM19mSWpzRi1LQXZPU2NwWFhIOHBDeFp5d3IxV05FdzNnVVQwdTk0ekR5MU4wMXdOdHRhNnJaVWwtS3B3WjZhbVNUZjhwVmJieTZMZFpmVFNWNm5TTXhRNk5sM01sdlIwMm1JV3JjV0RBQ0M0dFhPb1hMTDZyVWs0Z0Z0WGtpWTc3R0RJSzVaQzhleXdiV3lxcEZUakcyNmxyNDRMVVJuYW9DTHczTzBMVE9nTU9DSjZIdWhTdHNxckt0clVyUUJkb25jS2lWMk1DbjlPcW9CLXlORkpZOVR0SWRYdjRGbWlNSjRVUGtKSkFBZXVOMXZPd3ZQTThjalE0R09RSUYxczZncnh3N3JIN2s?oc=5",
-      "sources": [
-        {
-          "media": "香港01",
-          "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPcS1MNlNXVnEtbXE1NkVBNmRvSTlwZlJjRE5lRlBfN0VneFdidHlRdzhzUXE1MEdDT3VnV2hHbWZid0xtT202Uk1nTTNCZ3Jaa05Yd19DZ2lJdGlqZFg5ZUt5QVV5ckFId3BpdVItWTNkV1A3b0tJYzhMaUN6WF9FdHNWMmd0UjV3dTVUV2didWJCM19mSWpzRi1LQXZPU2NwWFhIOHBDeFp5d3IxV05FdzNnVVQwdTk0ekR5MU4wMXdOdHRhNnJaVWwtS3B3WjZhbVNUZjhwVmJieTZMZFpmVFNWNm5TTXhRNk5sM01sdlIwMm1JV3JjV0RBQ0M0dFhPb1hMTDZyVWs0Z0Z0WGtpWTc3R0RJSzVaQzhleXdiV3lxcEZUakcyNmxyNDRMVVJuYW9DTHczTzBMVE9nTU9DSjZIdWhTdHNxckt0clVyUUJkb25jS2lWMk1DbjlPcW9CLXlORkpZOVR0SWRYdjRGbWlNSjRVUGtKSkFBZXVOMXZPd3ZQTThjalE0R09RSUYxczZncnh3N3JIN2s?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "71f3a173c161|olympian-city-3",
-      "id": "71f3a173c161",
-      "type": "inspection",
-      "mall_id": "olympian-city-3",
-      "mall_name": "奧海城三期",
-      "lat": 22.31578,
-      "lng": 114.16354,
-      "matched_keyword": "櫻桃街",
-      "title": "櫻桃街公園鼠患｜食環署：巡查見鼠跡鼠洞 責成承辦商2周內處理",
-      "summary": "櫻桃街公園鼠患｜食環署：巡查見鼠跡鼠洞 責成承辦商2周內處理",
-      "date": "2026-10-20T07:00:00+00:00",
-      "media": "香港01",
-      "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPcS1MNlNXVnEtbXE1NkVBNmRvSTlwZlJjRE5lRlBfN0VneFdidHlRdzhzUXE1MEdDT3VnV2hHbWZid0xtT202Uk1nTTNCZ3Jaa05Yd19DZ2lJdGlqZFg5ZUt5QVV5ckFId3BpdVItWTNkV1A3b0tJYzhMaUN6WF9FdHNWMmd0UjV3dTVUV2didWJCM19mSWpzRi1LQXZPU2NwWFhIOHBDeFp5d3IxV05FdzNnVVQwdTk0ekR5MU4wMXdOdHRhNnJaVWwtS3B3WjZhbVNUZjhwVmJieTZMZFpmVFNWNm5TTXhRNk5sM01sdlIwMm1JV3JjV0RBQ0M0dFhPb1hMTDZyVWs0Z0Z0WGtpWTc3R0RJSzVaQzhleXdiV3lxcEZUakcyNmxyNDRMVVJuYW9DTHczTzBMVE9nTU9DSjZIdWhTdHNxckt0clVyUUJkb25jS2lWMk1DbjlPcW9CLXlORkpZOVR0SWRYdjRGbWlNSjRVUGtKSkFBZXVOMXZPd3ZQTThjalE0R09RSUYxczZncnh3N3JIN2s?oc=5",
-      "sources": [
-        {
-          "media": "香港01",
-          "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPcS1MNlNXVnEtbXE1NkVBNmRvSTlwZlJjRE5lRlBfN0VneFdidHlRdzhzUXE1MEdDT3VnV2hHbWZid0xtT202Uk1nTTNCZ3Jaa05Yd19DZ2lJdGlqZFg5ZUt5QVV5ckFId3BpdVItWTNkV1A3b0tJYzhMaUN6WF9FdHNWMmd0UjV3dTVUV2didWJCM19mSWpzRi1LQXZPU2NwWFhIOHBDeFp5d3IxV05FdzNnVVQwdTk0ekR5MU4wMXdOdHRhNnJaVWwtS3B3WjZhbVNUZjhwVmJieTZMZFpmVFNWNm5TTXhRNk5sM01sdlIwMm1JV3JjV0RBQ0M0dFhPb1hMTDZyVWs0Z0Z0WGtpWTc3R0RJSzVaQzhleXdiV3lxcEZUakcyNmxyNDRMVVJuYW9DTHczTzBMVE9nTU9DSjZIdWhTdHNxckt0clVyUUJkb25jS2lWMk1DbjlPcW9CLXlORkpZOVR0SWRYdjRGbWlNSjRVUGtKSkFBZXVOMXZPd3ZQTThjalE0R09RSUYxczZncnh3N3JIN2s?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "8368245b5306|olympian-city-1",
-      "id": "8368245b5306",
-      "type": "sighting",
-      "mall_id": "olympian-city-1",
-      "mall_name": "奧海城一期",
-      "lat": 22.31803,
-      "lng": 114.15858,
-      "matched_keyword": "櫻桃街",
-      "title": "櫻桃街公園鼠患｜食環兩日兩巡查揭鼠蹤促治理 籲場地管理者不能依賴食環",
-      "summary": "櫻桃街公園鼠患｜食環兩日兩巡查揭鼠蹤促治理 籲場地管理者不能依賴食環",
-      "date": "2026-10-20T07:00:00+00:00",
-      "media": "星島頭條",
-      "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxQVUMzS25rSzJiemVDMHEtaWVacDhHcjdJOXRBWUwyV2JMdDZQTEdaaFhOaUxxNy1Yd3l6b3ZNXzNzcXkwMGhYWmZVZlVWZHVTVUhkSGlXRF9Ubnh1eUZfajRBZlhhczJfNGJ6dExYeUhBN3BiQ1kyQkwxZzdxSmNNVnc4V2dUdnJ4a3pfeWlQTTNmQ1dxSVdPRTEyUkNrOXFTMEZuV0xEd2hWYV9GdVNsbEM0UUxWdm00SWp5V1YyNGlrQWM5azFGdkxvWFBGSUR1ZDRnTGdVWXk5T0tPT1RGWTE0WTJmVUVQUVlpT1dUb3R4Rk5CejRFQUd6a0N0azZBVXEtZDZQRXk0Rzd4NXpTOHAtcnNPWl9tXzhhVlM4SXVDUEdxQ25Db0JTME5KWnlndzBHbHhEbE81QmtabG05eVRXblM1ZXNDdS1EeWdlS2dwVVUwMVhrd0xjemZfZkU5M0VoVVJKOFVGNjJJcFZtb0QwYWRvbkg2LXFHVXgzYmhMbVh2X0FBOGxjNDY4M2ZLVkU4cHlINGljZ1djMGJrMnlobkdxZVJteWo2cDZTSnEtdkVPT29NeExmWFYtRHlNRWNoclVQMXRKZTFZMmVYaDlzYVgxU3NSVlpubDR4bw?oc=5",
-      "sources": [
-        {
-          "media": "星島頭條",
-          "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxQVUMzS25rSzJiemVDMHEtaWVacDhHcjdJOXRBWUwyV2JMdDZQTEdaaFhOaUxxNy1Yd3l6b3ZNXzNzcXkwMGhYWmZVZlVWZHVTVUhkSGlXRF9Ubnh1eUZfajRBZlhhczJfNGJ6dExYeUhBN3BiQ1kyQkwxZzdxSmNNVnc4V2dUdnJ4a3pfeWlQTTNmQ1dxSVdPRTEyUkNrOXFTMEZuV0xEd2hWYV9GdVNsbEM0UUxWdm00SWp5V1YyNGlrQWM5azFGdkxvWFBGSUR1ZDRnTGdVWXk5T0tPT1RGWTE0WTJmVUVQUVlpT1dUb3R4Rk5CejRFQUd6a0N0azZBVXEtZDZQRXk0Rzd4NXpTOHAtcnNPWl9tXzhhVlM4SXVDUEdxQ25Db0JTME5KWnlndzBHbHhEbE81QmtabG05eVRXblM1ZXNDdS1EeWdlS2dwVVUwMVhrd0xjemZfZkU5M0VoVVJKOFVGNjJJcFZtb0QwYWRvbkg2LXFHVXgzYmhMbVh2X0FBOGxjNDY4M2ZLVkU4cHlINGljZ1djMGJrMnlobkdxZVJteWo2cDZTSnEtdkVPT29NeExmWFYtRHlNRWNoclVQMXRKZTFZMmVYaDlzYVgxU3NSVlpubDR4bw?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "8368245b5306|olympian-city-2",
-      "id": "8368245b5306",
-      "type": "sighting",
-      "mall_id": "olympian-city-2",
-      "mall_name": "奧海城二期",
-      "lat": 22.3172,
-      "lng": 114.1618,
-      "matched_keyword": "櫻桃街",
-      "title": "櫻桃街公園鼠患｜食環兩日兩巡查揭鼠蹤促治理 籲場地管理者不能依賴食環",
-      "summary": "櫻桃街公園鼠患｜食環兩日兩巡查揭鼠蹤促治理 籲場地管理者不能依賴食環",
-      "date": "2026-10-20T07:00:00+00:00",
-      "media": "星島頭條",
-      "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxQVUMzS25rSzJiemVDMHEtaWVacDhHcjdJOXRBWUwyV2JMdDZQTEdaaFhOaUxxNy1Yd3l6b3ZNXzNzcXkwMGhYWmZVZlVWZHVTVUhkSGlXRF9Ubnh1eUZfajRBZlhhczJfNGJ6dExYeUhBN3BiQ1kyQkwxZzdxSmNNVnc4V2dUdnJ4a3pfeWlQTTNmQ1dxSVdPRTEyUkNrOXFTMEZuV0xEd2hWYV9GdVNsbEM0UUxWdm00SWp5V1YyNGlrQWM5azFGdkxvWFBGSUR1ZDRnTGdVWXk5T0tPT1RGWTE0WTJmVUVQUVlpT1dUb3R4Rk5CejRFQUd6a0N0azZBVXEtZDZQRXk0Rzd4NXpTOHAtcnNPWl9tXzhhVlM4SXVDUEdxQ25Db0JTME5KWnlndzBHbHhEbE81QmtabG05eVRXblM1ZXNDdS1EeWdlS2dwVVUwMVhrd0xjemZfZkU5M0VoVVJKOFVGNjJJcFZtb0QwYWRvbkg2LXFHVXgzYmhMbVh2X0FBOGxjNDY4M2ZLVkU4cHlINGljZ1djMGJrMnlobkdxZVJteWo2cDZTSnEtdkVPT29NeExmWFYtRHlNRWNoclVQMXRKZTFZMmVYaDlzYVgxU3NSVlpubDR4bw?oc=5",
-      "sources": [
-        {
-          "media": "星島頭條",
-          "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxQVUMzS25rSzJiemVDMHEtaWVacDhHcjdJOXRBWUwyV2JMdDZQTEdaaFhOaUxxNy1Yd3l6b3ZNXzNzcXkwMGhYWmZVZlVWZHVTVUhkSGlXRF9Ubnh1eUZfajRBZlhhczJfNGJ6dExYeUhBN3BiQ1kyQkwxZzdxSmNNVnc4V2dUdnJ4a3pfeWlQTTNmQ1dxSVdPRTEyUkNrOXFTMEZuV0xEd2hWYV9GdVNsbEM0UUxWdm00SWp5V1YyNGlrQWM5azFGdkxvWFBGSUR1ZDRnTGdVWXk5T0tPT1RGWTE0WTJmVUVQUVlpT1dUb3R4Rk5CejRFQUd6a0N0azZBVXEtZDZQRXk0Rzd4NXpTOHAtcnNPWl9tXzhhVlM4SXVDUEdxQ25Db0JTME5KWnlndzBHbHhEbE81QmtabG05eVRXblM1ZXNDdS1EeWdlS2dwVVUwMVhrd0xjemZfZkU5M0VoVVJKOFVGNjJJcFZtb0QwYWRvbkg2LXFHVXgzYmhMbVh2X0FBOGxjNDY4M2ZLVkU4cHlINGljZ1djMGJrMnlobkdxZVJteWo2cDZTSnEtdkVPT29NeExmWFYtRHlNRWNoclVQMXRKZTFZMmVYaDlzYVgxU3NSVlpubDR4bw?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "8368245b5306|olympian-city-3",
-      "id": "8368245b5306",
-      "type": "sighting",
-      "mall_id": "olympian-city-3",
-      "mall_name": "奧海城三期",
-      "lat": 22.31578,
-      "lng": 114.16354,
-      "matched_keyword": "櫻桃街",
-      "title": "櫻桃街公園鼠患｜食環兩日兩巡查揭鼠蹤促治理 籲場地管理者不能依賴食環",
-      "summary": "櫻桃街公園鼠患｜食環兩日兩巡查揭鼠蹤促治理 籲場地管理者不能依賴食環",
-      "date": "2026-10-20T07:00:00+00:00",
-      "media": "星島頭條",
-      "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxQVUMzS25rSzJiemVDMHEtaWVacDhHcjdJOXRBWUwyV2JMdDZQTEdaaFhOaUxxNy1Yd3l6b3ZNXzNzcXkwMGhYWmZVZlVWZHVTVUhkSGlXRF9Ubnh1eUZfajRBZlhhczJfNGJ6dExYeUhBN3BiQ1kyQkwxZzdxSmNNVnc4V2dUdnJ4a3pfeWlQTTNmQ1dxSVdPRTEyUkNrOXFTMEZuV0xEd2hWYV9GdVNsbEM0UUxWdm00SWp5V1YyNGlrQWM5azFGdkxvWFBGSUR1ZDRnTGdVWXk5T0tPT1RGWTE0WTJmVUVQUVlpT1dUb3R4Rk5CejRFQUd6a0N0azZBVXEtZDZQRXk0Rzd4NXpTOHAtcnNPWl9tXzhhVlM4SXVDUEdxQ25Db0JTME5KWnlndzBHbHhEbE81QmtabG05eVRXblM1ZXNDdS1EeWdlS2dwVVUwMVhrd0xjemZfZkU5M0VoVVJKOFVGNjJJcFZtb0QwYWRvbkg2LXFHVXgzYmhMbVh2X0FBOGxjNDY4M2ZLVkU4cHlINGljZ1djMGJrMnlobkdxZVJteWo2cDZTSnEtdkVPT29NeExmWFYtRHlNRWNoclVQMXRKZTFZMmVYaDlzYVgxU3NSVlpubDR4bw?oc=5",
-      "sources": [
-        {
-          "media": "星島頭條",
-          "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxQVUMzS25rSzJiemVDMHEtaWVacDhHcjdJOXRBWUwyV2JMdDZQTEdaaFhOaUxxNy1Yd3l6b3ZNXzNzcXkwMGhYWmZVZlVWZHVTVUhkSGlXRF9Ubnh1eUZfajRBZlhhczJfNGJ6dExYeUhBN3BiQ1kyQkwxZzdxSmNNVnc4V2dUdnJ4a3pfeWlQTTNmQ1dxSVdPRTEyUkNrOXFTMEZuV0xEd2hWYV9GdVNsbEM0UUxWdm00SWp5V1YyNGlrQWM5azFGdkxvWFBGSUR1ZDRnTGdVWXk5T0tPT1RGWTE0WTJmVUVQUVlpT1dUb3R4Rk5CejRFQUd6a0N0azZBVXEtZDZQRXk0Rzd4NXpTOHAtcnNPWl9tXzhhVlM4SXVDUEdxQ25Db0JTME5KWnlndzBHbHhEbE81QmtabG05eVRXblM1ZXNDdS1EeWdlS2dwVVUwMVhrd0xjemZfZkU5M0VoVVJKOFVGNjJJcFZtb0QwYWRvbkg2LXFHVXgzYmhMbVh2X0FBOGxjNDY4M2ZLVkU4cHlINGljZ1djMGJrMnlobkdxZVJteWo2cDZTSnEtdkVPT29NeExmWFYtRHlNRWNoclVQMXRKZTFZMmVYaDlzYVgxU3NSVlpubDR4bw?oc=5"
-        }
-      ]
-    },
     {
       "key": "7ed82496a622|olympian-city-1",
       "id": "7ed82496a622",
@@ -406,7 +91,8 @@
           "media": "星島頭條",
           "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxNMmNTZ0pjUFc5eVgxYm1kaUVEa2xiTGJ5Mko4aVQxNkVLOVhYVUR4UTg1UWozX29XRlZWb2VTX01ndC05TU5yVE9PNktwZmpnTjVtLTdZV0RuemgxaVZGcjByWXJpRVZnM3ZxYjV6MFNLX1FCb3o0Nmg3ZFNUVVFvanI1UHVoN3cyYmJ3aUt6ckZySENvUkZsdWFicnB3azkyeGQ0MkJiS1I1TkJfX3lraUdUNnZ3eTZjMTc3SmhiYWNSM2ttM1FDcTN0ZndvWk1halVJNUxOcURjWDdEdVQ1bjdaaXREcUtfeVNYeVZvTzM1MGFyWk85VzNMSGNwdmp0Tmd5SVp2bVBmd2pId2lrOEZlVTliM0xsd2dtcmJpNnV2RXp1SWZLeFdrS01FdjBIeG16XzBGTmVLanVNckttSlREZlVQUk05RmNFZ2thSWhMNXV1YkF5dlVWOHZ5bGV1bXkwY3BWUmtLclJXNUNrVUhFeXV3YUFJWWJCNXJNNW9SUmpaVjNHSFJnU2pSTVgybUV5TWktQzItcDI2Y3dZMXp6cw?oc=5"
         }
-      ]
+      ],
+      "report_count": 1
     },
     {
       "key": "7ed82496a622|olympian-city-2",
@@ -427,7 +113,8 @@
           "media": "星島頭條",
           "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxNMmNTZ0pjUFc5eVgxYm1kaUVEa2xiTGJ5Mko4aVQxNkVLOVhYVUR4UTg1UWozX29XRlZWb2VTX01ndC05TU5yVE9PNktwZmpnTjVtLTdZV0RuemgxaVZGcjByWXJpRVZnM3ZxYjV6MFNLX1FCb3o0Nmg3ZFNUVVFvanI1UHVoN3cyYmJ3aUt6ckZySENvUkZsdWFicnB3azkyeGQ0MkJiS1I1TkJfX3lraUdUNnZ3eTZjMTc3SmhiYWNSM2ttM1FDcTN0ZndvWk1halVJNUxOcURjWDdEdVQ1bjdaaXREcUtfeVNYeVZvTzM1MGFyWk85VzNMSGNwdmp0Tmd5SVp2bVBmd2pId2lrOEZlVTliM0xsd2dtcmJpNnV2RXp1SWZLeFdrS01FdjBIeG16XzBGTmVLanVNckttSlREZlVQUk05RmNFZ2thSWhMNXV1YkF5dlVWOHZ5bGV1bXkwY3BWUmtLclJXNUNrVUhFeXV3YUFJWWJCNXJNNW9SUmpaVjNHSFJnU2pSTVgybUV5TWktQzItcDI2Y3dZMXp6cw?oc=5"
         }
-      ]
+      ],
+      "report_count": 1
     },
     {
       "key": "7ed82496a622|olympian-city-3",
@@ -448,7 +135,8 @@
           "media": "星島頭條",
           "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxNMmNTZ0pjUFc5eVgxYm1kaUVEa2xiTGJ5Mko4aVQxNkVLOVhYVUR4UTg1UWozX29XRlZWb2VTX01ndC05TU5yVE9PNktwZmpnTjVtLTdZV0RuemgxaVZGcjByWXJpRVZnM3ZxYjV6MFNLX1FCb3o0Nmg3ZFNUVVFvanI1UHVoN3cyYmJ3aUt6ckZySENvUkZsdWFicnB3azkyeGQ0MkJiS1I1TkJfX3lraUdUNnZ3eTZjMTc3SmhiYWNSM2ttM1FDcTN0ZndvWk1halVJNUxOcURjWDdEdVQ1bjdaaXREcUtfeVNYeVZvTzM1MGFyWk85VzNMSGNwdmp0Tmd5SVp2bVBmd2pId2lrOEZlVTliM0xsd2dtcmJpNnV2RXp1SWZLeFdrS01FdjBIeG16XzBGTmVLanVNckttSlREZlVQUk05RmNFZ2thSWhMNXV1YkF5dlVWOHZ5bGV1bXkwY3BWUmtLclJXNUNrVUhFeXV3YUFJWWJCNXJNNW9SUmpaVjNHSFJnU2pSTVgybUV5TWktQzItcDI2Y3dZMXp6cw?oc=5"
         }
-      ]
+      ],
+      "report_count": 1
     },
     {
       "key": "fbf83ee50d4e|olympian-city-1",
@@ -468,8 +156,21 @@
         {
           "media": "TVB",
           "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPaXFtQk94YWFoX2ljM08yQ1RvVDdSLTNlVUNTbHZlalBROFJ1Y1pyY2JjQTVWWWcta2x3Zm1rdkZRczBfenM5RTlIYTF5MG1ENWZoYXM5OFpCTUc5aDNFX3JTSmphNVp3Qm5TVlJsQkVtWE4wUUY5cElMMVpmWnBsUG14RjdDb1RVNXJuV0VQTGI3eWs0ZGpTMl9JX2xmckg4TmxfNzZZSzJLOFFwUVdnREc2MlNzc0lnR2M4ZzN1NElRYWhJaTdWSXdIaXlNeU1tZWxYVkRzT0wtTEx1TFZ1UTZBTDhLd0ZUOVBSUHhGNHZOdVNlRzB6Z3VCRGY3MmxyRXZIU1YyR1NkbVBhTGdZLXpaclMtQVVJeXJNbEMyRXJsSm1yTXhIeWlNTWp3dDFMWEdZYUxSZFl3OHlFR0ZCZWpKMDJHSGp3MmVkbllUTGFHWHNBYWhNb1N5VQ?oc=5"
+        },
+        {
+          "media": "i-CABLE",
+          "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNb1NDUFQxSHJlRGdvTTFHcXBFNkwwZW9qSEFKQURSSmJlbzh2ajJDV0hxOHFDMnprcFp1WjJCVDNCZVpxMDZkRkc0djVmclJRTFVFUkxLOHRSU1VOWmhlcUIydHNRcERpM0hfVHR4U3U2ajBjbkxSbUc2bGQ1WC1BTVR1UV84QjZnbExfLU9Xc3BuRHdIYldBTVAzdUpZSHRSemQ3eURrVnoxSThka0E5VzFGXzUxeFlwY1BoZjRqT1NIc3JzWEdJSFhyNFRGenY5RGtJd2RRVHlzQlEwZnNzR1pPR1NDTnpCSE1vQjEzRkswcmxMbjNpbHRFQ0VBVFBJSGp3YnVKd0MxMkJIcFRkWHE5YXNzU09DRS1WR29qYlc4c2tLTUJQV1dVT1RxdTdPSW1xYkkzTk43emZnZjUzSF9qN2ItYlVFLW4zaTJuLXZING5nZ3h1Q3hmdmlpN1E?oc=5"
+        },
+        {
+          "media": "AM730",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01dW1LYVJtY2txd1dkMC1KTVVYdFlLMHNOVWFHLXg5eTdvRHhyWkRXUzNjS2VkZ2EtblBrUUViRHZLN3RsdHZsa1BGd01rVXJ5MHc?oc=5"
+        },
+        {
+          "media": "香港文匯報",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFNkw3UHE4dTZoT3A2bUkzNkN2Umd6U2g0VGtDemg0RVg5NTVwdHEtMXZGY2d4dThWVWt6NDJUOXhlOXRvXzdCTXNuVWlwLUdHeGdHeXg0bjBKNEZDUTRMX0xDNnhUdVlubG1JUk5qLURPOG9aWWg4?oc=5"
         }
-      ]
+      ],
+      "report_count": 4
     },
     {
       "key": "fbf83ee50d4e|olympian-city-2",
@@ -489,8 +190,21 @@
         {
           "media": "TVB",
           "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPaXFtQk94YWFoX2ljM08yQ1RvVDdSLTNlVUNTbHZlalBROFJ1Y1pyY2JjQTVWWWcta2x3Zm1rdkZRczBfenM5RTlIYTF5MG1ENWZoYXM5OFpCTUc5aDNFX3JTSmphNVp3Qm5TVlJsQkVtWE4wUUY5cElMMVpmWnBsUG14RjdDb1RVNXJuV0VQTGI3eWs0ZGpTMl9JX2xmckg4TmxfNzZZSzJLOFFwUVdnREc2MlNzc0lnR2M4ZzN1NElRYWhJaTdWSXdIaXlNeU1tZWxYVkRzT0wtTEx1TFZ1UTZBTDhLd0ZUOVBSUHhGNHZOdVNlRzB6Z3VCRGY3MmxyRXZIU1YyR1NkbVBhTGdZLXpaclMtQVVJeXJNbEMyRXJsSm1yTXhIeWlNTWp3dDFMWEdZYUxSZFl3OHlFR0ZCZWpKMDJHSGp3MmVkbllUTGFHWHNBYWhNb1N5VQ?oc=5"
+        },
+        {
+          "media": "i-CABLE",
+          "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNb1NDUFQxSHJlRGdvTTFHcXBFNkwwZW9qSEFKQURSSmJlbzh2ajJDV0hxOHFDMnprcFp1WjJCVDNCZVpxMDZkRkc0djVmclJRTFVFUkxLOHRSU1VOWmhlcUIydHNRcERpM0hfVHR4U3U2ajBjbkxSbUc2bGQ1WC1BTVR1UV84QjZnbExfLU9Xc3BuRHdIYldBTVAzdUpZSHRSemQ3eURrVnoxSThka0E5VzFGXzUxeFlwY1BoZjRqT1NIc3JzWEdJSFhyNFRGenY5RGtJd2RRVHlzQlEwZnNzR1pPR1NDTnpCSE1vQjEzRkswcmxMbjNpbHRFQ0VBVFBJSGp3YnVKd0MxMkJIcFRkWHE5YXNzU09DRS1WR29qYlc4c2tLTUJQV1dVT1RxdTdPSW1xYkkzTk43emZnZjUzSF9qN2ItYlVFLW4zaTJuLXZING5nZ3h1Q3hmdmlpN1E?oc=5"
+        },
+        {
+          "media": "AM730",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01dW1LYVJtY2txd1dkMC1KTVVYdFlLMHNOVWFHLXg5eTdvRHhyWkRXUzNjS2VkZ2EtblBrUUViRHZLN3RsdHZsa1BGd01rVXJ5MHc?oc=5"
+        },
+        {
+          "media": "香港文匯報",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFNkw3UHE4dTZoT3A2bUkzNkN2Umd6U2g0VGtDemg0RVg5NTVwdHEtMXZGY2d4dThWVWt6NDJUOXhlOXRvXzdCTXNuVWlwLUdHeGdHeXg0bjBKNEZDUTRMX0xDNnhUdVlubG1JUk5qLURPOG9aWWg4?oc=5"
         }
-      ]
+      ],
+      "report_count": 4
     },
     {
       "key": "fbf83ee50d4e|olympian-city-3",
@@ -510,202 +224,26 @@
         {
           "media": "TVB",
           "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPaXFtQk94YWFoX2ljM08yQ1RvVDdSLTNlVUNTbHZlalBROFJ1Y1pyY2JjQTVWWWcta2x3Zm1rdkZRczBfenM5RTlIYTF5MG1ENWZoYXM5OFpCTUc5aDNFX3JTSmphNVp3Qm5TVlJsQkVtWE4wUUY5cElMMVpmWnBsUG14RjdDb1RVNXJuV0VQTGI3eWs0ZGpTMl9JX2xmckg4TmxfNzZZSzJLOFFwUVdnREc2MlNzc0lnR2M4ZzN1NElRYWhJaTdWSXdIaXlNeU1tZWxYVkRzT0wtTEx1TFZ1UTZBTDhLd0ZUOVBSUHhGNHZOdVNlRzB6Z3VCRGY3MmxyRXZIU1YyR1NkbVBhTGdZLXpaclMtQVVJeXJNbEMyRXJsSm1yTXhIeWlNTWp3dDFMWEdZYUxSZFl3OHlFR0ZCZWpKMDJHSGp3MmVkbllUTGFHWHNBYWhNb1N5VQ?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "4e771b1f7bde|olympian-city-1",
-      "id": "4e771b1f7bde",
-      "type": "sighting",
-      "mall_id": "olympian-city-1",
-      "mall_name": "奧海城一期",
-      "lat": 22.31803,
-      "lng": 114.15858,
-      "matched_keyword": "櫻桃街",
-      "title": "櫻桃街公園爆鼠患 區議員：過往少有投訴 料鄰近滅鼠令老鼠轉移",
-      "summary": "櫻桃街公園爆鼠患 區議員：過往少有投訴 料鄰近滅鼠令老鼠轉移",
-      "date": "2026-10-20T07:00:00+00:00",
-      "media": "i-CABLE",
-      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNb1NDUFQxSHJlRGdvTTFHcXBFNkwwZW9qSEFKQURSSmJlbzh2ajJDV0hxOHFDMnprcFp1WjJCVDNCZVpxMDZkRkc0djVmclJRTFVFUkxLOHRSU1VOWmhlcUIydHNRcERpM0hfVHR4U3U2ajBjbkxSbUc2bGQ1WC1BTVR1UV84QjZnbExfLU9Xc3BuRHdIYldBTVAzdUpZSHRSemQ3eURrVnoxSThka0E5VzFGXzUxeFlwY1BoZjRqT1NIc3JzWEdJSFhyNFRGenY5RGtJd2RRVHlzQlEwZnNzR1pPR1NDTnpCSE1vQjEzRkswcmxMbjNpbHRFQ0VBVFBJSGp3YnVKd0MxMkJIcFRkWHE5YXNzU09DRS1WR29qYlc4c2tLTUJQV1dVT1RxdTdPSW1xYkkzTk43emZnZjUzSF9qN2ItYlVFLW4zaTJuLXZING5nZ3h1Q3hmdmlpN1E?oc=5",
-      "sources": [
+        },
         {
           "media": "i-CABLE",
           "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNb1NDUFQxSHJlRGdvTTFHcXBFNkwwZW9qSEFKQURSSmJlbzh2ajJDV0hxOHFDMnprcFp1WjJCVDNCZVpxMDZkRkc0djVmclJRTFVFUkxLOHRSU1VOWmhlcUIydHNRcERpM0hfVHR4U3U2ajBjbkxSbUc2bGQ1WC1BTVR1UV84QjZnbExfLU9Xc3BuRHdIYldBTVAzdUpZSHRSemQ3eURrVnoxSThka0E5VzFGXzUxeFlwY1BoZjRqT1NIc3JzWEdJSFhyNFRGenY5RGtJd2RRVHlzQlEwZnNzR1pPR1NDTnpCSE1vQjEzRkswcmxMbjNpbHRFQ0VBVFBJSGp3YnVKd0MxMkJIcFRkWHE5YXNzU09DRS1WR29qYlc4c2tLTUJQV1dVT1RxdTdPSW1xYkkzTk43emZnZjUzSF9qN2ItYlVFLW4zaTJuLXZING5nZ3h1Q3hmdmlpN1E?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "4e771b1f7bde|olympian-city-2",
-      "id": "4e771b1f7bde",
-      "type": "sighting",
-      "mall_id": "olympian-city-2",
-      "mall_name": "奧海城二期",
-      "lat": 22.3172,
-      "lng": 114.1618,
-      "matched_keyword": "櫻桃街",
-      "title": "櫻桃街公園爆鼠患 區議員：過往少有投訴 料鄰近滅鼠令老鼠轉移",
-      "summary": "櫻桃街公園爆鼠患 區議員：過往少有投訴 料鄰近滅鼠令老鼠轉移",
-      "date": "2026-10-20T07:00:00+00:00",
-      "media": "i-CABLE",
-      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNb1NDUFQxSHJlRGdvTTFHcXBFNkwwZW9qSEFKQURSSmJlbzh2ajJDV0hxOHFDMnprcFp1WjJCVDNCZVpxMDZkRkc0djVmclJRTFVFUkxLOHRSU1VOWmhlcUIydHNRcERpM0hfVHR4U3U2ajBjbkxSbUc2bGQ1WC1BTVR1UV84QjZnbExfLU9Xc3BuRHdIYldBTVAzdUpZSHRSemQ3eURrVnoxSThka0E5VzFGXzUxeFlwY1BoZjRqT1NIc3JzWEdJSFhyNFRGenY5RGtJd2RRVHlzQlEwZnNzR1pPR1NDTnpCSE1vQjEzRkswcmxMbjNpbHRFQ0VBVFBJSGp3YnVKd0MxMkJIcFRkWHE5YXNzU09DRS1WR29qYlc4c2tLTUJQV1dVT1RxdTdPSW1xYkkzTk43emZnZjUzSF9qN2ItYlVFLW4zaTJuLXZING5nZ3h1Q3hmdmlpN1E?oc=5",
-      "sources": [
-        {
-          "media": "i-CABLE",
-          "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNb1NDUFQxSHJlRGdvTTFHcXBFNkwwZW9qSEFKQURSSmJlbzh2ajJDV0hxOHFDMnprcFp1WjJCVDNCZVpxMDZkRkc0djVmclJRTFVFUkxLOHRSU1VOWmhlcUIydHNRcERpM0hfVHR4U3U2ajBjbkxSbUc2bGQ1WC1BTVR1UV84QjZnbExfLU9Xc3BuRHdIYldBTVAzdUpZSHRSemQ3eURrVnoxSThka0E5VzFGXzUxeFlwY1BoZjRqT1NIc3JzWEdJSFhyNFRGenY5RGtJd2RRVHlzQlEwZnNzR1pPR1NDTnpCSE1vQjEzRkswcmxMbjNpbHRFQ0VBVFBJSGp3YnVKd0MxMkJIcFRkWHE5YXNzU09DRS1WR29qYlc4c2tLTUJQV1dVT1RxdTdPSW1xYkkzTk43emZnZjUzSF9qN2ItYlVFLW4zaTJuLXZING5nZ3h1Q3hmdmlpN1E?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "4e771b1f7bde|olympian-city-3",
-      "id": "4e771b1f7bde",
-      "type": "sighting",
-      "mall_id": "olympian-city-3",
-      "mall_name": "奧海城三期",
-      "lat": 22.31578,
-      "lng": 114.16354,
-      "matched_keyword": "櫻桃街",
-      "title": "櫻桃街公園爆鼠患 區議員：過往少有投訴 料鄰近滅鼠令老鼠轉移",
-      "summary": "櫻桃街公園爆鼠患 區議員：過往少有投訴 料鄰近滅鼠令老鼠轉移",
-      "date": "2026-10-20T07:00:00+00:00",
-      "media": "i-CABLE",
-      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNb1NDUFQxSHJlRGdvTTFHcXBFNkwwZW9qSEFKQURSSmJlbzh2ajJDV0hxOHFDMnprcFp1WjJCVDNCZVpxMDZkRkc0djVmclJRTFVFUkxLOHRSU1VOWmhlcUIydHNRcERpM0hfVHR4U3U2ajBjbkxSbUc2bGQ1WC1BTVR1UV84QjZnbExfLU9Xc3BuRHdIYldBTVAzdUpZSHRSemQ3eURrVnoxSThka0E5VzFGXzUxeFlwY1BoZjRqT1NIc3JzWEdJSFhyNFRGenY5RGtJd2RRVHlzQlEwZnNzR1pPR1NDTnpCSE1vQjEzRkswcmxMbjNpbHRFQ0VBVFBJSGp3YnVKd0MxMkJIcFRkWHE5YXNzU09DRS1WR29qYlc4c2tLTUJQV1dVT1RxdTdPSW1xYkkzTk43emZnZjUzSF9qN2ItYlVFLW4zaTJuLXZING5nZ3h1Q3hmdmlpN1E?oc=5",
-      "sources": [
-        {
-          "media": "i-CABLE",
-          "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNb1NDUFQxSHJlRGdvTTFHcXBFNkwwZW9qSEFKQURSSmJlbzh2ajJDV0hxOHFDMnprcFp1WjJCVDNCZVpxMDZkRkc0djVmclJRTFVFUkxLOHRSU1VOWmhlcUIydHNRcERpM0hfVHR4U3U2ajBjbkxSbUc2bGQ1WC1BTVR1UV84QjZnbExfLU9Xc3BuRHdIYldBTVAzdUpZSHRSemQ3eURrVnoxSThka0E5VzFGXzUxeFlwY1BoZjRqT1NIc3JzWEdJSFhyNFRGenY5RGtJd2RRVHlzQlEwZnNzR1pPR1NDTnpCSE1vQjEzRkswcmxMbjNpbHRFQ0VBVFBJSGp3YnVKd0MxMkJIcFRkWHE5YXNzU09DRS1WR29qYlc4c2tLTUJQV1dVT1RxdTdPSW1xYkkzTk43emZnZjUzSF9qN2ItYlVFLW4zaTJuLXZING5nZ3h1Q3hmdmlpN1E?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "22ee1fd4ca0b|olympian-city-1",
-      "id": "22ee1fd4ca0b",
-      "type": "sighting",
-      "mall_id": "olympian-city-1",
-      "mall_name": "奧海城一期",
-      "lat": 22.31803,
-      "lng": 114.15858,
-      "matched_keyword": "櫻桃街",
-      "title": "大角咀櫻桃街公園變「老鼠樂園」 將進行大規模滅鼠行動(有片)",
-      "summary": "大角咀櫻桃街公園變「老鼠樂園」 將進行大規模滅鼠行動(有片)",
-      "date": "2026-10-20T07:00:00+00:00",
-      "media": "AM730",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01dW1LYVJtY2txd1dkMC1KTVVYdFlLMHNOVWFHLXg5eTdvRHhyWkRXUzNjS2VkZ2EtblBrUUViRHZLN3RsdHZsa1BGd01rVXJ5MHc?oc=5",
-      "sources": [
+        },
         {
           "media": "AM730",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01dW1LYVJtY2txd1dkMC1KTVVYdFlLMHNOVWFHLXg5eTdvRHhyWkRXUzNjS2VkZ2EtblBrUUViRHZLN3RsdHZsa1BGd01rVXJ5MHc?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "22ee1fd4ca0b|olympian-city-2",
-      "id": "22ee1fd4ca0b",
-      "type": "sighting",
-      "mall_id": "olympian-city-2",
-      "mall_name": "奧海城二期",
-      "lat": 22.3172,
-      "lng": 114.1618,
-      "matched_keyword": "櫻桃街",
-      "title": "大角咀櫻桃街公園變「老鼠樂園」 將進行大規模滅鼠行動(有片)",
-      "summary": "大角咀櫻桃街公園變「老鼠樂園」 將進行大規模滅鼠行動(有片)",
-      "date": "2026-10-20T07:00:00+00:00",
-      "media": "AM730",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01dW1LYVJtY2txd1dkMC1KTVVYdFlLMHNOVWFHLXg5eTdvRHhyWkRXUzNjS2VkZ2EtblBrUUViRHZLN3RsdHZsa1BGd01rVXJ5MHc?oc=5",
-      "sources": [
+        },
         {
-          "media": "AM730",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01dW1LYVJtY2txd1dkMC1KTVVYdFlLMHNOVWFHLXg5eTdvRHhyWkRXUzNjS2VkZ2EtblBrUUViRHZLN3RsdHZsa1BGd01rVXJ5MHc?oc=5"
+          "media": "香港文匯報",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFNkw3UHE4dTZoT3A2bUkzNkN2Umd6U2g0VGtDemg0RVg5NTVwdHEtMXZGY2d4dThWVWt6NDJUOXhlOXRvXzdCTXNuVWlwLUdHeGdHeXg0bjBKNEZDUTRMX0xDNnhUdVlubG1JUk5qLURPOG9aWWg4?oc=5"
         }
-      ]
-    },
-    {
-      "key": "22ee1fd4ca0b|olympian-city-3",
-      "id": "22ee1fd4ca0b",
-      "type": "sighting",
-      "mall_id": "olympian-city-3",
-      "mall_name": "奧海城三期",
-      "lat": 22.31578,
-      "lng": 114.16354,
-      "matched_keyword": "櫻桃街",
-      "title": "大角咀櫻桃街公園變「老鼠樂園」 將進行大規模滅鼠行動(有片)",
-      "summary": "大角咀櫻桃街公園變「老鼠樂園」 將進行大規模滅鼠行動(有片)",
-      "date": "2026-10-20T07:00:00+00:00",
-      "media": "AM730",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01dW1LYVJtY2txd1dkMC1KTVVYdFlLMHNOVWFHLXg5eTdvRHhyWkRXUzNjS2VkZ2EtblBrUUViRHZLN3RsdHZsa1BGd01rVXJ5MHc?oc=5",
-      "sources": [
-        {
-          "media": "AM730",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01dW1LYVJtY2txd1dkMC1KTVVYdFlLMHNOVWFHLXg5eTdvRHhyWkRXUzNjS2VkZ2EtblBrUUViRHZLN3RsdHZsa1BGd01rVXJ5MHc?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "179b4bd4dba1|olympian-city-1",
-      "id": "179b4bd4dba1",
-      "type": "inspection",
-      "mall_id": "olympian-city-1",
-      "mall_name": "奧海城一期",
-      "lat": 22.31803,
-      "lng": 114.15858,
-      "matched_keyword": "櫻桃街",
-      "title": "大角咀櫻桃街公園現鼠患 食環署：已實地巡查、支援",
-      "summary": "大角咀櫻桃街公園現鼠患 食環署：已實地巡查、支援",
-      "date": "2026-10-20T07:00:00+00:00",
-      "media": "i-CABLE",
-      "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNNkx1LVFBWVB0dTZIdUtMRmM2VGRhWFdVbHRhcHp3SHNfVFJPUDh2aGRtWmdqSEkxWWE2eUx3emwwRmZXZWNoQ2dveDQteEU2YjA0UlJqclF0NkstcURWa0k1WS1uNVdZTVFya1FSN0NOdVNsVWstdmxJQXpLbHRwOFRuaGJ1SklfMmpWN2FrWlNmR2R3dExjY3VBNm9PVWlpS1NDajBZMTNqRGsyLXdpcE03eEV0NkNsVXNvc29xZjFLTTZoNjJINGlZVzRzMFlybzRORVhmb2RTYk41Y2ZEVGNLd0JnMUdoMkd2NU8zVm9UWlRhTVJhd3dCWVJFN3RTX29zTHJTdXNQOE1saW91STg4VzR4OXk5dEZydmVXMHQwNURpU043aU52YWhuVTZyYkZZMzMxNzV6NkVpbkxwU25DTTdsZHlXQW45QTFUUGNZUGdjS1JVUDQzY3Rpdw?oc=5",
-      "sources": [
-        {
-          "media": "i-CABLE",
-          "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNNkx1LVFBWVB0dTZIdUtMRmM2VGRhWFdVbHRhcHp3SHNfVFJPUDh2aGRtWmdqSEkxWWE2eUx3emwwRmZXZWNoQ2dveDQteEU2YjA0UlJqclF0NkstcURWa0k1WS1uNVdZTVFya1FSN0NOdVNsVWstdmxJQXpLbHRwOFRuaGJ1SklfMmpWN2FrWlNmR2R3dExjY3VBNm9PVWlpS1NDajBZMTNqRGsyLXdpcE03eEV0NkNsVXNvc29xZjFLTTZoNjJINGlZVzRzMFlybzRORVhmb2RTYk41Y2ZEVGNLd0JnMUdoMkd2NU8zVm9UWlRhTVJhd3dCWVJFN3RTX29zTHJTdXNQOE1saW91STg4VzR4OXk5dEZydmVXMHQwNURpU043aU52YWhuVTZyYkZZMzMxNzV6NkVpbkxwU25DTTdsZHlXQW45QTFUUGNZUGdjS1JVUDQzY3Rpdw?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "179b4bd4dba1|olympian-city-2",
-      "id": "179b4bd4dba1",
-      "type": "inspection",
-      "mall_id": "olympian-city-2",
-      "mall_name": "奧海城二期",
-      "lat": 22.3172,
-      "lng": 114.1618,
-      "matched_keyword": "櫻桃街",
-      "title": "大角咀櫻桃街公園現鼠患 食環署：已實地巡查、支援",
-      "summary": "大角咀櫻桃街公園現鼠患 食環署：已實地巡查、支援",
-      "date": "2026-10-20T07:00:00+00:00",
-      "media": "i-CABLE",
-      "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNNkx1LVFBWVB0dTZIdUtMRmM2VGRhWFdVbHRhcHp3SHNfVFJPUDh2aGRtWmdqSEkxWWE2eUx3emwwRmZXZWNoQ2dveDQteEU2YjA0UlJqclF0NkstcURWa0k1WS1uNVdZTVFya1FSN0NOdVNsVWstdmxJQXpLbHRwOFRuaGJ1SklfMmpWN2FrWlNmR2R3dExjY3VBNm9PVWlpS1NDajBZMTNqRGsyLXdpcE03eEV0NkNsVXNvc29xZjFLTTZoNjJINGlZVzRzMFlybzRORVhmb2RTYk41Y2ZEVGNLd0JnMUdoMkd2NU8zVm9UWlRhTVJhd3dCWVJFN3RTX29zTHJTdXNQOE1saW91STg4VzR4OXk5dEZydmVXMHQwNURpU043aU52YWhuVTZyYkZZMzMxNzV6NkVpbkxwU25DTTdsZHlXQW45QTFUUGNZUGdjS1JVUDQzY3Rpdw?oc=5",
-      "sources": [
-        {
-          "media": "i-CABLE",
-          "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNNkx1LVFBWVB0dTZIdUtMRmM2VGRhWFdVbHRhcHp3SHNfVFJPUDh2aGRtWmdqSEkxWWE2eUx3emwwRmZXZWNoQ2dveDQteEU2YjA0UlJqclF0NkstcURWa0k1WS1uNVdZTVFya1FSN0NOdVNsVWstdmxJQXpLbHRwOFRuaGJ1SklfMmpWN2FrWlNmR2R3dExjY3VBNm9PVWlpS1NDajBZMTNqRGsyLXdpcE03eEV0NkNsVXNvc29xZjFLTTZoNjJINGlZVzRzMFlybzRORVhmb2RTYk41Y2ZEVGNLd0JnMUdoMkd2NU8zVm9UWlRhTVJhd3dCWVJFN3RTX29zTHJTdXNQOE1saW91STg4VzR4OXk5dEZydmVXMHQwNURpU043aU52YWhuVTZyYkZZMzMxNzV6NkVpbkxwU25DTTdsZHlXQW45QTFUUGNZUGdjS1JVUDQzY3Rpdw?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "179b4bd4dba1|olympian-city-3",
-      "id": "179b4bd4dba1",
-      "type": "inspection",
-      "mall_id": "olympian-city-3",
-      "mall_name": "奧海城三期",
-      "lat": 22.31578,
-      "lng": 114.16354,
-      "matched_keyword": "櫻桃街",
-      "title": "大角咀櫻桃街公園現鼠患 食環署：已實地巡查、支援",
-      "summary": "大角咀櫻桃街公園現鼠患 食環署：已實地巡查、支援",
-      "date": "2026-10-20T07:00:00+00:00",
-      "media": "i-CABLE",
-      "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNNkx1LVFBWVB0dTZIdUtMRmM2VGRhWFdVbHRhcHp3SHNfVFJPUDh2aGRtWmdqSEkxWWE2eUx3emwwRmZXZWNoQ2dveDQteEU2YjA0UlJqclF0NkstcURWa0k1WS1uNVdZTVFya1FSN0NOdVNsVWstdmxJQXpLbHRwOFRuaGJ1SklfMmpWN2FrWlNmR2R3dExjY3VBNm9PVWlpS1NDajBZMTNqRGsyLXdpcE03eEV0NkNsVXNvc29xZjFLTTZoNjJINGlZVzRzMFlybzRORVhmb2RTYk41Y2ZEVGNLd0JnMUdoMkd2NU8zVm9UWlRhTVJhd3dCWVJFN3RTX29zTHJTdXNQOE1saW91STg4VzR4OXk5dEZydmVXMHQwNURpU043aU52YWhuVTZyYkZZMzMxNzV6NkVpbkxwU25DTTdsZHlXQW45QTFUUGNZUGdjS1JVUDQzY3Rpdw?oc=5",
-      "sources": [
-        {
-          "media": "i-CABLE",
-          "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNNkx1LVFBWVB0dTZIdUtMRmM2VGRhWFdVbHRhcHp3SHNfVFJPUDh2aGRtWmdqSEkxWWE2eUx3emwwRmZXZWNoQ2dveDQteEU2YjA0UlJqclF0NkstcURWa0k1WS1uNVdZTVFya1FSN0NOdVNsVWstdmxJQXpLbHRwOFRuaGJ1SklfMmpWN2FrWlNmR2R3dExjY3VBNm9PVWlpS1NDajBZMTNqRGsyLXdpcE03eEV0NkNsVXNvc29xZjFLTTZoNjJINGlZVzRzMFlybzRORVhmb2RTYk41Y2ZEVGNLd0JnMUdoMkd2NU8zVm9UWlRhTVJhd3dCWVJFN3RTX29zTHJTdXNQOE1saW91STg4VzR4OXk5dEZydmVXMHQwNURpU043aU52YWhuVTZyYkZZMzMxNzV6NkVpbkxwU25DTTdsZHlXQW45QTFUUGNZUGdjS1JVUDQzY3Rpdw?oc=5"
-        }
-      ]
+      ],
+      "report_count": 4
     },
     {
       "key": "fe9df43bd198|olympian-city-1",
       "id": "fe9df43bd198",
-      "type": "sighting",
+      "type": "inspection",
       "mall_id": "olympian-city-1",
       "mall_name": "奧海城一期",
       "lat": 22.31803,
@@ -720,13 +258,42 @@
         {
           "media": "香港文匯報",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sWHZ0b3RGcmtSUDFiYlFTcmJhak0xcUVHMXZIX3p4aHdJZzc2NENZaGZId0Z1dVFOSzFLMlRfbVUza1J4cHBZcVpMcmdsY3pQN0tleVlNZ0VxcXpHRDRPZm9DMjFjVzhTUWR1cWUzM2RFaGFvRDZz?oc=5"
+        },
+        {
+          "media": "香港01",
+          "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxQSGhTRlFsUjRUMVFxekZhWXRyZERMb19TQ0t6QWwtcXpvM3RETkFlNGxfNHlBVFQ0R3RkOV9pV3ZmUnJ0THBPeGp2N1BPaUo5UFZ4M3R6TGxaMU9MOE4xRzdtN3A1QXZncDZjREFXcU1MeXVaZTdfemFHNjZsRjItSm9fTUFTZWFfSGc1UG10VUN5azJxbTFPV3B5RmdaQWx2eTUxb2laR3pTYjZPNUtwaEp2SU1oTFpUTFhBWXRLWmxpcDdYaUVURUZaYlNmQ0xkREtyQy0tQW5yOWZPcGw1V1JXQ0Z0VFNkSEVPS0JLZ016dDlxWngxNV9odEtKMlo4SHBjUFI0emt5c3o5ZEE2MGJBQ3pmLVF2cld5cEs0dW83RFUxYXd1TTBaTTFUS2FOdHFFYW1oeGlmU043TE5nU0xVZVU3bXVtUnBzY0xsT05DLXVyNFVQak14YU9HbXlkTGVxamdXcDNueUE5ckh6VDJCdVIwWWViZTMzNTEzOGVnWGRSd3I2aTktclZvSjdUMm9YWEc0TWlZZw?oc=5"
+        },
+        {
+          "media": "星島頭條",
+          "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPZ3gySmRvUVVUMVF4X3RFWno3LWd3Wjc3Qzg4MjljdnNZRm10b19LYUQ1VGtvdGhabTdZVkRhQ2Rwd3B2MWFNWGlVMER4U0tnU2NlNjRZZ1MzTWY3Smw1ZW93NUtXVHVrZ3g2blJWMkEyWG1INFZXNmFRSjZVV0swNGVCU2hpZk1VU0pmWnpSeTBLUmZweVZHZERYelp6bVJUWHVWejN1WHJIeUFKODh6THJQbk1kX05PMlFFNFoxXzVnX3YxTk5aa1A3Q09CaXdlNGRRUW1QTGoxR3JrWGJhUU1XcENMUFNPZXJiRGZXNjRHdDZfRGRwdjRsbHVkVWtHWk5jcDZnY21mM1NkTUgtWGpkY0ktR2diOWgyU20ydmNtdkMxYktNZGZQUUtEbDVNOWFLUlZKSUpEWTFtc19DRjZKTVg3REJhSkdaY0RrbUFtbXFuUWNxMHNxemxEeEVPeGF3SDh5M3BfY1F1TFNqUW9hYU00aHMtMWl2ZDFhcmRQWjNYOWVQUkhkSQ?oc=5"
+        },
+        {
+          "media": "i-CABLE",
+          "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNNkx1LVFBWVB0dTZIdUtMRmM2VGRhWFdVbHRhcHp3SHNfVFJPUDh2aGRtWmdqSEkxWWE2eUx3emwwRmZXZWNoQ2dveDQteEU2YjA0UlJqclF0NkstcURWa0k1WS1uNVdZTVFya1FSN0NOdVNsVWstdmxJQXpLbHRwOFRuaGJ1SklfMmpWN2FrWlNmR2R3dExjY3VBNm9PVWlpS1NDajBZMTNqRGsyLXdpcE03eEV0NkNsVXNvc29xZjFLTTZoNjJINGlZVzRzMFlybzRORVhmb2RTYk41Y2ZEVGNLd0JnMUdoMkd2NU8zVm9UWlRhTVJhd3dCWVJFN3RTX29zTHJTdXNQOE1saW91STg4VzR4OXk5dEZydmVXMHQwNURpU043aU52YWhuVTZyYkZZMzMxNzV6NkVpbkxwU25DTTdsZHlXQW45QTFUUGNZUGdjS1JVUDQzY3Rpdw?oc=5"
+        },
+        {
+          "media": "香港文匯報",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81ZEtDeEhMcldzcXFpT0dINXdvWVQxODlZaGxweHdtdHhzX1VmdlBqTV9tWm1FVVZDb0ZTQUtldWxnY1Y2ME52TzQzdGlJdm5BTWVxZml4cDc5Z0ZlOVd2N1liTjdLNzBScXhhMkZOT1RMYUVIMVZz?oc=5"
+        },
+        {
+          "media": "香港01",
+          "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPcS1MNlNXVnEtbXE1NkVBNmRvSTlwZlJjRE5lRlBfN0VneFdidHlRdzhzUXE1MEdDT3VnV2hHbWZid0xtT202Uk1nTTNCZ3Jaa05Yd19DZ2lJdGlqZFg5ZUt5QVV5ckFId3BpdVItWTNkV1A3b0tJYzhMaUN6WF9FdHNWMmd0UjV3dTVUV2didWJCM19mSWpzRi1LQXZPU2NwWFhIOHBDeFp5d3IxV05FdzNnVVQwdTk0ekR5MU4wMXdOdHRhNnJaVWwtS3B3WjZhbVNUZjhwVmJieTZMZFpmVFNWNm5TTXhRNk5sM01sdlIwMm1JV3JjV0RBQ0M0dFhPb1hMTDZyVWs0Z0Z0WGtpWTc3R0RJSzVaQzhleXdiV3lxcEZUakcyNmxyNDRMVVJuYW9DTHczTzBMVE9nTU9DSjZIdWhTdHNxckt0clVyUUJkb25jS2lWMk1DbjlPcW9CLXlORkpZOVR0SWRYdjRGbWlNSjRVUGtKSkFBZXVOMXZPd3ZQTThjalE0R09RSUYxczZncnh3N3JIN2s?oc=5"
+        },
+        {
+          "media": "星島頭條",
+          "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxQVUMzS25rSzJiemVDMHEtaWVacDhHcjdJOXRBWUwyV2JMdDZQTEdaaFhOaUxxNy1Yd3l6b3ZNXzNzcXkwMGhYWmZVZlVWZHVTVUhkSGlXRF9Ubnh1eUZfajRBZlhhczJfNGJ6dExYeUhBN3BiQ1kyQkwxZzdxSmNNVnc4V2dUdnJ4a3pfeWlQTTNmQ1dxSVdPRTEyUkNrOXFTMEZuV0xEd2hWYV9GdVNsbEM0UUxWdm00SWp5V1YyNGlrQWM5azFGdkxvWFBGSUR1ZDRnTGdVWXk5T0tPT1RGWTE0WTJmVUVQUVlpT1dUb3R4Rk5CejRFQUd6a0N0azZBVXEtZDZQRXk0Rzd4NXpTOHAtcnNPWl9tXzhhVlM4SXVDUEdxQ25Db0JTME5KWnlndzBHbHhEbE81QmtabG05eVRXblM1ZXNDdS1EeWdlS2dwVVUwMVhrd0xjemZfZkU5M0VoVVJKOFVGNjJJcFZtb0QwYWRvbkg2LXFHVXgzYmhMbVh2X0FBOGxjNDY4M2ZLVkU4cHlINGljZ1djMGJrMnlobkdxZVJteWo2cDZTSnEtdkVPT29NeExmWFYtRHlNRWNoclVQMXRKZTFZMmVYaDlzYVgxU3NSVlpubDR4bw?oc=5"
+        },
+        {
+          "media": "香港文匯報",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WaVU0bEFoZFhrRFB0UjVUY3RRT0NseEthQ3p6Nl9qZ29TQUF1VXBUaHBLdnp3cGtKc2o2UzdpTDRucDRVUWZ4ZjB2cXNmTDE2ZDJESmJoSzIzQmsxRFROLTZ1dGpLT29COG5iYUNBRXhFVjdYSUw2RWR6TXg?oc=5"
         }
-      ]
+      ],
+      "report_count": 8
     },
     {
       "key": "fe9df43bd198|olympian-city-2",
       "id": "fe9df43bd198",
-      "type": "sighting",
+      "type": "inspection",
       "mall_id": "olympian-city-2",
       "mall_name": "奧海城二期",
       "lat": 22.3172,
@@ -741,13 +308,42 @@
         {
           "media": "香港文匯報",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sWHZ0b3RGcmtSUDFiYlFTcmJhak0xcUVHMXZIX3p4aHdJZzc2NENZaGZId0Z1dVFOSzFLMlRfbVUza1J4cHBZcVpMcmdsY3pQN0tleVlNZ0VxcXpHRDRPZm9DMjFjVzhTUWR1cWUzM2RFaGFvRDZz?oc=5"
+        },
+        {
+          "media": "香港01",
+          "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxQSGhTRlFsUjRUMVFxekZhWXRyZERMb19TQ0t6QWwtcXpvM3RETkFlNGxfNHlBVFQ0R3RkOV9pV3ZmUnJ0THBPeGp2N1BPaUo5UFZ4M3R6TGxaMU9MOE4xRzdtN3A1QXZncDZjREFXcU1MeXVaZTdfemFHNjZsRjItSm9fTUFTZWFfSGc1UG10VUN5azJxbTFPV3B5RmdaQWx2eTUxb2laR3pTYjZPNUtwaEp2SU1oTFpUTFhBWXRLWmxpcDdYaUVURUZaYlNmQ0xkREtyQy0tQW5yOWZPcGw1V1JXQ0Z0VFNkSEVPS0JLZ016dDlxWngxNV9odEtKMlo4SHBjUFI0emt5c3o5ZEE2MGJBQ3pmLVF2cld5cEs0dW83RFUxYXd1TTBaTTFUS2FOdHFFYW1oeGlmU043TE5nU0xVZVU3bXVtUnBzY0xsT05DLXVyNFVQak14YU9HbXlkTGVxamdXcDNueUE5ckh6VDJCdVIwWWViZTMzNTEzOGVnWGRSd3I2aTktclZvSjdUMm9YWEc0TWlZZw?oc=5"
+        },
+        {
+          "media": "星島頭條",
+          "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPZ3gySmRvUVVUMVF4X3RFWno3LWd3Wjc3Qzg4MjljdnNZRm10b19LYUQ1VGtvdGhabTdZVkRhQ2Rwd3B2MWFNWGlVMER4U0tnU2NlNjRZZ1MzTWY3Smw1ZW93NUtXVHVrZ3g2blJWMkEyWG1INFZXNmFRSjZVV0swNGVCU2hpZk1VU0pmWnpSeTBLUmZweVZHZERYelp6bVJUWHVWejN1WHJIeUFKODh6THJQbk1kX05PMlFFNFoxXzVnX3YxTk5aa1A3Q09CaXdlNGRRUW1QTGoxR3JrWGJhUU1XcENMUFNPZXJiRGZXNjRHdDZfRGRwdjRsbHVkVWtHWk5jcDZnY21mM1NkTUgtWGpkY0ktR2diOWgyU20ydmNtdkMxYktNZGZQUUtEbDVNOWFLUlZKSUpEWTFtc19DRjZKTVg3REJhSkdaY0RrbUFtbXFuUWNxMHNxemxEeEVPeGF3SDh5M3BfY1F1TFNqUW9hYU00aHMtMWl2ZDFhcmRQWjNYOWVQUkhkSQ?oc=5"
+        },
+        {
+          "media": "i-CABLE",
+          "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNNkx1LVFBWVB0dTZIdUtMRmM2VGRhWFdVbHRhcHp3SHNfVFJPUDh2aGRtWmdqSEkxWWE2eUx3emwwRmZXZWNoQ2dveDQteEU2YjA0UlJqclF0NkstcURWa0k1WS1uNVdZTVFya1FSN0NOdVNsVWstdmxJQXpLbHRwOFRuaGJ1SklfMmpWN2FrWlNmR2R3dExjY3VBNm9PVWlpS1NDajBZMTNqRGsyLXdpcE03eEV0NkNsVXNvc29xZjFLTTZoNjJINGlZVzRzMFlybzRORVhmb2RTYk41Y2ZEVGNLd0JnMUdoMkd2NU8zVm9UWlRhTVJhd3dCWVJFN3RTX29zTHJTdXNQOE1saW91STg4VzR4OXk5dEZydmVXMHQwNURpU043aU52YWhuVTZyYkZZMzMxNzV6NkVpbkxwU25DTTdsZHlXQW45QTFUUGNZUGdjS1JVUDQzY3Rpdw?oc=5"
+        },
+        {
+          "media": "香港文匯報",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81ZEtDeEhMcldzcXFpT0dINXdvWVQxODlZaGxweHdtdHhzX1VmdlBqTV9tWm1FVVZDb0ZTQUtldWxnY1Y2ME52TzQzdGlJdm5BTWVxZml4cDc5Z0ZlOVd2N1liTjdLNzBScXhhMkZOT1RMYUVIMVZz?oc=5"
+        },
+        {
+          "media": "香港01",
+          "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPcS1MNlNXVnEtbXE1NkVBNmRvSTlwZlJjRE5lRlBfN0VneFdidHlRdzhzUXE1MEdDT3VnV2hHbWZid0xtT202Uk1nTTNCZ3Jaa05Yd19DZ2lJdGlqZFg5ZUt5QVV5ckFId3BpdVItWTNkV1A3b0tJYzhMaUN6WF9FdHNWMmd0UjV3dTVUV2didWJCM19mSWpzRi1LQXZPU2NwWFhIOHBDeFp5d3IxV05FdzNnVVQwdTk0ekR5MU4wMXdOdHRhNnJaVWwtS3B3WjZhbVNUZjhwVmJieTZMZFpmVFNWNm5TTXhRNk5sM01sdlIwMm1JV3JjV0RBQ0M0dFhPb1hMTDZyVWs0Z0Z0WGtpWTc3R0RJSzVaQzhleXdiV3lxcEZUakcyNmxyNDRMVVJuYW9DTHczTzBMVE9nTU9DSjZIdWhTdHNxckt0clVyUUJkb25jS2lWMk1DbjlPcW9CLXlORkpZOVR0SWRYdjRGbWlNSjRVUGtKSkFBZXVOMXZPd3ZQTThjalE0R09RSUYxczZncnh3N3JIN2s?oc=5"
+        },
+        {
+          "media": "星島頭條",
+          "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxQVUMzS25rSzJiemVDMHEtaWVacDhHcjdJOXRBWUwyV2JMdDZQTEdaaFhOaUxxNy1Yd3l6b3ZNXzNzcXkwMGhYWmZVZlVWZHVTVUhkSGlXRF9Ubnh1eUZfajRBZlhhczJfNGJ6dExYeUhBN3BiQ1kyQkwxZzdxSmNNVnc4V2dUdnJ4a3pfeWlQTTNmQ1dxSVdPRTEyUkNrOXFTMEZuV0xEd2hWYV9GdVNsbEM0UUxWdm00SWp5V1YyNGlrQWM5azFGdkxvWFBGSUR1ZDRnTGdVWXk5T0tPT1RGWTE0WTJmVUVQUVlpT1dUb3R4Rk5CejRFQUd6a0N0azZBVXEtZDZQRXk0Rzd4NXpTOHAtcnNPWl9tXzhhVlM4SXVDUEdxQ25Db0JTME5KWnlndzBHbHhEbE81QmtabG05eVRXblM1ZXNDdS1EeWdlS2dwVVUwMVhrd0xjemZfZkU5M0VoVVJKOFVGNjJJcFZtb0QwYWRvbkg2LXFHVXgzYmhMbVh2X0FBOGxjNDY4M2ZLVkU4cHlINGljZ1djMGJrMnlobkdxZVJteWo2cDZTSnEtdkVPT29NeExmWFYtRHlNRWNoclVQMXRKZTFZMmVYaDlzYVgxU3NSVlpubDR4bw?oc=5"
+        },
+        {
+          "media": "香港文匯報",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WaVU0bEFoZFhrRFB0UjVUY3RRT0NseEthQ3p6Nl9qZ29TQUF1VXBUaHBLdnp3cGtKc2o2UzdpTDRucDRVUWZ4ZjB2cXNmTDE2ZDJESmJoSzIzQmsxRFROLTZ1dGpLT29COG5iYUNBRXhFVjdYSUw2RWR6TXg?oc=5"
         }
-      ]
+      ],
+      "report_count": 8
     },
     {
       "key": "fe9df43bd198|olympian-city-3",
       "id": "fe9df43bd198",
-      "type": "sighting",
+      "type": "inspection",
       "mall_id": "olympian-city-3",
       "mall_name": "奧海城三期",
       "lat": 22.31578,
@@ -762,87 +358,11 @@
         {
           "media": "香港文匯報",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sWHZ0b3RGcmtSUDFiYlFTcmJhak0xcUVHMXZIX3p4aHdJZzc2NENZaGZId0Z1dVFOSzFLMlRfbVUza1J4cHBZcVpMcmdsY3pQN0tleVlNZ0VxcXpHRDRPZm9DMjFjVzhTUWR1cWUzM2RFaGFvRDZz?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "1826320796d8|olympian-city-1",
-      "id": "1826320796d8",
-      "type": "sighting",
-      "mall_id": "olympian-city-1",
-      "mall_name": "奧海城一期",
-      "lat": 22.31803,
-      "lng": 114.15858,
-      "matched_keyword": "櫻桃街",
-      "title": "有片｜大角咀櫻桃街公園變老鼠樂園 食環署：主動跟進鼠患問題",
-      "summary": "有片｜大角咀櫻桃街公園變老鼠樂園 食環署：主動跟進鼠患問題",
-      "date": "2026-10-19T07:00:00+00:00",
-      "media": "香港01",
-      "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxQSGhTRlFsUjRUMVFxekZhWXRyZERMb19TQ0t6QWwtcXpvM3RETkFlNGxfNHlBVFQ0R3RkOV9pV3ZmUnJ0THBPeGp2N1BPaUo5UFZ4M3R6TGxaMU9MOE4xRzdtN3A1QXZncDZjREFXcU1MeXVaZTdfemFHNjZsRjItSm9fTUFTZWFfSGc1UG10VUN5azJxbTFPV3B5RmdaQWx2eTUxb2laR3pTYjZPNUtwaEp2SU1oTFpUTFhBWXRLWmxpcDdYaUVURUZaYlNmQ0xkREtyQy0tQW5yOWZPcGw1V1JXQ0Z0VFNkSEVPS0JLZ016dDlxWngxNV9odEtKMlo4SHBjUFI0emt5c3o5ZEE2MGJBQ3pmLVF2cld5cEs0dW83RFUxYXd1TTBaTTFUS2FOdHFFYW1oeGlmU043TE5nU0xVZVU3bXVtUnBzY0xsT05DLXVyNFVQak14YU9HbXlkTGVxamdXcDNueUE5ckh6VDJCdVIwWWViZTMzNTEzOGVnWGRSd3I2aTktclZvSjdUMm9YWEc0TWlZZw?oc=5",
-      "sources": [
+        },
         {
           "media": "香港01",
           "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxQSGhTRlFsUjRUMVFxekZhWXRyZERMb19TQ0t6QWwtcXpvM3RETkFlNGxfNHlBVFQ0R3RkOV9pV3ZmUnJ0THBPeGp2N1BPaUo5UFZ4M3R6TGxaMU9MOE4xRzdtN3A1QXZncDZjREFXcU1MeXVaZTdfemFHNjZsRjItSm9fTUFTZWFfSGc1UG10VUN5azJxbTFPV3B5RmdaQWx2eTUxb2laR3pTYjZPNUtwaEp2SU1oTFpUTFhBWXRLWmxpcDdYaUVURUZaYlNmQ0xkREtyQy0tQW5yOWZPcGw1V1JXQ0Z0VFNkSEVPS0JLZ016dDlxWngxNV9odEtKMlo4SHBjUFI0emt5c3o5ZEE2MGJBQ3pmLVF2cld5cEs0dW83RFUxYXd1TTBaTTFUS2FOdHFFYW1oeGlmU043TE5nU0xVZVU3bXVtUnBzY0xsT05DLXVyNFVQak14YU9HbXlkTGVxamdXcDNueUE5ckh6VDJCdVIwWWViZTMzNTEzOGVnWGRSd3I2aTktclZvSjdUMm9YWEc0TWlZZw?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "1826320796d8|olympian-city-2",
-      "id": "1826320796d8",
-      "type": "sighting",
-      "mall_id": "olympian-city-2",
-      "mall_name": "奧海城二期",
-      "lat": 22.3172,
-      "lng": 114.1618,
-      "matched_keyword": "櫻桃街",
-      "title": "有片｜大角咀櫻桃街公園變老鼠樂園 食環署：主動跟進鼠患問題",
-      "summary": "有片｜大角咀櫻桃街公園變老鼠樂園 食環署：主動跟進鼠患問題",
-      "date": "2026-10-19T07:00:00+00:00",
-      "media": "香港01",
-      "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxQSGhTRlFsUjRUMVFxekZhWXRyZERMb19TQ0t6QWwtcXpvM3RETkFlNGxfNHlBVFQ0R3RkOV9pV3ZmUnJ0THBPeGp2N1BPaUo5UFZ4M3R6TGxaMU9MOE4xRzdtN3A1QXZncDZjREFXcU1MeXVaZTdfemFHNjZsRjItSm9fTUFTZWFfSGc1UG10VUN5azJxbTFPV3B5RmdaQWx2eTUxb2laR3pTYjZPNUtwaEp2SU1oTFpUTFhBWXRLWmxpcDdYaUVURUZaYlNmQ0xkREtyQy0tQW5yOWZPcGw1V1JXQ0Z0VFNkSEVPS0JLZ016dDlxWngxNV9odEtKMlo4SHBjUFI0emt5c3o5ZEE2MGJBQ3pmLVF2cld5cEs0dW83RFUxYXd1TTBaTTFUS2FOdHFFYW1oeGlmU043TE5nU0xVZVU3bXVtUnBzY0xsT05DLXVyNFVQak14YU9HbXlkTGVxamdXcDNueUE5ckh6VDJCdVIwWWViZTMzNTEzOGVnWGRSd3I2aTktclZvSjdUMm9YWEc0TWlZZw?oc=5",
-      "sources": [
-        {
-          "media": "香港01",
-          "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxQSGhTRlFsUjRUMVFxekZhWXRyZERMb19TQ0t6QWwtcXpvM3RETkFlNGxfNHlBVFQ0R3RkOV9pV3ZmUnJ0THBPeGp2N1BPaUo5UFZ4M3R6TGxaMU9MOE4xRzdtN3A1QXZncDZjREFXcU1MeXVaZTdfemFHNjZsRjItSm9fTUFTZWFfSGc1UG10VUN5azJxbTFPV3B5RmdaQWx2eTUxb2laR3pTYjZPNUtwaEp2SU1oTFpUTFhBWXRLWmxpcDdYaUVURUZaYlNmQ0xkREtyQy0tQW5yOWZPcGw1V1JXQ0Z0VFNkSEVPS0JLZ016dDlxWngxNV9odEtKMlo4SHBjUFI0emt5c3o5ZEE2MGJBQ3pmLVF2cld5cEs0dW83RFUxYXd1TTBaTTFUS2FOdHFFYW1oeGlmU043TE5nU0xVZVU3bXVtUnBzY0xsT05DLXVyNFVQak14YU9HbXlkTGVxamdXcDNueUE5ckh6VDJCdVIwWWViZTMzNTEzOGVnWGRSd3I2aTktclZvSjdUMm9YWEc0TWlZZw?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "1826320796d8|olympian-city-3",
-      "id": "1826320796d8",
-      "type": "sighting",
-      "mall_id": "olympian-city-3",
-      "mall_name": "奧海城三期",
-      "lat": 22.31578,
-      "lng": 114.16354,
-      "matched_keyword": "櫻桃街",
-      "title": "有片｜大角咀櫻桃街公園變老鼠樂園 食環署：主動跟進鼠患問題",
-      "summary": "有片｜大角咀櫻桃街公園變老鼠樂園 食環署：主動跟進鼠患問題",
-      "date": "2026-10-19T07:00:00+00:00",
-      "media": "香港01",
-      "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxQSGhTRlFsUjRUMVFxekZhWXRyZERMb19TQ0t6QWwtcXpvM3RETkFlNGxfNHlBVFQ0R3RkOV9pV3ZmUnJ0THBPeGp2N1BPaUo5UFZ4M3R6TGxaMU9MOE4xRzdtN3A1QXZncDZjREFXcU1MeXVaZTdfemFHNjZsRjItSm9fTUFTZWFfSGc1UG10VUN5azJxbTFPV3B5RmdaQWx2eTUxb2laR3pTYjZPNUtwaEp2SU1oTFpUTFhBWXRLWmxpcDdYaUVURUZaYlNmQ0xkREtyQy0tQW5yOWZPcGw1V1JXQ0Z0VFNkSEVPS0JLZ016dDlxWngxNV9odEtKMlo4SHBjUFI0emt5c3o5ZEE2MGJBQ3pmLVF2cld5cEs0dW83RFUxYXd1TTBaTTFUS2FOdHFFYW1oeGlmU043TE5nU0xVZVU3bXVtUnBzY0xsT05DLXVyNFVQak14YU9HbXlkTGVxamdXcDNueUE5ckh6VDJCdVIwWWViZTMzNTEzOGVnWGRSd3I2aTktclZvSjdUMm9YWEc0TWlZZw?oc=5",
-      "sources": [
-        {
-          "media": "香港01",
-          "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxQSGhTRlFsUjRUMVFxekZhWXRyZERMb19TQ0t6QWwtcXpvM3RETkFlNGxfNHlBVFQ0R3RkOV9pV3ZmUnJ0THBPeGp2N1BPaUo5UFZ4M3R6TGxaMU9MOE4xRzdtN3A1QXZncDZjREFXcU1MeXVaZTdfemFHNjZsRjItSm9fTUFTZWFfSGc1UG10VUN5azJxbTFPV3B5RmdaQWx2eTUxb2laR3pTYjZPNUtwaEp2SU1oTFpUTFhBWXRLWmxpcDdYaUVURUZaYlNmQ0xkREtyQy0tQW5yOWZPcGw1V1JXQ0Z0VFNkSEVPS0JLZ016dDlxWngxNV9odEtKMlo4SHBjUFI0emt5c3o5ZEE2MGJBQ3pmLVF2cld5cEs0dW83RFUxYXd1TTBaTTFUS2FOdHFFYW1oeGlmU043TE5nU0xVZVU3bXVtUnBzY0xsT05DLXVyNFVQak14YU9HbXlkTGVxamdXcDNueUE5ckh6VDJCdVIwWWViZTMzNTEzOGVnWGRSd3I2aTktclZvSjdUMm9YWEc0TWlZZw?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "52d215de5ec2|olympian-city-1",
-      "id": "52d215de5ec2",
-      "type": "inspection",
-      "mall_id": "olympian-city-1",
-      "mall_name": "奧海城一期",
-      "lat": 22.31803,
-      "lng": 114.15858,
-      "matched_keyword": "櫻桃街",
-      "title": "櫻桃街公園鼠患｜食環署派員實地巡查 向管理人員提供意見",
-      "summary": "櫻桃街公園鼠患｜食環署派員實地巡查 向管理人員提供意見（共 2 個來源報道）",
-      "date": "2026-10-19T07:00:00+00:00",
-      "media": "星島頭條",
-      "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPZ3gySmRvUVVUMVF4X3RFWno3LWd3Wjc3Qzg4MjljdnNZRm10b19LYUQ1VGtvdGhabTdZVkRhQ2Rwd3B2MWFNWGlVMER4U0tnU2NlNjRZZ1MzTWY3Smw1ZW93NUtXVHVrZ3g2blJWMkEyWG1INFZXNmFRSjZVV0swNGVCU2hpZk1VU0pmWnpSeTBLUmZweVZHZERYelp6bVJUWHVWejN1WHJIeUFKODh6THJQbk1kX05PMlFFNFoxXzVnX3YxTk5aa1A3Q09CaXdlNGRRUW1QTGoxR3JrWGJhUU1XcENMUFNPZXJiRGZXNjRHdDZfRGRwdjRsbHVkVWtHWk5jcDZnY21mM1NkTUgtWGpkY0ktR2diOWgyU20ydmNtdkMxYktNZGZQUUtEbDVNOWFLUlZKSUpEWTFtc19DRjZKTVg3REJhSkdaY0RrbUFtbXFuUWNxMHNxemxEeEVPeGF3SDh5M3BfY1F1TFNqUW9hYU00aHMtMWl2ZDFhcmRQWjNYOWVQUkhkSQ?oc=5",
-      "sources": [
+        },
         {
           "media": "星島頭條",
           "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPZ3gySmRvUVVUMVF4X3RFWno3LWd3Wjc3Qzg4MjljdnNZRm10b19LYUQ1VGtvdGhabTdZVkRhQ2Rwd3B2MWFNWGlVMER4U0tnU2NlNjRZZ1MzTWY3Smw1ZW93NUtXVHVrZ3g2blJWMkEyWG1INFZXNmFRSjZVV0swNGVCU2hpZk1VU0pmWnpSeTBLUmZweVZHZERYelp6bVJUWHVWejN1WHJIeUFKODh6THJQbk1kX05PMlFFNFoxXzVnX3YxTk5aa1A3Q09CaXdlNGRRUW1QTGoxR3JrWGJhUU1XcENMUFNPZXJiRGZXNjRHdDZfRGRwdjRsbHVkVWtHWk5jcDZnY21mM1NkTUgtWGpkY0ktR2diOWgyU20ydmNtdkMxYktNZGZQUUtEbDVNOWFLUlZKSUpEWTFtc19DRjZKTVg3REJhSkdaY0RrbUFtbXFuUWNxMHNxemxEeEVPeGF3SDh5M3BfY1F1TFNqUW9hYU00aHMtMWl2ZDFhcmRQWjNYOWVQUkhkSQ?oc=5"
@@ -850,58 +370,25 @@
         {
           "media": "i-CABLE",
           "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNNkx1LVFBWVB0dTZIdUtMRmM2VGRhWFdVbHRhcHp3SHNfVFJPUDh2aGRtWmdqSEkxWWE2eUx3emwwRmZXZWNoQ2dveDQteEU2YjA0UlJqclF0NkstcURWa0k1WS1uNVdZTVFya1FSN0NOdVNsVWstdmxJQXpLbHRwOFRuaGJ1SklfMmpWN2FrWlNmR2R3dExjY3VBNm9PVWlpS1NDajBZMTNqRGsyLXdpcE03eEV0NkNsVXNvc29xZjFLTTZoNjJINGlZVzRzMFlybzRORVhmb2RTYk41Y2ZEVGNLd0JnMUdoMkd2NU8zVm9UWlRhTVJhd3dCWVJFN3RTX29zTHJTdXNQOE1saW91STg4VzR4OXk5dEZydmVXMHQwNURpU043aU52YWhuVTZyYkZZMzMxNzV6NkVpbkxwU25DTTdsZHlXQW45QTFUUGNZUGdjS1JVUDQzY3Rpdw?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "52d215de5ec2|olympian-city-2",
-      "id": "52d215de5ec2",
-      "type": "inspection",
-      "mall_id": "olympian-city-2",
-      "mall_name": "奧海城二期",
-      "lat": 22.3172,
-      "lng": 114.1618,
-      "matched_keyword": "櫻桃街",
-      "title": "櫻桃街公園鼠患｜食環署派員實地巡查 向管理人員提供意見",
-      "summary": "櫻桃街公園鼠患｜食環署派員實地巡查 向管理人員提供意見（共 2 個來源報道）",
-      "date": "2026-10-19T07:00:00+00:00",
-      "media": "星島頭條",
-      "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPZ3gySmRvUVVUMVF4X3RFWno3LWd3Wjc3Qzg4MjljdnNZRm10b19LYUQ1VGtvdGhabTdZVkRhQ2Rwd3B2MWFNWGlVMER4U0tnU2NlNjRZZ1MzTWY3Smw1ZW93NUtXVHVrZ3g2blJWMkEyWG1INFZXNmFRSjZVV0swNGVCU2hpZk1VU0pmWnpSeTBLUmZweVZHZERYelp6bVJUWHVWejN1WHJIeUFKODh6THJQbk1kX05PMlFFNFoxXzVnX3YxTk5aa1A3Q09CaXdlNGRRUW1QTGoxR3JrWGJhUU1XcENMUFNPZXJiRGZXNjRHdDZfRGRwdjRsbHVkVWtHWk5jcDZnY21mM1NkTUgtWGpkY0ktR2diOWgyU20ydmNtdkMxYktNZGZQUUtEbDVNOWFLUlZKSUpEWTFtc19DRjZKTVg3REJhSkdaY0RrbUFtbXFuUWNxMHNxemxEeEVPeGF3SDh5M3BfY1F1TFNqUW9hYU00aHMtMWl2ZDFhcmRQWjNYOWVQUkhkSQ?oc=5",
-      "sources": [
-        {
-          "media": "星島頭條",
-          "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPZ3gySmRvUVVUMVF4X3RFWno3LWd3Wjc3Qzg4MjljdnNZRm10b19LYUQ1VGtvdGhabTdZVkRhQ2Rwd3B2MWFNWGlVMER4U0tnU2NlNjRZZ1MzTWY3Smw1ZW93NUtXVHVrZ3g2blJWMkEyWG1INFZXNmFRSjZVV0swNGVCU2hpZk1VU0pmWnpSeTBLUmZweVZHZERYelp6bVJUWHVWejN1WHJIeUFKODh6THJQbk1kX05PMlFFNFoxXzVnX3YxTk5aa1A3Q09CaXdlNGRRUW1QTGoxR3JrWGJhUU1XcENMUFNPZXJiRGZXNjRHdDZfRGRwdjRsbHVkVWtHWk5jcDZnY21mM1NkTUgtWGpkY0ktR2diOWgyU20ydmNtdkMxYktNZGZQUUtEbDVNOWFLUlZKSUpEWTFtc19DRjZKTVg3REJhSkdaY0RrbUFtbXFuUWNxMHNxemxEeEVPeGF3SDh5M3BfY1F1TFNqUW9hYU00aHMtMWl2ZDFhcmRQWjNYOWVQUkhkSQ?oc=5"
         },
         {
-          "media": "i-CABLE",
-          "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNNkx1LVFBWVB0dTZIdUtMRmM2VGRhWFdVbHRhcHp3SHNfVFJPUDh2aGRtWmdqSEkxWWE2eUx3emwwRmZXZWNoQ2dveDQteEU2YjA0UlJqclF0NkstcURWa0k1WS1uNVdZTVFya1FSN0NOdVNsVWstdmxJQXpLbHRwOFRuaGJ1SklfMmpWN2FrWlNmR2R3dExjY3VBNm9PVWlpS1NDajBZMTNqRGsyLXdpcE03eEV0NkNsVXNvc29xZjFLTTZoNjJINGlZVzRzMFlybzRORVhmb2RTYk41Y2ZEVGNLd0JnMUdoMkd2NU8zVm9UWlRhTVJhd3dCWVJFN3RTX29zTHJTdXNQOE1saW91STg4VzR4OXk5dEZydmVXMHQwNURpU043aU52YWhuVTZyYkZZMzMxNzV6NkVpbkxwU25DTTdsZHlXQW45QTFUUGNZUGdjS1JVUDQzY3Rpdw?oc=5"
-        }
-      ]
-    },
-    {
-      "key": "52d215de5ec2|olympian-city-3",
-      "id": "52d215de5ec2",
-      "type": "inspection",
-      "mall_id": "olympian-city-3",
-      "mall_name": "奧海城三期",
-      "lat": 22.31578,
-      "lng": 114.16354,
-      "matched_keyword": "櫻桃街",
-      "title": "櫻桃街公園鼠患｜食環署派員實地巡查 向管理人員提供意見",
-      "summary": "櫻桃街公園鼠患｜食環署派員實地巡查 向管理人員提供意見（共 2 個來源報道）",
-      "date": "2026-10-19T07:00:00+00:00",
-      "media": "星島頭條",
-      "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPZ3gySmRvUVVUMVF4X3RFWno3LWd3Wjc3Qzg4MjljdnNZRm10b19LYUQ1VGtvdGhabTdZVkRhQ2Rwd3B2MWFNWGlVMER4U0tnU2NlNjRZZ1MzTWY3Smw1ZW93NUtXVHVrZ3g2blJWMkEyWG1INFZXNmFRSjZVV0swNGVCU2hpZk1VU0pmWnpSeTBLUmZweVZHZERYelp6bVJUWHVWejN1WHJIeUFKODh6THJQbk1kX05PMlFFNFoxXzVnX3YxTk5aa1A3Q09CaXdlNGRRUW1QTGoxR3JrWGJhUU1XcENMUFNPZXJiRGZXNjRHdDZfRGRwdjRsbHVkVWtHWk5jcDZnY21mM1NkTUgtWGpkY0ktR2diOWgyU20ydmNtdkMxYktNZGZQUUtEbDVNOWFLUlZKSUpEWTFtc19DRjZKTVg3REJhSkdaY0RrbUFtbXFuUWNxMHNxemxEeEVPeGF3SDh5M3BfY1F1TFNqUW9hYU00aHMtMWl2ZDFhcmRQWjNYOWVQUkhkSQ?oc=5",
-      "sources": [
-        {
-          "media": "星島頭條",
-          "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPZ3gySmRvUVVUMVF4X3RFWno3LWd3Wjc3Qzg4MjljdnNZRm10b19LYUQ1VGtvdGhabTdZVkRhQ2Rwd3B2MWFNWGlVMER4U0tnU2NlNjRZZ1MzTWY3Smw1ZW93NUtXVHVrZ3g2blJWMkEyWG1INFZXNmFRSjZVV0swNGVCU2hpZk1VU0pmWnpSeTBLUmZweVZHZERYelp6bVJUWHVWejN1WHJIeUFKODh6THJQbk1kX05PMlFFNFoxXzVnX3YxTk5aa1A3Q09CaXdlNGRRUW1QTGoxR3JrWGJhUU1XcENMUFNPZXJiRGZXNjRHdDZfRGRwdjRsbHVkVWtHWk5jcDZnY21mM1NkTUgtWGpkY0ktR2diOWgyU20ydmNtdkMxYktNZGZQUUtEbDVNOWFLUlZKSUpEWTFtc19DRjZKTVg3REJhSkdaY0RrbUFtbXFuUWNxMHNxemxEeEVPeGF3SDh5M3BfY1F1TFNqUW9hYU00aHMtMWl2ZDFhcmRQWjNYOWVQUkhkSQ?oc=5"
+          "media": "香港文匯報",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81ZEtDeEhMcldzcXFpT0dINXdvWVQxODlZaGxweHdtdHhzX1VmdlBqTV9tWm1FVVZDb0ZTQUtldWxnY1Y2ME52TzQzdGlJdm5BTWVxZml4cDc5Z0ZlOVd2N1liTjdLNzBScXhhMkZOT1RMYUVIMVZz?oc=5"
         },
         {
-          "media": "i-CABLE",
-          "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNNkx1LVFBWVB0dTZIdUtMRmM2VGRhWFdVbHRhcHp3SHNfVFJPUDh2aGRtWmdqSEkxWWE2eUx3emwwRmZXZWNoQ2dveDQteEU2YjA0UlJqclF0NkstcURWa0k1WS1uNVdZTVFya1FSN0NOdVNsVWstdmxJQXpLbHRwOFRuaGJ1SklfMmpWN2FrWlNmR2R3dExjY3VBNm9PVWlpS1NDajBZMTNqRGsyLXdpcE03eEV0NkNsVXNvc29xZjFLTTZoNjJINGlZVzRzMFlybzRORVhmb2RTYk41Y2ZEVGNLd0JnMUdoMkd2NU8zVm9UWlRhTVJhd3dCWVJFN3RTX29zTHJTdXNQOE1saW91STg4VzR4OXk5dEZydmVXMHQwNURpU043aU52YWhuVTZyYkZZMzMxNzV6NkVpbkxwU25DTTdsZHlXQW45QTFUUGNZUGdjS1JVUDQzY3Rpdw?oc=5"
+          "media": "香港01",
+          "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPcS1MNlNXVnEtbXE1NkVBNmRvSTlwZlJjRE5lRlBfN0VneFdidHlRdzhzUXE1MEdDT3VnV2hHbWZid0xtT202Uk1nTTNCZ3Jaa05Yd19DZ2lJdGlqZFg5ZUt5QVV5ckFId3BpdVItWTNkV1A3b0tJYzhMaUN6WF9FdHNWMmd0UjV3dTVUV2didWJCM19mSWpzRi1LQXZPU2NwWFhIOHBDeFp5d3IxV05FdzNnVVQwdTk0ekR5MU4wMXdOdHRhNnJaVWwtS3B3WjZhbVNUZjhwVmJieTZMZFpmVFNWNm5TTXhRNk5sM01sdlIwMm1JV3JjV0RBQ0M0dFhPb1hMTDZyVWs0Z0Z0WGtpWTc3R0RJSzVaQzhleXdiV3lxcEZUakcyNmxyNDRMVVJuYW9DTHczTzBMVE9nTU9DSjZIdWhTdHNxckt0clVyUUJkb25jS2lWMk1DbjlPcW9CLXlORkpZOVR0SWRYdjRGbWlNSjRVUGtKSkFBZXVOMXZPd3ZQTThjalE0R09RSUYxczZncnh3N3JIN2s?oc=5"
+        },
+        {
+          "media": "星島頭條",
+          "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxQVUMzS25rSzJiemVDMHEtaWVacDhHcjdJOXRBWUwyV2JMdDZQTEdaaFhOaUxxNy1Yd3l6b3ZNXzNzcXkwMGhYWmZVZlVWZHVTVUhkSGlXRF9Ubnh1eUZfajRBZlhhczJfNGJ6dExYeUhBN3BiQ1kyQkwxZzdxSmNNVnc4V2dUdnJ4a3pfeWlQTTNmQ1dxSVdPRTEyUkNrOXFTMEZuV0xEd2hWYV9GdVNsbEM0UUxWdm00SWp5V1YyNGlrQWM5azFGdkxvWFBGSUR1ZDRnTGdVWXk5T0tPT1RGWTE0WTJmVUVQUVlpT1dUb3R4Rk5CejRFQUd6a0N0azZBVXEtZDZQRXk0Rzd4NXpTOHAtcnNPWl9tXzhhVlM4SXVDUEdxQ25Db0JTME5KWnlndzBHbHhEbE81QmtabG05eVRXblM1ZXNDdS1EeWdlS2dwVVUwMVhrd0xjemZfZkU5M0VoVVJKOFVGNjJJcFZtb0QwYWRvbkg2LXFHVXgzYmhMbVh2X0FBOGxjNDY4M2ZLVkU4cHlINGljZ1djMGJrMnlobkdxZVJteWo2cDZTSnEtdkVPT29NeExmWFYtRHlNRWNoclVQMXRKZTFZMmVYaDlzYVgxU3NSVlpubDR4bw?oc=5"
+        },
+        {
+          "media": "香港文匯報",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WaVU0bEFoZFhrRFB0UjVUY3RRT0NseEthQ3p6Nl9qZ29TQUF1VXBUaHBLdnp3cGtKc2o2UzdpTDRucDRVUWZ4ZjB2cXNmTDE2ZDJESmJoSzIzQmsxRFROLTZ1dGpLT29COG5iYUNBRXhFVjdYSUw2RWR6TXg?oc=5"
         }
-      ]
+      ],
+      "report_count": 8
     }
   ]
 }

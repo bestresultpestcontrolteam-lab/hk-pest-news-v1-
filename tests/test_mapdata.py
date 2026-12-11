@@ -42,3 +42,10 @@ def test_prune_over_one_year():
 
 def test_eleven_malls():
     assert len(MALLS) == 11
+
+
+def test_duplicate_reports_count_once():
+    items = [item("櫻桃街公園爆鼠患 老鼠亂竄"), item("大角咀櫻桃街公園現鼠患 食環署巡查")]
+    e = mapdata.merge_duplicates(mapdata.to_map_entries(items, MALLS))
+    oc1 = [x for x in e if x["mall_id"] == "olympian-city-1"]
+    assert len(oc1) == 1 and oc1[0]["report_count"] == 2

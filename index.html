@@ -211,7 +211,7 @@ async function loadMapData(){
 function popHtml(e){
   const links=(e.sources&&e.sources.length?e.sources:[{media:e.media,url:e.url}])
     .filter(x=>x.url).map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">↗ ${esc(x.media||"新聞連結")}</a>`).join(" ");
-  return `<div class="pop"><div class="d">${fmt(e.date)}｜${esc(e.mall_name)}附近（配對：${esc(e.matched_keyword)}）｜${e.type==="inspection"?"政府部門巡查":"發現老鼠／鼠蹤"}</div>
+  return `<div class="pop"><div class="d">${fmt(e.date)}｜${esc(e.mall_name)}附近（配對：${esc(e.matched_keyword)}）｜${e.type==="inspection"?"政府部門巡查":"發現老鼠／鼠蹤"}${e.report_count>1?`｜${e.report_count} 則報道（同一事件只計一次）`:""}</div>
   <h4>${esc(e.title)}</h4><p>${esc(e.summary||"")}</p><p>${links}</p></div>`;
 }
 async function initMap(){
@@ -241,7 +241,7 @@ async function initMap(){
       .bindTooltip(popHtml(e),{direction:"top",sticky:true,opacity:.97})
       .bindPopup(popHtml(e),{maxWidth:340});
   });
-  $("mapcount").textContent=`地圖共 ${MAPDATA.items.length} 個標記（同一新聞如同時接近相鄰期數，會喺各期數各標一次）；資料保留一年，超過自動刪除。`;
+  $("mapcount").textContent=`地圖共 ${MAPDATA.items.length} 個標記；同一事件多間媒體報道只計一次（連結全部保留），如同時接近相鄰期數會喺各期數各標一次；資料保留一年，超過自動刪除。`;
   setTimeout(()=>MAP.invalidateSize(),50);
 }
 

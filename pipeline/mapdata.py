@@ -2,6 +2,7 @@
 按 config/malls.json 嘅附近關鍵字配對商場，累積保存一年。"""
 import json
 import re
+from . import dedupe as D
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -72,6 +73,35 @@ def to_map_entries(items, malls):
     return entries
 
 
+
+def merge_duplicates(entries, window_days=7, threshold=0.25):
+    """同一單新聞多間媒體報道只計一次：同商場、同配對位置、7日內、標題相似就合併，
+    來源連結全部保留，日期用最早報道。"""
+    out = []
+    for e in sorted(entries, key=lambda x: x["date"]):
+        target = None
+        for o in out:
+            if o["mall_id"] != e["mall_id"] or o["matched_keyword"] != e["matched_keyword"]:
+                continue
+            try:
+                gap = abs((datetime.fromisoformat(e["date"]) - datetime.fromisoformat(o["date"])).days)
+            except ValueError:
+                continue
+            if gap <= window_days and D.similarity(e["title"], o["title"]) >= threshold:
+                target = o
+                break
+        if target is None:
+            e = dict(e)
+            e["report_count"] = 1
+            out.append(e)
+        else:
+            target["report_count"] = target.get("report_count", 1) + 1
+            if e["type"] == "inspection":
+                target["type"] = "inspection"
+            seen = {(x["media"], x["url"]) for x in target["sources"]}
+            target["sources"] += [x for x in e["sources"] if (x["media"], x["url"]) not in seen]
+    return out
+
 def prune(entries, now, retention_days=365):
     cutoff = now - timedelta(days=retention_days)
     kept = []
@@ -95,7 +125,7 @@ def update_map_data(published_items, now=None):
     by_key = {e["key"]: e for e in existing if e.get("key")}
     for e in to_map_entries(published_items, cfg["malls"]):
         by_key[e["key"]] = e
-    items = prune(list(by_key.values()), now, cfg.get("retention_days", 365))
+    items = merge_duplicates(prune(list(by_key.values()), now, cfg.get("retention_days", 365)))
     items.sort(key=lambda e: e["date"], reverse=True)
     payload = {"generated": now.isoformat(), "radius_m": cfg.get("radius_m", 300),
                "retention_days": cfg.get("retention_days", 365),
