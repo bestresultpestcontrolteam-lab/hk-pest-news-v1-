@@ -1,0 +1,44 @@
+import json
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+from pipeline import mapdata
+
+ROOT = Path(__file__).resolve().parent.parent
+MALLS = json.loads((ROOT / "config/malls.json").read_text(encoding="utf-8"))["malls"]
+
+
+def item(title, summary="", days_ago=0):
+    d = datetime.now(timezone.utc) - timedelta(days=days_ago)
+    return {"id": title, "title": title, "summary": summary, "first_seen": d.isoformat(),
+            "status": "published", "sources": [{"media": "測試媒體", "url": "https://example.com", "title": title}]}
+
+
+def test_mall_name_match_sighting():
+    e = mapdata.to_map_entries([item("奧海城食肆發現老鼠")], MALLS)
+    assert len(e) == 3 and all(x["type"] == "sighting" for x in e)
+
+
+def test_nearby_street_match_inspection():
+    e = mapdata.to_map_entries([item("食環署巡查櫻桃街公園鼠患")], MALLS)
+    assert e and all(x["type"] == "inspection" for x in e)
+
+
+def test_broad_area_word_no_match():
+    assert mapdata.to_map_entries([item("尖沙咀食肆發現老鼠")], MALLS) == []
+    assert mapdata.to_map_entries([item("屯門超市發現老鼠")], MALLS) == []
+
+
+def test_non_rat_no_match():
+    assert mapdata.to_map_entries([item("奧海城蚊患嚴重")], MALLS) == []
+
+
+def test_prune_over_one_year():
+    now = datetime.now(timezone.utc)
+    entries = [{"key": "a", "date": (now - timedelta(days=364)).isoformat()},
+               {"key": "b", "date": (now - timedelta(days=366)).isoformat()}]
+    assert [e["key"] for e in mapdata.prune(entries, now, 365)] == ["a"]
+
+
+def test_eleven_malls():
+    assert len(MALLS) == 11

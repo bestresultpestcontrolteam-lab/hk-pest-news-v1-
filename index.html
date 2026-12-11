@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>香港蟲害管理新聞情報中心</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <style>
 :root{--g:#1f5e3b;--g2:#2f7d52;--bg:#f4f6f3;--card:#fff;--line:#e2e6e0;--txt:#1d2620;--sub:#5d6b62;--hi:#c0392b;--md:#d68910;--lo:#6c7a71}
 *{box-sizing:border-box}
@@ -51,6 +52,13 @@ aside select,aside input[type=search]{width:100%;padding:8px;border:1px solid va
 .tbar{height:14px;border-radius:7px;background:var(--g2)}
 footer{font-size:12px;color:var(--sub);text-align:center;padding:24px 18px 40px}
 [hidden]{display:none!important}
+#map{height:560px;border-radius:10px;z-index:0}
+@media(max-width:820px){#map{height:420px}}
+.mapwrap{background:#fff;border-radius:10px;padding:14px}
+.mallbtns{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.legend{font-size:13px;color:var(--sub);margin:8px 0}
+.dot{display:inline-block;width:11px;height:11px;border-radius:50%;vertical-align:-1px;margin:0 3px 0 10px}
+.pop h4{margin:0 0 4px;font-size:15px}.pop p{margin:4px 0;font-size:13px}.pop .d{color:var(--sub);font-size:12px}
 </style>
 </head>
 <body>
@@ -77,17 +85,26 @@ footer{font-size:12px;color:var(--sub);text-align:center;padding:24px 18px 40px}
       <button class="reset" id="reset" type="button">清除篩選</button>
     </aside>
     <main>
-      <div class="tabs"><button class="tab on" data-v="list" type="button">新聞</button><button class="tab" data-v="trend" type="button">趨勢統計</button></div>
+      <div class="tabs"><button class="tab on" data-v="list" type="button">新聞</button><button class="tab" data-v="trend" type="button">趨勢統計</button><button class="tab" data-v="map" type="button">商場鼠患地圖</button></div>
       <div class="bar"><span id="count"></span>
         <select id="sort"><option value="time">按時間（新→舊）</option><option value="src">按報道數量</option></select></div>
       <div id="list"></div>
       <div id="trend" class="trend" hidden></div>
+      <div id="mapview" class="mapwrap" hidden>
+        <div class="legend">長期顯示 11 個商場及約 300 米範圍；只標示範圍內<b>發現老鼠／鼠蹤</b>同<b>政府部門鼠患巡查</b>新聞，保留一年，每日更新三次。滑鼠停喺標記或撳標記可睇日期、標題、簡介同新聞連結。
+        <span class="dot" style="background:#c0392b"></span>發現老鼠／鼠蹤<span class="dot" style="background:#1f4e8c"></span>政府巡查<span class="dot" style="background:#1f5e3b"></span>商場</div>
+        <div class="mallbtns" id="mallbtns"></div>
+        <div id="map"></div>
+        <div class="legend" id="mapcount"></div>
+      </div>
     </main>
   </div>
 </div>
 <footer>本站只顯示新聞標題、自動生成摘要及原文連結，版權屬原媒體所有。摘要由程式／AI 根據報道標題及描述生成，可能有誤，請以原文為準。<br>如需更正或移除內容，請聯絡網站管理員。</footer>
 
 <script src="data/news.js"></script>
+<script src="data/map_news.js"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script>
 const PRI = ["高","中","低"];
 const st = {pri:new Set(), cat:new Set(), view:"list"};
@@ -178,13 +195,56 @@ function render(){
   $("list").innerHTML = items.length ? items.map(card).join("")
     : `<div class="empty">${DATA.items.length ? "沒有符合篩選條件的新聞，請放寬條件。" : "暫時未有新聞資料。<br>執行一次「每日蟲害新聞更新」即會出現內容。"}</div>`;
   trend(items);
-  $("list").hidden = st.view!=="list"; $("trend").hidden = st.view!=="trend";
+  $("list").hidden = st.view!=="list"; $("trend").hidden = st.view!=="trend"; $("mapview").hidden = st.view!=="map"; if(st.view==="map") initMap();
 }
 ["q","fDays","fDist","fMedia","fTier","sort"].forEach(id => $(id).addEventListener("input", render));
 document.querySelectorAll(".tab").forEach(b => b.onclick = () => {
   document.querySelectorAll(".tab").forEach(x=>x.classList.remove("on")); b.classList.add("on"); st.view=b.dataset.v; render(); });
 $("reset").onclick = () => { st.pri.clear(); st.cat.clear(); document.querySelectorAll(".chip.on").forEach(c=>c.classList.remove("on"));
   $("q").value=""; $("fDist").value=""; $("fMedia").value=""; $("fTier").value=""; $("fDays").value="7"; render(); };
+
+let MAP=null, MAPDATA=null;
+async function loadMapData(){
+  try{ const r=await fetch("data/map_news.json?t="+Date.now(),{cache:"no-store"}); if(r.ok) return await r.json(); throw 0; }
+  catch(e){ return window.MAP_DATA || {malls:[],items:[],radius_m:300}; }
+}
+function popHtml(e){
+  const links=(e.sources&&e.sources.length?e.sources:[{media:e.media,url:e.url}])
+    .filter(x=>x.url).map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">↗ ${esc(x.media||"新聞連結")}</a>`).join(" ");
+  return `<div class="pop"><div class="d">${fmt(e.date)}｜${esc(e.mall_name)}附近（配對：${esc(e.matched_keyword)}）｜${e.type==="inspection"?"政府部門巡查":"發現老鼠／鼠蹤"}</div>
+  <h4>${esc(e.title)}</h4><p>${esc(e.summary||"")}</p><p>${links}</p></div>`;
+}
+async function initMap(){
+  if(MAP){ setTimeout(()=>MAP.invalidateSize(),50); return; }
+  MAPDATA = await loadMapData();
+  MAP = L.map("map").setView([22.33,114.12],11);
+  L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+    {attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',maxZoom:19}).addTo(MAP);
+  const counts={}; MAPDATA.items.forEach(e=>counts[e.mall_id]=(counts[e.mall_id]||0)+1);
+  const mallMarkers={};
+  MAPDATA.malls.forEach(m=>{
+    L.circle([m.lat,m.lng],{radius:MAPDATA.radius_m||300,color:"#1f5e3b",weight:1,fillOpacity:.07}).addTo(MAP);
+    mallMarkers[m.id]=L.circleMarker([m.lat,m.lng],{radius:8,color:"#fff",weight:2,fillColor:"#1f5e3b",fillOpacity:1})
+      .addTo(MAP).bindTooltip(`<b>${esc(m.name)}</b><br>過去一年相關新聞：${counts[m.id]||0} 則`,{direction:"top"});
+  });
+  $("mallbtns").innerHTML = MAPDATA.malls.map(m=>
+    `<button class="chip" type="button" data-mall="${esc(m.id)}">${esc(m.name)}（${counts[m.id]||0}）</button>`).join("");
+  $("mallbtns").onclick=e=>{ const id=e.target.dataset.mall; if(!id) return;
+    const m=MAPDATA.malls.find(x=>x.id===id); MAP.flyTo([m.lat,m.lng],16); mallMarkers[id].openTooltip(); };
+  const perMall={};
+  MAPDATA.items.forEach(e=>{
+    const n=perMall[e.mall_id]=(perMall[e.mall_id]||0)+1;
+    const ang=n*2.399963, dist=0.00045+0.00012*Math.sqrt(n); // deterministic jitter, markers don't stack
+    const lat=e.lat+dist*Math.cos(ang), lng=e.lng+dist*Math.sin(ang)/Math.cos(e.lat*Math.PI/180);
+    const color=e.type==="inspection"?"#1f4e8c":"#c0392b";
+    L.circleMarker([lat,lng],{radius:7,color:"#fff",weight:2,fillColor:color,fillOpacity:.95}).addTo(MAP)
+      .bindTooltip(popHtml(e),{direction:"top",sticky:true,opacity:.97})
+      .bindPopup(popHtml(e),{maxWidth:340});
+  });
+  $("mapcount").textContent=`地圖共 ${MAPDATA.items.length} 個標記（同一新聞如同時接近相鄰期數，會喺各期數各標一次）；資料保留一年，超過自動刪除。`;
+  setTimeout(()=>MAP.invalidateSize(),50);
+}
+
 load();
 </script>
 </body>
