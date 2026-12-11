@@ -94,7 +94,7 @@ footer{font-size:12px;color:var(--sub);text-align:center;padding:24px 18px 40px}
       <button class="reset" id="reset" type="button">清除篩選</button>
     </aside>
     <main>
-      <div class="tabs"><button class="tab on" data-v="list" type="button">新聞</button><button class="tab" data-v="trend" type="button">趨勢統計</button><button class="tab" data-v="map" type="button">商場鼠患地圖</button><button class="tab" data-v="official" type="button">官方數據</button><button class="tab" data-v="knowledge" type="button">滅鼠知識</button></div>
+      <div class="tabs"><button class="tab on" data-v="list" type="button">新聞</button><button class="tab" data-v="trend" type="button">趨勢統計</button><button class="tab" data-v="map" type="button">商場鼠患地圖</button><button class="tab" data-v="official" type="button">官方數據</button><button class="tab" data-v="knowledge" type="button">滅鼠知識</button><button class="tab" data-v="weekly" type="button">每週報告</button><button class="tab" data-v="prosecution" type="button">食肆檢控</button></div>
       <div class="bar"><span id="count"></span>
         <select id="sort"><option value="time">按時間（新→舊）</option><option value="src">按報道數量</option></select></div>
       <div id="list"></div>
@@ -137,7 +137,7 @@ footer{font-size:12px;color:var(--sub);text-align:center;padding:24px 18px 40px}
 <h3>預防基本功</h3>
 <p>食物密封存放、垃圾桶加蓋並每日清理、後巷切勿堆積紙皮雜物、定期檢查花圃及通道有否鼠洞。斷絕食物、水源及藏身處，是滅鼠最有效的方法。</p>
 </div>
-</main>
+<div id="weeklyview" class="info" hidden></div><div id="prosecutionview" hidden></div></main>
   </div>
 </div>
 <footer>本站只顯示新聞標題、自動生成摘要及原文連結，版權屬原媒體所有。摘要由程式／AI 根據報道標題及描述生成，可能有誤，請以原文為準。<br>如需更正或移除內容，請聯絡網站管理員。</footer>
@@ -235,7 +235,7 @@ function render(){
   $("list").innerHTML = items.length ? items.map(card).join("")
     : `<div class="empty">${DATA.items.length ? "沒有符合篩選條件的新聞，請放寬條件。" : "暫時未有新聞資料。<br>執行一次「每日蟲害新聞更新」即會出現內容。"}</div>`;
   trend(items);
-  $("list").hidden = st.view!=="list"; $("trend").hidden = st.view!=="trend"; $("mapview").hidden = st.view!=="map"; $("officialview").hidden = st.view!=="official"; $("knowledgeview").hidden = st.view!=="knowledge"; if(st.view==="map") initMap();
+  $("list").hidden = st.view!=="list"; $("trend").hidden = st.view!=="trend"; $("mapview").hidden = st.view!=="map"; $("officialview").hidden = st.view!=="official"; $("knowledgeview").hidden = st.view!=="knowledge"; $("weeklyview").hidden = st.view!=="weekly"; $("prosecutionview").hidden = st.view!=="prosecution"; if(st.view==="weekly") renderWeekly(); if(st.view==="prosecution") renderProsecution(); if(st.view==="map") initMap();
 }
 ["q","fDays","fDist","fMedia","fTier","sort"].forEach(id => $(id).addEventListener("input", render));
 document.querySelectorAll(".tab").forEach(b => b.onclick = () => {
@@ -286,6 +286,30 @@ async function initMap(){
 }
 
 load();
+
+
+function renderWeekly(){
+  const cut=Date.now()-7*864e5;
+  const wk=DATA.items.filter(i=>new Date(i.first_seen).getTime()>=cut);
+  const rats=wk.filter(i=>(i.categories||[]).includes("鼠患"));
+  const gov=wk.filter(i=>i.tier==="official");
+  const md=window.MAP_DATA||{items:[]};
+  const mall=md.items.filter(e=>new Date(e.date).getTime()>=cut);
+  const byMall={}; mall.forEach(e=>byMall[e.mall_name]=(byMall[e.mall_name]||0)+1);
+  const top=rats.slice().sort((a,b)=>b.sources.length-a.sources.length).slice(0,5);
+  $("weeklyview").innerHTML="<h3>每週鼠患報告（過去7日）</h3>"
+   +"<p>全港蟲害新聞事件 "+wk.length+" 宗，其中鼠患 "+rats.length+" 宗、官方公布 "+gov.length+" 宗；11 個商場附近鼠患／巡查事件 "+mall.length+" 宗"
+   +(mall.length?"（"+Object.entries(byMall).map(([k,v])=>esc(k)+" "+v+" 宗").join("、")+"）":"")+"。</p>"
+   +"<h3>本週主要鼠患事件</h3>"
+   +(top.length?top.map(i=>"<p>"+fmt(i.first_seen)+"｜"+esc(i.title)+"（"+i.sources.length+" 個來源）</p>").join(""):"<p>過去7日暫無鼠患新聞。</p>")
+   +"<p>報告由網站資料自動彙總，每日三次更新。</p>";
+}
+function renderProsecution(){
+  const kw=/檢控|消除蟲鼠通知|停牌|封閉令|罰款|定罪|違例/;
+  const items=DATA.items.filter(i=>kw.test([i.title,i.summary,...(i.sources||[]).map(s=>s.title)].join(" ")))
+    .sort((a,b)=>b.first_seen.localeCompare(a.first_seen));
+  $("prosecutionview").innerHTML=items.length?items.map(card).join(""):'<div class="empty">暫時未有食肆檢控相關新聞。</div>';
+}
 
 // 季節提示 + 商場新事件橫額
 (function(){
