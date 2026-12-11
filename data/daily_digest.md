@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-11）
 
-過去24小時共 13 個事件；高關注 4 個。
+過去24小時共 12 個事件；高關注 4 個。
 
 ## 【高】十一月份全港白紋伊蚊誘蚊器指數進一步回落
 - 類別：蚊患及病媒疾病、技術及藥劑、政府政策及執法；地區：未註明
@@ -16,19 +16,19 @@
 - 狀態：已發布
 - 來源：[on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxObF9oTkpJUUNWbTdpY2c3WUgxY1g4WE9fa1I0ZGYzdGJGSVBxZHJiX01MN2h5cnpYNkNZTGJFYUVPYVctRHhLazFpWmVIalJCOWdvR0N5NHJTclJqRUpMLVQzTmdzVzBPRVg3YjVneDBIZVlXTWJnZmpvOWxQNVFJZnJxV0dtLXp5TUo0?oc=5)；[RTHK News](https://news.google.com/rss/articles/CBMib0FVX3lxTE80eEstVm1BR1VvaFdGZjBvVmM0cXowNy1YU1FZNmNodEkwbmZqUTJ0T2pWUlFQWXJQWDFxN0N0X3ptQlZRMXRTMkR1SFIzQWZWZ3dwdy1aLXRoeWFlbUNqMkowWnlwN0xKMXg2UVZmQQ?oc=5)；[TVB](https://news.google.com/rss/articles/CBMi2wJBVV95cUxPUzBreFlJM1B3YUdwU1NLaGoxRlN5dDVCRWs0YWNudVNCSkZiS2l1UEhCYTNUVVdSeVhMZG5objF4a0pxc0lzZ3c4c3VCUk5IbkpWUXNqS01KUXdqQllwUEJjbXVfcjU2T0tYME9lZm41RTE0UjdjUjNKYVpsT1lNMWExdHBxckppdXljb1F3WDJKREloZFFRMkxOS2l2NGNlVDhtRmtveXpLbThpa1BCZWhBLXNhdVU3TExJZHY4djdlT2htOWdlUG1seFQ1UEVQeG1SRXlod09aQXdEOHVxOTFaU1FFMzZDa1VRTkM3SlI3ZDY5YUhXRHVPSHQ3V0VfMGFZYVhjWXVwQzVyNEJBY2RhOEU2M01sRlZfS19PMTdjR2RWTGJpMWdqUDN5MVNoeFdndDVvYlpfUzRtUU12Unk0YjZRNnlWMGhCTFlsalBnSEpMc1FoMTVRSQ?oc=5)
 
-## 【高】網傳大埔太和商場有老鼠 躺平零郁動 網民：揀緊去邊開餐｜有片
-- 類別：鼠患；地區：大埔
-- 摘要：網傳大埔太和商場有老鼠 躺平零郁動 網民：揀緊去邊開餐｜有片
+## 【高】蚊傳疾病登革熱和基孔肯雅熱的最新情況
+- 類別：蚊患及病媒疾病、政府政策及執法；地區：未註明
+- 摘要：衞生署衞生防護中心（中心）今日（十二月十一日）公布登革熱和基孔肯雅熱的最新情況。中心提醒市民不論是身處本港或前往受蚊傳疾病影響的地區，均應採取適當防蚊措施，避免被蚊叮咬，以預防感染蚊傳疾病。 登革熱 ——— 由十二月…（共 2 個來源報道）
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
-- 來源：[香港01](https://news.google.com/rss/articles/CBMimwNBVV95cUxPcVpBclNpOUFpRGFzWDg5Z3JCbnU4ZU5vSXdEWkxMTjFES3ZSbnVBemFZZkxwT2F3VnJMREw0WnNaMHh3VWx1U1BfRVhNeEtlZkV5WmZiZXJPZ3Vkdk0xenNuLXRxYlVwSS11X3JidEIxek11Mm84Ti1vOTM5RlNzc0xIQzFPVVI3ZndkaHNhdDRQM1pucy05cmtfYmg0bkNQOWxjVjhKV0wzc3REQnVYNW5XZTdRc1UtUXJwaVo3aThkaGJZY1FoUHFFU3Zvd2dhaTlGVXFDcE1JaUFrcldDZnB0NkpoQVBhS05sUFNRR0luVGIwTTFwUE80YXFiU1QwNWxsSzlXWkx1WmJIM2lobjNFOWRuMDdjOGQ1NnpGdWIzZ0pHWDZjQW94Wm5xcnlmM2ZiUnJhT0JWVnFvb28xRG9HMXk3SFZ3Zk51RzlMR0Jta2E5ZF85dTBRY0xnN1JESFVWM3Nnem1hT283R3lrN045Mi12SUNKeXFDSk4zQWFMZ19hczZFVERNSkdBLThqMHNnTlJVMVNSZGs?oc=5)
+- 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/11/P2026121100364.htm)；[香港政府資訊中心](https://news.google.com/rss/articles/CBMickFVX3lxTE5jdUloazZQbDNlLXpoT29PU2FWZmdSQVF6Rno3aFg2Wml5TUxXNHM1dTY3UHQ4aVV6QVk2V04yYm1iZEpSMVUyclR4akVrYjdsNWM3aGZta1pyYWloQjVBSXZQWkpidDJKSmVFTTExTWlwUQ?oc=5)
 
-## 【高】香港多區連環鼠蹤！黃大仙酒樓天降老鼠擊中食客 食環署檢控兼向附近發5張通知
-- 類別：鼠患、政府政策及執法；地區：黃大仙
-- 摘要：香港多區連環鼠蹤！黃大仙酒樓天降老鼠擊中食客 食環署檢控兼向附近發5張通知
+## 【高】再錄兩宗傳入登革熱 患者均曾到訪越南
+- 類別：蚊患及病媒疾病；地區：未註明
+- 摘要：再錄兩宗傳入登革熱 患者均曾到訪越南
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
-- 來源：[Now 新聞](https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tVWdiUjBPWEpJbnVELXdZSU4tajdUNFZXVEZNN28xWl9hN1R5aGtaY3Z2VnM3WUh6b3Q2RWw5QUR6aExiQWJleXQ5ak56NWxINEhNckdxaDdKZHRLZERPOA?oc=5)
+- 來源：[on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMFpLeUFRdkg2ODNtUFI4U0lqN09XUHFzT0lwSVNQZFIxSnNtT2Z2VTZJM2g3MlZvNnhxZ2FPMk4zbE94UV9GQm9qTkR3aEFxVnplVEw1WWNOLTJ5cGhUcDBTdkFzN0E3SW1PUEhZM3dxVl9YenYwQUN4WklSMWtOb0V3RjdLdDZ3MG5J?oc=5)
 
 ## 【低】東莞老鼠「擰開瓶蓋」偷吃零食影片瘋傳 網友笑瘋：該送牠去上學
 - 類別：鼠患；地區：未註明
@@ -85,10 +85,3 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[TVB](https://news.google.com/rss/articles/CBMiqwJBVV95cUxOSGtEUHdLcUNmU21YcUMyMjd4akZfd3lxTlVLejliT1huNk5Pd3RTQkNzbGNqV1luamw5MW9kcnFiZnNSZmt1XzdtZFB5M0RWQXZUSDRpWUxUOElGazY0WFAtbnZGRzBHVUFVYi1DOWk1T2xaSGZTdW1pYjQzazA3by11SnpHNThpNF9odkpqcDZZTXRseFZiZVpTQWpVTzBTZFRHeXhZTmR5TkxEUlAzUThZbTlxS1hmamRHdGFpUzh6bGxDVm4waDlHZm1SM1pfM1hZVFpWaVBWVXB5dWo1dmEzRy1KVk1vNzRUV2lNUUNEcC1iT0pXREhESGxTYjF6Z0dVMERYQjgtUVd3RHNIdjZ2eF9nVmNsdUs2SzRoNURNMUxlOUFYa0NNSQ?oc=5)
-
-## 【低】油尖旺捕鼠量冠全港 直擊食環署蟲鼠組「油炸鬼 + AI」滅鼠行動 | 星島申訴王
-- 類別：鼠患、政府政策及執法；地區：油尖旺
-- 摘要：油尖旺捕鼠量冠全港 直擊食環署蟲鼠組「油炸鬼 + AI」滅鼠行動 | 星島申訴王
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[星島頭條](https://news.google.com/rss/articles/CBMivwNBVV95cUxOMUtQTkRnRlVZUm9veloyQnZYN0xTbWcwZ3lWNW15bExFWDMtVzBwYW1Jc1FGV3V2MjIxYlRYajdHQU8xSzlqdjlNNU8xNlBISkpPVUV3dFBENVNQNzVDQldlV29QblFSRURsbmFlSUQ1SjRXTl9KSDY3c2hVY0JxemU1Mk1nNzNQV2laNVNBajlHcnZZeVZQbGFBMzdrNF81blc4R2JEWDFlMWJVTUpMcHpXQkxmVE85Y21tZFBCMzd4RTJtcm5USllJT19CUW1Ubk5vRGN4NnBCS0RvZzVZdEk3WTEwdW5fWkJRMFBhZWFYNnBVTDJyUkVNQkhnaUE0Um9JbUtCRWdxYk5vem51dHdZSkVUSDNFUktXd056eURTNHFTclVlZ05XcWtiRmw1Wnp3dmdrRUxTYVByVVBXZTdqRHhteUVTVWdwZW9RYUE0Ti1ocC1sbmVrd0swQ3R5cWRfM0NHc3IweFMtcE55OUV2cmVXRHgyTS0wenJaaElyTDVTQmxGVWlSWlh6eGg4elptY0JOb19OQ0RGcjJ6d0VUYjF2U3NpdVJNNEt0aHV2TzRRa3RlSmszNmliU2s?oc=5)

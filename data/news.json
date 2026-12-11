@@ -1,7 +1,61 @@
 {
-  "generated": "2026-12-11T07:59:00.663525+00:00",
-  "count": 128,
+  "generated": "2026-12-11T09:58:14.749096+00:00",
+  "count": 127,
   "items": [
+    {
+      "id": "d078674904d8",
+      "title": "再錄兩宗傳入登革熱 患者均曾到訪越南",
+      "summary": "再錄兩宗傳入登革熱 患者均曾到訪越南",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病"
+      ],
+      "priority": "高",
+      "priority_reason": "登革熱",
+      "districts": [],
+      "first_seen": "2026-12-11T09:45:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "再錄兩宗傳入登革熱 患者均曾到訪越南",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMFpLeUFRdkg2ODNtUFI4U0lqN09XUHFzT0lwSVNQZFIxSnNtT2Z2VTZJM2g3MlZvNnhxZ2FPMk4zbE94UV9GQm9qTkR3aEFxVnplVEw1WWNOLTJ5cGhUcDBTdkFzN0E3SW1PUEhZM3dxVl9YenYwQUN4WklSMWtOb0V3RjdLdDZ3MG5J?oc=5",
+          "media": "on.cc東網",
+          "published": "2026-12-11T09:45:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "8d99d1709ab0",
+      "title": "蚊傳疾病登革熱和基孔肯雅熱的最新情況",
+      "summary": "衞生署衞生防護中心（中心）今日（十二月十一日）公布登革熱和基孔肯雅熱的最新情況。中心提醒市民不論是身處本港或前往受蚊傳疾病影響的地區，均應採取適當防蚊措施，避免被蚊叮咬，以預防感染蚊傳疾病。 登革熱 ——— 由十二月…（共 2 個來源報道）",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病",
+        "政府政策及執法"
+      ],
+      "priority": "高",
+      "priority_reason": "登革熱、基孔肯雅熱、本地個案",
+      "districts": [],
+      "first_seen": "2026-12-11T09:30:00+00:00",
+      "tier": "official",
+      "sources": [
+        {
+          "title": "蚊傳疾病登革熱和基孔肯雅熱的最新情況",
+          "url": "https://www.info.gov.hk/gia/general/202612/11/P2026121100364.htm",
+          "media": "政府新聞公報 RSS",
+          "published": "2026-12-11T09:30:00+00:00",
+          "tier": "official"
+        },
+        {
+          "title": "蚊傳疾病登革熱和基孔肯雅熱的最新情況",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jdUloazZQbDNlLXpoT29PU2FWZmdSQVF6Rno3aFg2Wml5TUxXNHM1dTY3UHQ4aVV6QVk2V04yYm1iZEpSMVUyclR4akVrYjdsNWM3aGZta1pyYWloQjVBSXZQWkpidDJKSmVFTTExTWlwUQ?oc=5",
+          "media": "香港政府資訊中心",
+          "published": "2026-12-11T09:34:43+00:00",
+          "tier": "official"
+        }
+      ]
+    },
     {
       "id": "744ae9b94a38",
       "title": "東莞老鼠「擰開瓶蓋」偷吃零食影片瘋傳 網友笑瘋：該送牠去上學",
@@ -3342,83 +3396,6 @@
           "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPTEpIWGVmU1dEMkVwODJIR0NpcEE0dklDaGpzalZGWENUckdOczVqaVFRLXd4bHJHd0JhTXotWGtjRjczOTM2WC0yZmVFSms4U1RydThPejhTT2hUSmljemRKLU8wNXNPcGU1VHVEZGlHWC12dFJYSGVDOWhXZ1lOMFJWUmFQOVhYTU5WUkROZm1ENzRJd0QxTFQ2elA1TFpQdl9STExIMUpGbmxMOHVsS3RZQUNDUFlGTWZMakstYTRYSFBHMzdHbHczMVU1b0ozZ2hXTlUxbFo1OGM4dWw2b1cyaTVuUDhCYmNETjNPN2g0SUZ1a2FmWVEyUDA3S0dYSG01OHJhUHNIU0Z5VEFtM3MtSW4zeUl0OTZQMWNRTzZ3d1Fxc2owNDZVY1JTTE5uazJvcDZqdlJROHpleUtrY0ZtVHBhUVhFSTJxS1k5eWt1TnBvekZNaE9nUmY5SzZrLWlHTTNvSl9Ldw?oc=5",
           "media": "i-CABLE",
           "published": "2026-11-11T05:07:57+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "2cc8b2b45724",
-      "title": "網傳大埔太和商場有老鼠 躺平零郁動 網民：揀緊去邊開餐｜有片",
-      "summary": "網傳大埔太和商場有老鼠 躺平零郁動 網民：揀緊去邊開餐｜有片",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患"
-      ],
-      "priority": "高",
-      "priority_reason": "商場",
-      "districts": [
-        "大埔"
-      ],
-      "first_seen": "2026-11-11T08:00:00+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "網傳大埔太和商場有老鼠 躺平零郁動 網民：揀緊去邊開餐｜有片",
-          "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPcVpBclNpOUFpRGFzWDg5Z3JCbnU4ZU5vSXdEWkxMTjFES3ZSbnVBemFZZkxwT2F3VnJMREw0WnNaMHh3VWx1U1BfRVhNeEtlZkV5WmZiZXJPZ3Vkdk0xenNuLXRxYlVwSS11X3JidEIxek11Mm84Ti1vOTM5RlNzc0xIQzFPVVI3ZndkaHNhdDRQM1pucy05cmtfYmg0bkNQOWxjVjhKV0wzc3REQnVYNW5XZTdRc1UtUXJwaVo3aThkaGJZY1FoUHFFU3Zvd2dhaTlGVXFDcE1JaUFrcldDZnB0NkpoQVBhS05sUFNRR0luVGIwTTFwUE80YXFiU1QwNWxsSzlXWkx1WmJIM2lobjNFOWRuMDdjOGQ1NnpGdWIzZ0pHWDZjQW94Wm5xcnlmM2ZiUnJhT0JWVnFvb28xRG9HMXk3SFZ3Zk51RzlMR0Jta2E5ZF85dTBRY0xnN1JESFVWM3Nnem1hT283R3lrN045Mi12SUNKeXFDSk4zQWFMZ19hczZFVERNSkdBLThqMHNnTlJVMVNSZGs?oc=5",
-          "media": "香港01",
-          "published": "2026-11-11T08:00:00+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "3b05328739df",
-      "title": "油尖旺捕鼠量冠全港 直擊食環署蟲鼠組「油炸鬼 + AI」滅鼠行動 | 星島申訴王",
-      "summary": "油尖旺捕鼠量冠全港 直擊食環署蟲鼠組「油炸鬼 + AI」滅鼠行動 | 星島申訴王",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患",
-        "政府政策及執法"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [
-        "油尖旺"
-      ],
-      "first_seen": "2026-11-11T08:00:00+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "油尖旺捕鼠量冠全港 直擊食環署蟲鼠組「油炸鬼 + AI」滅鼠行動 | 星島申訴王",
-          "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxOMUtQTkRnRlVZUm9veloyQnZYN0xTbWcwZ3lWNW15bExFWDMtVzBwYW1Jc1FGV3V2MjIxYlRYajdHQU8xSzlqdjlNNU8xNlBISkpPVUV3dFBENVNQNzVDQldlV29QblFSRURsbmFlSUQ1SjRXTl9KSDY3c2hVY0JxemU1Mk1nNzNQV2laNVNBajlHcnZZeVZQbGFBMzdrNF81blc4R2JEWDFlMWJVTUpMcHpXQkxmVE85Y21tZFBCMzd4RTJtcm5USllJT19CUW1Ubk5vRGN4NnBCS0RvZzVZdEk3WTEwdW5fWkJRMFBhZWFYNnBVTDJyUkVNQkhnaUE0Um9JbUtCRWdxYk5vem51dHdZSkVUSDNFUktXd056eURTNHFTclVlZ05XcWtiRmw1Wnp3dmdrRUxTYVByVVBXZTdqRHhteUVTVWdwZW9RYUE0Ti1ocC1sbmVrd0swQ3R5cWRfM0NHc3IweFMtcE55OUV2cmVXRHgyTS0wenJaaElyTDVTQmxGVWlSWlh6eGg4elptY0JOb19OQ0RGcjJ6d0VUYjF2U3NpdVJNNEt0aHV2TzRRa3RlSmszNmliU2s?oc=5",
-          "media": "星島頭條",
-          "published": "2026-11-11T08:00:00+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "dfc540c767ca",
-      "title": "香港多區連環鼠蹤！黃大仙酒樓天降老鼠擊中食客 食環署檢控兼向附近發5張通知",
-      "summary": "香港多區連環鼠蹤！黃大仙酒樓天降老鼠擊中食客 食環署檢控兼向附近發5張通知",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患",
-        "政府政策及執法"
-      ],
-      "priority": "高",
-      "priority_reason": "檢控、酒樓",
-      "districts": [
-        "黃大仙"
-      ],
-      "first_seen": "2026-11-11T08:00:00+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "香港多區連環鼠蹤！黃大仙酒樓天降老鼠擊中食客 食環署檢控兼向附近發5張通知",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tVWdiUjBPWEpJbnVELXdZSU4tajdUNFZXVEZNN28xWl9hN1R5aGtaY3Z2VnM3WUh6b3Q2RWw5QUR6aExiQWJleXQ5ak56NWxINEhNckdxaDdKZHRLZERPOA?oc=5",
-          "media": "Now 新聞",
-          "published": "2026-11-11T08:00:00+00:00",
           "tier": "media"
         }
       ]

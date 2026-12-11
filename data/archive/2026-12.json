@@ -1930,5 +1930,103 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-11-30T19:16:27.755671+00:00"
+  },
+  {
+    "id": "2cc8b2b45724",
+    "title": "網傳大埔太和商場有老鼠 躺平零郁動 網民：揀緊去邊開餐｜有片",
+    "description": "",
+    "first_seen": "2026-11-11T08:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "網傳大埔太和商場有老鼠 躺平零郁動 網民：揀緊去邊開餐｜有片",
+        "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPcVpBclNpOUFpRGFzWDg5Z3JCbnU4ZU5vSXdEWkxMTjFES3ZSbnVBemFZZkxwT2F3VnJMREw0WnNaMHh3VWx1U1BfRVhNeEtlZkV5WmZiZXJPZ3Vkdk0xenNuLXRxYlVwSS11X3JidEIxek11Mm84Ti1vOTM5RlNzc0xIQzFPVVI3ZndkaHNhdDRQM1pucy05cmtfYmg0bkNQOWxjVjhKV0wzc3REQnVYNW5XZTdRc1UtUXJwaVo3aThkaGJZY1FoUHFFU3Zvd2dhaTlGVXFDcE1JaUFrcldDZnB0NkpoQVBhS05sUFNRR0luVGIwTTFwUE80YXFiU1QwNWxsSzlXWkx1WmJIM2lobjNFOWRuMDdjOGQ1NnpGdWIzZ0pHWDZjQW94Wm5xcnlmM2ZiUnJhT0JWVnFvb28xRG9HMXk3SFZ3Zk51RzlMR0Jta2E5ZF85dTBRY0xnN1JESFVWM3Nnem1hT283R3lrN045Mi12SUNKeXFDSk4zQWFMZ19hczZFVERNSkdBLThqMHNnTlJVMVNSZGs?oc=5",
+        "media": "香港01",
+        "published": "2026-11-11T08:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 5,
+    "topic": "鼠患",
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [
+      "大埔"
+    ],
+    "priority": "高",
+    "priority_reason": "商場",
+    "summary": "網傳大埔太和商場有老鼠 躺平零郁動 網民：揀緊去邊開餐｜有片",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-10T19:39:17.256882+00:00"
+  },
+  {
+    "id": "3b05328739df",
+    "title": "油尖旺捕鼠量冠全港 直擊食環署蟲鼠組「油炸鬼 + AI」滅鼠行動 | 星島申訴王",
+    "description": "",
+    "first_seen": "2026-11-11T08:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "油尖旺捕鼠量冠全港 直擊食環署蟲鼠組「油炸鬼 + AI」滅鼠行動 | 星島申訴王",
+        "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxOMUtQTkRnRlVZUm9veloyQnZYN0xTbWcwZ3lWNW15bExFWDMtVzBwYW1Jc1FGV3V2MjIxYlRYajdHQU8xSzlqdjlNNU8xNlBISkpPVUV3dFBENVNQNzVDQldlV29QblFSRURsbmFlSUQ1SjRXTl9KSDY3c2hVY0JxemU1Mk1nNzNQV2laNVNBajlHcnZZeVZQbGFBMzdrNF81blc4R2JEWDFlMWJVTUpMcHpXQkxmVE85Y21tZFBCMzd4RTJtcm5USllJT19CUW1Ubk5vRGN4NnBCS0RvZzVZdEk3WTEwdW5fWkJRMFBhZWFYNnBVTDJyUkVNQkhnaUE0Um9JbUtCRWdxYk5vem51dHdZSkVUSDNFUktXd056eURTNHFTclVlZ05XcWtiRmw1Wnp3dmdrRUxTYVByVVBXZTdqRHhteUVTVWdwZW9RYUE0Ti1ocC1sbmVrd0swQ3R5cWRfM0NHc3IweFMtcE55OUV2cmVXRHgyTS0wenJaaElyTDVTQmxGVWlSWlh6eGg4elptY0JOb19OQ0RGcjJ6d0VUYjF2U3NpdVJNNEt0aHV2TzRRa3RlSmszNmliU2s?oc=5",
+        "media": "星島頭條",
+        "published": "2026-11-11T08:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 5,
+    "topic": null,
+    "categories": [
+      "鼠患",
+      "政府政策及執法"
+    ],
+    "districts": [
+      "油尖旺"
+    ],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "油尖旺捕鼠量冠全港 直擊食環署蟲鼠組「油炸鬼 + AI」滅鼠行動 | 星島申訴王",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-11T07:59:00.663525+00:00"
+  },
+  {
+    "id": "dfc540c767ca",
+    "title": "香港多區連環鼠蹤！黃大仙酒樓天降老鼠擊中食客 食環署檢控兼向附近發5張通知",
+    "description": "",
+    "first_seen": "2026-11-11T08:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "香港多區連環鼠蹤！黃大仙酒樓天降老鼠擊中食客 食環署檢控兼向附近發5張通知",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tVWdiUjBPWEpJbnVELXdZSU4tajdUNFZXVEZNN28xWl9hN1R5aGtaY3Z2VnM3WUh6b3Q2RWw5QUR6aExiQWJleXQ5ak56NWxINEhNckdxaDdKZHRLZERPOA?oc=5",
+        "media": "Now 新聞",
+        "published": "2026-11-11T08:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 5,
+    "topic": "鼠患",
+    "categories": [
+      "鼠患",
+      "政府政策及執法"
+    ],
+    "districts": [
+      "黃大仙"
+    ],
+    "priority": "高",
+    "priority_reason": "檢控、酒樓",
+    "summary": "香港多區連環鼠蹤！黃大仙酒樓天降老鼠擊中食客 食環署檢控兼向附近發5張通知",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-11T05:52:00.179989+00:00"
   }
 ]
