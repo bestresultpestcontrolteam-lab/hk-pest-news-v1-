@@ -59,6 +59,13 @@ footer{font-size:12px;color:var(--sub);text-align:center;padding:24px 18px 40px}
 .legend{font-size:13px;color:var(--sub);margin:8px 0}
 .dot{display:inline-block;width:11px;height:11px;border-radius:50%;vertical-align:-1px;margin:0 3px 0 10px}
 .pop h4{margin:0 0 4px;font-size:15px}.pop p{margin:4px 0;font-size:13px}.pop .d{color:var(--sub);font-size:12px}
+.banner{background:#fdf0ec;border:1px solid #e6b0a3;color:#7b241c;border-radius:8px;padding:10px 14px;margin-bottom:12px;font-size:14px}
+.season{background:#eef6f0;border:1px solid #bcd8c4;color:#1f4d33;border-radius:8px;padding:10px 14px;margin-bottom:12px;font-size:14px}
+.info{background:#fff;border:1px solid var(--line);border-radius:8px;padding:16px 18px;font-size:14px;line-height:1.7}
+.info h3{margin:14px 0 6px;color:var(--g)} .info h3:first-child{margin-top:0}
+.info table{border-collapse:collapse;width:100%;margin:8px 0}
+.info th,.info td{border:1px solid var(--line);padding:5px 8px;text-align:left}
+.info th{background:#eef6f0}
 </style>
 </head>
 <body>
@@ -69,6 +76,8 @@ footer{font-size:12px;color:var(--sub);text-align:center;padding:24px 18px 40px}
 
 <div class="wrap">
   <div class="stats" id="stats"></div>
+  <div class="banner" id="alertbanner" hidden></div>
+  <div class="season" id="seasontip"></div>
   <div class="layout">
     <aside>
       <h3>搜尋</h3>
@@ -85,7 +94,7 @@ footer{font-size:12px;color:var(--sub);text-align:center;padding:24px 18px 40px}
       <button class="reset" id="reset" type="button">清除篩選</button>
     </aside>
     <main>
-      <div class="tabs"><button class="tab on" data-v="list" type="button">新聞</button><button class="tab" data-v="trend" type="button">趨勢統計</button><button class="tab" data-v="map" type="button">商場鼠患地圖</button></div>
+      <div class="tabs"><button class="tab on" data-v="list" type="button">新聞</button><button class="tab" data-v="trend" type="button">趨勢統計</button><button class="tab" data-v="map" type="button">商場鼠患地圖</button><button class="tab" data-v="official" type="button">官方數據</button><button class="tab" data-v="knowledge" type="button">滅鼠知識</button></div>
       <div class="bar"><span id="count"></span>
         <select id="sort"><option value="time">按時間（新→舊）</option><option value="src">按報道數量</option></select></div>
       <div id="list"></div>
@@ -96,7 +105,39 @@ footer{font-size:12px;color:var(--sub);text-align:center;padding:24px 18px 40px}
         <div id="map"></div>
         <div class="legend" id="mapcount"></div>
       </div>
-    </main>
+    <div id="officialview" class="info" hidden>
+<h3>食環署鼠隻活動調查（2026年上半年）</h3>
+<p>全港整體「無鼠百分比」96.4%（2025年上半年 96.0%、下半年 96.1%）；「無鼠百分比」低於 80% 嘅監察地點（鼠隻活動較活躍）由 44 個減至 34 個。百分比愈低，代表鼠隻活動愈頻繁。</p>
+<table><tr><th>分區</th><th>無鼠百分比</th><th>活躍監察地點</th></tr>
+<tr><td>九龍城區</td><td>92.8%</td><td>8</td></tr>
+<tr><td>灣仔區</td><td>93.4%</td><td>9</td></tr>
+<tr><td>荃灣區</td><td>94.6%</td><td>2</td></tr>
+<tr><td>葵青區</td><td>94.6%</td><td>2</td></tr>
+<tr><td>深水埗區</td><td>95.0%</td><td>3</td></tr>
+<tr><td>中西區</td><td>95.4%</td><td>4</td></tr>
+<tr><td>油尖區</td><td>98.5%</td><td>0</td></tr>
+<tr><td>東區</td><td>97.4%</td><td>0</td></tr>
+<tr><td>屯門區</td><td>99.2%</td><td>0</td></tr>
+<tr><td>大埔區</td><td>99.5%</td><td>0</td></tr>
+</table>
+<p>資料來源：<a href="https://www.fehd.gov.hk/tc_chi/pestcontrol/rat_free_percentage.html" target="_blank" rel="noopener noreferrer">食環署鼠隻活動調查結果</a>（2026年上半年公布）</p>
+<h3>鼠患主要黑點（2026年）</h3>
+<p>食環署 2026 年針對全港 89 個鼠患主要黑點採取策略性滅鼠，目標年底前減少六成。黑點較多嘅地區：灣仔區 16 個、九龍城區 13 個、油尖區 6 個、中西區 5 個、深水埗區 5 個、黃大仙區 5 個、葵青區 4 個、荃灣區 4 個、屯門區 2 個，多數集中喺後巷、橫巷同側巷。</p>
+<p>資料來源：<a href="https://www.tkww.hk/a/202611/14/AP6af80847e4b0bcb39b190c0a.html" target="_blank" rel="noopener noreferrer">大公文匯網（引述食環署資料，2026年11月）</a></p>
+</div>
+<div id="knowledgeview" class="info" hidden>
+<h3>香港常見老鼠</h3>
+<p><b>褐家鼠</b>：體型大，多喺地面、渠道、垃圾房活動，善泳。 <b>黃胸鼠</b>：體型較細，善攀爬，多喺天花、閣樓、樹上。 <b>小家鼠</b>：體型細小，多喺室內儲物位置築巢。</p>
+<h3>點認鼠蹤</h3>
+<p>鼠糞（新鮮嘅濕潤發亮、舊嘅乾硬灰色）、咬痕（電線、膠喉、包裝）、鼠路（沿牆邊嘅油污痕跡）、鼠洞（牆腳、渠邊嘅窿口）、夜晚天花或牆內嘅抓爬聲，都係鼠患跡象。</p>
+<h3>封罅隙要點</h3>
+<p>老鼠可以穿過約 1.5 厘米闊嘅罅隙。門底加擋鼠板、渠口加金屬網、喉管穿牆位用金屬物料封實（發泡膠會俾老鼠咬穿，要配合硬物料）、天花同牆身窿口及時修補。</p>
+<h3>發現老鼠點做</h3>
+<p>唔好徒手捉。先清除食物來源同雜物，記錄發現位置同時間，通知管理處或滅鼠承辦商跟進。公眾地方鼠患可以打 1823 政府熱線投訴；食環署防治蟲鼠熱線 3188 2064。</p>
+<h3>預防基本功</h3>
+<p>食物密封存放、垃圾桶加蓋並每日清理、後巷唔好堆積紙皮雜物、定期檢查花圃同通道有冇鼠洞。斷絕食物、水源同藏身處，係滅鼠最有效嘅方法。</p>
+</div>
+</main>
   </div>
 </div>
 <footer>本站只顯示新聞標題、自動生成摘要及原文連結，版權屬原媒體所有。摘要由程式／AI 根據報道標題及描述生成，可能有誤，請以原文為準。<br>如需更正或移除內容，請聯絡網站管理員。</footer>
@@ -194,7 +235,7 @@ function render(){
   $("list").innerHTML = items.length ? items.map(card).join("")
     : `<div class="empty">${DATA.items.length ? "沒有符合篩選條件的新聞，請放寬條件。" : "暫時未有新聞資料。<br>執行一次「每日蟲害新聞更新」即會出現內容。"}</div>`;
   trend(items);
-  $("list").hidden = st.view!=="list"; $("trend").hidden = st.view!=="trend"; $("mapview").hidden = st.view!=="map"; if(st.view==="map") initMap();
+  $("list").hidden = st.view!=="list"; $("trend").hidden = st.view!=="trend"; $("mapview").hidden = st.view!=="map"; $("officialview").hidden = st.view!=="official"; $("knowledgeview").hidden = st.view!=="knowledge"; if(st.view==="map") initMap();
 }
 ["q","fDays","fDist","fMedia","fTier","sort"].forEach(id => $(id).addEventListener("input", render));
 document.querySelectorAll(".tab").forEach(b => b.onclick = () => {
@@ -245,6 +286,33 @@ async function initMap(){
 }
 
 load();
+
+// 季節提示 + 商場新事件橫額
+(function(){
+  const tips={1:"農曆新年前後：食肆同街市垃圾量大增，加強後巷清理同垃圾桶加蓋，提防老鼠覓食入侵。",
+  2:"農曆新年期間：年貨食物儲存量多，密封存放；節後清理積存雜物同紙皮，減少藏身處。",
+  3:"春季回暖：老鼠繁殖活躍，檢查門底、渠口同喉管罅隙，及早封堵。",
+  4:"雨季開始：渠道水位上升，老鼠可能被迫遷入室內；檢查渠口金屬網同地台去水位。",
+  5:"雨季：積水同潮濕環境吸引鼠隻，清理天台、後巷積水同雜物。",
+  6:"夏季高溫：食物易變壞，垃圾要每日清理；檢查冷氣喉管穿牆位罅隙。",
+  7:"盛夏：食肆廚餘量大，加強廚餘密封同夜間垃圾處理，減少夜間覓食機會。",
+  8:"夏季：颱風雨季，風雨後檢查外牆、簷篷同天花有冇新窿口俾老鼠入侵。",
+  9:"入秋：老鼠開始儲糧過冬，活動增加；加強鼠板／鼠餌監察同封罅隙。",
+  10:"秋季：天氣轉涼，老鼠傾向遷入室內避寒，檢查天花、閣樓同儲物房。",
+  11:"秋冬交替：節慶活動多，商場食肆人流同廚餘增加，加強夜間巡查鼠蹤。",
+  12:"聖誕新年旺季：商場同食肆垃圾量大增，確保垃圾房門常關、垃圾桶加蓋，提防鼠患高峰。"};
+  const m=new Date().getMonth()+1;
+  document.getElementById("seasontip").innerHTML="<b>"+m+"月鼠患提示：</b>"+tips[m];
+  const md=window.MAP_DATA; if(!md||!md.items) return;
+  const cut=Date.now()-7*864e5;
+  const recent=md.items.filter(e=>new Date(e.date).getTime()>=cut);
+  if(recent.length){
+    const names=[...new Set(recent.map(e=>e.mall_name))].join("、");
+    const b=document.getElementById("alertbanner");
+    b.innerHTML="<b>商場附近新事件：</b>過去7日 "+esc(names)+" 附近有 "+recent.length+" 則鼠患／巡查新聞，詳情見「商場鼠患地圖」。";
+    b.hidden=false;
+  }
+})();
 </script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "712a30105e14478499308b58ad0321f9"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
