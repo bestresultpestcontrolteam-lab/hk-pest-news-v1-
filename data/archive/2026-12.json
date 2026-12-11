@@ -2028,5 +2028,73 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-12-11T05:52:00.179989+00:00"
+  },
+  {
+    "id": "d781b0a7069b",
+    "title": "今日重點新聞｜鄺港傑指證胞弟殺蔡天鳳．黃錦輝認醉駕求情稱不再駕駛．全港鼠患投訴破萬．電話卡實名制擬經「智方便」登記",
+    "description": "",
+    "first_seen": "2026-11-11T13:38:34+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "今日重點新聞｜鄺港傑指證胞弟殺蔡天鳳．黃錦輝認醉駕求情稱不再駕駛．全港鼠患投訴破萬．電話卡實名制擬經「智方便」登記",
+        "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxNQklCdlJIa3k1ak9RQUxsSFk0M1RaSkZpOTlDWjVCMFAxY3lDa1hHZkZqUnhkUzY0clRBMDM3RXZrdVE5S1psM2k5YnZFV21xcFRySW5PU1RNRGhaanhMNUlnMWM0YldSN2c5SWl1VVRYc1BiRnVwYkgwQnBRRnRvZnhGQ1dpNGNNQWl3MkRtRzJ0S193emM4alEyOEUzazNzVDh1QTVlMnh4MFhNTzU4cHhVa2ZEamdabm9LRFJhSnY2X2NjU0tzU0Q4MjVzNWFmY0dUWF9FY3BYcENJQW9VUC1rNEpuQXc2QTkzT3pDWUF1dzdwRlVJYVpiMU1zTHVNSUFzV0dWWk5DLS0tTWdvWVJTcDNMbG5QSHAzeEk2cUljM3lpMS1rUnNsWThtM1N2RkY1NkloeHVKS2JZTHNMbnRjLUJxSTU2ZC0yY09semJZa0RrQlVUdlZ6YWpNdXhTSGpkZDQxc3JaOGVZQTd3ekJRZU4?oc=5",
+        "media": "i-CABLE",
+        "published": "2026-11-11T13:38:34+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": null,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [],
+    "priority": "中",
+    "priority_reason": "投訴",
+    "summary": "今日重點新聞｜鄺港傑指證胞弟殺蔡天鳳．黃錦輝認醉駕求情稱不再駕駛．全港鼠患投訴破萬．電話卡實名制擬經「智方便」登記",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-11-17T06:33:00.168405+00:00"
+  },
+  {
+    "id": "12c447e0d566",
+    "title": "全港鼠患投訴破萬、捕獲近12萬隻 專家指未消除生存環境 食環署稱防鼠屬持續長效工作",
+    "description": "",
+    "first_seen": "2026-11-11T13:25:22+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "全港鼠患投訴破萬、捕獲近12萬隻 專家指未消除生存環境 食環署稱防鼠屬持續長效工作",
+        "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOd3YzeDU2QXdoZFA3REY4OWhKaUxiX0d5c0lEN2RpMlUwU2FLc29GN3R3eEV2YWRwM2puZVZidE5lZUVNaWpkUlZtUGRNWWxlYnhsakNIVS03Z1RpQ1M3REhuOC0zYkVQM2dST1FvYlNfWGVVM0xTMDJlMFFMWC1selBhSlRMZXRidDY0SFRUVTR4NThlUWZPTDNwS3lSWUg1VzBYc3BLbjBIbjQxYzNRM0QzUzJTcUJ0N193cTFTUG5XbFkyVEE1OHBxaFZQblRmZkphTlF0Zy1BTlViclgtWnZXZWJyRG1seFhocTg1aDZSb1U0ZjJOV3E0NFlFUER2OEI0WGU5STFiSVNFYmt3WXJHS3VKdmd4S1ZOTGYyWXpQVGFYT0ZXd2lmLVhkNlRKY0VJTWxSZlZ4RDFveXp0dnhLR1dBaTljNWE2Q2NNeVJmUWlrX2FxUFVDWGJibzRaVkRMWXJEcjh3OFZr?oc=5",
+        "media": "i-CABLE",
+        "published": "2026-11-11T13:25:22+00:00",
+        "tier": "media"
+      },
+      {
+        "title": "全港鼠患投訴破萬 西貢議辦都失守 食環稱捕獲近12萬隻 專家指未消除生存環境",
+        "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPTEpIWGVmU1dEMkVwODJIR0NpcEE0dklDaGpzalZGWENUckdOczVqaVFRLXd4bHJHd0JhTXotWGtjRjczOTM2WC0yZmVFSms4U1RydThPejhTT2hUSmljemRKLU8wNXNPcGU1VHVEZGlHWC12dFJYSGVDOWhXZ1lOMFJWUmFQOVhYTU5WUkROZm1ENzRJd0QxTFQ2elA1TFpQdl9STExIMUpGbmxMOHVsS3RZQUNDUFlGTWZMakstYTRYSFBHMzdHbHczMVU1b0ozZ2hXTlUxbFo1OGM4dWw2b1cyaTVuUDhCYmNETjNPN2g0SUZ1a2FmWVEyUDA3S0dYSG01OHJhUHNIU0Z5VEFtM3MtSW4zeUl0OTZQMWNRTzZ3d1Fxc2owNDZVY1JTTE5uazJvcDZqdlJROHpleUtrY0ZtVHBhUVhFSTJxS1k5eWt1TnBvekZNaE9nUmY5SzZrLWlHTTNvSl9Ldw?oc=5",
+        "media": "i-CABLE",
+        "published": "2026-11-11T05:07:57+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": "鼠患",
+    "categories": [
+      "鼠患",
+      "政府政策及執法"
+    ],
+    "districts": [],
+    "priority": "中",
+    "priority_reason": "投訴",
+    "summary": "全港鼠患投訴破萬、捕獲近12萬隻 專家指未消除生存環境 食環署稱防鼠屬持續長效工作（共 2 個來源報道）",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-11-18T22:44:25.670546+00:00"
   }
 ]
