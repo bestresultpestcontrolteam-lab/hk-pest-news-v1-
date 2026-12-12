@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-12）
 
-過去24小時共 16 個事件；高關注 5 個。
+過去24小時共 14 個事件；高關注 5 個。
 
 ## 【高】蚊傳疾病登革熱和基孔肯雅熱的最新情況
 - 類別：蚊患及病媒疾病、政府政策及執法；地區：未註明
@@ -99,17 +99,3 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[TVB](https://news.google.com/rss/articles/CBMiqwJBVV95cUxOSGtEUHdLcUNmU21YcUMyMjd4akZfd3lxTlVLejliT1huNk5Pd3RTQkNzbGNqV1luamw5MW9kcnFiZnNSZmt1XzdtZFB5M0RWQXZUSDRpWUxUOElGazY0WFAtbnZGRzBHVUFVYi1DOWk1T2xaSGZTdW1pYjQzazA3by11SnpHNThpNF9odkpqcDZZTXRseFZiZVpTQWpVTzBTZFRHeXhZTmR5TkxEUlAzUThZbTlxS1hmamRHdGFpUzh6bGxDVm4waDlHZm1SM1pfM1hZVFpWaVBWVXB5dWo1dmEzRy1KVk1vNzRUV2lNUUNEcC1iT0pXREhESGxTYjF6Z0dVMERYQjgtUVd3RHNIdjZ2eF9nVmNsdUs2SzRoNURNMUxlOUFYa0NNSQ?oc=5)
-
-## 【低】促檢視滅鼠捕鼠策略 熱能探測未反映真實鼠患 專家：數據係呃自己
-- 類別：鼠患；地區：未註明
-- 摘要：促檢視滅鼠捕鼠策略 熱能探測未反映真實鼠患 專家：數據係呃自己
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[i-CABLE](https://news.google.com/rss/articles/CBMi6AJBVV95cUxPb0NEUVhma202Y3ZLNzk2R1RVb0lONTN3M1UyaVJkSTd2OE1kUWh6cXZRdThXLURVN2dHY3JqVldfS29IVnE0bEg5ME0wbW0wNnNQX1RjY0NFc0lMQ3d0RXRwc1RNT3UyUEh2bW1SWkNuWndxZHUxZmhhaTFCUFcydHlsc2ljdUZDbFZwajM0YzVobUpTdkFFUEQyRHd0MmZEeE8zdUppYXhTM2dkbmJrTmFCNEhOdG1NcENSekE2b3RMOXRrLTNqT0szSkU1MHV0cWFiZm1mSjlHSldXZGNUNUo2aUhCYWNZcXRmLXJrNzJ4a1QzX3dYbDMzbC1VdVQ1VXBnM05aWENHTEs1b0Z6el9YSzRlb2NUWG1sVk1NRXlCRXItenB5d3VXNDVqQlpBYkhhb013RkRfVDJXc1hDQjFfdXl1ZTV5MkNobnlodUxmM1l3ZmlDWHg3enY0STNJY2tUUW9qVzA?oc=5)
-
-## 【低】鼠患攻尖沙咀旅遊區 陳婉嫻抨食環滅鼠交差：是否應找專才幫忙？
-- 類別：鼠患；地區：油尖旺
-- 摘要：鼠患攻尖沙咀旅遊區 陳婉嫻抨食環滅鼠交差：是否應找專才幫忙？
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[香港01](https://news.google.com/rss/articles/CBMipANBVV95cUxPTG1uVnZINWhxMjY4WVgtZ1c4anB6bDZwTmpycGQ3QnBJTnJFSGk5MnhqOWh3TzA5aVZXcVNwRmpTSUZ2NWF0R05jbUZhMFM0cHFkZ0NrYzl1dnlIZGFDZE45VUlxS1VLNTYweGtaQ3ZjVlhJeHdRc09pc2FNZ3ctMk1aRUxRV1d5LUlOU3E1X3BqaVNLb0ZkTXBocG96enNMcjlQRFV6ellzWkdlTEpJWVQ2VG9nMi15Nkt2R01HZEFlcVR5YjhLNFFqV2wxaU9HbGF5cHZkR1VXa1ZqcDRxa3h1LXdoR1JjbHB2Snl3aDB3U3BjNXRpZFQ1cTVicmJZM1NJcHQ2WnZFN0M2YmNkRTE4ZkJLUnN0dld5S0NQZEkwWThKWGg1ZzRvOUt5NjRZcnJxNkhyTDlyTHZld3E4M0ZYUlF5bDdiVW5BNE9QRmpFby05emFDVTNkcWxSTmJ0TlIzNlZBd2MzdWc1cC1icEdyQUliaTdtdkVid0ZwUjJFTTRGMTVmUnFOM2U1S1BqaTkyVXlVaDlBYy13eXo3U1ZxMFg?oc=5)

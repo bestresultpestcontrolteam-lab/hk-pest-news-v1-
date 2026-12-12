@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T07:45:33.039439+00:00",
-  "count": 129,
+  "generated": "2026-12-12T09:33:58.550572+00:00",
+  "count": 125,
   "items": [
     {
       "id": "99cc484dca2b",
@@ -3314,130 +3314,6 @@
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDdHNERWI5TktwSU5DSXBUXy1nbENUUDdxMGlCR1EzdENRbTQ3ZHJxSEE1LTZHc2RZLWtrZm1pZTVGQjIyMWNud3o1Wm5jdUtxd1hjZXI2ZWZpUnNqOXlya1RIWERXT210ZmN5aXVvVQ?oc=5",
           "media": "RTHK News",
           "published": "2026-11-12T09:48:00+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "1744fa6c929e",
-      "title": "食環署展開「雷霆行動」主動精準滅鼠 集中打擊鼠患黑點",
-      "summary": "食環署展開「雷霆行動」主動精準滅鼠 集中打擊鼠患黑點（共 3 個來源報道）",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患",
-        "政府政策及執法"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [],
-      "first_seen": "2026-11-12T09:32:53+00:00",
-      "tier": "official",
-      "sources": [
-        {
-          "title": "食環署展開「雷霆行動」主動精準滅鼠 集中打擊鼠患黑點",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE81YjhCekVlZll2U1h1LXlyVU9KQllQajhLUVJ3UWJKdExUUHZuVVhSRUZKZ3RucEpNYlp6dGc2OHk3akdjWXk1NWNGVGxlN21fYnZld2ZWdkdac0hib0Y1bzFiSURTenh1anNZS2NlNUp0UQ?oc=5",
-          "media": "香港政府資訊中心",
-          "published": "2026-11-12T09:32:53+00:00",
-          "tier": "official"
-        },
-        {
-          "title": "食環署展開「雷霆行動」主動精準滅鼠 集中打擊鼠患黑點",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91eTQyVWxqa1NFRXJsUEZ1RDlNV0p6eFhLRU1PY3VHaGgyWWdYVUFNS01hMW5yaG9WTHlLWnNRa2xaZW03MWVHWEFzNW9JaWMwMXd1dTliUHE2cmNFalFIay1LbUFOeFJwQVRVbE1PM0N5bTBFNEpVdkhacw?oc=5",
-          "media": "香港商报",
-          "published": "2026-11-12T10:37:00+00:00",
-          "tier": "media"
-        },
-        {
-          "title": "食環署展開「雷霆行動」主動精準滅鼠 集中打擊鼠患黑點",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13cEExVXdJUmIweDJqS1pkWmZNdzJFVTkyMVFiY2FyNXdHMUx1aFo1TkxBcU5BcVZKbkpDY09FS25rMWxyRXQzQ2JZc21TQVVwcGpfN3FFa05OMnVMTWpLUDZiMGwxTkk1bWFtN0tXWWlaVHc?oc=5",
-          "media": "www.info.gov.hk",
-          "published": "2026-11-12T10:01:27+00:00",
-          "tier": "official"
-        }
-      ]
-    },
-    {
-      "id": "f43490ff6798",
-      "title": "​十月份全港白紋伊蚊誘蚊器指數進一步回落",
-      "summary": "​十月份全港白紋伊蚊誘蚊器指數進一步回落（共 3 個來源報道）",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "蚊患及病媒疾病",
-        "技術及藥劑"
-      ],
-      "priority": "中",
-      "priority_reason": "指數",
-      "districts": [],
-      "first_seen": "2026-11-12T09:17:53+00:00",
-      "tier": "official",
-      "sources": [
-        {
-          "title": "​十月份全港白紋伊蚊誘蚊器指數進一步回落",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8tak14ZEhQZno0LWptZnE2ZGZ1d2RwWXg2VXVaalExTExtYUhhWUQ3WGVsb2E0QVBaeXo0VXVMMmpCbG1aa21TV3ZEMFg0TkZ6NENZOVpPZE5WbDRzOEVJMjNPeHNzb0lnbXJtcjU1Uzg4dw?oc=5",
-          "media": "香港政府資訊中心",
-          "published": "2026-11-12T09:17:53+00:00",
-          "tier": "official"
-        },
-        {
-          "title": "10月全港白紋伊蚊誘蚊器指數較9月低 反映整體蚊患進一步改善",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1GN2FFYmtmZ0xQc2stMTVTR1dCSWhteXJxc0NlOHNjdEtzMkZmeE9leXlKVUxuY1RRT0dCNDlkV2lOUnBJV1U2bzlKRVM3MVlFUmRETVE4YU1FUkpjQjVyNHkzWlB6TU5DVXN6S2ZTbw?oc=5",
-          "media": "RTHK News",
-          "published": "2026-11-12T09:40:00+00:00",
-          "tier": "media"
-        },
-        {
-          "title": "​十月份全港白紋伊蚊誘蚊器指數進一步回落",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9BNVdjTF9xak4wNHN1RzVSRWhHWm9uQlFvUkp4djZTRnJrWFVzMU5OOGJISmVWRzdIcmpXd1FJNnFXWTBiRUlRUzloWjlFOHhqWE9aRWFZcWFsaVprNTRfZGU3UGgwbkJZWk9Dcjd1RnJNeFE?oc=5",
-          "media": "www.info.gov.hk",
-          "published": "2026-11-12T10:01:27+00:00",
-          "tier": "official"
-        }
-      ]
-    },
-    {
-      "id": "d4fde52dc335",
-      "title": "促檢視滅鼠捕鼠策略 熱能探測未反映真實鼠患 專家：數據係呃自己",
-      "summary": "促檢視滅鼠捕鼠策略 熱能探測未反映真實鼠患 專家：數據係呃自己",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [],
-      "first_seen": "2026-11-12T08:00:00+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "促檢視滅鼠捕鼠策略 熱能探測未反映真實鼠患 專家：數據係呃自己",
-          "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPb0NEUVhma202Y3ZLNzk2R1RVb0lONTN3M1UyaVJkSTd2OE1kUWh6cXZRdThXLURVN2dHY3JqVldfS29IVnE0bEg5ME0wbW0wNnNQX1RjY0NFc0lMQ3d0RXRwc1RNT3UyUEh2bW1SWkNuWndxZHUxZmhhaTFCUFcydHlsc2ljdUZDbFZwajM0YzVobUpTdkFFUEQyRHd0MmZEeE8zdUppYXhTM2dkbmJrTmFCNEhOdG1NcENSekE2b3RMOXRrLTNqT0szSkU1MHV0cWFiZm1mSjlHSldXZGNUNUo2aUhCYWNZcXRmLXJrNzJ4a1QzX3dYbDMzbC1VdVQ1VXBnM05aWENHTEs1b0Z6el9YSzRlb2NUWG1sVk1NRXlCRXItenB5d3VXNDVqQlpBYkhhb013RkRfVDJXc1hDQjFfdXl1ZTV5MkNobnlodUxmM1l3ZmlDWHg3enY0STNJY2tUUW9qVzA?oc=5",
-          "media": "i-CABLE",
-          "published": "2026-11-12T08:00:00+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "328ba8aaa219",
-      "title": "鼠患攻尖沙咀旅遊區 陳婉嫻抨食環滅鼠交差：是否應找專才幫忙？",
-      "summary": "鼠患攻尖沙咀旅遊區 陳婉嫻抨食環滅鼠交差：是否應找專才幫忙？",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [
-        "油尖旺"
-      ],
-      "first_seen": "2026-11-12T08:00:00+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "鼠患攻尖沙咀旅遊區 陳婉嫻抨食環滅鼠交差：是否應找專才幫忙？",
-          "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxPTG1uVnZINWhxMjY4WVgtZ1c4anB6bDZwTmpycGQ3QnBJTnJFSGk5MnhqOWh3TzA5aVZXcVNwRmpTSUZ2NWF0R05jbUZhMFM0cHFkZ0NrYzl1dnlIZGFDZE45VUlxS1VLNTYweGtaQ3ZjVlhJeHdRc09pc2FNZ3ctMk1aRUxRV1d5LUlOU3E1X3BqaVNLb0ZkTXBocG96enNMcjlQRFV6ellzWkdlTEpJWVQ2VG9nMi15Nkt2R01HZEFlcVR5YjhLNFFqV2wxaU9HbGF5cHZkR1VXa1ZqcDRxa3h1LXdoR1JjbHB2Snl3aDB3U3BjNXRpZFQ1cTVicmJZM1NJcHQ2WnZFN0M2YmNkRTE4ZkJLUnN0dld5S0NQZEkwWThKWGg1ZzRvOUt5NjRZcnJxNkhyTDlyTHZld3E4M0ZYUlF5bDdiVW5BNE9QRmpFby05emFDVTNkcWxSTmJ0TlIzNlZBd2MzdWc1cC1icEdyQUliaTdtdkVid0ZwUjJFTTRGMTVmUnFOM2U1S1BqaTkyVXlVaDlBYy13eXo3U1ZxMFg?oc=5",
-          "media": "香港01",
-          "published": "2026-11-12T08:00:00+00:00",
           "tier": "media"
         }
       ]
