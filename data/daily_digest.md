@@ -1,13 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-12）
 
-過去24小時共 14 個事件；高關注 5 個。
-
-## 【高】蚊傳疾病登革熱和基孔肯雅熱的最新情況
-- 類別：蚊患及病媒疾病、政府政策及執法；地區：未註明
-- 摘要：衞生署衞生防護中心（中心）今日（十二月十一日）公布登革熱和基孔肯雅熱的最新情況。中心提醒市民不論是身處本港或前往受蚊傳疾病影響的地區，均應採取適當防蚊措施，避免被蚊叮咬，以預防感染蚊傳疾病。 登革熱 ——— 由十二月…（共 2 個來源報道）
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/11/P2026121100364.htm)；[香港政府資訊中心](https://news.google.com/rss/articles/CBMickFVX3lxTE5jdUloazZQbDNlLXpoT29PU2FWZmdSQVF6Rno3aFg2Wml5TUxXNHM1dTY3UHQ4aVV6QVk2V04yYm1iZEpSMVUyclR4akVrYjdsNWM3aGZta1pyYWloQjVBSXZQWkpidDJKSmVFTTExTWlwUQ?oc=5)
+過去24小時共 12 個事件；高關注 3 個。
 
 ## 【高】衞生防護中心調查一宗人類感染大鼠戊型肝炎個案
 - 類別：鼠患、政府政策及執法；地區：東區
@@ -23,13 +16,6 @@
 - 狀態：已發布
 - 來源：[香港電台新聞網](https://news.google.com/rss/articles/CBMib0FVX3lxTE9SRXV3R19TakZpbHdJbkZIMHdJM0IzaE1kS1hFclBZSnlVTm4tSXhWcEpEZTc0aWpGRDZxZXRtdDlFVUs2OEJaV1R2TUxOMjAybFpXVDhLa2JXZ3dmcml5MVNFNk5Xa1JZQVhHUnVKaw?oc=5)
 
-## 【高】再錄兩宗傳入登革熱 患者均曾到訪越南
-- 類別：蚊患及病媒疾病；地區：未註明
-- 摘要：再錄兩宗傳入登革熱 患者均曾到訪越南
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMFpLeUFRdkg2ODNtUFI4U0lqN09XUHFzT0lwSVNQZFIxSnNtT2Z2VTZJM2g3MlZvNnhxZ2FPMk4zbE94UV9GQm9qTkR3aEFxVnplVEw1WWNOLTJ5cGhUcDBTdkFzN0E3SW1PUEhZM3dxVl9YenYwQUN4WklSMWtOb0V3RjdLdDZ3MG5J?oc=5)
-
 ## 【高】高雄新增登革熱本土群聚事件 鼓山3人發燒、起紅疹就醫確診
 - 類別：蚊患及病媒疾病；地區：未註明
 - 摘要：高雄新增登革熱本土群聚事件 鼓山3人發燒、起紅疹就醫確診
@@ -43,6 +29,13 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[am730](https://news.google.com/rss/articles/CBMitwNBVV95cUxPdURwN1ZHOXJZVzJhTWc5UjBxWGprMWxnQ1FjQ21mcHN0bXZkX1J1Q24tY2dmWEVfb3lPam01R3ByRFNJa3IxZXQ1X1YzZHh4UzFzLVF5MlIwNHJuRUF0UExIUFg1dEhrQXJjaFY0Z0RwdDFyS3dTSzEtTDdaczlUMnhwR2VESHJ0MUFLeElKcUdzSXl4RWsxUFFjWEZ1RzFXVmNKQkJKMDlCa0t5VktaTXJkSUR5MUIzX1JmSzNnYW9lSnIwV0pGRF9FODJvRTg3NThiQjlpNGM4Tko5QmdLR25MV2J6UmVXZUhpaFlORTVhU2w4aVFPRWhKNVR2Ym5KQUQ3UmZROTVNVVNBLUpMQUZ6enpMblRsQXZzS2NXMnlGT0ViWDZoODh4dzBGdTVYTFJWUndGdW41aDZ4MjhCdGZSeURTYVh4MHYxN1F1NmhkaF8zeUNCcWVudUNyOFZRQzUzS1hxaGo5VC1zUkFjZ0xGN09aWUhZT0FjcDZQWVN6aUd2UjVMSG9JZ01BVE03TmQxVnN3OGxLQ2o4YUtBT0Y3MXZsRW9lZExzcDAyNXNoRktGU05B?oc=5)；[Sing Tao Daily 星島日報加拿大](https://news.google.com/rss/articles/CBMijAFBVV95cUxPdTBRNUFtdzFvUzdxWTRJUHNHVVUtdHdWc2p1UFBYMG9YSC1HRFNVLU1STkwwajRYaFBqb25QSUNCcVlDNFZURVY5WWl2U0huYUlyR1J6NUMzbGM4bUlqTk5NTFBUZjVHejVyd1R5ZlJZdUxmY3BwUzhhNnRUcW5aYWd6UkZmcE83RXJXY9IBjAFBVV95cUxPdTBRNUFtdzFvUzdxWTRJUHNHVVUtdHdWc2p1UFBYMG9YSC1HRFNVLU1STkwwajRYaFBqb25QSUNCcVlDNFZURVY5WWl2U0huYUlyR1J6NUMzbGM4bUlqTk5NTFBUZjVHejVyd1R5ZlJZdUxmY3BwUzhhNnRUcW5aYWd6UkZmcE83RXJXYw?oc=5)；[星島頭條](https://news.google.com/rss/articles/CBMivANBVV95cUxNWEdEdm9GcXR1VnByMHhLNGFKRzlaR0NuOFg1Wm1xLTl3MUZpY1NBNkVqeUhpLURneU5uTFlEYllEdlpha0tDNFhmN2VOUlZnWjEtR0txdENGejByUzgzcGpfT0ZtdnVYaTlISTZRM2RsRVZrNlg3M2k5cDl5cTBhTXFwNkc5X19ybVdJSGdUYWJUbmY3dk9Na0lSWWtOdGRxdXVwdEx4YmhFeUlKNzZHNUpOTkhIZ2hEemV3OWFadllfWThZdEpMQzZPTWlOZmJ1b21QSExJUjJXVVcycDA5dE9XczlNR29IVFl4N0piMHFZSVR5YjZEUGRtSjV6TE1tNWdzRFJxMF9NcjFYMHNGZ3BUWjZkeDFJSWhwSXdmeWlmd1JjeXlHTFh6RTNKQ3RQdU1VSEpacWcxRWRMTXdrNjZoNE5TWHg1WC0tbXJwMUhnNW5rYlhPcndUU2ZSVENXSElYWFZRNW9wS0h3WFZkSUl1V25ZQ3Vfa2swcjNUUXN3NldZVm9jT2tsZXc0NUVoMmNXR3BudmtuejZMaEoyQmMtTXY0ek5ndzhKLVlWU3hHd09JcXQ4Sk1ON2E?oc=5)
+
+## 【低】東莞「神級老鼠」夜間「扭蓋」偷零食 網民：送牠上學｜有片
+- 類別：鼠患；地區：未註明
+- 摘要：東莞「神級老鼠」夜間「扭蓋」偷零食 網民：送牠上學｜有片
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[星島頭條](https://news.google.com/rss/articles/CBMi2gJBVV95cUxOYXdkTUotNjVWRHIxVG05TVV3dkVWUEpQNmNHUVJNMFVYZHVFdVduandkclY4UC1ZSVZBQkN4UHhEczNuUUIwUy1oaEV3Z2NJVjBiaHMydnVQQm9MQ2ZxNjk0ejhFeERoUHBVaEd3WFRLb0FnTjNaMFlTUGlKanZLd2FqTzVIOGY3RVREZjV0dlVMQi1JUThmeVBRcmNHSnZtdEF5NVVIQXFXY0czVkNMdUY5WThHdEJvcVJyU1JhVXBLREwwTmxWd0ZRZE9nY0IyWEZ4MU0zSGk2aUo5eUI2T2o5eVVqZHB1TzVVenhTSC0taUFsb040YWxuZGhRdTY3R2VjTUE3Q3ozY1VnVjdSd1dSVUNJSDItYVJrMl9UblNZT3hlTjd4elhqNHFLUVdNREtVbDU0Z3ZLa18xZGtEd0RxMUtMd2s0QmxPaTJsanFtd3BzUlc2dDR3?oc=5)
 
 ## 【低】行人路擺多袋垃圾變老鼠飯堂 兩鼠出沒覓食 狂奔竄往店舖｜有片
 - 類別：鼠患；地區：未註明
@@ -92,10 +85,3 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[TVB](https://news.google.com/rss/articles/CBMi8wJBVV95cUxQZnFVamlvMlk5R3BwU3Rnd2FRSHlvRWJPdkxIeXRMR2pPNlVNeFpDOFl3V25SaURnWVVudDdiaHhoM2dTWE1nYzJvN2FtZkVoMEtBSTRON21UeWdNUWxxclRmb3NOWUFwdVZOZ0NZQ01KbjBGRWVZSzkyTXpjN2tfMS0zczZwZkk5TTdwb01uQW1kcjFJREoyMWI2ZkJaTEZ3LVJfcC1QY1RRQjY1UFczeWQ4cWJvT0NzbFlsMW5wUUdOYkNsU2dVME5neVJUb202Vko4NVZMWDFfMnhVR2piN2lEYjNGbE05aVAzVXBZbUZPMF80UlBfRzdPNkphUVV4M3VQX3Y4X1h3X05yczR5V0U1QVFxWlVLR2tUdmNHcXZKQWV5MUF4Q2pQRFJOQWtoSV8zS3ZqdF9hQWZONGdWVm9la2VsbUFocVB5dURzbFloUE14QVhtSjlYSEhMYW13dDRNb2JoeEo2V21WOWNNOWxJZw?oc=5)
-
-## 【低】食環署稱過去一周加強滅鼠 捕捉過百隻老鼠
-- 類別：鼠患、政府政策及執法；地區：未註明
-- 摘要：食環署稱過去一周加強滅鼠 捕捉過百隻老鼠
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[TVB](https://news.google.com/rss/articles/CBMiqwJBVV95cUxOSGtEUHdLcUNmU21YcUMyMjd4akZfd3lxTlVLejliT1huNk5Pd3RTQkNzbGNqV1luamw5MW9kcnFiZnNSZmt1XzdtZFB5M0RWQXZUSDRpWUxUOElGazY0WFAtbnZGRzBHVUFVYi1DOWk1T2xaSGZTdW1pYjQzazA3by11SnpHNThpNF9odkpqcDZZTXRseFZiZVpTQWpVTzBTZFRHeXhZTmR5TkxEUlAzUThZbTlxS1hmamRHdGFpUzh6bGxDVm4waDlHZm1SM1pfM1hZVFpWaVBWVXB5dWo1dmEzRy1KVk1vNzRUV2lNUUNEcC1iT0pXREhESGxTYjF6Z0dVMERYQjgtUVd3RHNIdjZ2eF9nVmNsdUs2SzRoNURNMUxlOUFYa0NNSQ?oc=5)
