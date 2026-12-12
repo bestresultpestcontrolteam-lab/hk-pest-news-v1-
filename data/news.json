@@ -1,7 +1,30 @@
 {
-  "generated": "2026-12-12T21:17:50.467298+00:00",
-  "count": 122,
+  "generated": "2026-12-12T23:08:26.309578+00:00",
+  "count": 123,
   "items": [
+    {
+      "id": "9743ae320122",
+      "title": "老鼠結伴夜繽紛 街頭覓食唔怕人",
+      "summary": "老鼠結伴夜繽紛 街頭覓食唔怕人",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-12T19:53:09+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "老鼠結伴夜繽紛 街頭覓食唔怕人",
+          "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOQ1JSczdJei1wYjgyeFYzMHZ3Rmdib2k2Z2NEZU9TUERPblZybm1FUjVscWYxTnlXbXRkc2V2U3RySk9YUGF2UnYxajhPWnEyVG5RZUJkejlNZGV1MmJLeFNxRkJBUDBmY1FsREx6VGZnYzBrUDlHVksxSFU0MS1vNGpBWHQtejZ6NGIyd0dtWW1sU3hRbjYyM3JpMnpfUEVicmtOamVOX0pzWUJad0ZWOUs2QkE0a1FhRDJEQl9UTnJWenY1S2F1cDJuRGMwdHZZRW41Slhlajh2R1lKelBscjI3aTkydFl0OWMzekxQZ1R5WV9EZ1FXXzJqRk9udW0yQ1dkT2cyUEFqeVp0RElNRTBFZzE0YlVzbmw3bUNjaXVxbWxDYWxLU3UxOXdTUGlYaU1Wb3hYUFJUdFh5VkRFZnJYaWZsY2t0bkVxN0h3?oc=5",
+          "media": "東方日報",
+          "published": "2026-12-12T19:53:09+00:00",
+          "tier": "media"
+        }
+      ]
+    },
     {
       "id": "417d7aa601e0",
       "title": "大鼠戊型肝炎｜病人潛伏期曾到柴灣兩商場 商家稱遇「天降老鼠」",
