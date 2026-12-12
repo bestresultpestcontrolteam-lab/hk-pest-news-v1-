@@ -2533,5 +2533,66 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-11-17T06:33:00.168405+00:00"
+  },
+  {
+    "id": "33a7ff10e002",
+    "title": "食環全港「雷霆」滅鼠直搗鼠患黑點捕103隻活鼠收集51隻死鼠- 香港",
+    "description": "",
+    "first_seen": "2026-11-12T11:38:10+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "食環全港「雷霆」滅鼠直搗鼠患黑點捕103隻活鼠收集51隻死鼠- 香港",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pRHRrenNrcjlpbDM3QksxN3ZmRHRtV0VOTlB1dG1LSlAwcEk2OW55R2s3emY3d2dHRWVNTC1iTEVaUGVXajRpNkc5eVJxdTJVVEdSbUl2THpCUkpybVFEdldpLThnVVRodmFuZTRVQzNwUHYwaVJR?oc=5",
+        "media": "香港文匯報",
+        "published": "2026-11-12T11:38:10+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 8,
+    "topic": "鼠患",
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "食環全港「雷霆」滅鼠直搗鼠患黑點捕103隻活鼠收集51隻死鼠- 香港",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-11-17T06:33:00.168405+00:00"
+  },
+  {
+    "id": "1320368c6813",
+    "title": "食環滅鼠行動檢154鼠 92個位置毒殺老鼠封堵鼠洞",
+    "description": "",
+    "first_seen": "2026-11-12T11:17:49+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "食環滅鼠行動檢154鼠 92個位置毒殺老鼠封堵鼠洞",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE16RS1CYjZ5U3hrRzRFRW9Jek9xUERxV0VWTFFoN1B2YWJOMDVMOE5aS3ZJWkpreFlxN1doUEJxdWp2WHA5SnZ3ekV1V1dRNWljc0RHWUU3TUlab0xyZ21JVEVn?oc=5",
+        "media": "Now 新聞",
+        "published": "2026-11-12T11:17:49+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 6,
+    "topic": null,
+    "categories": [
+      "鼠患",
+      "政府政策及執法"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "食環滅鼠行動檢154鼠 92個位置毒殺老鼠封堵鼠洞",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-11-17T06:33:00.168405+00:00"
   }
 ]

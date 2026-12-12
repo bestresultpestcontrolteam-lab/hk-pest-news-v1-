@@ -1,6 +1,13 @@
 # 香港蟲害管理新聞每日摘要（2026-12-12）
 
-過去24小時共 12 個事件；高關注 3 個。
+過去24小時共 13 個事件；高關注 4 個。
+
+## 【高】大鼠戊型肝炎｜病人潛伏期曾到柴灣兩商場 商家稱遇「天降老鼠」
+- 類別：鼠患；地區：東區
+- 摘要：大鼠戊型肝炎｜病人潛伏期曾到柴灣兩商場 商家稱遇「天降老鼠」
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[香港01](https://news.google.com/rss/articles/CBMisgNBVV95cUxPLTVJdzlVRXhKaXY4OGZPREwzamhVVk1scDlSSUM1eTBpMjJ5VHV4TGVOR1o4aldWZzJQRXl3VzU5ZlJTcVBhVlJpQ0k4YjZPeEV0ZmhyZWdSc2MyZnBxTVFUVGxWOG9ZOWYtUzlVdDdCVVNzby02RzZoTjNWckVYTlFJcVZRampjTGRGVG91Mkh3c01oN1l0R2dVWUpReXBoYkFTb082eVI5Q1RvcVVmbmlPZzNMVlc3Qm50em1BYk9MS0gzZ25QS1lHWWJxWmJ5bk5yRUo5R1JnQVRUNjlBSTVxSllITlp6bjFnOGFhWTAzd3NRd29RQm1UQVoxVFdrcWNKeUZMcHhlSDFyUnpuUEVSY2d3T0RWWGxlN1lVRTlYZEFjN2VrY3MzVFowbk5leHpHSXFsY0RFSi1SRmNybVc3YXhfc1lQMmNxVHoxMWZwS3Z0TVktTzV0M0RGTlJFLURXcGRJY01WUlduQ0F1QjNyd2syU3lpd1lnWXVBSDBrS284T2hINEg4OXFBWUIxZW9WT2hyWHlYWG45T01ZejR4Rzl5UE14X2FLU2phRUxWQQ?oc=5)
 
 ## 【高】衞生防護中心調查一宗人類感染大鼠戊型肝炎個案
 - 類別：鼠患、政府政策及執法；地區：東區
@@ -9,12 +16,12 @@
 - 狀態：已發布
 - 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/12/P2026121200299.htm)
 
-## 【高】衞生署過去一周錄得兩宗外地傳入登革熱個案 兩人曾到越南
-- 類別：蚊患及病媒疾病、政府政策及執法；地區：未註明
-- 摘要：衞生署過去一周錄得兩宗外地傳入登革熱個案 兩人曾到越南
+## 【高】高雄鼓山登革熱群聚＋1 第一線防疫人員慘遭病媒蚊叮咬「中鏢」
+- 類別：蚊患及病媒疾病；地區：未註明
+- 摘要：高雄鼓山登革熱群聚＋1 第一線防疫人員慘遭病媒蚊叮咬「中鏢」
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
-- 來源：[香港電台新聞網](https://news.google.com/rss/articles/CBMib0FVX3lxTE9SRXV3R19TakZpbHdJbkZIMHdJM0IzaE1kS1hFclBZSnlVTm4tSXhWcEpEZTc0aWpGRDZxZXRtdDlFVUs2OEJaV1R2TUxOMjAybFpXVDhLa2JXZ3dmcml5MVNFNk5Xa1JZQVhHUnVKaw?oc=5)
+- 來源：[TVBS新聞](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1nUWRVUGZsNEE3WFFoNXhTdFFDT25uMHRraHlvT3J2cjBoc1BsNnlHb0RtSjNncXFFemdrQ1F2dmNYNFZCRnd4V3E4bHpidw?oc=5)
 
 ## 【高】高雄新增登革熱本土群聚事件 鼓山3人發燒、起紅疹就醫確診
 - 類別：蚊患及病媒疾病；地區：未註明

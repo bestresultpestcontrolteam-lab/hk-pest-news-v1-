@@ -1,7 +1,32 @@
 {
-  "generated": "2026-12-12T11:17:04.885449+00:00",
+  "generated": "2026-12-12T13:29:33.971079+00:00",
   "count": 121,
   "items": [
+    {
+      "id": "417d7aa601e0",
+      "title": "大鼠戊型肝炎｜病人潛伏期曾到柴灣兩商場 商家稱遇「天降老鼠」",
+      "summary": "大鼠戊型肝炎｜病人潛伏期曾到柴灣兩商場 商家稱遇「天降老鼠」",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "高",
+      "priority_reason": "商場",
+      "districts": [
+        "東區"
+      ],
+      "first_seen": "2026-12-12T12:02:56+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "大鼠戊型肝炎｜病人潛伏期曾到柴灣兩商場 商家稱遇「天降老鼠」",
+          "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxPLTVJdzlVRXhKaXY4OGZPREwzamhVVk1scDlSSUM1eTBpMjJ5VHV4TGVOR1o4aldWZzJQRXl3VzU5ZlJTcVBhVlJpQ0k4YjZPeEV0ZmhyZWdSc2MyZnBxTVFUVGxWOG9ZOWYtUzlVdDdCVVNzby02RzZoTjNWckVYTlFJcVZRampjTGRGVG91Mkh3c01oN1l0R2dVWUpReXBoYkFTb082eVI5Q1RvcVVmbmlPZzNMVlc3Qm50em1BYk9MS0gzZ25QS1lHWWJxWmJ5bk5yRUo5R1JnQVRUNjlBSTVxSllITlp6bjFnOGFhWTAzd3NRd29RQm1UQVoxVFdrcWNKeUZMcHhlSDFyUnpuUEVSY2d3T0RWWGxlN1lVRTlYZEFjN2VrY3MzVFowbk5leHpHSXFsY0RFSi1SRmNybVc3YXhfc1lQMmNxVHoxMWZwS3Z0TVktTzV0M0RGTlJFLURXcGRJY01WUlduQ0F1QjNyd2syU3lpd1lnWXVBSDBrS284T2hINEg4OXFBWUIxZW9WT2hyWHlYWG45T01ZejR4Rzl5UE14X2FLU2phRUxWQQ?oc=5",
+          "media": "香港01",
+          "published": "2026-12-12T12:02:56+00:00",
+          "tier": "media"
+        }
+      ]
+    },
     {
       "id": "0733c954a339",
       "title": "東莞「神級老鼠」夜間「扭蓋」偷零食 網民：送牠上學｜有片",
@@ -704,6 +729,29 @@
           "media": "政府新聞公報 RSS",
           "published": "2026-12-02T08:52:00+00:00",
           "tier": "official"
+        }
+      ]
+    },
+    {
+      "id": "0e8e137e4c28",
+      "title": "高雄鼓山登革熱群聚＋1 第一線防疫人員慘遭病媒蚊叮咬「中鏢」",
+      "summary": "高雄鼓山登革熱群聚＋1 第一線防疫人員慘遭病媒蚊叮咬「中鏢」",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病"
+      ],
+      "priority": "高",
+      "priority_reason": "登革熱",
+      "districts": [],
+      "first_seen": "2026-12-02T08:00:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "高雄鼓山登革熱群聚＋1 第一線防疫人員慘遭病媒蚊叮咬「中鏢」",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1nUWRVUGZsNEE3WFFoNXhTdFFDT25uMHRraHlvT3J2cjBoc1BsNnlHb0RtSjNncXFFemdrQ1F2dmNYNFZCRnd4V3E4bHpidw?oc=5",
+          "media": "TVBS新聞",
+          "published": "2026-12-02T08:00:00+00:00",
+          "tier": "media"
         }
       ]
     },
@@ -3162,53 +3210,6 @@
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WdW82NHlCWG9BMDM4OTVIUThzdXNKUUpBMWNueUo1SVk1bVdZR3ViajM2X3gtZkdubF8zTHlYNlpodDhYczF0LVNJRzRYMDlSSXc?oc=5",
           "media": "am730",
           "published": "2026-11-13T03:04:51+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "33a7ff10e002",
-      "title": "食環全港「雷霆」滅鼠直搗鼠患黑點捕103隻活鼠收集51隻死鼠- 香港",
-      "summary": "食環全港「雷霆」滅鼠直搗鼠患黑點捕103隻活鼠收集51隻死鼠- 香港",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [],
-      "first_seen": "2026-11-12T11:38:10+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "食環全港「雷霆」滅鼠直搗鼠患黑點捕103隻活鼠收集51隻死鼠- 香港",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pRHRrenNrcjlpbDM3QksxN3ZmRHRtV0VOTlB1dG1LSlAwcEk2OW55R2s3emY3d2dHRWVNTC1iTEVaUGVXajRpNkc5eVJxdTJVVEdSbUl2THpCUkpybVFEdldpLThnVVRodmFuZTRVQzNwUHYwaVJR?oc=5",
-          "media": "香港文匯報",
-          "published": "2026-11-12T11:38:10+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "1320368c6813",
-      "title": "食環滅鼠行動檢154鼠 92個位置毒殺老鼠封堵鼠洞",
-      "summary": "食環滅鼠行動檢154鼠 92個位置毒殺老鼠封堵鼠洞",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患",
-        "政府政策及執法"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [],
-      "first_seen": "2026-11-12T11:17:49+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "食環滅鼠行動檢154鼠 92個位置毒殺老鼠封堵鼠洞",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE16RS1CYjZ5U3hrRzRFRW9Jek9xUERxV0VWTFFoN1B2YWJOMDVMOE5aS3ZJWkpreFlxN1doUEJxdWp2WHA5SnZ3ekV1V1dRNWljc0RHWUU3TUlab0xyZ21JVEVn?oc=5",
-          "media": "Now 新聞",
-          "published": "2026-11-12T11:17:49+00:00",
           "tier": "media"
         }
       ]
