@@ -87,7 +87,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-12T01:48:19.334279+00:00"
+    "updated": "2026-12-12T03:38:19.911994+00:00"
   },
   {
     "id": "f9db177b0445",
@@ -216,7 +216,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-12T01:48:19.334279+00:00"
+    "updated": "2026-12-12T03:38:19.911994+00:00"
   },
   {
     "id": "e76eeefb0241",
@@ -959,7 +959,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-12T01:48:19.334279+00:00"
+    "updated": "2026-12-12T03:38:19.911994+00:00"
   },
   {
     "id": "0165a10a6a49",
@@ -1589,7 +1589,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-12T01:48:19.334279+00:00"
+    "updated": "2026-12-12T03:38:19.911994+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -4144,7 +4144,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-12T01:48:19.334279+00:00"
+    "updated": "2026-12-12T03:38:19.911994+00:00"
   },
   {
     "id": "cd3b3ab7fb8e",
@@ -4328,6 +4328,36 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-11-17T11:39:37.006460+00:00"
+  },
+  {
+    "id": "d4fde52dc335",
+    "title": "促檢視滅鼠捕鼠策略 熱能探測未反映真實鼠患 專家：數據係呃自己",
+    "description": "",
+    "first_seen": "2026-11-12T08:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "促檢視滅鼠捕鼠策略 熱能探測未反映真實鼠患 專家：數據係呃自己",
+        "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPb0NEUVhma202Y3ZLNzk2R1RVb0lONTN3M1UyaVJkSTd2OE1kUWh6cXZRdThXLURVN2dHY3JqVldfS29IVnE0bEg5ME0wbW0wNnNQX1RjY0NFc0lMQ3d0RXRwc1RNT3UyUEh2bW1SWkNuWndxZHUxZmhhaTFCUFcydHlsc2ljdUZDbFZwajM0YzVobUpTdkFFUEQyRHd0MmZEeE8zdUppYXhTM2dkbmJrTmFCNEhOdG1NcENSekE2b3RMOXRrLTNqT0szSkU1MHV0cWFiZm1mSjlHSldXZGNUNUo2aUhCYWNZcXRmLXJrNzJ4a1QzX3dYbDMzbC1VdVQ1VXBnM05aWENHTEs1b0Z6el9YSzRlb2NUWG1sVk1NRXlCRXItenB5d3VXNDVqQlpBYkhhb013RkRfVDJXc1hDQjFfdXl1ZTV5MkNobnlodUxmM1l3ZmlDWHg3enY0STNJY2tUUW9qVzA?oc=5",
+        "media": "i-CABLE",
+        "published": "2026-11-12T08:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 6,
+    "topic": "鼠患",
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "促檢視滅鼠捕鼠策略 熱能探測未反映真實鼠患 專家：數據係呃自己",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-12T03:38:19.911994+00:00"
   },
   {
     "id": "328ba8aaa219",
