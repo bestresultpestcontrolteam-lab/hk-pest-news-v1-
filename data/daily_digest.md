@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-12）
 
-過去24小時共 13 個事件；高關注 4 個。
+過去24小時共 14 個事件；高關注 4 個。
 
 ## 【高】本港增兩宗登革熱及一宗基孔肯雅熱 均為外地輸入個案
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -43,6 +43,13 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[香港01](https://news.google.com/rss/articles/CBMipgNBVV95cUxOWnAzVVgtcEdlVnVaRXVnNjhCZ2FuNUZFaG1OczZMOGZCaE9fMmpsWnludzZ6UnVWcVNMZU9yTW9SMU5EM2NkR19ua3NyU2RNcDB6LTJWeG43RHBGQkVxcnVNZjJOM0FES3g2MGNrNlQ0Y1g2VGdQdENSTFRZazdZNmdwaWRWYldDZTRoMklSUE1FeHdfa3hWTG5NNkJGb2RwMUVSajVLeDIxa2g5ekRFNjN0WmVmWUs3ZXNUX1B4Z2FjVWpNYzdRVGVjT0lYekRfNVBSRzQ5TW5LWThZT25qLWtUX1lFQmF5aEhVMEdVeDFQSHp5eVJnbXQ1Vm8tZ0w3eGlvM3E1VUZBOXFCWEMwYy1WOVpYcmpiQ2NNczRlQU1oelgxdXpwNWF1SjlpN08tLVlETFVod2ROajRPYjdUN0R3U2RGUW9PVk9fT3JzTnFjSDBGaWhXMEp6ci1YTlhLV3dVSDQ4OGF3NTEzbGpQZlg3RG1QV0tLdHpEREJ6c0dRUHVwbmhEanRJMzdyT3A4dzhfd2Q3X1g1RVh0bHpiVmVOay1jdw?oc=5)
+
+## 【低】無懼途人老鼠深夜現身行人路 垃圾堆旁覓食
+- 類別：鼠患；地區：未註明
+- 摘要：無懼途人老鼠深夜現身行人路 垃圾堆旁覓食
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR3hJa0VMUzNWaHJDaE1KU2U4NExZS2dOSmI2aWJReFlqZ245bEhXZ3VhVVhrV0l2WmZsbEt5NVdXc1A2bFQyWE4wbTZHa19xTDg0Qlg1M1lQMEZxd0wwMFVjNlVCNTFlTXFjQWR3cDB4SEFzYjc1RVZBWFZMSEN2VnRmWlJadkpWSXhj?oc=5)
 
 ## 【低】國泰航空台北返港航班疑有床蝨咬乘客 國泰指檢查沒發現蟲害跡象
 - 類別：蟑螂及室內害蟲；地區：未註明

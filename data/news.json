@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T23:20:10.863746+00:00",
-  "count": 127,
+  "generated": "2026-12-12T01:48:19.334279+00:00",
+  "count": 126,
   "items": [
     {
       "id": "d30ff6224587",
@@ -21,6 +21,29 @@
           "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxOWnAzVVgtcEdlVnVaRXVnNjhCZ2FuNUZFaG1OczZMOGZCaE9fMmpsWnludzZ6UnVWcVNMZU9yTW9SMU5EM2NkR19ua3NyU2RNcDB6LTJWeG43RHBGQkVxcnVNZjJOM0FES3g2MGNrNlQ0Y1g2VGdQdENSTFRZazdZNmdwaWRWYldDZTRoMklSUE1FeHdfa3hWTG5NNkJGb2RwMUVSajVLeDIxa2g5ekRFNjN0WmVmWUs3ZXNUX1B4Z2FjVWpNYzdRVGVjT0lYekRfNVBSRzQ5TW5LWThZT25qLWtUX1lFQmF5aEhVMEdVeDFQSHp5eVJnbXQ1Vm8tZ0w3eGlvM3E1VUZBOXFCWEMwYy1WOVpYcmpiQ2NNczRlQU1oelgxdXpwNWF1SjlpN08tLVlETFVod2ROajRPYjdUN0R3U2RGUW9PVk9fT3JzTnFjSDBGaWhXMEp6ci1YTlhLV3dVSDQ4OGF3NTEzbGpQZlg3RG1QV0tLdHpEREJ6c0dRUHVwbmhEanRJMzdyT3A4dzhfd2Q3X1g1RVh0bHpiVmVOay1jdw?oc=5",
           "media": "香港01",
           "published": "2026-12-11T20:38:44+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "4e77db494b4c",
+      "title": "無懼途人老鼠深夜現身行人路 垃圾堆旁覓食",
+      "summary": "無懼途人老鼠深夜現身行人路 垃圾堆旁覓食",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-11T20:37:21+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "無懼途人老鼠深夜現身行人路 垃圾堆旁覓食",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR3hJa0VMUzNWaHJDaE1KU2U4NExZS2dOSmI2aWJReFlqZ245bEhXZ3VhVVhrV0l2WmZsbEt5NVdXc1A2bFQyWE4wbTZHa19xTDg0Qlg1M1lQMEZxd0wwMFVjNlVCNTFlTXFjQWR3cDB4SEFzYjc1RVZBWFZMSEN2VnRmWlJadkpWSXhj?oc=5",
+          "media": "on.cc東網",
+          "published": "2026-12-11T20:37:21+00:00",
           "tier": "media"
         }
       ]
@@ -3343,52 +3366,6 @@
           "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxPTG1uVnZINWhxMjY4WVgtZ1c4anB6bDZwTmpycGQ3QnBJTnJFSGk5MnhqOWh3TzA5aVZXcVNwRmpTSUZ2NWF0R05jbUZhMFM0cHFkZ0NrYzl1dnlIZGFDZE45VUlxS1VLNTYweGtaQ3ZjVlhJeHdRc09pc2FNZ3ctMk1aRUxRV1d5LUlOU3E1X3BqaVNLb0ZkTXBocG96enNMcjlQRFV6ellzWkdlTEpJWVQ2VG9nMi15Nkt2R01HZEFlcVR5YjhLNFFqV2wxaU9HbGF5cHZkR1VXa1ZqcDRxa3h1LXdoR1JjbHB2Snl3aDB3U3BjNXRpZFQ1cTVicmJZM1NJcHQ2WnZFN0M2YmNkRTE4ZkJLUnN0dld5S0NQZEkwWThKWGg1ZzRvOUt5NjRZcnJxNkhyTDlyTHZld3E4M0ZYUlF5bDdiVW5BNE9QRmpFby05emFDVTNkcWxSTmJ0TlIzNlZBd2MzdWc1cC1icEdyQUliaTdtdkVid0ZwUjJFTTRGMTVmUnFOM2U1S1BqaTkyVXlVaDlBYy13eXo3U1ZxMFg?oc=5",
           "media": "香港01",
           "published": "2026-11-12T03:46:07+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "d4fde52dc335",
-      "title": "促檢視滅鼠捕鼠策略 熱能探測未反映真實鼠患 專家：數據係呃自己",
-      "summary": "促檢視滅鼠捕鼠策略 熱能探測未反映真實鼠患 專家：數據係呃自己",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [],
-      "first_seen": "2026-11-12T00:22:08+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "促檢視滅鼠捕鼠策略 熱能探測未反映真實鼠患 專家：數據係呃自己",
-          "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPb0NEUVhma202Y3ZLNzk2R1RVb0lONTN3M1UyaVJkSTd2OE1kUWh6cXZRdThXLURVN2dHY3JqVldfS29IVnE0bEg5ME0wbW0wNnNQX1RjY0NFc0lMQ3d0RXRwc1RNT3UyUEh2bW1SWkNuWndxZHUxZmhhaTFCUFcydHlsc2ljdUZDbFZwajM0YzVobUpTdkFFUEQyRHd0MmZEeE8zdUppYXhTM2dkbmJrTmFCNEhOdG1NcENSekE2b3RMOXRrLTNqT0szSkU1MHV0cWFiZm1mSjlHSldXZGNUNUo2aUhCYWNZcXRmLXJrNzJ4a1QzX3dYbDMzbC1VdVQ1VXBnM05aWENHTEs1b0Z6el9YSzRlb2NUWG1sVk1NRXlCRXItenB5d3VXNDVqQlpBYkhhb013RkRfVDJXc1hDQjFfdXl1ZTV5MkNobnlodUxmM1l3ZmlDWHg3enY0STNJY2tUUW9qVzA?oc=5",
-          "media": "i-CABLE",
-          "published": "2026-11-12T00:22:08+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "1683f8c2c835",
-      "title": "黃埔區餐廳羊腩煲爐底湧出「曱甴大軍」 專家教路清剿小強隱身點 | 星島申訴王",
-      "summary": "黃埔區餐廳羊腩煲爐底湧出「曱甴大軍」 專家教路清剿小強隱身點 | 星島申訴王",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "蟑螂及室內害蟲"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [],
-      "first_seen": "2026-11-11T23:45:00+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "黃埔區餐廳羊腩煲爐底湧出「曱甴大軍」 專家教路清剿小強隱身點 | 星島申訴王",
-          "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxOUGxvdVliTFl1T3o5RTY1Z3pSWDYwelg0Q3J5dFhOa29YN0tDR05hUzVRVkZrUmRkZHpUR3psd19wSEhOdXo3dG4wMjI1cDVmRjIzbHZ3WC12ZEMwRzRudTFtNWQzY1UtOFJiM2NwRTBlVDNrY3QyR0xCNUdjOEI5cWsxNUhmR1pTWXBPWmcxR0xfUDhjWlEtWHdKTFpwV3ZRcTRDZUpkbFNVR0hRSUZQUTQwX09OZVV0Sk5ZdzJJNHRxZTZubGxnaDFzVnhZWGJRN0ZUYkFEd01lLUlQeU5VNXpwQ210Rk5YOVR3bmdDN0hjTjJZNnU0Q2FVbjBWZVNKWXpxcjJVeXlsbHVkejh0OU52MF9NNzRvM1FYODBHaWJKZ25WZUFrdlkxSXJ3TWllYUtwQ3pWa19ScmN6bzRiZzVtU1BoVmpsVXBqSmkydElua3YyOTJTdmQ5WmVkOUZpTzBFSVNudHBYcEo1bHVXVzd6RTNTOTRNSUdtYWU4cmJVVEQwR3l6Uy1EOXpNY19LVWVITTZSZVFwQ0JDVzgzdGVucS0tanM5bkJwd01tOHFkMGJtSGlXc3p2SFdlaUx1Nm5QYkRHSzh2RFBoUmc5eUZReHZhUVpkUTV6bDFUTQ?oc=5",
-          "media": "星島頭條",
-          "published": "2026-11-11T23:45:00+00:00",
           "tier": "media"
         }
       ]

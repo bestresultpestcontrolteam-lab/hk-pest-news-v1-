@@ -30,6 +30,36 @@
     "updated": "2026-12-11T21:20:58.273764+00:00"
   },
   {
+    "id": "4e77db494b4c",
+    "title": "無懼途人老鼠深夜現身行人路 垃圾堆旁覓食",
+    "description": "",
+    "first_seen": "2026-12-11T20:37:21+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "無懼途人老鼠深夜現身行人路 垃圾堆旁覓食",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR3hJa0VMUzNWaHJDaE1KU2U4NExZS2dOSmI2aWJReFlqZ245bEhXZ3VhVVhrV0l2WmZsbEt5NVdXc1A2bFQyWE4wbTZHa19xTDg0Qlg1M1lQMEZxd0wwMFVjNlVCNTFlTXFjQWR3cDB4SEFzYjc1RVZBWFZMSEN2VnRmWlJadkpWSXhj?oc=5",
+        "media": "on.cc東網",
+        "published": "2026-12-11T20:37:21+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": null,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "無懼途人老鼠深夜現身行人路 垃圾堆旁覓食",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-12T01:48:19.334279+00:00"
+  },
+  {
     "id": "aa2677f3113b",
     "title": "國泰航空台北返港航班疑有床蝨咬乘客 國泰指檢查沒發現蟲害跡象",
     "description": "",
@@ -57,7 +87,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-11T23:20:10.863746+00:00"
+    "updated": "2026-12-12T01:48:19.334279+00:00"
   },
   {
     "id": "f9db177b0445",
@@ -186,7 +216,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-11T23:20:10.863746+00:00"
+    "updated": "2026-12-12T01:48:19.334279+00:00"
   },
   {
     "id": "e76eeefb0241",
@@ -929,7 +959,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-11T23:20:10.863746+00:00"
+    "updated": "2026-12-12T01:48:19.334279+00:00"
   },
   {
     "id": "0165a10a6a49",
@@ -1559,7 +1589,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-11T23:20:10.863746+00:00"
+    "updated": "2026-12-12T01:48:19.334279+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -1660,7 +1690,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-11T23:20:10.863746+00:00"
+    "updated": "2026-12-12T01:48:19.334279+00:00"
   },
   {
     "id": "2f7460178350",
@@ -4114,7 +4144,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-11T23:20:10.863746+00:00"
+    "updated": "2026-12-12T01:48:19.334279+00:00"
   },
   {
     "id": "cd3b3ab7fb8e",
@@ -4326,66 +4356,6 @@
     "priority": "低",
     "priority_reason": "一般資訊",
     "summary": "鼠患攻尖沙咀旅遊區 陳婉嫻抨食環滅鼠交差：是否應找專才幫忙？",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-11-17T06:33:00.168405+00:00"
-  },
-  {
-    "id": "d4fde52dc335",
-    "title": "促檢視滅鼠捕鼠策略 熱能探測未反映真實鼠患 專家：數據係呃自己",
-    "description": "",
-    "first_seen": "2026-11-12T00:22:08+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "促檢視滅鼠捕鼠策略 熱能探測未反映真實鼠患 專家：數據係呃自己",
-        "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPb0NEUVhma202Y3ZLNzk2R1RVb0lONTN3M1UyaVJkSTd2OE1kUWh6cXZRdThXLURVN2dHY3JqVldfS29IVnE0bEg5ME0wbW0wNnNQX1RjY0NFc0lMQ3d0RXRwc1RNT3UyUEh2bW1SWkNuWndxZHUxZmhhaTFCUFcydHlsc2ljdUZDbFZwajM0YzVobUpTdkFFUEQyRHd0MmZEeE8zdUppYXhTM2dkbmJrTmFCNEhOdG1NcENSekE2b3RMOXRrLTNqT0szSkU1MHV0cWFiZm1mSjlHSldXZGNUNUo2aUhCYWNZcXRmLXJrNzJ4a1QzX3dYbDMzbC1VdVQ1VXBnM05aWENHTEs1b0Z6el9YSzRlb2NUWG1sVk1NRXlCRXItenB5d3VXNDVqQlpBYkhhb013RkRfVDJXc1hDQjFfdXl1ZTV5MkNobnlodUxmM1l3ZmlDWHg3enY0STNJY2tUUW9qVzA?oc=5",
-        "media": "i-CABLE",
-        "published": "2026-11-12T00:22:08+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 6,
-    "topic": "鼠患",
-    "categories": [
-      "鼠患"
-    ],
-    "districts": [],
-    "priority": "低",
-    "priority_reason": "一般資訊",
-    "summary": "促檢視滅鼠捕鼠策略 熱能探測未反映真實鼠患 專家：數據係呃自己",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-11-17T06:33:00.168405+00:00"
-  },
-  {
-    "id": "1683f8c2c835",
-    "title": "黃埔區餐廳羊腩煲爐底湧出「曱甴大軍」 專家教路清剿小強隱身點 | 星島申訴王",
-    "description": "",
-    "first_seen": "2026-11-11T23:45:00+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "黃埔區餐廳羊腩煲爐底湧出「曱甴大軍」 專家教路清剿小強隱身點 | 星島申訴王",
-        "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxOUGxvdVliTFl1T3o5RTY1Z3pSWDYwelg0Q3J5dFhOa29YN0tDR05hUzVRVkZrUmRkZHpUR3psd19wSEhOdXo3dG4wMjI1cDVmRjIzbHZ3WC12ZEMwRzRudTFtNWQzY1UtOFJiM2NwRTBlVDNrY3QyR0xCNUdjOEI5cWsxNUhmR1pTWXBPWmcxR0xfUDhjWlEtWHdKTFpwV3ZRcTRDZUpkbFNVR0hRSUZQUTQwX09OZVV0Sk5ZdzJJNHRxZTZubGxnaDFzVnhZWGJRN0ZUYkFEd01lLUlQeU5VNXpwQ210Rk5YOVR3bmdDN0hjTjJZNnU0Q2FVbjBWZVNKWXpxcjJVeXlsbHVkejh0OU52MF9NNzRvM1FYODBHaWJKZ25WZUFrdlkxSXJ3TWllYUtwQ3pWa19ScmN6bzRiZzVtU1BoVmpsVXBqSmkydElua3YyOTJTdmQ5WmVkOUZpTzBFSVNudHBYcEo1bHVXVzd6RTNTOTRNSUdtYWU4cmJVVEQwR3l6Uy1EOXpNY19LVWVITTZSZVFwQ0JDVzgzdGVucS0tanM5bkJwd01tOHFkMGJtSGlXc3p2SFdlaUx1Nm5QYkRHSzh2RFBoUmc5eUZReHZhUVpkUTV6bDFUTQ?oc=5",
-        "media": "星島頭條",
-        "published": "2026-11-11T23:45:00+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 3,
-    "topic": "蟑螂及室內害蟲",
-    "categories": [
-      "蟑螂及室內害蟲"
-    ],
-    "districts": [],
-    "priority": "低",
-    "priority_reason": "一般資訊",
-    "summary": "黃埔區餐廳羊腩煲爐底湧出「曱甴大軍」 專家教路清剿小強隱身點 | 星島申訴王",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
