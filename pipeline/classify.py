@@ -41,6 +41,10 @@ def classify(item, rules):
     item["categories"] = list(dict.fromkeys(cats))
     item["districts"] = [d for d, al in rules.get("district_map", {}).items() if _hits(text, al)] or _hits(text, rules["districts"])
     high = _hits(text, rules["high_priority_keywords"])
+    # 場所字眼（商場、學校等）本身不構成高優先，須同時出現蟲鼠跡象
+    venue = {"商場","食肆","酒樓","街市","熟食","屋苑","學校","醫院"}
+    if high and all(w in venue for w in high) and not _hits(text, ["老鼠","鼠蹤","鼠患","鼠屍","蟑螂","曱甴","蚊患","蟲患","白蟻"]):
+        high = []
     med = _hits(text, rules["medium_priority_keywords"])
     if high:
         item["priority"], item["priority_reason"] = "高", "、".join(high[:3])

@@ -213,7 +213,7 @@ function card(i){
       ${(i.districts||[]).length?`<span>地區：${esc(i.districts.join("、"))}</span>`:""}
       <span>${fmt(i.first_seen)}</span>${i.sources.length>1?`<span>${i.sources.length} 個來源</span>`:""}</div>
     <h2>${esc(i.title)}</h2>
-    <div class="sum">${esc(i.summary)}</div>
+    ${i.summary && i.summary.trim()!==i.title.trim() ? `<div class="sum">${esc(i.summary)}</div>` : ""}
     ${i.management_note && !i.management_note.startsWith("資料不足") ? `<div class="note">管理提示：${esc(i.management_note)}</div>`:""}
     
     <div class="src">${srcs}</div></article>`;
