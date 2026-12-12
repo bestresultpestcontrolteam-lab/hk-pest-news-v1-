@@ -120,7 +120,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-12T05:41:11.126622+00:00"
+    "updated": "2026-12-12T07:45:33.039439+00:00"
   },
   {
     "id": "f9db177b0445",
@@ -249,7 +249,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-12T05:41:11.126622+00:00"
+    "updated": "2026-12-12T07:45:33.039439+00:00"
   },
   {
     "id": "e76eeefb0241",
@@ -992,7 +992,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-12T05:41:11.126622+00:00"
+    "updated": "2026-12-12T07:45:33.039439+00:00"
   },
   {
     "id": "0165a10a6a49",
@@ -1622,7 +1622,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-12T05:41:11.126622+00:00"
+    "updated": "2026-12-12T07:45:33.039439+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -4207,7 +4207,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-12T05:41:11.126622+00:00"
+    "updated": "2026-12-12T07:45:33.039439+00:00"
   },
   {
     "id": "cd3b3ab7fb8e",
@@ -4421,5 +4421,37 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-12-12T03:38:19.911994+00:00"
+  },
+  {
+    "id": "328ba8aaa219",
+    "title": "鼠患攻尖沙咀旅遊區 陳婉嫻抨食環滅鼠交差：是否應找專才幫忙？",
+    "description": "",
+    "first_seen": "2026-11-12T08:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "鼠患攻尖沙咀旅遊區 陳婉嫻抨食環滅鼠交差：是否應找專才幫忙？",
+        "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxPTG1uVnZINWhxMjY4WVgtZ1c4anB6bDZwTmpycGQ3QnBJTnJFSGk5MnhqOWh3TzA5aVZXcVNwRmpTSUZ2NWF0R05jbUZhMFM0cHFkZ0NrYzl1dnlIZGFDZE45VUlxS1VLNTYweGtaQ3ZjVlhJeHdRc09pc2FNZ3ctMk1aRUxRV1d5LUlOU3E1X3BqaVNLb0ZkTXBocG96enNMcjlQRFV6ellzWkdlTEpJWVQ2VG9nMi15Nkt2R01HZEFlcVR5YjhLNFFqV2wxaU9HbGF5cHZkR1VXa1ZqcDRxa3h1LXdoR1JjbHB2Snl3aDB3U3BjNXRpZFQ1cTVicmJZM1NJcHQ2WnZFN0M2YmNkRTE4ZkJLUnN0dld5S0NQZEkwWThKWGg1ZzRvOUt5NjRZcnJxNkhyTDlyTHZld3E4M0ZYUlF5bDdiVW5BNE9QRmpFby05emFDVTNkcWxSTmJ0TlIzNlZBd2MzdWc1cC1icEdyQUliaTdtdkVid0ZwUjJFTTRGMTVmUnFOM2U1S1BqaTkyVXlVaDlBYy13eXo3U1ZxMFg?oc=5",
+        "media": "香港01",
+        "published": "2026-11-12T08:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 8,
+    "topic": "鼠患",
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [
+      "油尖旺"
+    ],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "鼠患攻尖沙咀旅遊區 陳婉嫻抨食環滅鼠交差：是否應找專才幫忙？",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-12T07:45:33.039439+00:00"
   }
 ]
