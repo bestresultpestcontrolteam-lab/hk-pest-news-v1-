@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T13:29:33.971079+00:00",
-  "count": 121,
+  "generated": "2026-12-12T15:14:59.145355+00:00",
+  "count": 122,
   "items": [
     {
       "id": "417d7aa601e0",
@@ -46,6 +46,29 @@
           "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOYXdkTUotNjVWRHIxVG05TVV3dkVWUEpQNmNHUVJNMFVYZHVFdVduandkclY4UC1ZSVZBQkN4UHhEczNuUUIwUy1oaEV3Z2NJVjBiaHMydnVQQm9MQ2ZxNjk0ejhFeERoUHBVaEd3WFRLb0FnTjNaMFlTUGlKanZLd2FqTzVIOGY3RVREZjV0dlVMQi1JUThmeVBRcmNHSnZtdEF5NVVIQXFXY0czVkNMdUY5WThHdEJvcVJyU1JhVXBLREwwTmxWd0ZRZE9nY0IyWEZ4MU0zSGk2aUo5eUI2T2o5eVVqZHB1TzVVenhTSC0taUFsb040YWxuZGhRdTY3R2VjTUE3Q3ozY1VnVjdSd1dSVUNJSDItYVJrMl9UblNZT3hlTjd4elhqNHFLUVdNREtVbDU0Z3ZLa18xZGtEd0RxMUtMd2s0QmxPaTJsanFtd3BzUlc2dDR3?oc=5",
           "media": "星島頭條",
           "published": "2026-12-12T10:00:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "6f11d25042a4",
+      "title": "「明廚亮灶」變老鼠直播 深圳外賣廚房無人煮 數分鐘後竟已出餐",
+      "summary": "「明廚亮灶」變老鼠直播 深圳外賣廚房無人煮 數分鐘後竟已出餐",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-12T06:20:32+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "「明廚亮灶」變老鼠直播 深圳外賣廚房無人煮 數分鐘後竟已出餐",
+          "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQOWg5cFJsQkh6Q3g1TUlvSlVER05tcE9aNjhmSGNIejByaDZXRzRPbS1sOXZVYWljWkE0TC0xMnQ1cnN0cGJuR09ieGhvS3lHZDBhall1THZmVEtPRXdLV3BTOGVsQllVd1B0NXN6MzNRU1liUTdSZ0xiOGFpT2NpNDRMUmxsb0FaMWs5NUNUX3JQaGJYb2tHRXVOUmpFZ3lXeWRkbU9RR2w0M2M3V1VBcjc5bEJKVk54WDdDbEV4RWNSRkhWMUN6cTF5OFpHVlhUZGtKckxBdjNYNjVQamstVkpDaEJJUEFtWUVWR0FJZ29LMTh0Y21id2pqc0VYRHdJbGJwNW1DUkxVZ0pOX25oQ2hhSW16dnFjVnhLbURXT01TQWhBcVdBd20zdU1QSWEwaXhlVEcxS2NJTDRkZ1A5dGw2YzlYQTQwVEQxbjk4cHROQQ?oc=5",
+          "media": "i-CABLE",
+          "published": "2026-12-12T06:20:32+00:00",
           "tier": "media"
         }
       ]

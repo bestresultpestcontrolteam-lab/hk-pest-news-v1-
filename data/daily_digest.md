@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-12）
 
-過去24小時共 13 個事件；高關注 4 個。
+過去24小時共 14 個事件；高關注 4 個。
 
 ## 【高】大鼠戊型肝炎｜病人潛伏期曾到柴灣兩商場 商家稱遇「天降老鼠」
 - 類別：鼠患；地區：東區
@@ -43,6 +43,13 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[星島頭條](https://news.google.com/rss/articles/CBMi2gJBVV95cUxOYXdkTUotNjVWRHIxVG05TVV3dkVWUEpQNmNHUVJNMFVYZHVFdVduandkclY4UC1ZSVZBQkN4UHhEczNuUUIwUy1oaEV3Z2NJVjBiaHMydnVQQm9MQ2ZxNjk0ejhFeERoUHBVaEd3WFRLb0FnTjNaMFlTUGlKanZLd2FqTzVIOGY3RVREZjV0dlVMQi1JUThmeVBRcmNHSnZtdEF5NVVIQXFXY0czVkNMdUY5WThHdEJvcVJyU1JhVXBLREwwTmxWd0ZRZE9nY0IyWEZ4MU0zSGk2aUo5eUI2T2o5eVVqZHB1TzVVenhTSC0taUFsb040YWxuZGhRdTY3R2VjTUE3Q3ozY1VnVjdSd1dSVUNJSDItYVJrMl9UblNZT3hlTjd4elhqNHFLUVdNREtVbDU0Z3ZLa18xZGtEd0RxMUtMd2s0QmxPaTJsanFtd3BzUlc2dDR3?oc=5)
+
+## 【低】「明廚亮灶」變老鼠直播 深圳外賣廚房無人煮 數分鐘後竟已出餐
+- 類別：鼠患；地區：未註明
+- 摘要：「明廚亮灶」變老鼠直播 深圳外賣廚房無人煮 數分鐘後竟已出餐
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[i-CABLE](https://news.google.com/rss/articles/CBMi0gJBVV95cUxQOWg5cFJsQkh6Q3g1TUlvSlVER05tcE9aNjhmSGNIejByaDZXRzRPbS1sOXZVYWljWkE0TC0xMnQ1cnN0cGJuR09ieGhvS3lHZDBhall1THZmVEtPRXdLV3BTOGVsQllVd1B0NXN6MzNRU1liUTdSZ0xiOGFpT2NpNDRMUmxsb0FaMWs5NUNUX3JQaGJYb2tHRXVOUmpFZ3lXeWRkbU9RR2w0M2M3V1VBcjc5bEJKVk54WDdDbEV4RWNSRkhWMUN6cTF5OFpHVlhUZGtKckxBdjNYNjVQamstVkpDaEJJUEFtWUVWR0FJZ29LMTh0Y21id2pqc0VYRHdJbGJwNW1DUkxVZ0pOX25oQ2hhSW16dnFjVnhLbURXT01TQWhBcVdBd20zdU1QSWEwaXhlVEcxS2NJTDRkZ1A5dGw2YzlYQTQwVEQxbjk4cHROQQ?oc=5)
 
 ## 【低】行人路擺多袋垃圾變老鼠飯堂 兩鼠出沒覓食 狂奔竄往店舖｜有片
 - 類別：鼠患；地區：未註明
