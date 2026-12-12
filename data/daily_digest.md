@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-12）
 
-過去24小時共 14 個事件；高關注 3 個。
+過去24小時共 15 個事件；高關注 5 個。
 
 ## 【高】蚊傳疾病登革熱和基孔肯雅熱的最新情況
 - 類別：蚊患及病媒疾病、政府政策及執法；地區：未註明
@@ -8,6 +8,13 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/11/P2026121100364.htm)；[香港政府資訊中心](https://news.google.com/rss/articles/CBMickFVX3lxTE5jdUloazZQbDNlLXpoT29PU2FWZmdSQVF6Rno3aFg2Wml5TUxXNHM1dTY3UHQ4aVV6QVk2V04yYm1iZEpSMVUyclR4akVrYjdsNWM3aGZta1pyYWloQjVBSXZQWkpidDJKSmVFTTExTWlwUQ?oc=5)
+
+## 【高】衞生防護中心調查一宗人類感染大鼠戊型肝炎個案
+- 類別：鼠患、政府政策及執法；地區：東區
+- 摘要：衞生署衞生防護中心（中心）今日（十二月十二日）表示，正調查一宗人類感染大鼠戊型肝炎的個案，並呼籲市民保持良好個人、食物和環境衞生，做好防治鼠患措施，以預防感染大鼠戊型肝炎。 個案資料 ———— 個案涉及一名有長期病患…
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/12/P2026121200299.htm)
 
 ## 【高】衞生署過去一周錄得兩宗外地傳入登革熱個案 兩人曾到越南
 - 類別：蚊患及病媒疾病、政府政策及執法；地區：未註明
@@ -22,6 +29,13 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMFpLeUFRdkg2ODNtUFI4U0lqN09XUHFzT0lwSVNQZFIxSnNtT2Z2VTZJM2g3MlZvNnhxZ2FPMk4zbE94UV9GQm9qTkR3aEFxVnplVEw1WWNOLTJ5cGhUcDBTdkFzN0E3SW1PUEhZM3dxVl9YenYwQUN4WklSMWtOb0V3RjdLdDZ3MG5J?oc=5)
+
+## 【高】高雄新增登革熱本土群聚事件 鼓山3人發燒、起紅疹就醫確診
+- 類別：蚊患及病媒疾病；地區：未註明
+- 摘要：高雄新增登革熱本土群聚事件 鼓山3人發燒、起紅疹就醫確診
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[TVBS新聞](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBkcGJxNDNUMVdTTFozenh4UWNHRlUxUUVZdl9wTnkxU2w1SmQ3Ylo0eVlKTUJOcjVrenZzSGl1eEZiemFnQkxKYjJnQzNZZw?oc=5)
 
 ## 【低】濱崎真緒搭飛機回港遇「機艙老鼠」 發文稱失手錶及首飾盒約值15萬元
 - 類別：鼠患；地區：未註明
@@ -57,13 +71,6 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[香港01](https://news.google.com/rss/articles/CBMiswNBVV95cUxOWnh6b29vcTktOGoyeUtGLXZiODhUeWI2LWEydVlNVTJCNEpQV1hGNDRnem45ckhCdjNtei1mWm1MRWI3M3JIanBRMFFNOFZGb0xRczB1MEl6U0tJd2FNZDA5WmRPU0NsZnBKWUxzbzBjWUwwZk9jejY0YWMwRHRqNUkwd0RZa1BtNTlqN25RYmtOLUVURWZVWGZSWVNKM1ZNbFJtZGRoY2VlRFhpN19HcjRiY2hJcmRLbnhYVUEyaWN3aEpMa0s5bS1landPM1hpV2FQSHAwN2owaFR2ZUlJVDUybUtyTm5xN3g5Ry1lNVZnYlItaEFGdTk2RzZTN19oQ1dmTnp1VjNDUzlMUzNaZ2RsVG1sYU1rV3RUTWpTRUV6Wl9hbERuQTU4MVVzS2UwX2ZDa2ozQ2w4M3VoMjFlQXRQNnZTRUEzTkM5RXg4UVhPQ205TmdPMk1BUVh6bHk3OFhxem9VVVB3NXB0UjIzX2NGT3BlU2sydmhfVGZiMVdZcGs5VFhrdnM1Ny1kTGlNZjdQX1Y2ZEZlS0N2cjhIU09Lb1JxaVJEMkxkUlpQc1I1a1U?oc=5)
-
-## 【低】每日雜誌｜美景樓搭棚3年未拆疑發霉鬆散危危乎業主歎大維修後滲水鼠患加劇憂被追收10萬工程費
-- 類別：鼠患；地區：未註明
-- 摘要：每日雜誌｜美景樓搭棚3年未拆疑發霉鬆散危危乎業主歎大維修後滲水鼠患加劇憂被追收10萬工程費
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[星島頭條](https://news.google.com/rss/articles/CBMiygRBVV95cUxNd2pnMzJBbnZMM0JLZUF6aEtvTTNhWF9Ed2xXZlE1dVJ2c3F5Q3FrdGt5WGtseWxSZ2RsMEp2UU9BRWw3MWZWSFo2c3JUNExJbkR0aWRTQXhTbWdWU2phalNBanM5anN4a2NuZWlFMDB5bFJZa1VGc3JfdjdkOHdDVGZuLVBjaUt3X09hRmdLdnhMVENlVVhrdERhODFSV1NYLXhuUldJcVFYZ185ZXByVEtsdUpNVG8tWHRnZXl1Rnd6M2FoZTJUT0o1aHFiUHhPRF82NDBpT3BHRlRydC11YmFzNl9NUmRWSFBjMDdlR2N0cFgxWEZuQWJxSnFSNy10X19VUHBIVEhOTlgta00tdi1qSUluTmlHbktaMFFxZ3FrU0NjaFg2WjlJX3diNXJHVm14RjhuUXhJQmNUdmY2Q2s1TW42d2M0VzA0TE50b3FGbGo3NlBEMlhYX05HUm04VXlUX29tNW05TEdGZklRZ2VMeDAtaWlGX25wZHh5OW9OTnRiTUlaVkI1QjdnM3FReGstN3pDY0daNTNLLWI3Wk5rdkM5X1Y4X1RDNUhVai1RU3JxMFNzV0dod1NhdTZuR2VhNW5aNkVITFRWaXZUd3VDWW1nUldSSkJTeFBEQWZvaVJxYW8zVzVUTWk2STB4UV9BVjI3LUgxU1NkVlBNMjVkbVFUdS1WdUM3YzJkeFhfVzRIWmtjU2VUZG5JWi1QSnE1WlRMTWtjNFpEdmN6a3FHeHBYVzc1eEd4bk8tYXRyUFhrMS05Yzl3?oc=5)
 
 ## 【低】黃大仙下邨老鼠沿外牆水渠 極速爬行潛入開窗單位 網民：瞓覺記得關好窗
 - 類別：鼠患；地區：黃大仙

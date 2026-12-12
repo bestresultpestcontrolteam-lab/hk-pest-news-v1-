@@ -1,7 +1,33 @@
 {
-  "generated": "2026-12-12T03:38:19.911994+00:00",
-  "count": 127,
+  "generated": "2026-12-12T05:41:11.126622+00:00",
+  "count": 128,
   "items": [
+    {
+      "id": "99cc484dca2b",
+      "title": "衞生防護中心調查一宗人類感染大鼠戊型肝炎個案",
+      "summary": "衞生署衞生防護中心（中心）今日（十二月十二日）表示，正調查一宗人類感染大鼠戊型肝炎的個案，並呼籲市民保持良好個人、食物和環境衞生，做好防治鼠患措施，以預防感染大鼠戊型肝炎。 個案資料 ———— 個案涉及一名有長期病患…",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患",
+        "政府政策及執法"
+      ],
+      "priority": "高",
+      "priority_reason": "檢控、消除蟲鼠通知、商場",
+      "districts": [
+        "東區"
+      ],
+      "first_seen": "2026-12-12T05:00:00+00:00",
+      "tier": "official",
+      "sources": [
+        {
+          "title": "衞生防護中心調查一宗人類感染大鼠戊型肝炎個案",
+          "url": "https://www.info.gov.hk/gia/general/202612/12/P2026121200299.htm",
+          "media": "政府新聞公報 RSS",
+          "published": "2026-12-12T05:00:00+00:00",
+          "tier": "official"
+        }
+      ]
+    },
     {
       "id": "d30ff6224587",
       "title": "行人路擺多袋垃圾變老鼠飯堂 兩鼠出沒覓食 狂奔竄往店舖｜有片",
@@ -289,8 +315,8 @@
         "技術及藥劑",
         "政府政策及執法"
       ],
-      "priority": "高",
-      "priority_reason": "熟食",
+      "priority": "中",
+      "priority_reason": "警告、提醒、清潔",
       "districts": [],
       "first_seen": "2026-12-09T04:45:00+00:00",
       "tier": "official",
@@ -641,8 +667,8 @@
       "categories": [
         "鼠患"
       ],
-      "priority": "高",
-      "priority_reason": "街市",
+      "priority": "低",
+      "priority_reason": "一般資訊",
       "districts": [
         "中西區"
       ],
@@ -2066,6 +2092,29 @@
       ]
     },
     {
+      "id": "6d838e55ec45",
+      "title": "高雄新增登革熱本土群聚事件 鼓山3人發燒、起紅疹就醫確診",
+      "summary": "高雄新增登革熱本土群聚事件 鼓山3人發燒、起紅疹就醫確診",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病"
+      ],
+      "priority": "高",
+      "priority_reason": "登革熱",
+      "districts": [],
+      "first_seen": "2026-11-22T08:00:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "高雄新增登革熱本土群聚事件 鼓山3人發燒、起紅疹就醫確診",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBkcGJxNDNUMVdTTFozenh4UWNHRlUxUUVZdl9wTnkxU2w1SmQ3Ylo0eVlKTUJOcjVrenZzSGl1eEZiemFnQkxKYjJnQzNZZw?oc=5",
+          "media": "TVBS新聞",
+          "published": "2026-11-22T08:00:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
       "id": "cfc3cbc6ae93",
       "title": "有片｜土瓜灣快餐店驚現兩大老鼠爬圍板互相依偎 網民：好多老鼠",
       "summary": "有片｜土瓜灣快餐店驚現兩大老鼠爬圍板互相依偎 網民：好多老鼠（共 2 個來源報道）",
@@ -2523,8 +2572,8 @@
         "技術及藥劑",
         "政府政策及執法"
       ],
-      "priority": "高",
-      "priority_reason": "熟食",
+      "priority": "中",
+      "priority_reason": "警告、提醒、清潔",
       "districts": [],
       "first_seen": "2026-11-20T03:18:06+00:00",
       "tier": "official",
@@ -3364,31 +3413,6 @@
           "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPb0NEUVhma202Y3ZLNzk2R1RVb0lONTN3M1UyaVJkSTd2OE1kUWh6cXZRdThXLURVN2dHY3JqVldfS29IVnE0bEg5ME0wbW0wNnNQX1RjY0NFc0lMQ3d0RXRwc1RNT3UyUEh2bW1SWkNuWndxZHUxZmhhaTFCUFcydHlsc2ljdUZDbFZwajM0YzVobUpTdkFFUEQyRHd0MmZEeE8zdUppYXhTM2dkbmJrTmFCNEhOdG1NcENSekE2b3RMOXRrLTNqT0szSkU1MHV0cWFiZm1mSjlHSldXZGNUNUo2aUhCYWNZcXRmLXJrNzJ4a1QzX3dYbDMzbC1VdVQ1VXBnM05aWENHTEs1b0Z6el9YSzRlb2NUWG1sVk1NRXlCRXItenB5d3VXNDVqQlpBYkhhb013RkRfVDJXc1hDQjFfdXl1ZTV5MkNobnlodUxmM1l3ZmlDWHg3enY0STNJY2tUUW9qVzA?oc=5",
           "media": "i-CABLE",
           "published": "2026-11-12T08:00:00+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "328ba8aaa219",
-      "title": "鼠患攻尖沙咀旅遊區 陳婉嫻抨食環滅鼠交差：是否應找專才幫忙？",
-      "summary": "鼠患攻尖沙咀旅遊區 陳婉嫻抨食環滅鼠交差：是否應找專才幫忙？",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [
-        "油尖旺"
-      ],
-      "first_seen": "2026-11-12T03:46:07+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "鼠患攻尖沙咀旅遊區 陳婉嫻抨食環滅鼠交差：是否應找專才幫忙？",
-          "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxPTG1uVnZINWhxMjY4WVgtZ1c4anB6bDZwTmpycGQ3QnBJTnJFSGk5MnhqOWh3TzA5aVZXcVNwRmpTSUZ2NWF0R05jbUZhMFM0cHFkZ0NrYzl1dnlIZGFDZE45VUlxS1VLNTYweGtaQ3ZjVlhJeHdRc09pc2FNZ3ctMk1aRUxRV1d5LUlOU3E1X3BqaVNLb0ZkTXBocG96enNMcjlQRFV6ellzWkdlTEpJWVQ2VG9nMi15Nkt2R01HZEFlcVR5YjhLNFFqV2wxaU9HbGF5cHZkR1VXa1ZqcDRxa3h1LXdoR1JjbHB2Snl3aDB3U3BjNXRpZFQ1cTVicmJZM1NJcHQ2WnZFN0M2YmNkRTE4ZkJLUnN0dld5S0NQZEkwWThKWGg1ZzRvOUt5NjRZcnJxNkhyTDlyTHZld3E4M0ZYUlF5bDdiVW5BNE9QRmpFby05emFDVTNkcWxSTmJ0TlIzNlZBd2MzdWc1cC1icEdyQUliaTdtdkVid0ZwUjJFTTRGMTVmUnFOM2U1S1BqaTkyVXlVaDlBYy13eXo3U1ZxMFg?oc=5",
-          "media": "香港01",
-          "published": "2026-11-12T03:46:07+00:00",
           "tier": "media"
         }
       ]
