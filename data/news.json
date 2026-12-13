@@ -1,7 +1,30 @@
 {
-  "generated": "2026-12-12T23:08:26.309578+00:00",
-  "count": 123,
+  "generated": "2026-12-13T01:54:42.409342+00:00",
+  "count": 124,
   "items": [
+    {
+      "id": "4138fc77aa84",
+      "title": "登革熱病例今年累計逾4.1萬例 進入旱季仍需警惕",
+      "summary": "登革熱病例今年累計逾4.1萬例 進入旱季仍需警惕",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病"
+      ],
+      "priority": "高",
+      "priority_reason": "登革熱",
+      "districts": [],
+      "first_seen": "2026-12-13T01:30:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "登革熱病例今年累計逾4.1萬例 進入旱季仍需警惕",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVUZGUFItSDR6MGlpam1JTlljQkkwaWtGR21hbFAwbW5FWVh4ck1Ub09pU1pxYkg3YURPU0g3alRobUNfSlFpSllXcVFnMmM0bUFTYm5fMm5mTVJZekV3blUwdFRmelRQamhBUm4zaVg2cXlkamdaQ29Vb21Ldi1ZY2piaWNRX01OV2FsSjNTNA?oc=5",
+          "media": "on.cc東網",
+          "published": "2026-12-13T01:30:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
     {
       "id": "9743ae320122",
       "title": "老鼠結伴夜繽紛 街頭覓食唔怕人",

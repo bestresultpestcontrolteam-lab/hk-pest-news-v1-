@@ -1,6 +1,13 @@
 # 香港蟲害管理新聞每日摘要（2026-12-13）
 
-過去24小時共 13 個事件；高關注 4 個。
+過去24小時共 13 個事件；高關注 5 個。
+
+## 【高】登革熱病例今年累計逾4.1萬例 進入旱季仍需警惕
+- 類別：蚊患及病媒疾病；地區：未註明
+- 摘要：登革熱病例今年累計逾4.1萬例 進入旱季仍需警惕
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[on.cc東網](https://news.google.com/rss/articles/CBMijwFBVV95cUxPVUZGUFItSDR6MGlpam1JTlljQkkwaWtGR21hbFAwbW5FWVh4ck1Ub09pU1pxYkg3YURPU0g3alRobUNfSlFpSllXcVFnMmM0bUFTYm5fMm5mTVJZekV3blUwdFRmelRQamhBUm4zaVg2cXlkamdaQ29Vb21Ldi1ZY2piaWNRX01OV2FsSjNTNA?oc=5)
 
 ## 【高】大鼠戊型肝炎｜病人潛伏期曾到柴灣兩商場 商家稱遇「天降老鼠」
 - 類別：鼠患；地區：東區
@@ -50,13 +57,6 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[i-CABLE](https://news.google.com/rss/articles/CBMi0gJBVV95cUxQOWg5cFJsQkh6Q3g1TUlvSlVER05tcE9aNjhmSGNIejByaDZXRzRPbS1sOXZVYWljWkE0TC0xMnQ1cnN0cGJuR09ieGhvS3lHZDBhall1THZmVEtPRXdLV3BTOGVsQllVd1B0NXN6MzNRU1liUTdSZ0xiOGFpT2NpNDRMUmxsb0FaMWs5NUNUX3JQaGJYb2tHRXVOUmpFZ3lXeWRkbU9RR2w0M2M3V1VBcjc5bEJKVk54WDdDbEV4RWNSRkhWMUN6cTF5OFpHVlhUZGtKckxBdjNYNjVQamstVkpDaEJJUEFtWUVWR0FJZ29LMTh0Y21id2pqc0VYRHdJbGJwNW1DUkxVZ0pOX25oQ2hhSW16dnFjVnhLbURXT01TQWhBcVdBd20zdU1QSWEwaXhlVEcxS2NJTDRkZ1A5dGw2YzlYQTQwVEQxbjk4cHROQQ?oc=5)
-
-## 【低】無懼途人老鼠深夜現身行人路 垃圾堆旁覓食
-- 類別：鼠患；地區：未註明
-- 摘要：無懼途人老鼠深夜現身行人路 垃圾堆旁覓食
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR3hJa0VMUzNWaHJDaE1KU2U4NExZS2dOSmI2aWJReFlqZ245bEhXZ3VhVVhrV0l2WmZsbEt5NVdXc1A2bFQyWE4wbTZHa19xTDg0Qlg1M1lQMEZxd0wwMFVjNlVCNTFlTXFjQWR3cDB4SEFzYjc1RVZBWFZMSEN2VnRmWlJadkpWSXhj?oc=5)
 
 ## 【低】國泰航空台北返港航班疑有床蝨咬乘客 國泰指檢查沒發現蟲害跡象
 - 類別：蟑螂及室內害蟲；地區：未註明
