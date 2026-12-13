@@ -224,6 +224,13 @@
         "media": "政府新聞公報 RSS",
         "published": "2026-12-12T05:00:00+00:00",
         "tier": "official"
+      },
+      {
+        "title": "食環署高度關注東區一宗人類感染大鼠戊型肝炎個案 即時展開片區排查及源頭治理（附圖）",
+        "url": "https://www.info.gov.hk/gia/general/202612/13/P2026121300625.htm",
+        "media": "政府新聞公報 RSS",
+        "published": "2026-12-13T10:47:00+00:00",
+        "tier": "official"
       }
     ],
     "needs_resummary": false,
@@ -238,11 +245,11 @@
     ],
     "priority": "高",
     "priority_reason": "檢控、消除蟲鼠通知、商場",
-    "summary": "衞生署衞生防護中心（中心）今日（十二月十二日）表示，正調查一宗人類感染大鼠戊型肝炎的個案，並呼籲市民保持良好個人、食物和環境衞生，做好防治鼠患措施，以預防感染大鼠戊型肝炎。 個案資料 ———— 個案涉及一名有長期病患…",
+    "summary": "衞生署衞生防護中心（中心）今日（十二月十二日）表示，正調查一宗人類感染大鼠戊型肝炎的個案，並呼籲市民保持良好個人、食物和環境衞生，做好防治鼠患措施，以預防感染大鼠戊型肝炎。 個案資料 ———— 個案涉及一名有長期病患…（共 2 個來源報道）",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-12T05:41:11.126622+00:00"
+    "updated": "2026-12-13T11:31:55.843978+00:00"
   },
   {
     "id": "d30ff6224587",
@@ -332,7 +339,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-13T09:55:04.788010+00:00"
+    "updated": "2026-12-13T11:31:55.843978+00:00"
   },
   {
     "id": "f9db177b0445",
@@ -461,7 +468,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-13T09:55:04.788010+00:00"
+    "updated": "2026-12-13T11:31:55.843978+00:00"
   },
   {
     "id": "e76eeefb0241",
@@ -1140,7 +1147,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-13T09:55:04.788010+00:00"
+    "updated": "2026-12-13T11:31:55.843978+00:00"
   },
   {
     "id": "00b1ce7bbeee",
@@ -1234,7 +1241,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-13T09:55:04.788010+00:00"
+    "updated": "2026-12-13T11:31:55.843978+00:00"
   },
   {
     "id": "0165a10a6a49",
@@ -1864,7 +1871,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-13T09:55:04.788010+00:00"
+    "updated": "2026-12-13T11:31:55.843978+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -1965,7 +1972,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-13T08:13:14.318680+00:00"
+    "updated": "2026-12-13T11:31:55.843978+00:00"
   },
   {
     "id": "2f7460178350",

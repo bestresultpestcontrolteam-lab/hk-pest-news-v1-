@@ -1,6 +1,13 @@
 # 香港蟲害管理新聞每日摘要（2026-12-13）
 
-過去24小時共 14 個事件；高關注 3 個。
+過去24小時共 14 個事件；高關注 4 個。
+
+## 【高】衞生防護中心調查一宗人類感染大鼠戊型肝炎個案
+- 類別：鼠患、政府政策及執法；地區：東區
+- 摘要：衞生署衞生防護中心（中心）今日（十二月十二日）表示，正調查一宗人類感染大鼠戊型肝炎的個案，並呼籲市民保持良好個人、食物和環境衞生，做好防治鼠患措施，以預防感染大鼠戊型肝炎。 個案資料 ———— 個案涉及一名有長期病患…（共 2 個來源報道）
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/12/P2026121200299.htm)；[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/13/P2026121300625.htm)
 
 ## 【高】登革熱病例今年累計逾4.1萬例 進入旱季仍需警惕
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -36,13 +43,6 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[東方日報](https://news.google.com/rss/articles/CBMizgJBVV95cUxOQ1JSczdJei1wYjgyeFYzMHZ3Rmdib2k2Z2NEZU9TUERPblZybm1FUjVscWYxTnlXbXRkc2V2U3RySk9YUGF2UnYxajhPWnEyVG5RZUJkejlNZGV1MmJLeFNxRkJBUDBmY1FsREx6VGZnYzBrUDlHVksxSFU0MS1vNGpBWHQtejZ6NGIyd0dtWW1sU3hRbjYyM3JpMnpfUEVicmtOamVOX0pzWUJad0ZWOUs2QkE0a1FhRDJEQl9UTnJWenY1S2F1cDJuRGMwdHZZRW41Slhlajh2R1lKelBscjI3aTkydFl0OWMzekxQZ1R5WV9EZ1FXXzJqRk9udW0yQ1dkT2cyUEFqeVp0RElNRTBFZzE0YlVzbmw3bUNjaXVxbWxDYWxLU3UxOXdTUGlYaU1Wb3hYUFJUdFh5VkRFZnJYaWZsY2t0bkVxN0h3?oc=5)
-
-## 【低】東莞「神級老鼠」夜間「扭蓋」偷零食 網民：送牠上學｜有片
-- 類別：鼠患；地區：未註明
-- 摘要：東莞「神級老鼠」夜間「扭蓋」偷零食 網民：送牠上學｜有片
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[星島頭條](https://news.google.com/rss/articles/CBMi2gJBVV95cUxOYXdkTUotNjVWRHIxVG05TVV3dkVWUEpQNmNHUVJNMFVYZHVFdVduandkclY4UC1ZSVZBQkN4UHhEczNuUUIwUy1oaEV3Z2NJVjBiaHMydnVQQm9MQ2ZxNjk0ejhFeERoUHBVaEd3WFRLb0FnTjNaMFlTUGlKanZLd2FqTzVIOGY3RVREZjV0dlVMQi1JUThmeVBRcmNHSnZtdEF5NVVIQXFXY0czVkNMdUY5WThHdEJvcVJyU1JhVXBLREwwTmxWd0ZRZE9nY0IyWEZ4MU0zSGk2aUo5eUI2T2o5eVVqZHB1TzVVenhTSC0taUFsb040YWxuZGhRdTY3R2VjTUE3Q3ozY1VnVjdSd1dSVUNJSDItYVJrMl9UblNZT3hlTjd4elhqNHFLUVdNREtVbDU0Z3ZLa18xZGtEd0RxMUtMd2s0QmxPaTJsanFtd3BzUlc2dDR3?oc=5)
 
 ## 【低】毒雞蛋｜越南進口蛋被驗出殺蟲劑超標 一文睇清氟蟲腈危害及國際標準
 - 類別：技術及藥劑；地區：未註明
