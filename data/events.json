@@ -1,5 +1,38 @@
 [
   {
+    "id": "cd880fc31d5f",
+    "title": "食環署於柴灣新翠商場食肆採取防治鼠患措施 提出10宗檢控",
+    "description": "",
+    "first_seen": "2026-12-13T12:10:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "食環署於柴灣新翠商場食肆採取防治鼠患措施 提出10宗檢控",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01OVZXb2hONG1HdTRGZ21qOHRkZmlmang4cTl2NkcxZE4yZl83dFQtTjRNWmJOT0NuV2d6VlBJWEVVOXR0aVAtM2hlVGhXcl9XbkVFcVpiRVBEUTc0UDVFalBVMklIOVpXaVUtTFNndw?oc=5",
+        "media": "香港電台新聞網",
+        "published": "2026-12-13T12:10:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 5,
+    "topic": null,
+    "categories": [
+      "鼠患",
+      "政府政策及執法"
+    ],
+    "districts": [
+      "東區"
+    ],
+    "priority": "高",
+    "priority_reason": "檢控、商場、食肆",
+    "summary": "食環署於柴灣新翠商場食肆採取防治鼠患措施 提出10宗檢控",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-13T13:35:41.345659+00:00"
+  },
+  {
     "id": "bf050b2839af",
     "title": "留學美國租房崩潰：天花板掉蟑螂精修圖藏惡臭木屋 速記6大鐵律",
     "description": "",
@@ -339,7 +372,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-13T11:31:55.843978+00:00"
+    "updated": "2026-12-13T13:35:41.345659+00:00"
   },
   {
     "id": "f9db177b0445",
@@ -468,7 +501,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-13T11:31:55.843978+00:00"
+    "updated": "2026-12-13T13:35:41.345659+00:00"
   },
   {
     "id": "e76eeefb0241",
@@ -1241,7 +1274,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-13T11:31:55.843978+00:00"
+    "updated": "2026-12-13T13:35:41.345659+00:00"
   },
   {
     "id": "0165a10a6a49",
@@ -1871,7 +1904,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-13T11:31:55.843978+00:00"
+    "updated": "2026-12-13T13:35:41.345659+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -1972,7 +2005,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-13T11:31:55.843978+00:00"
+    "updated": "2026-12-13T13:35:41.345659+00:00"
   },
   {
     "id": "2f7460178350",
@@ -4074,36 +4107,5 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-11-19T13:26:44.506420+00:00"
-  },
-  {
-    "id": "542ed0ebe0ea",
-    "title": "食環署頭10個月接約11000宗鼠患投訴",
-    "description": "",
-    "first_seen": "2026-11-13T11:39:00+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "食環署頭10個月接約11000宗鼠患投訴",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE05TC1qeU5fS0pUY1hscEp0SkJDSmRZMjc0SnVqTnVRdURKelJEc3JXd0pIRjlhTWRuSGZjX3I5ZmlwVGR6T2NuenI2UnRUc2RDUmZBOHpSYUItbnh1alVxMlZBWmNDZ2xPbVIwMEVkWQ?oc=5",
-        "media": "RTHK News",
-        "published": "2026-11-13T11:39:00+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 3,
-    "topic": null,
-    "categories": [
-      "鼠患",
-      "政府政策及執法"
-    ],
-    "districts": [],
-    "priority": "中",
-    "priority_reason": "投訴",
-    "summary": "食環署頭10個月接約11000宗鼠患投訴",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-11-17T06:33:00.168405+00:00"
   }
 ]

@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-13）
 
-過去24小時共 14 個事件；高關注 4 個。
+過去24小時共 13 個事件；高關注 3 個。
 
 ## 【高】衞生防護中心調查一宗人類感染大鼠戊型肝炎個案
 - 類別：鼠患、政府政策及執法；地區：東區
@@ -9,26 +9,19 @@
 - 狀態：已發布
 - 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/12/P2026121200299.htm)；[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/13/P2026121300625.htm)
 
+## 【高】食環署於柴灣新翠商場食肆採取防治鼠患措施 提出10宗檢控
+- 類別：鼠患、政府政策及執法；地區：東區
+- 摘要：食環署於柴灣新翠商場食肆採取防治鼠患措施 提出10宗檢控
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[香港電台新聞網](https://news.google.com/rss/articles/CBMib0FVX3lxTE01OVZXb2hONG1HdTRGZ21qOHRkZmlmang4cTl2NkcxZE4yZl83dFQtTjRNWmJOT0NuV2d6VlBJWEVVOXR0aVAtM2hlVGhXcl9XbkVFcVpiRVBEUTc0UDVFalBVMklIOVpXaVUtTFNndw?oc=5)
+
 ## 【高】登革熱病例今年累計逾4.1萬例 進入旱季仍需警惕
 - 類別：蚊患及病媒疾病；地區：未註明
 - 摘要：登革熱病例今年累計逾4.1萬例 進入旱季仍需警惕
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[on.cc東網](https://news.google.com/rss/articles/CBMijwFBVV95cUxPVUZGUFItSDR6MGlpam1JTlljQkkwaWtGR21hbFAwbW5FWVh4ck1Ub09pU1pxYkg3YURPU0g3alRobUNfSlFpSllXcVFnMmM0bUFTYm5fMm5mTVJZekV3blUwdFRmelRQamhBUm4zaVg2cXlkamdaQ29Vb21Ldi1ZY2piaWNRX01OV2FsSjNTNA?oc=5)
-
-## 【高】大鼠戊型肝炎｜病人潛伏期曾到柴灣兩商場 商家稱遇「天降老鼠」
-- 類別：鼠患；地區：東區
-- 摘要：大鼠戊型肝炎｜病人潛伏期曾到柴灣兩商場 商家稱遇「天降老鼠」
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[香港01](https://news.google.com/rss/articles/CBMisgNBVV95cUxPLTVJdzlVRXhKaXY4OGZPREwzamhVVk1scDlSSUM1eTBpMjJ5VHV4TGVOR1o4aldWZzJQRXl3VzU5ZlJTcVBhVlJpQ0k4YjZPeEV0ZmhyZWdSc2MyZnBxTVFUVGxWOG9ZOWYtUzlVdDdCVVNzby02RzZoTjNWckVYTlFJcVZRampjTGRGVG91Mkh3c01oN1l0R2dVWUpReXBoYkFTb082eVI5Q1RvcVVmbmlPZzNMVlc3Qm50em1BYk9MS0gzZ25QS1lHWWJxWmJ5bk5yRUo5R1JnQVRUNjlBSTVxSllITlp6bjFnOGFhWTAzd3NRd29RQm1UQVoxVFdrcWNKeUZMcHhlSDFyUnpuUEVSY2d3T0RWWGxlN1lVRTlYZEFjN2VrY3MzVFowbk5leHpHSXFsY0RFSi1SRmNybVc3YXhfc1lQMmNxVHoxMWZwS3Z0TVktTzV0M0RGTlJFLURXcGRJY01WUlduQ0F1QjNyd2syU3lpd1lnWXVBSDBrS284T2hINEg4OXFBWUIxZW9WT2hyWHlYWG45T01ZejR4Rzl5UE14X2FLU2phRUxWQQ?oc=5)
-
-## 【高】高雄鼓山登革熱群聚＋1 第一線防疫人員慘遭病媒蚊叮咬「中鏢」
-- 類別：蚊患及病媒疾病；地區：未註明
-- 摘要：高雄鼓山登革熱群聚＋1 第一線防疫人員慘遭病媒蚊叮咬「中鏢」
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[TVBS新聞](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1nUWRVUGZsNEE3WFFoNXhTdFFDT25uMHRraHlvT3J2cjBoc1BsNnlHb0RtSjNncXFFemdrQ1F2dmNYNFZCRnd4V3E4bHpidw?oc=5)
 
 ## 【低】留學美國租房崩潰：天花板掉蟑螂精修圖藏惡臭木屋 速記6大鐵律
 - 類別：蟑螂及室內害蟲；地區：未註明
