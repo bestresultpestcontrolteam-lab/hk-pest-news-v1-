@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-13）
 
-過去24小時共 12 個事件；高關注 3 個。
+過去24小時共 14 個事件；高關注 3 個。
 
 ## 【高】登革熱病例今年累計逾4.1萬例 進入旱季仍需警惕
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -44,6 +44,13 @@
 - 狀態：已發布
 - 來源：[星島頭條](https://news.google.com/rss/articles/CBMi2gJBVV95cUxOYXdkTUotNjVWRHIxVG05TVV3dkVWUEpQNmNHUVJNMFVYZHVFdVduandkclY4UC1ZSVZBQkN4UHhEczNuUUIwUy1oaEV3Z2NJVjBiaHMydnVQQm9MQ2ZxNjk0ejhFeERoUHBVaEd3WFRLb0FnTjNaMFlTUGlKanZLd2FqTzVIOGY3RVREZjV0dlVMQi1JUThmeVBRcmNHSnZtdEF5NVVIQXFXY0czVkNMdUY5WThHdEJvcVJyU1JhVXBLREwwTmxWd0ZRZE9nY0IyWEZ4MU0zSGk2aUo5eUI2T2o5eVVqZHB1TzVVenhTSC0taUFsb040YWxuZGhRdTY3R2VjTUE3Q3ozY1VnVjdSd1dSVUNJSDItYVJrMl9UblNZT3hlTjd4elhqNHFLUVdNREtVbDU0Z3ZLa18xZGtEd0RxMUtMd2s0QmxPaTJsanFtd3BzUlc2dDR3?oc=5)
 
+## 【低】毒雞蛋｜越南進口蛋被驗出殺蟲劑超標 一文睇清氟蟲腈危害及國際標準
+- 類別：技術及藥劑；地區：未註明
+- 摘要：毒雞蛋｜越南進口蛋被驗出殺蟲劑超標 一文睇清氟蟲腈危害及國際標準
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[am730](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDQUN5TDNSTGxicDNlRDlqeFBuLUpDS1g4MWhUVTNtMUZobzVDWTBZb216d3VONC0tVUoyaS1pc0pYOVFHbHpoZnBXdVMtQ2pORFE?oc=5)
+
 ## 【低】「明廚亮灶」變老鼠直播 深圳外賣廚房無人煮 數分鐘後竟已出餐
 - 類別：鼠患；地區：未註明
 - 摘要：「明廚亮灶」變老鼠直播 深圳外賣廚房無人煮 數分鐘後竟已出餐
@@ -64,6 +71,13 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[香港01](https://news.google.com/rss/articles/CBMiswNBVV95cUxOWnh6b29vcTktOGoyeUtGLXZiODhUeWI2LWEydVlNVTJCNEpQV1hGNDRnem45ckhCdjNtei1mWm1MRWI3M3JIanBRMFFNOFZGb0xRczB1MEl6U0tJd2FNZDA5WmRPU0NsZnBKWUxzbzBjWUwwZk9jejY0YWMwRHRqNUkwd0RZa1BtNTlqN25RYmtOLUVURWZVWGZSWVNKM1ZNbFJtZGRoY2VlRFhpN19HcjRiY2hJcmRLbnhYVUEyaWN3aEpMa0s5bS1landPM1hpV2FQSHAwN2owaFR2ZUlJVDUybUtyTm5xN3g5Ry1lNVZnYlItaEFGdTk2RzZTN19oQ1dmTnp1VjNDUzlMUzNaZ2RsVG1sYU1rV3RUTWpTRUV6Wl9hbERuQTU4MVVzS2UwX2ZDa2ozQ2w4M3VoMjFlQXRQNnZTRUEzTkM5RXg4UVhPQ205TmdPMk1BUVh6bHk3OFhxem9VVVB3NXB0UjIzX2NGT3BlU2sydmhfVGZiMVdZcGs5VFhrdnM1Ny1kTGlNZjdQX1Y2ZEZlS0N2cjhIU09Lb1JxaVJEMkxkUlpQc1I1a1U?oc=5)
+
+## 【低】國家藥監局將驅蚊酯納入化妝品禁用原料目錄 新增三項准用染髮劑
+- 類別：技術及藥劑；地區：未註明
+- 摘要：國家藥監局將驅蚊酯納入化妝品禁用原料目錄 新增三項准用染髮劑
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[Now 新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTFB5b2JfZmxfSFhZNjV4SkNTNFJfb0otSUdwZGtEMjBqenN6VFdFM25Nd2hyT1cxdUtNaG83Vkt0dXFidkRJT1M1YzdfV3pINnloM2NhLVBXRFI4ZkZ5UEo3a20tMzZpUHlycXFKQUY5SQ?oc=5)
 
 ## 【低】黃大仙下邨老鼠沿外牆水渠 極速爬行潛入開窗單位 網民：瞓覺記得關好窗
 - 類別：鼠患；地區：黃大仙

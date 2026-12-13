@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-13T08:13:14.318680+00:00",
-  "count": 119,
+  "generated": "2026-12-13T09:55:04.788010+00:00",
+  "count": 120,
   "items": [
     {
       "id": "bf050b2839af",
@@ -115,6 +115,29 @@
           "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOYXdkTUotNjVWRHIxVG05TVV3dkVWUEpQNmNHUVJNMFVYZHVFdVduandkclY4UC1ZSVZBQkN4UHhEczNuUUIwUy1oaEV3Z2NJVjBiaHMydnVQQm9MQ2ZxNjk0ejhFeERoUHBVaEd3WFRLb0FnTjNaMFlTUGlKanZLd2FqTzVIOGY3RVREZjV0dlVMQi1JUThmeVBRcmNHSnZtdEF5NVVIQXFXY0czVkNMdUY5WThHdEJvcVJyU1JhVXBLREwwTmxWd0ZRZE9nY0IyWEZ4MU0zSGk2aUo5eUI2T2o5eVVqZHB1TzVVenhTSC0taUFsb040YWxuZGhRdTY3R2VjTUE3Q3ozY1VnVjdSd1dSVUNJSDItYVJrMl9UblNZT3hlTjd4elhqNHFLUVdNREtVbDU0Z3ZLa18xZGtEd0RxMUtMd2s0QmxPaTJsanFtd3BzUlc2dDR3?oc=5",
           "media": "星島頭條",
           "published": "2026-12-12T10:00:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "65ff325d2f3f",
+      "title": "毒雞蛋｜越南進口蛋被驗出殺蟲劑超標 一文睇清氟蟲腈危害及國際標準",
+      "summary": "毒雞蛋｜越南進口蛋被驗出殺蟲劑超標 一文睇清氟蟲腈危害及國際標準",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "技術及藥劑"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-12T06:40:10+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "毒雞蛋｜越南進口蛋被驗出殺蟲劑超標 一文睇清氟蟲腈危害及國際標準",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDQUN5TDNSTGxicDNlRDlqeFBuLUpDS1g4MWhUVTNtMUZobzVDWTBZb216d3VONC0tVUoyaS1pc0pYOVFHbHpoZnBXdVMtQ2pORFE?oc=5",
+          "media": "am730",
+          "published": "2026-12-12T06:40:10+00:00",
           "tier": "media"
         }
       ]
