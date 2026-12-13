@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-13T06:13:47.328299+00:00",
-  "count": 122,
+  "generated": "2026-12-13T08:13:14.318680+00:00",
+  "count": 119,
   "items": [
     {
       "id": "bf050b2839af",
@@ -3124,94 +3124,6 @@
           "media": "RTHK News",
           "published": "2026-11-13T11:39:00+00:00",
           "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "f87f3a8aed6d",
-      "title": "食環署估計鼠患投訴增加 涉及環境因素與廣泛報道引發關注",
-      "summary": "食環署估計鼠患投訴增加 涉及環境因素與廣泛報道引發關注（共 3 個來源報道）",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患",
-        "政府政策及執法"
-      ],
-      "priority": "高",
-      "priority_reason": "投訴增加",
-      "districts": [],
-      "first_seen": "2026-11-13T08:00:00+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "食環署估計鼠患投訴增加 涉及環境因素與廣泛報道引發關注",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PZVF1ZzZwR0pRNGR5VmhvQzM3YXhTRnRqMkVYWU9JeDZFbjJjVmh3bjNRYzFJYmVBcl9KVEtrUkJDMzZlazhEckFyMHU5eWlzMm1qQldEdzc0V0MtVkY5aFNXNWtaMUpWZktHNlJ3WQ?oc=5",
-          "media": "香港電台新聞網",
-          "published": "2026-11-13T08:00:00+00:00",
-          "tier": "media"
-        },
-        {
-          "title": "鼠患｜鼠患投訴數字增加 食環署：涉及環境因素與廣泛報道引發關注",
-          "url": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxQX3lmbHhSWURRQTcyZTRINU5HVjVoOFozU25XVjRPUUt6dndPUWFtckNkbmZ3V3JCWGIyMkhCNzc0Z215U1dhekJ5UU1yVWJsQjdhdnpCZUdVVW1YSGRSbHZKaFRlaWRTNzBGRzBBX01pelRGSWtuTlFOdG54V1ZZQU02OFN4U3pkbXh4cnBtYXZqVUVCMThSaFZTUkxyZnV6S3R2b1ZsOHhRcFJoS3ZzbGdzdWVvcloyc0FCSGhHVnJoclo1aTZyNU14TEdndnkxMzZRRUtOMWZNR2NTSlpVcVpoejV6QUw1OERaeFhvaktTMC1iUl9TM2duQmt6YlUyTXhFdWxxTW9vNGY4SXYwWm5ub1pxaFJqd1o2WGgzdUZacUFSb3RWSTQwb3hjblB1WmpMSUZGUGFGd3FldHZqRkVkSS1qaDNvYlFGLWlVNjh4TlE2MjZBMXpFb0stLUVhQ0hYVUNKZ0prRWVxTHZnWlhkUnRERXBTTVJ6TDZOcll1OV9vemxJbkg5c25RMkNpY2R4RFZwY2diMXZqZm5FbjFvamZYNUcyeEw3Y2xDMXQ0ZV94UWk4ZVpxM29GSERpM3Vv?oc=5",
-          "media": "香港經濟日報HKET",
-          "published": "2026-11-13T08:00:00+00:00",
-          "tier": "media"
-        },
-        {
-          "title": "鼠患投訴增加 食環署指涉及環境因素與廣泛報道引發關注",
-          "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOTGpkMEFZZFV5MGpERDR6TUd2R1BPODBSc2UzTGd4Q0hFUC1lY0RrZm5PR2gwOV9CLTNVMlQ0czFkNWZPRFZSRW4wZjBqTW13UFVMcTJHMHlDblpvRklhRi05ZjFRa3dWNVN2amVjTnVLdF9wbFFGR21NVkJpdTd1UUZjWlhfSGFiNnM2dFRhRV9TcEFTUWVBNV9ELWJkMmtQMVNfeVFPMnlNbFlwbzNkd2U2NDNSS0l4UFJrWkx1cTBhUFRKVXB2ajEtYW9QRWxOSDlXclo3VHdxeUMwMkg2V1hiNGJvbkpNeVJmSkxwQTh6YjVvSjdRc2NsVlh3bzVDYlVFVGo0R1lKYWo0a2VZd0NuWTMtTTlFSWZCWDkwVlZCRUl4ZmszbVdsQjlrc3BpNEFjdUdQdFExSDY3eFB3ZjZrcFdsT1Z1Szc2YXhhcllLVjgxVHhSVjdkUG1yUzNHYVlmUFdwWUs5dHpWYk5ZY2NwdmE?oc=5",
-          "media": "i-CABLE",
-          "published": "2026-11-13T08:00:00+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "e79020965bbe",
-      "title": "鼠患｜食環署「雷霆行動」巡逾1300地點滅600鼠 主動介入為觀塘工廈滅鼠 考慮檢控並追討開支",
-      "summary": "鼠患｜食環署「雷霆行動」巡逾1300地點滅600鼠 主動介入為觀塘工廈滅鼠 考慮檢控並追討開支",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患",
-        "政府政策及執法"
-      ],
-      "priority": "高",
-      "priority_reason": "檢控",
-      "districts": [
-        "觀塘"
-      ],
-      "first_seen": "2026-11-13T08:00:00+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "鼠患｜食環署「雷霆行動」巡逾1300地點滅600鼠 主動介入為觀塘工廈滅鼠 考慮檢控並追討開支",
-          "url": "https://news.google.com/rss/articles/CBMihgRBVV95cUxPNWl3RXlFUW5DNVZzVXlUYWw0eHJEejhQSmFvUnF1b0FPeFRCam9SSVdLV3c2ZWlydG9vT0RuVFRnMU8zOThveU5EeVpqNER5MjEydDdSTGh6VDR3LThWMGlndE9UWjJydUtPWWtDd2FNWXpaeVo1X3VnMFdfejRMYmlxNkF6TVM3SDNERE4ydTc0bWM1Qk93Q1VyUmkydVNFcDVQbTZCY1RvR2c5RlFkSmpPS29OUWFCbFByU3RQMTJqenIwZ3QzSmpBU0c3LTA4YU5rdWVERnlOQmNaMTYyVGRNMkszVXJ0Q1c3Y2FFdzRWM2FieUdOV1dfTWE0R3JRTWJZUGlheUtsREhKdUNPM21nU09uR3Y3RkxwbGxGb05wYVE3UVBlR2RvajVlSnY2YkVYRFhSYXJRWlM2dkVpeGVyeGZhZXJ6cUlWQXRmRVVBQVFWQ05kVHRmLUFySFVwM3J1OTgyd2tYMFNacHdwWUxPTmp3bXprY0Z0U0NOTy1fRzN5Q1BhMHVpOTd3aTJtUXktbk5HWHNfRUNkWm94bTRpQ05qRkVzNnBBUnh4UjFuQVM1d2tqVTVmaWxYLVEyRm9mZFhBbVkxZ0JvNU5TQ21HNWNLLWJvU0Y1al9BaVNKTTZGUWZsRHV4b2dnRlRGQ3Zpak5jSE5JRDhxZVdlOHZyOGxVdw?oc=5",
-          "media": "星島頭條",
-          "published": "2026-11-13T08:00:00+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "91df2649d90c",
-      "title": "大閘蟹時令食品調查結果滿意（附圖）",
-      "summary": "食物環境衞生署（食環署）食物安全中心（中心）今日（十一月十三日）公布有關時令食品大閘蟹的調查結果，所有樣本通過測試。 檢測項目包括獸藥殘餘、金屬雜質、人造激素、染色料、除害劑殘餘、二噁英和二噁英樣多氯聯苯。 中心發言…",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "技術及藥劑",
-        "政府政策及執法"
-      ],
-      "priority": "中",
-      "priority_reason": "清潔",
-      "districts": [],
-      "first_seen": "2026-11-13T07:00:00+00:00",
-      "tier": "official",
-      "sources": [
-        {
-          "title": "大閘蟹時令食品調查結果滿意（附圖）",
-          "url": "https://www.info.gov.hk/gia/general/202611/13/P2026111200491.htm",
-          "media": "政府新聞公報 RSS",
-          "published": "2026-11-13T07:00:00+00:00",
-          "tier": "official"
         }
       ]
     }
