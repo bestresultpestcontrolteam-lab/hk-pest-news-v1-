@@ -1,5 +1,45 @@
 [
   {
+    "id": "97b3b66a16cb",
+    "title": "東區出現人類感染大鼠戊型肝炎個案 食環署展開排查及滅鼠行動",
+    "description": "",
+    "first_seen": "2026-12-13T13:26:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "東區出現人類感染大鼠戊型肝炎個案 食環署展開排查及滅鼠行動",
+        "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxONGlGWHBES1J0UG1sY055eS1ZLXZ2UVRXOHlKU3duV0p0d0t1d1phaDdrYUk2NElUV183TVlHSWlCS2g1U3pCQklOQ1dhRk5RdDZ6a3pWWmdyNnBCQUhrVHhYT0NjWGo3dHF1VnJPVUlyR3h6aldyWjc4M0NOanJYdjR4Y0o3cDVoNGg4S0lUblllY3BGbzNsOUhuTDhqdHlDNGFaOFpkZjVFN0xPRldzaTNrWXZ4RHF2dXZKVzJkWERiX3pBMV8xSnNGTTNXcHR1a1NGaVIwQzhmcmpYcFhuc0FVX2FIOVJqM1FYWXBMZ3dRb0EyWUp6SGVPUW5WZ2ZDQ3ZmeVNrVGI4T1Iyd1VEcTdkc3ZLaEw0SHZ3N2hjcDFGUzEyeUx0NG4wLWJaazc4cFVLazhmLW9qVExQeE45T1RvTVdxWllUd1EtMUNRNVRFZ2J3dkZRUVZhbHdNVUdfOUFsUndYYXJyQmtSTUJHcVBKY05lZnZrZ3ZzemxBZ29DRVVkekg3V242c0NNeHZULW9OeDVjZw?oc=5",
+        "media": "TVB",
+        "published": "2026-12-13T13:26:00+00:00",
+        "tier": "media"
+      },
+      {
+        "title": "東區出現一宗人類感染大鼠戊型肝炎個案 食環署展開排查及滅鼠行動",
+        "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxPcmRBNU5hWmVGamdYdHY0XzIxS3J6djNZNTY5cGtHSnkwbEw3V1pZaEM3Umotd0t1UjNLcUZldXI2THBfRFpvODk4enBZQ0RjTGcxQ0dFSkxBRlRxdWxjbEVkQk8tMERxMWtUWVhTY0xpV1pkMUFvdTdlSjZCZHBDZkZCWXE4Uk1wLTh3b0ZtVzAtMl9sME12Ync5cGJsN0I3NTZEQmstYmxVV1NnRzg1Rkt4eDhvTXBUQV94clVMOXdWaUU3b3ZNME5meFQxTV9wZGxGVFRxajlUblo2X00tMHE0cU5aM3BURWlzQktMM25SNGE5c1BfaHhkSDM5bzlfSDREMzZYNzVyMUx3TFhqd1RnX2MyenF5NkdQWTdMVFFvVHFVZjJmaERfWHE4VU5UcEZJeTZ2ZzJ3OEZ4b1dlaXl3UGMwazhxTzdpcEpjYVVyZk5GNlpvVFRVTXBPNFdZMDBNWHN3QmZHODVGUUlJekg0RWJ4TVdMMnBTWUkyTDE3endLMktRT0U2QUxUTGRzWHY4UnZLTXYyUF80YXZFU185NzRvYzhVZkd3ZWhsaw?oc=5",
+        "media": "TVB",
+        "published": "2026-12-13T13:26:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 5,
+    "topic": null,
+    "categories": [
+      "鼠患",
+      "政府政策及執法"
+    ],
+    "districts": [
+      "東區"
+    ],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "東區出現人類感染大鼠戊型肝炎個案 食環署展開排查及滅鼠行動（共 2 個來源報道）",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-13T15:19:48.930593+00:00"
+  },
+  {
     "id": "cd880fc31d5f",
     "title": "食環署於柴灣新翠商場食肆採取防治鼠患措施 提出10宗檢控",
     "description": "",
@@ -30,7 +70,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-13T13:35:41.345659+00:00"
+    "updated": "2026-12-13T15:19:48.930593+00:00"
   },
   {
     "id": "bf050b2839af",
@@ -372,7 +412,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-13T13:35:41.345659+00:00"
+    "updated": "2026-12-13T15:19:48.930593+00:00"
   },
   {
     "id": "f9db177b0445",
@@ -501,7 +541,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-13T13:35:41.345659+00:00"
+    "updated": "2026-12-13T15:19:48.930593+00:00"
   },
   {
     "id": "e76eeefb0241",
@@ -1274,7 +1314,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-13T13:35:41.345659+00:00"
+    "updated": "2026-12-13T15:19:48.930593+00:00"
   },
   {
     "id": "0165a10a6a49",
@@ -1904,7 +1944,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-13T13:35:41.345659+00:00"
+    "updated": "2026-12-13T15:19:48.930593+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -2005,7 +2045,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-13T13:35:41.345659+00:00"
+    "updated": "2026-12-13T15:19:48.930593+00:00"
   },
   {
     "id": "2f7460178350",
