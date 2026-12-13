@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-14）
 
-過去24小時共 13 個事件；高關注 3 個。
+過去24小時共 14 個事件；高關注 3 個。
 
 ## 【高】衞生防護中心調查一宗人類感染大鼠戊型肝炎個案
 - 類別：鼠患、政府政策及執法；地區：東區
@@ -22,6 +22,13 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[on.cc東網](https://news.google.com/rss/articles/CBMijwFBVV95cUxPVUZGUFItSDR6MGlpam1JTlljQkkwaWtGR21hbFAwbW5FWVh4ck1Ub09pU1pxYkg3YURPU0g3alRobUNfSlFpSllXcVFnMmM0bUFTYm5fMm5mTVJZekV3blUwdFRmelRQamhBUm4zaVg2cXlkamdaQ29Vb21Ldi1ZY2piaWNRX01OV2FsSjNTNA?oc=5)
+
+## 【中】首10月1.1萬鼠患投訴較往年嚴重食環署稱涉環境不佳傳媒報道惹關注
+- 類別：鼠患、政府政策及執法；地區：未註明
+- 摘要：首10月1.1萬鼠患投訴較往年嚴重食環署稱涉環境不佳傳媒報道惹關注
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[香港經濟日報HKET](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVFNNOThwcW9IUVFuZTZkaHI4d0wwb3UybzFpT2ZCcW5fTmlzdU1UT2RPc29UUzBaTjRFSTQwUnZfbUpPM1g4TXA5cWRxX2g0Y1hXX296YnRsY1ZUZEx4NE9nNE1TZnZHVW16UW8xR3A4MFdsd2t4SFBOOVJXS0FCcmtKYUNHdTFsQV9wM1p0X0s5T2JXTTRjOHFOczlMSFUtMGx3cEczRmRpSnJwMjhlNmVLV0pYekhJdkpyRGdkQmQwQmp1aUNnTHJWZDZDR0xUVi1NODBJbmdzN1hGSVdJSWlIdFVKVGR0S0J3?oc=5)
 
 ## 【低】東區出現人類感染大鼠戊型肝炎個案 食環署展開排查及滅鼠行動
 - 類別：鼠患、政府政策及執法；地區：東區
