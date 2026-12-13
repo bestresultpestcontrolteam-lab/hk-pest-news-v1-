@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-14）
 
-過去24小時共 14 個事件；高關注 3 個。
+過去24小時共 16 個事件；高關注 4 個。
 
 ## 【高】衞生防護中心調查一宗人類感染大鼠戊型肝炎個案
 - 類別：鼠患、政府政策及執法；地區：東區
@@ -8,6 +8,13 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/12/P2026121200299.htm)；[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/13/P2026121300625.htm)
+
+## 【高】泰本年累逾4萬登革熱病例
+- 類別：蚊患及病媒疾病；地區：未註明
+- 摘要：泰本年累逾4萬登革熱病例
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[東方日報](https://news.google.com/rss/articles/CBMiqAJBVV95cUxPR1JkYTVheEZVMGNxQkxLU3VBYVJDb0trN1ZMTDhOR3ppWUtydlF4WTBOTGZ3ZmJqZGFSWkF0STlDTzVqMDRHQURnMm5PRWpJLVM2T2RCRjdheGdTVDFLamRrNUI1cWJwQWVZdFlLT3hKN2Ewa0hZdmtOU1UxX0t2QXdyNGFQcXdKbTJGWmpETEJjdXdQa1ZTc0lfaTRNVV9YSHBJSUxncGo3QTFVSnhZUWxNVmtNZy1RQzdINzRXYnNRMVkzRE5JbWVJUE92ZjJ2OW9EdE1nUldtRjh0Z18yNmtpbXRsZEt5QmJ2aThVWlRCdTBLUlhmVUpzS2NLTFB2cHpOUVdYWjlQdUw0QWV1RHhxR2Q5bzBJc2NaWEZLQVNiS2Z3ZDdNMw?oc=5)
 
 ## 【高】食環署於柴灣新翠商場食肆採取防治鼠患措施 提出10宗檢控
 - 類別：鼠患、政府政策及執法；地區：東區
@@ -30,6 +37,13 @@
 - 狀態：已發布
 - 來源：[香港經濟日報HKET](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVFNNOThwcW9IUVFuZTZkaHI4d0wwb3UybzFpT2ZCcW5fTmlzdU1UT2RPc29UUzBaTjRFSTQwUnZfbUpPM1g4TXA5cWRxX2g0Y1hXX296YnRsY1ZUZEx4NE9nNE1TZnZHVW16UW8xR3A4MFdsd2t4SFBOOVJXS0FCcmtKYUNHdTFsQV9wM1p0X0s5T2JXTTRjOHFOczlMSFUtMGx3cEczRmRpSnJwMjhlNmVLV0pYekhJdkpyRGdkQmQwQmp1aUNnTHJWZDZDR0xUVi1NODBJbmdzN1hGSVdJSWlIdFVKVGR0S0J3?oc=5)
 
+## 【中】10個月萬宗投訴鼠患 暴露多部門管理短板
+- 類別：鼠患；地區：未註明
+- 摘要：10個月萬宗投訴鼠患 暴露多部門管理短板
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[東方日報](https://news.google.com/rss/articles/CBMi9AJBVV95cUxNSXVMTWtTOXJVTWp2SHlYMnNLZVZSUnctQS1zb0IwcGZYT2I3YWRVT1dTZm9DWVBWTEx6SmRVQTNqeXNuZkF5N3ZZU0g0dVBCS3ZHTXFfRnY1LXBxQjVodnBnOGVBcnJmb01UNHZ2ZkJrNWw5TFlXSGt3ZFdQOVpYdUtNVVpnbVhSenk1cG5XMjg1aVczRmNWV2VHRGFtRGI1LV9qdFM4ck1rekcyWGZYRVVfMTB5elVZTXNuandrOHhnaVVsLUF0MzgybndreEhCaFBFc0tKQlRXV2pKd2tVaTBQZEU3RHY4NFE0VHd1c0ExazVEVFM5NmJQSk1IS0FZMnhTd3VyRElvTEVLVTJ4VThmNFh2NThYc3I3WkQzY2xsbmFHLWJfT1lTX01td05PLXdEODNKbjhYTFVZYjZCNlVsMWVwQi1jZWpPeGwwTTVtbUVaaU9Wb3MxU1ZzTkc2TWdqaF91R0p5dTBxazZsQWxPekE?oc=5)
+
 ## 【低】東區出現人類感染大鼠戊型肝炎個案 食環署展開排查及滅鼠行動
 - 類別：鼠患、政府政策及執法；地區：東區
 - 摘要：東區出現人類感染大鼠戊型肝炎個案 食環署展開排查及滅鼠行動（共 2 個來源報道）
@@ -43,13 +57,6 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[香港01](https://news.google.com/rss/articles/CBMivgNBVV95cUxPSWdRcVZRNDhHMVJJbXNqcjNIQjhfSHpjdFpWWGVsTHoxSTFJR3RpS0RuMTBwX1NvUWw5ZllGN3N3VksxUnVGS0dFMkp3dDVTeGpZX0tjTlpCNURfY296aHl3UXdRSHo5YkxfbDJDSlNQS2xtME1HdkMyVkhhTVoyRmQ5NkVjS0V1bkJrRlQ3ZHNRSVlWaFVVelFybEl0RFY5ZkdMb0JIWGxhNTZJd0dXQTNMdC1OTkxDc1RCMk8zN2YxNmdOMWs3NG5DT3FQd0w0QkZMNnZFcVowajNTWkZ2MTNKRDdMQ0dySU9tazRuTHB3ZTI4WWs2ZzVzakJJT1FvS1QyaXd0MDB4RmM3dTlBaEhxRDQ0eFl1SFN5QVpROXFYUnY3UmJNX2s1RlB5N0NIUGNvZmlfTm0talNHbTA4R05SRFpYd3diX0dJZjhXUGlpaGRYeC11dGNic2lGRzZoMVVQZFNjaXp4NWRiOU5pSDR3MGtQNjJFcFpDM0tZdzU1RGRaNEZoc3hza1VyOUgzYUZvYkNZMHd4endQZFYyZFJBN3FmOHpBU0dNR3JTTjI0MkZ3NVRRYnBmeFhqZw?oc=5)
-
-## 【低】老鼠結伴夜繽紛 街頭覓食唔怕人
-- 類別：鼠患；地區：未註明
-- 摘要：老鼠結伴夜繽紛 街頭覓食唔怕人
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[東方日報](https://news.google.com/rss/articles/CBMizgJBVV95cUxOQ1JSczdJei1wYjgyeFYzMHZ3Rmdib2k2Z2NEZU9TUERPblZybm1FUjVscWYxTnlXbXRkc2V2U3RySk9YUGF2UnYxajhPWnEyVG5RZUJkejlNZGV1MmJLeFNxRkJBUDBmY1FsREx6VGZnYzBrUDlHVksxSFU0MS1vNGpBWHQtejZ6NGIyd0dtWW1sU3hRbjYyM3JpMnpfUEVicmtOamVOX0pzWUJad0ZWOUs2QkE0a1FhRDJEQl9UTnJWenY1S2F1cDJuRGMwdHZZRW41Slhlajh2R1lKelBscjI3aTkydFl0OWMzekxQZ1R5WV9EZ1FXXzJqRk9udW0yQ1dkT2cyUEFqeVp0RElNRTBFZzE0YlVzbmw3bUNjaXVxbWxDYWxLU3UxOXdTUGlYaU1Wb3hYUFJUdFh5VkRFZnJYaWZsY2t0bkVxN0h3?oc=5)
 
 ## 【低】毒雞蛋｜越南進口蛋被驗出殺蟲劑超標 一文睇清氟蟲腈危害及國際標準
 - 類別：技術及藥劑；地區：未註明
@@ -99,3 +106,10 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[TVB](https://news.google.com/rss/articles/CBMi8wJBVV95cUxQZnFVamlvMlk5R3BwU3Rnd2FRSHlvRWJPdkxIeXRMR2pPNlVNeFpDOFl3V25SaURnWVVudDdiaHhoM2dTWE1nYzJvN2FtZkVoMEtBSTRON21UeWdNUWxxclRmb3NOWUFwdVZOZ0NZQ01KbjBGRWVZSzkyTXpjN2tfMS0zczZwZkk5TTdwb01uQW1kcjFJREoyMWI2ZkJaTEZ3LVJfcC1QY1RRQjY1UFczeWQ4cWJvT0NzbFlsMW5wUUdOYkNsU2dVME5neVJUb202Vko4NVZMWDFfMnhVR2piN2lEYjNGbE05aVAzVXBZbUZPMF80UlBfRzdPNkphUVV4M3VQX3Y4X1h3X05yczR5V0U1QVFxWlVLR2tUdmNHcXZKQWV5MUF4Q2pQRFJOQWtoSV8zS3ZqdF9hQWZONGdWVm9la2VsbUFocVB5dURzbFloUE14QVhtSjlYSEhMYW13dDRNb2JoeEo2V21WOWNNOWxJZw?oc=5)
+
+## 【低】超市鼠患爆不停 工廠區也淪陷
+- 類別：鼠患；地區：未註明
+- 摘要：超市鼠患爆不停 工廠區也淪陷
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[東方日報](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOaVAyNEt3aW56UzhUN3piNjhtamg5ZEtvUUlwYmxwZVhwT1BUNzJWOS1nOTR3LXNQZVRhUEszUTFBek5MY0x5TFNtVVNUSWhVSzZYUmNSOFVNNExEUlJubTRrNEk5Mk9NQ19DTUNPNEphYkpEQ3RlRjFnVGdrUE5Mem1QRmlRV3FVUXZUdWtRbk5IcXFxYzVmZ21vZlh2MGFGWkZrc2RDQmdCTzczazd3dFFwZHNIanR3RzBpQThrS0dRNHQyZ2xlNnNXMnFYamMyQWd6VEM4ZjkzY3pON3ptNEl6c3cyMkZvbDgzYVAtUlR5Q0Ztd2ludHplQklhZjd5blI4S3FiY2FPYmx1emplbFlFMEVzUHpERnQ2ckpkZm5kVExERWxfSG9EcWt6UHhSUzNDUF9XSzRLaHNMSzZjc21n?oc=5)
