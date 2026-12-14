@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T19:35:24.217757+00:00",
+  "generated": "2026-12-14T21:21:10.298081+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -70,13 +70,13 @@
       "lng": 114.25161
     }
   ],
-  "count": 29,
+  "count": 30,
   "hk_stats": {
-    "rat_items": 59,
+    "rat_items": 60,
     "located_title": 27,
-    "located_body": 0,
-    "body_tried": 0,
-    "body_ok": 0,
+    "located_body": 1,
+    "body_tried": 1,
+    "body_ok": 1,
     "unlocated": 26,
     "non_hk": 6
   },
@@ -88,6 +88,7 @@
     "2f7460178350",
     "33f4cfd8934b",
     "38e702a3065d",
+    "42f67783577c",
     "4e77db494b4c",
     "5a8f981ab74d",
     "6b5234e38b72",
@@ -115,6 +116,31 @@
     "f8274a29e3af"
   ],
   "items": [
+    {
+      "key": "hk|42f67783577c|香港仔",
+      "id": "42f67783577c",
+      "type": "sighting",
+      "scope": "hk",
+      "mall_id": null,
+      "mall_name": "香港仔",
+      "location_name": "香港仔",
+      "lat": 22.249,
+      "lng": 114.155,
+      "matched_keyword": "香港仔",
+      "located_via": "body",
+      "title": "【透視代辦工程 系列之二】舊廈想逃出圍標網 誰知「代辦」變「代慢」 棚網遮天日拖兩年未完工 現鼠患蚊患夜夜驚竊匪",
+      "summary": "【透視代辦工程 系列之二】舊廈想逃出圍標網 誰知「代辦」變「代慢」 棚網遮天日拖兩年未完工 現鼠患蚊患夜夜驚竊匪",
+      "date": "2026-12-14T20:37:47+00:00",
+      "media": "香港文匯報",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qbU5NZUVzSU9aM2tBck1wZVc5RW9IbVZTR2lpVEh0Q29QS2l5V0hwalBoS0lxX3YwdUJqTXphZjhzd3gtNXVVSk1MeUZIWVhvZjNVS1pISDY3Z3M5NHRSVEd2eXotMF8xOFJCSWJpNHNMOWlFNnhZ?oc=5",
+      "sources": [
+        {
+          "media": "香港文匯報",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qbU5NZUVzSU9aM2tBck1wZVc5RW9IbVZTR2lpVEh0Q29QS2l5V0hwalBoS0lxX3YwdUJqTXphZjhzd3gtNXVVSk1MeUZIWVhvZjNVS1pISDY3Z3M5NHRSVEd2eXotMF8xOFJCSWJpNHNMOWlFNnhZ?oc=5"
+        }
+      ],
+      "report_count": 1
+    },
     {
       "key": "hk|23a36fe86c23|長沙灣",
       "id": "23a36fe86c23",

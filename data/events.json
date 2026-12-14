@@ -1,5 +1,36 @@
 [
   {
+    "id": "42f67783577c",
+    "title": "【透視代辦工程 系列之二】舊廈想逃出圍標網 誰知「代辦」變「代慢」 棚網遮天日拖兩年未完工 現鼠患蚊患夜夜驚竊匪",
+    "description": "",
+    "first_seen": "2026-12-14T20:37:47+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "【透視代辦工程 系列之二】舊廈想逃出圍標網 誰知「代辦」變「代慢」 棚網遮天日拖兩年未完工 現鼠患蚊患夜夜驚竊匪",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qbU5NZUVzSU9aM2tBck1wZVc5RW9IbVZTR2lpVEh0Q29QS2l5V0hwalBoS0lxX3YwdUJqTXphZjhzd3gtNXVVSk1MeUZIWVhvZjNVS1pISDY3Z3M5NHRSVEd2eXotMF8xOFJCSWJpNHNMOWlFNnhZ?oc=5",
+        "media": "香港文匯報",
+        "published": "2026-12-14T20:37:47+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 6,
+    "topic": "蚊患及病媒疾病",
+    "categories": [
+      "鼠患",
+      "蚊患及病媒疾病"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "【透視代辦工程 系列之二】舊廈想逃出圍標網 誰知「代辦」變「代慢」 棚網遮天日拖兩年未完工 現鼠患蚊患夜夜驚竊匪",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-14T21:21:10.298081+00:00"
+  },
+  {
     "id": "23a36fe86c23",
     "title": "一線搜查｜綠置居宏緻苑入伙兩月爆嚴重鼠患 專家揭毗鄰工地、環保斗成兩大元兇",
     "description": "",
@@ -57,7 +88,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-14T19:35:24.217757+00:00"
+    "updated": "2026-12-14T21:21:10.298081+00:00"
   },
   {
     "id": "b81806d52107",
@@ -190,7 +221,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-14T19:35:24.217757+00:00"
+    "updated": "2026-12-14T21:21:10.298081+00:00"
   },
   {
     "id": "cd880fc31d5f",
@@ -405,7 +436,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-12T11:17:04.885449+00:00"
+    "updated": "2026-12-14T21:21:10.298081+00:00"
   },
   {
     "id": "65ff325d2f3f",
@@ -595,7 +626,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-14T19:35:24.217757+00:00"
+    "updated": "2026-12-14T21:21:10.298081+00:00"
   },
   {
     "id": "f9db177b0445",
@@ -1403,7 +1434,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-14T19:35:24.217757+00:00"
+    "updated": "2026-12-14T21:21:10.298081+00:00"
   },
   {
     "id": "00b1ce7bbeee",
@@ -1497,7 +1528,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-14T19:35:24.217757+00:00"
+    "updated": "2026-12-14T21:21:10.298081+00:00"
   },
   {
     "id": "0165a10a6a49",
@@ -2127,7 +2158,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-14T19:35:24.217757+00:00"
+    "updated": "2026-12-14T21:21:10.298081+00:00"
   },
   {
     "id": "95f9525f28b1",

@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-15）
 
-過去24小時共 15 個事件；高關注 5 個。
+過去24小時共 17 個事件；高關注 5 個。
 
 ## 【高】立法會十八題：追蹤及防治鼠患
 - 類別：鼠患、蚊患及病媒疾病、技術及藥劑、政府政策及執法；地區：灣仔、油尖旺、九龍城
@@ -37,6 +37,13 @@
 - 狀態：已發布
 - 來源：[TVBS新聞](https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wY0xZM3FiZHNYU3RXTWR6aFFNa2FwZ05WQ0lHWFlSdzZnTkgtZmxlMXM4bTJPWXZUS2dISjZjNHhrMkhrazR5TmhlTi13aFMwb0pwZ25n?oc=5)
 
+## 【低】【透視代辦工程 系列之二】舊廈想逃出圍標網 誰知「代辦」變「代慢」 棚網遮天日拖兩年未完工 現鼠患蚊患夜夜驚竊匪
+- 類別：鼠患、蚊患及病媒疾病；地區：未註明
+- 摘要：【透視代辦工程 系列之二】舊廈想逃出圍標網 誰知「代辦」變「代慢」 棚網遮天日拖兩年未完工 現鼠患蚊患夜夜驚竊匪
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[香港文匯報](https://news.google.com/rss/articles/CBMid0FVX3lxTE1qbU5NZUVzSU9aM2tBck1wZVc5RW9IbVZTR2lpVEh0Q29QS2l5V0hwalBoS0lxX3YwdUJqTXphZjhzd3gtNXVVSk1MeUZIWVhvZjNVS1pISDY3Z3M5NHRSVEd2eXotMF8xOFJCSWJpNHNMOWlFNnhZ?oc=5)
+
 ## 【低】一線搜查｜綠置居宏緻苑入伙兩月爆嚴重鼠患 專家揭毗鄰工地、環保斗成兩大元兇
 - 類別：鼠患；地區：未註明
 - 摘要：一線搜查｜綠置居宏緻苑入伙兩月爆嚴重鼠患 專家揭毗鄰工地、環保斗成兩大元兇
@@ -71,6 +78,13 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[星島頭條](https://news.google.com/rss/articles/CBMi9AJBVV95cUxQTzhWUmlZT2RQVGd1OVhGeXJDTVZBT0V3UENHSkRyd2dWZ1pHM2pFQkkzT2drbnpFRXZaZ1BWMnBReXlqR1ZESHRGNmJab09vckFzWk9iMDZZTk0tN2w5QWMwVWZEUWpqS3ptaF9lVFhRRGgwNGFScXluSTQ2Vk1UTC1xVUNHaHE0b3ZGbzAtMHlZTWVNVUh4UTRaWGp6WkVHcFJKYzJqd3pEQURpRXVoY3ZsZXdhN0huWWp3b0lrVDRyYnh6QWlud0JxV1I5N0lhR0dma0h3NmFNczQyUnV5WWJPbTFBMGdIMDJpb3VDUHBnLVZURG9tWWlYajlmNUlIYVNFQk5HVzhXVlhTUEI1amU4a1hkcXhrU0EyMFRtWno4OUVWNnhjMWZhZWlpYk9ZdXpLZ3I3MERMZFphMUtJd21HZkpfYm4wVmZPWGdyOGZRN1dSbC1JUFBWZ09ScTZEVElSNFlsVHVFalMyajU5RW1tZlI?oc=5)
+
+## 【低】東莞「神級老鼠」夜間「扭蓋」偷零食 網民：送牠上學｜有片
+- 類別：鼠患；地區：未註明
+- 摘要：東莞「神級老鼠」夜間「扭蓋」偷零食 網民：送牠上學｜有片
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[星島頭條](https://news.google.com/rss/articles/CBMi2gJBVV95cUxOYXdkTUotNjVWRHIxVG05TVV3dkVWUEpQNmNHUVJNMFVYZHVFdVduandkclY4UC1ZSVZBQkN4UHhEczNuUUIwUy1oaEV3Z2NJVjBiaHMydnVQQm9MQ2ZxNjk0ejhFeERoUHBVaEd3WFRLb0FnTjNaMFlTUGlKanZLd2FqTzVIOGY3RVREZjV0dlVMQi1JUThmeVBRcmNHSnZtdEF5NVVIQXFXY0czVkNMdUY5WThHdEJvcVJyU1JhVXBLREwwTmxWd0ZRZE9nY0IyWEZ4MU0zSGk2aUo5eUI2T2o5eVVqZHB1TzVVenhTSC0taUFsb040YWxuZGhRdTY3R2VjTUE3Q3ozY1VnVjdSd1dSVUNJSDItYVJrMl9UblNZT3hlTjd4elhqNHFLUVdNREtVbDU0Z3ZLa18xZGtEd0RxMUtMd2s0QmxPaTJsanFtd3BzUlc2dDR3?oc=5)
 
 ## 【低】國泰航空台北返港航班疑有床蝨咬乘客 國泰指檢查沒發現蟲害跡象
 - 類別：蟑螂及室內害蟲；地區：未註明
