@@ -1,7 +1,10 @@
 """商場周邊鼠患地圖資料：由已發布新聞篩選「發現老鼠/鼠蹤」同「政府部門鼠患巡查」，
 按 config/malls.json 嘅附近關鍵字配對商場，累積保存一年。"""
+import html
 import json
 import re
+import urllib.parse
+import urllib.request
 from . import dedupe as D, fetch
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -11,8 +14,8 @@ DATA = ROOT / "data"
 
 RAT_WORDS = ["老鼠", "鼠蹤", "鼠患", "鼠屍", "死鼠", "活鼠", "大鼠", "小鼠", "鼠群", "群鼠", "滅鼠", "捕鼠", "鼠板", "鼠洞", "碩鼠", "巨鼠", "現鼠", "鼠隨", "鼠跡"]
 GOV_WORDS = ["食環署", "食署", "食物環境衞生署", "食物環境衛生署", "衞生署", "衛生署", "民政事務處", "民政處", "政府部門", "跨部門", "環境及生態局", "漁護署"]
-INSPECT_WORDS = ["巡查", "巡視", "巡邏", "滅鼠行動", "滅鼠工作", "防治鼠患", "鼠患巡查", "聯合行動", "執法行動"]
-EXCLUDE = ["米老鼠", "老鼠仔搵窿捐", "倉鼠", "松鼠", "滑鼠"]
+INSPECT_WORDS = ["巡查", "巡視", "巡邏", "排查", "滅鼠行動", "滅鼠工作", "防治鼠患", "鼠患巡查", "聯合行動", "執法行動", "雷霆行動", "天羅行動", "防治措施", "消除蟲鼠通知"]
+EXCLUDE = ["米老鼠", "老鼠仔搵窿捐", "倉鼠", "松鼠", "滑鼠", "機艙老鼠", "老鼠藥尋短", "食老鼠藥"]
 
 
 def load_json(p, default):
@@ -62,7 +65,7 @@ def to_map_entries(items, malls):
             entries.append({
                 "key": f"{item.get('id')}|{m['mall_id']}",
                 "id": item.get("id"), "type": typ,
-                "mall_id": m["mall_id"], "mall_name": m["mall_name"],
+                "scope": "mall", "mall_id": m["mall_id"], "mall_name": m["mall_name"], "location_name": m["mall_name"],
                 "lat": m["lat"], "lng": m["lng"], "matched_keyword": m["keyword"],
                 "title": item.get("title", ""), "summary": item.get("summary", ""),
                 "date": item.get("first_seen", ""),
@@ -81,7 +84,7 @@ def merge_duplicates(entries, window_days=7, threshold=0.25):
     for e in sorted(entries, key=lambda x: x["date"]):
         target = None
         for o in out:
-            if o["mall_id"] != e["mall_id"] or o["matched_keyword"] != e["matched_keyword"]:
+            if o.get("scope","mall") != e.get("scope","mall") or o.get("mall_id") != e.get("mall_id") or o.get("location_name") != e.get("location_name") or o["matched_keyword"] != e["matched_keyword"]:
                 continue
             try:
                 gap = abs((datetime.fromisoformat(e["date"]) - datetime.fromisoformat(o["date"])).days)
@@ -118,6 +121,136 @@ def prune(entries, now, retention_days=365):
 
 
 
+# ---------- 全港地圖 ----------
+def load_locations():
+    cfg = load_json(ROOT / "config/locations.json", {"locations": [], "non_hk_keywords": []})
+    return cfg.get("locations", []), cfg.get("non_hk_keywords", [])
+
+
+def match_location(text, locations):
+    """長關鍵字優先；同長取出現次數多者。回傳 (location, keyword) 或 None。"""
+    best = None
+    for loc in locations:
+        for kw in loc["keywords"]:
+            n = text.count(kw)
+            if n and (best is None or (len(kw), n) > (len(best[1]), best[2])):
+                best = (loc, kw, n)
+    return (best[0], best[1]) if best else None
+
+
+def _fetch_text(url, timeout=8):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; HKPestIntelBot/1.0)"})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        raw = r.read(600000)
+    text = raw.decode("utf-8", "ignore")
+    text = re.sub(r"<script.*?</script>|<style.*?</style>", " ", text, flags=re.S | re.I)
+    text = re.sub(r"<[^>]+>", " ", text)
+    return re.sub(r"\s+", " ", html.unescape(text)).strip()
+
+
+def _decode_google_news(url, timeout=8):
+    """Google News RSS 連結解碼為原文連結（batchexecute）；失敗回傳空字串。"""
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            page = r.read(800000).decode("utf-8", "ignore")
+        sg = re.search(r'data-n-a-sg="([^"]+)"', page).group(1)
+        ts = re.search(r'data-n-a-ts="([^"]+)"', page).group(1)
+        aid = url.split("/articles/")[1].split("?")[0]
+        inner = (f'["garturlreq",[["en-US","en-US",["FINANCE_TOP_INDICES","WEB_TEST_1_0_0"],'
+                 f'null,null,1,1,"US:en",null,180,null,null,null,null,null,0,null,null,'
+                 f'[1608992183,723341000]],"en-US","US",1,[2,3,4,8],1,0,"655000234",0,0,null,0],'
+                 f'"{aid}",{ts},"{sg}"]')
+        data = urllib.parse.urlencode({"f.req": json.dumps([[["Fbv4je", inner]]])}).encode()
+        req2 = urllib.request.Request(
+            "https://news.google.com/_/DotsSplashUi/data/batchexecute", data=data,
+            headers={"User-Agent": "Mozilla/5.0",
+                     "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8"})
+        with urllib.request.urlopen(req2, timeout=timeout) as r:
+            resp = r.read().decode("utf-8", "ignore")
+        m = re.search(r'https?://[^"\\ ]+', resp.split("garturlres")[-1])
+        return m.group(0) if m else ""
+    except Exception:
+        return ""
+
+
+def fetch_body_text(item, timeout=8):
+    """開啟原文抽取內文：直接連結優先，Google News 連結先解碼。失敗回傳空字串。"""
+    for u in [s.get("url", "") for s in item.get("sources", []) if s.get("url")]:
+        target = _decode_google_news(u, timeout) if "news.google.com" in u else u
+        if not target:
+            continue
+        try:
+            t = _fetch_text(target, timeout)
+            if len(t) > 200:
+                return t
+        except Exception:
+            continue
+    return ""
+
+def to_hk_entries(items, locations, non_hk, body_checked=None, max_body=40, log=print):
+    """全港標記：標題/摘要/地區欄定位不到時，抽取內文再定位（每輪上限 max_body 則）。"""
+    entries, stats = [], {"rat_items": 0, "located_title": 0, "located_body": 0,
+                          "body_tried": 0, "body_ok": 0, "unlocated": 0, "non_hk": 0}
+    body_checked = body_checked if body_checked is not None else set()
+    for item in items:
+        if item.get("status") not in (None, "published"):
+            continue
+        typ = classify_type(item)
+        if not typ:
+            continue
+        stats["rat_items"] += 1
+        text = item_text(item)
+        found = match_location(text, locations)
+        via = "title"
+        if not found and item.get("districts"):
+            found = match_location(" ".join(item["districts"]), locations)
+            via = "district"
+        if found and (via == "district" or found[0]["name"].endswith("區")) \
+                and item.get("id") not in body_checked and stats["body_tried"] < max_body:
+            stats["body_tried"] += 1
+            body_checked.add(item.get("id"))
+            body = fetch_body_text(item)
+            if body:
+                stats["body_ok"] += 1
+                better = match_location(body, locations)
+                if better and len(better[1]) > len(found[1]):
+                    found, via = better, "body"
+        if not found:
+            if any(k in text for k in non_hk):
+                stats["non_hk"] += 1
+                continue
+            if item.get("id") in body_checked or stats["body_tried"] >= max_body:
+                stats["unlocated"] += 1
+                continue
+            stats["body_tried"] += 1
+            body_checked.add(item.get("id"))
+            body = fetch_body_text(item)
+            if body:
+                stats["body_ok"] += 1
+                if any(k in body[:2000] for k in non_hk) and not match_location(body, locations):
+                    stats["non_hk"] += 1
+                    continue
+                found = match_location(body, locations)
+                via = "body"
+            if not found:
+                stats["unlocated"] += 1
+                continue
+        loc, kw = found
+        stats["located_body" if via == "body" else "located_title"] += 1
+        src = (item.get("sources") or [{}])[0]
+        entries.append({
+            "key": f"hk|{item.get('id')}|{loc['name']}", "id": item.get("id"), "type": typ,
+            "scope": "hk", "mall_id": None, "mall_name": loc["name"], "location_name": loc["name"],
+            "lat": loc["lat"], "lng": loc["lng"], "matched_keyword": kw, "located_via": via,
+            "title": item.get("title", ""), "summary": item.get("summary", ""),
+            "date": item.get("first_seen", ""), "media": src.get("media", ""), "url": src.get("url", ""),
+            "sources": [{"media": s.get("media", ""), "url": s.get("url", "")} for s in item.get("sources", [])],
+        })
+    log(f"  [全港地圖] {stats}")
+    return entries, stats
+
+
 def search_mall_news(malls, log=print):
     """逐個商場用 Google News 搜尋（365日）：標題未必寫商場名，但內文有提及都搵到。
     只保留標題有鼠患字眼嘅，減低誤報。搜尋失敗唔影響主流程。"""
@@ -151,7 +284,7 @@ def search_mall_news(malls, log=print):
                 typ = classify_type(it)
                 src0 = it["sources"][0]
                 entries.append({"key": f"{it['id']}|{m['id']}", "id": it["id"], "type": typ,
-                                "mall_id": m["id"], "mall_name": m["name"], "lat": m["lat"], "lng": m["lng"],
+                                "scope": "mall", "mall_id": m["id"], "mall_name": m["name"], "location_name": m["name"], "lat": m["lat"], "lng": m["lng"],
                                 "matched_keyword": base, "title": it["title"], "summary": it["summary"],
                                 "date": it["first_seen"], "media": src0["media"], "url": src0["url"],
                                 "sources": [{"media": src0["media"], "url": src0["url"]}]})
@@ -162,10 +295,20 @@ def update_map_data(published_items, now=None, search=True):
     """合併新配對入 data/map_news.json/.js，刪除超過一年嘅記錄。回傳 payload。"""
     now = now or datetime.now(timezone.utc)
     cfg = load_json(ROOT / "config/malls.json", {"malls": [], "radius_m": 300, "retention_days": 365})
-    existing = load_json(DATA / "map_news.json", {}).get("items", [])
+    prev = load_json(DATA / "map_news.json", {})
+    existing = prev.get("items", [])
+    for e in existing:
+        e.setdefault("scope", "mall"); e.setdefault("location_name", e.get("mall_name"))
     by_key = {e["key"]: e for e in existing if e.get("key")}
     for e in to_map_entries(published_items, cfg["malls"]):
         by_key[e["key"]] = e
+    locations, non_hk = load_locations()
+    body_checked = set(prev.get("body_checked", []))
+    hk_entries, hk_stats = to_hk_entries(published_items, locations, non_hk, body_checked)
+    mall_item_ids = {e.get("id") for e in by_key.values() if e.get("scope") == "mall"}
+    for e in hk_entries:
+        if e.get("id") not in mall_item_ids:  # 已有商場標記嘅新聞唔重複標全港
+            by_key[e["key"]] = e
     if search:
         for e in search_mall_news(cfg["malls"]):
             by_key.setdefault(e["key"], e)
@@ -174,7 +317,7 @@ def update_map_data(published_items, now=None, search=True):
     payload = {"generated": now.isoformat(), "radius_m": cfg.get("radius_m", 300),
                "retention_days": cfg.get("retention_days", 365),
                "malls": [{k: m[k] for k in ("id", "name", "lat", "lng")} for m in cfg["malls"]],
-               "count": len(items), "items": items}
+               "count": len(items), "hk_stats": hk_stats, "body_checked": sorted(x for x in body_checked if x)[-2000:], "items": items}
     DATA.mkdir(parents=True, exist_ok=True)
     (DATA / "map_news.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
     (DATA / "map_news.js").write_text("window.MAP_DATA = " + json.dumps(payload, ensure_ascii=False) + ";",

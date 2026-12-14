@@ -94,13 +94,13 @@ footer{font-size:12px;color:var(--sub);text-align:center;padding:24px 18px 40px}
       <button class="reset" id="reset" type="button">清除篩選</button>
     </aside>
     <main>
-      <div class="tabs"><button class="tab on" data-v="list" type="button">新聞</button><button class="tab" data-v="trend" type="button">趨勢統計</button><button class="tab" data-v="map" type="button">商場鼠患地圖</button><button class="tab" data-v="official" type="button">官方數據</button><button class="tab" data-v="knowledge" type="button">滅鼠知識</button></div>
+      <div class="tabs"><button class="tab on" data-v="list" type="button">新聞</button><button class="tab" data-v="trend" type="button">趨勢統計</button><button class="tab" data-v="map" type="button">全港鼠患地圖</button><button class="tab" data-v="official" type="button">官方數據</button><button class="tab" data-v="knowledge" type="button">滅鼠知識</button></div>
       <div class="bar"><span id="count"></span>
         <select id="sort"><option value="time">按時間（新→舊）</option><option value="src">按報道數量</option></select></div>
       <div id="list"></div>
       <div id="trend" class="trend" hidden></div>
       <div id="mapview" class="mapwrap" hidden>
-        <div class="legend"><span class="dot" style="background:#c0392b"></span>發現老鼠／鼠蹤<span class="dot" style="background:#1f4e8c"></span>政府巡查<span class="dot" style="background:#1f5e3b"></span>商場</div>
+        <div class="legend"><span class="dot" style="background:#c0392b"></span>發現老鼠／鼠蹤<span class="dot" style="background:#1f4e8c"></span>政府排查／巡查／滅鼠行動<span class="dot" style="background:#1f5e3b"></span>商場</div>
         <div class="mallbtns" id="mallbtns"></div>
         <div id="map"></div>
         <div class="legend" id="mapcount"></div>
@@ -251,7 +251,7 @@ async function loadMapData(){
 function popHtml(e){
   const links=(e.sources&&e.sources.length?e.sources:[{media:e.media,url:e.url}])
     .filter(x=>x.url).map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">↗ ${esc(x.media||"新聞連結")}</a>`).join(" ");
-  return `<div class="pop"><div class="d">${fmt(e.date)}｜${esc(e.mall_name)}附近（配對：${esc(e.matched_keyword)}）｜${e.type==="inspection"?"政府部門巡查":"發現老鼠／鼠蹤"}${e.report_count>1?`｜${e.report_count} 則報道（同一事件只計一次）`:""}</div>
+  return `<div class="pop"><div class="d">${fmt(e.date)}｜${e.scope==="hk"?"地點："+esc(e.location_name||e.mall_name):esc(e.mall_name)+"附近"}（配對：${esc(e.matched_keyword)}）｜${e.type==="inspection"?"政府排查／巡查／滅鼠行動":"發現老鼠／鼠蹤"}${e.report_count>1?`｜${e.report_count} 則報道（同一事件只計一次）`:""}</div>
   <h4>${esc(e.title)}</h4><p>${esc(e.summary||"")}</p><p>${links}</p></div>`;
 }
 async function initMap(){
@@ -260,7 +260,7 @@ async function initMap(){
   MAP = L.map("map").setView([22.33,114.12],11);
   L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
     {attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',maxZoom:19}).addTo(MAP);
-  const counts={}; MAPDATA.items.forEach(e=>counts[e.mall_id]=(counts[e.mall_id]||0)+1);
+  const counts={}; MAPDATA.items.forEach(e=>{if(e.mall_id)counts[e.mall_id]=(counts[e.mall_id]||0)+1;});
   const mallMarkers={};
   MAPDATA.malls.forEach(m=>{
     L.circle([m.lat,m.lng],{radius:MAPDATA.radius_m||300,color:"#1f5e3b",weight:1,fillOpacity:.07}).addTo(MAP);
@@ -273,7 +273,7 @@ async function initMap(){
     const m=MAPDATA.malls.find(x=>x.id===id); MAP.flyTo([m.lat,m.lng],16); mallMarkers[id].openTooltip(); };
   const perMall={};
   MAPDATA.items.forEach(e=>{
-    const n=perMall[e.mall_id]=(perMall[e.mall_id]||0)+1;
+    const jk=(e.scope||"mall")+"|"+(e.location_name||e.mall_name); const n=perMall[jk]=(perMall[jk]||0)+1;
     const ang=n*2.399963, dist=0.00045+0.00012*Math.sqrt(n); // deterministic jitter, markers don't stack
     const lat=e.lat+dist*Math.cos(ang), lng=e.lng+dist*Math.sin(ang)/Math.cos(e.lat*Math.PI/180);
     const color=e.type==="inspection"?"#1f4e8c":"#c0392b";
@@ -281,7 +281,8 @@ async function initMap(){
       .bindTooltip(popHtml(e),{direction:"top",sticky:true,opacity:.97})
       .bindPopup(popHtml(e),{maxWidth:340});
   });
-  $("mapcount").textContent=`地圖共 ${MAPDATA.items.length} 個標記；同一事件多間媒體報道只計一次（連結全部保留），如同時接近相鄰期數，會於各期數各標示一次；資料保留一年，超過自動刪除。`;
+  const mallN=MAPDATA.items.filter(e=>e.scope!=="hk").length;
+  $("mapcount").textContent=`地圖共 ${MAPDATA.items.length} 個標記（商場附近 ${mallN} 個、全港其他地點 ${MAPDATA.items.length-mallN} 個）；同一事件多間媒體報道只計一次，資料保留一年。`;
   setTimeout(()=>MAP.invalidateSize(),50);
 }
 
@@ -307,11 +308,11 @@ load();
   document.getElementById("seasontip").innerHTML="<b>"+m+"月鼠患提示：</b>"+tips[m];
   const md=window.MAP_DATA; if(!md||!md.items) return;
   const cut=Date.now()-7*864e5;
-  const recent=md.items.filter(e=>new Date(e.date).getTime()>=cut);
+  const recent=md.items.filter(e=>e.scope!=="hk"&&new Date(e.date).getTime()>=cut);
   if(recent.length){
     const names=[...new Set(recent.map(e=>e.mall_name))].join("、");
     const b=document.getElementById("alertbanner");
-    b.innerHTML="<b>商場附近新事件：</b>過去7日 "+esc(names)+" 附近有 "+recent.length+" 則鼠患／巡查新聞，詳情見「商場鼠患地圖」。";
+    b.innerHTML="<b>商場附近新事件：</b>過去7日 "+esc(names)+" 附近有 "+recent.length+" 則鼠患／巡查新聞，詳情見「全港鼠患地圖」。";
     b.hidden=false;
   }
 })();

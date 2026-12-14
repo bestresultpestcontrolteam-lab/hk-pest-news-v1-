@@ -49,3 +49,27 @@ def test_duplicate_reports_count_once():
     e = mapdata.merge_duplicates(mapdata.to_map_entries(items, MALLS))
     oc1 = [x for x in e if x["mall_id"] == "olympian-city-1"]
     assert len(oc1) == 1 and oc1[0]["report_count"] == 2
+
+
+def test_hk_location_longest_keyword():
+    locations, non_hk = mapdata.load_locations()
+    assert len(locations) >= 80
+    e, st = mapdata.to_hk_entries([item("食環署於柴灣新翠商場食肆採取防治鼠患措施")], locations, non_hk)
+    assert len(e) == 1 and e[0]["location_name"] == "新翠商場" and e[0]["type"] == "inspection"
+
+
+def test_hk_non_hk_and_unlocated_skipped():
+    locations, non_hk = mapdata.load_locations()
+    e, st = mapdata.to_hk_entries([item("東莞老鼠偷零食")], locations, non_hk, body_checked=set())
+    assert e == [] and st["non_hk"] == 1
+
+
+def test_hk_body_location(monkeypatch=None):
+    locations, non_hk = mapdata.load_locations()
+    orig = mapdata.fetch_body_text
+    mapdata.fetch_body_text = lambda it: "事發於旺角一間食肆，食環署到場巡查鼠患。"
+    try:
+        e, st = mapdata.to_hk_entries([item("食肆驚現老鼠 食環署巡查")], locations, non_hk)
+    finally:
+        mapdata.fetch_body_text = orig
+    assert len(e) == 1 and e[0]["location_name"] == "旺角" and e[0]["located_via"] == "body"
