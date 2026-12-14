@@ -1,5 +1,35 @@
 [
   {
+    "id": "23a36fe86c23",
+    "title": "一線搜查｜綠置居宏緻苑入伙兩月爆嚴重鼠患 專家揭毗鄰工地、環保斗成兩大元兇",
+    "description": "",
+    "first_seen": "2026-12-14T06:34:37+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "一線搜查｜綠置居宏緻苑入伙兩月爆嚴重鼠患 專家揭毗鄰工地、環保斗成兩大元兇",
+        "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOTXhtOHFQUTE5OE15ZGVlRDZRZDdDOUhOdHc2bUZlVU5hX003bkF2OVVZV1NmeVBrd1B2TlhmenlNRFl1dnA3bjJtTTVDbnprZmhrWGVoRmE0alUydXNlZ3dZMHlJaHR0czdmQ0dOLWV2QnFuOERfYVBLUTlKQkNHUGgtdHl6Rm5GbndKTTF1alh2ZjVTdC1mVTJLMGo4QXNHUjhXdVZaWW1MU1VnRC1rZ25YNFZmU2Z1ZUhhRUIxakxmV3VNMFRMVHYxMXJLWFZhSDVGNHZSRjhRWWJTcjFseEZKeWR6UlAyaXYyZjI5ODR0VDRualBXSHFGY2FjMmVnTkpPNFZCdmJBa0VTX3ladkRHeWZsNW0zbHBWaWpMN1lZUWVDZGI1NGV0N0NMZG9WQ3pYemtNRDI4WXEwbDFTTkNOVjhQbU5DSFI2T05xUGVWX21TaWtYSkVZZzBNZmpuZ3k3dmEzcDVBUQ?oc=5",
+        "media": "i-CABLE",
+        "published": "2026-12-14T06:34:37+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": null,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "一線搜查｜綠置居宏緻苑入伙兩月爆嚴重鼠患 專家揭毗鄰工地、環保斗成兩大元兇",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-14T08:33:47.128142+00:00"
+  },
+  {
     "id": "64daaaacb489",
     "title": "遊日訂房必查！日本即時床蝨地圖繁中介面教學 附入房自保貼士",
     "description": "",
@@ -27,7 +57,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-14T06:00:00.279507+00:00"
+    "updated": "2026-12-14T08:33:47.128142+00:00"
   },
   {
     "id": "b81806d52107",
@@ -160,7 +190,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-14T06:00:00.279507+00:00"
+    "updated": "2026-12-14T08:33:47.128142+00:00"
   },
   {
     "id": "cd880fc31d5f",
@@ -535,7 +565,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-14T06:00:00.279507+00:00"
+    "updated": "2026-12-14T08:33:47.128142+00:00"
   },
   {
     "id": "f9db177b0445",
@@ -1343,7 +1373,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-14T06:00:00.279507+00:00"
+    "updated": "2026-12-14T08:33:47.128142+00:00"
   },
   {
     "id": "00b1ce7bbeee",
@@ -1437,7 +1467,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-14T06:00:00.279507+00:00"
+    "updated": "2026-12-14T08:33:47.128142+00:00"
   },
   {
     "id": "0165a10a6a49",
@@ -2067,7 +2097,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-14T06:00:00.279507+00:00"
+    "updated": "2026-12-14T08:33:47.128142+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -4112,160 +4142,6 @@
     "priority": "低",
     "priority_reason": "一般資訊",
     "summary": "北角七旬男圖食老鼠藥尋短 兒子及時發現清醒送院檢查",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-11-17T06:33:00.168405+00:00"
-  },
-  {
-    "id": "e3d9f6de0d3e",
-    "title": "首10月1.1萬鼠患投訴較往年嚴重食環署稱涉環境不佳傳媒報道惹關注",
-    "description": "",
-    "first_seen": "2026-11-14T08:00:00+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "首10月1.1萬鼠患投訴較往年嚴重食環署稱涉環境不佳傳媒報道惹關注",
-        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVFNNOThwcW9IUVFuZTZkaHI4d0wwb3UybzFpT2ZCcW5fTmlzdU1UT2RPc29UUzBaTjRFSTQwUnZfbUpPM1g4TXA5cWRxX2g0Y1hXX296YnRsY1ZUZEx4NE9nNE1TZnZHVW16UW8xR3A4MFdsd2t4SFBOOVJXS0FCcmtKYUNHdTFsQV9wM1p0X0s5T2JXTTRjOHFOczlMSFUtMGx3cEczRmRpSnJwMjhlNmVLV0pYekhJdkpyRGdkQmQwQmp1aUNnTHJWZDZDR0xUVi1NODBJbmdzN1hGSVdJSWlIdFVKVGR0S0J3?oc=5",
-        "media": "香港經濟日報HKET",
-        "published": "2026-11-14T08:00:00+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 3,
-    "topic": null,
-    "categories": [
-      "鼠患",
-      "政府政策及執法"
-    ],
-    "districts": [],
-    "priority": "中",
-    "priority_reason": "投訴",
-    "summary": "首10月1.1萬鼠患投訴較往年嚴重食環署稱涉環境不佳傳媒報道惹關注",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-12-13T19:22:38.895998+00:00"
-  },
-  {
-    "id": "6df6551e2de8",
-    "title": "10個月萬宗投訴鼠患 暴露多部門管理短板",
-    "description": "",
-    "first_seen": "2026-11-14T08:00:00+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "10個月萬宗投訴鼠患 暴露多部門管理短板",
-        "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxNSXVMTWtTOXJVTWp2SHlYMnNLZVZSUnctQS1zb0IwcGZYT2I3YWRVT1dTZm9DWVBWTEx6SmRVQTNqeXNuZkF5N3ZZU0g0dVBCS3ZHTXFfRnY1LXBxQjVodnBnOGVBcnJmb01UNHZ2ZkJrNWw5TFlXSGt3ZFdQOVpYdUtNVVpnbVhSenk1cG5XMjg1aVczRmNWV2VHRGFtRGI1LV9qdFM4ck1rekcyWGZYRVVfMTB5elVZTXNuandrOHhnaVVsLUF0MzgybndreEhCaFBFc0tKQlRXV2pKd2tVaTBQZEU3RHY4NFE0VHd1c0ExazVEVFM5NmJQSk1IS0FZMnhTd3VyRElvTEVLVTJ4VThmNFh2NThYc3I3WkQzY2xsbmFHLWJfT1lTX01td05PLXdEODNKbjhYTFVZYjZCNlVsMWVwQi1jZWpPeGwwTTVtbUVaaU9Wb3MxU1ZzTkc2TWdqaF91R0p5dTBxazZsQWxPekE?oc=5",
-        "media": "東方日報",
-        "published": "2026-11-14T08:00:00+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 3,
-    "topic": null,
-    "categories": [
-      "鼠患"
-    ],
-    "districts": [],
-    "priority": "中",
-    "priority_reason": "投訴",
-    "summary": "10個月萬宗投訴鼠患 暴露多部門管理短板",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-12-13T23:14:08.541496+00:00"
-  },
-  {
-    "id": "2dcadbaa897a",
-    "title": "超市鼠患爆不停 工廠區也淪陷",
-    "description": "",
-    "first_seen": "2026-11-14T08:00:00+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "超市鼠患爆不停 工廠區也淪陷",
-        "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOaVAyNEt3aW56UzhUN3piNjhtamg5ZEtvUUlwYmxwZVhwT1BUNzJWOS1nOTR3LXNQZVRhUEszUTFBek5MY0x5TFNtVVNUSWhVSzZYUmNSOFVNNExEUlJubTRrNEk5Mk9NQ19DTUNPNEphYkpEQ3RlRjFnVGdrUE5Mem1QRmlRV3FVUXZUdWtRbk5IcXFxYzVmZ21vZlh2MGFGWkZrc2RDQmdCTzczazd3dFFwZHNIanR3RzBpQThrS0dRNHQyZ2xlNnNXMnFYamMyQWd6VEM4ZjkzY3pON3ptNEl6c3cyMkZvbDgzYVAtUlR5Q0Ztd2ludHplQklhZjd5blI4S3FiY2FPYmx1emplbFlFMEVzUHpERnQ2ckpkZm5kVExERWxfSG9EcWt6UHhSUzNDUF9XSzRLaHNMSzZjc21n?oc=5",
-        "media": "東方日報",
-        "published": "2026-11-14T08:00:00+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 3,
-    "topic": null,
-    "categories": [
-      "鼠患"
-    ],
-    "districts": [],
-    "priority": "低",
-    "priority_reason": "一般資訊",
-    "summary": "超市鼠患爆不停 工廠區也淪陷",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-12-13T23:14:08.541496+00:00"
-  },
-  {
-    "id": "5128476039e1",
-    "title": "男子由越南返台灣時發病 確診登革熱",
-    "description": "",
-    "first_seen": "2026-11-14T07:30:49+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "男子由越南返台灣時發病 確診登革熱",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQklNYXBKdjNJSnk3REpNeTN5VW9UcGFSOFlyUFFCMVRKekNjZldlSGhWU194NDJwbC1YNUdwMlF1VVg1NkVQdDdia2I3NTJ0cnBTNFcxSzJzZllrWWNYVjlkTmpGN0VNYjk2YkJTVjFoQlpjellpeXFOMEtFdzJfR2VFWE1IOUMxRFhR?oc=5",
-        "media": "on.cc東網",
-        "published": "2026-11-14T07:30:49+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 3,
-    "topic": null,
-    "categories": [
-      "蚊患及病媒疾病"
-    ],
-    "districts": [],
-    "priority": "高",
-    "priority_reason": "登革熱",
-    "summary": "男子由越南返台灣時發病 確診登革熱",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-11-21T07:19:25.645281+00:00"
-  },
-  {
-    "id": "42005dc74ea7",
-    "title": "全港鼠患黑點地圖上線灣仔16處佔最多九龍城13處居次- 香港",
-    "description": "",
-    "first_seen": "2026-11-14T07:05:42+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "全港鼠患黑點地圖上線灣仔16處佔最多九龍城13處居次- 香港",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RQ19QSEpYQmxEY0cwSGQxUEdmSVdvTzBQV1lkUzdnSFdxcVdDVE0xV19CTU1qQ3NKS21SSWpKRDlDQXUybDZsUEttQnVfQkh0MWRCY0pVMFlSZm5YUmdmQThtM19HTkZGaGUzbXpmQkg?oc=5",
-        "media": "大公文匯網",
-        "published": "2026-11-14T07:05:42+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 5,
-    "topic": "鼠患",
-    "categories": [
-      "鼠患"
-    ],
-    "districts": [
-      "灣仔",
-      "九龍城"
-    ],
-    "priority": "低",
-    "priority_reason": "一般資訊",
-    "summary": "全港鼠患黑點地圖上線灣仔16處佔最多九龍城13處居次- 香港",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
