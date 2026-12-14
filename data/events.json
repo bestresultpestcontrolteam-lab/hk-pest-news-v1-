@@ -57,7 +57,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-14T12:00:59.186595+00:00"
+    "updated": "2026-12-14T14:01:47.189020+00:00"
   },
   {
     "id": "b81806d52107",
@@ -190,7 +190,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-14T12:00:59.186595+00:00"
+    "updated": "2026-12-14T14:01:47.189020+00:00"
   },
   {
     "id": "cd880fc31d5f",
@@ -224,6 +224,36 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-12-14T01:52:57.147004+00:00"
+  },
+  {
+    "id": "665cd48619fc",
+    "title": "《後會友期》︱張萌廣東食魚生染肝吸蟲 醫生：勿信驅蟲妙招",
+    "description": "",
+    "first_seen": "2026-12-13T09:00:52+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "《後會友期》︱張萌廣東食魚生染肝吸蟲 醫生：勿信驅蟲妙招",
+        "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxQTzhWUmlZT2RQVGd1OVhGeXJDTVZBT0V3UENHSkRyd2dWZ1pHM2pFQkkzT2drbnpFRXZaZ1BWMnBReXlqR1ZESHRGNmJab09vckFzWk9iMDZZTk0tN2w5QWMwVWZEUWpqS3ptaF9lVFhRRGgwNGFScXluSTQ2Vk1UTC1xVUNHaHE0b3ZGbzAtMHlZTWVNVUh4UTRaWGp6WkVHcFJKYzJqd3pEQURpRXVoY3ZsZXdhN0huWWp3b0lrVDRyYnh6QWlud0JxV1I5N0lhR0dma0h3NmFNczQyUnV5WWJPbTFBMGdIMDJpb3VDUHBnLVZURG9tWWlYajlmNUlIYVNFQk5HVzhXVlhTUEI1amU4a1hkcXhrU0EyMFRtWno4OUVWNnhjMWZhZWlpYk9ZdXpLZ3I3MERMZFphMUtJd21HZkpfYm4wVmZPWGdyOGZRN1dSbC1JUFBWZ09ScTZEVElSNFlsVHVFalMyajU5RW1tZlI?oc=5",
+        "media": "星島頭條",
+        "published": "2026-12-13T09:00:52+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": null,
+    "categories": [
+      "技術及藥劑"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "《後會友期》︱張萌廣東食魚生染肝吸蟲 醫生：勿信驅蟲妙招",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-14T14:01:47.189020+00:00"
   },
   {
     "id": "bf050b2839af",
@@ -565,7 +595,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-14T12:00:59.186595+00:00"
+    "updated": "2026-12-14T14:01:47.189020+00:00"
   },
   {
     "id": "f9db177b0445",
@@ -1373,7 +1403,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-14T12:00:59.186595+00:00"
+    "updated": "2026-12-14T14:01:47.189020+00:00"
   },
   {
     "id": "00b1ce7bbeee",
@@ -1467,7 +1497,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-14T12:00:59.186595+00:00"
+    "updated": "2026-12-14T14:01:47.189020+00:00"
   },
   {
     "id": "0165a10a6a49",
@@ -2097,7 +2127,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-14T12:00:59.186595+00:00"
+    "updated": "2026-12-14T14:01:47.189020+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -2167,6 +2197,36 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-11-27T19:07:40.835476+00:00"
+  },
+  {
+    "id": "97787fe7c96f",
+    "title": "高師大登革熱防疫拉警報! 師生怨:噴藥影響上課｜TVBS新聞 @TVBSNEWS01",
+    "description": "",
+    "first_seen": "2026-11-26T08:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "高師大登革熱防疫拉警報! 師生怨:噴藥影響上課｜TVBS新聞 @TVBSNEWS01",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wY0xZM3FiZHNYU3RXTWR6aFFNa2FwZ05WQ0lHWFlSdzZnTkgtZmxlMXM4bTJPWXZUS2dISjZjNHhrMkhrazR5TmhlTi13aFMwb0pwZ25n?oc=5",
+        "media": "TVBS新聞",
+        "published": "2026-11-26T08:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": "蚊患及病媒疾病",
+    "categories": [
+      "蚊患及病媒疾病"
+    ],
+    "districts": [],
+    "priority": "高",
+    "priority_reason": "登革熱",
+    "summary": "高師大登革熱防疫拉警報! 師生怨:噴藥影響上課｜TVBS新聞 @TVBSNEWS01",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-14T14:01:47.189020+00:00"
   },
   {
     "id": "d389c89ea846",
