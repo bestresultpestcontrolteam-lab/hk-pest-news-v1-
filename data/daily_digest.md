@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-14）
 
-過去24小時共 16 個事件；高關注 4 個。
+過去24小時共 18 個事件；高關注 4 個。
 
 ## 【高】東區出現人類感染大鼠戊型肝炎個案 食環署展開排查及滅鼠行動
 - 類別：鼠患、政府政策及執法；地區：東區
@@ -43,6 +43,20 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[東方日報](https://news.google.com/rss/articles/CBMi9AJBVV95cUxNSXVMTWtTOXJVTWp2SHlYMnNLZVZSUnctQS1zb0IwcGZYT2I3YWRVT1dTZm9DWVBWTEx6SmRVQTNqeXNuZkF5N3ZZU0g0dVBCS3ZHTXFfRnY1LXBxQjVodnBnOGVBcnJmb01UNHZ2ZkJrNWw5TFlXSGt3ZFdQOVpYdUtNVVpnbVhSenk1cG5XMjg1aVczRmNWV2VHRGFtRGI1LV9qdFM4ck1rekcyWGZYRVVfMTB5elVZTXNuandrOHhnaVVsLUF0MzgybndreEhCaFBFc0tKQlRXV2pKd2tVaTBQZEU3RHY4NFE0VHd1c0ExazVEVFM5NmJQSk1IS0FZMnhTd3VyRElvTEVLVTJ4VThmNFh2NThYc3I3WkQzY2xsbmFHLWJfT1lTX01td05PLXdEODNKbjhYTFVZYjZCNlVsMWVwQi1jZWpPeGwwTTVtbUVaaU9Wb3MxU1ZzTkc2TWdqaF91R0p5dTBxazZsQWxPekE?oc=5)
+
+## 【低】遊日訂房必查！日本即時床蝨地圖繁中介面教學 附入房自保貼士
+- 類別：蟑螂及室內害蟲；地區：未註明
+- 摘要：遊日訂房必查！日本即時床蝨地圖繁中介面教學 附入房自保貼士
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[香港01](https://news.google.com/rss/articles/CBMiqgNBVV95cUxNVjY4TExkUXk2NDdRekxLZXQ0ZllTSXN2Ry1fZ05qT2M4Vjl0azFSTEVNUUU0bElKTHBzX0hpZ19jak4wcF8tX284YklMRmdwWXJaR1B2bWVkOWpRUGtQZlpHVVczaTg0MW5rR2pnYTNCeGFTT2d2anhmVl9HUTRvNE50b0F6ZHdVVks3YnpxdmFheW80Q1A5eTVoYXJKcXFKZDR6Vm9NbXdmeWNYTzBnQmh4X0xNZGZCUXc3VEczTzk1R3I4YVBiVE5BeUZyRXZqY2xEeWNoaERqSHZBd3RzY3J5YjZSdkdUaHQ3VTFIYkNJUF84MmJiWmRWY1B1NWhzRGpZUXVMYmlHWVBNb3h1d0hBcGs5S0pLMUNsOVd0VmxjQkdBSUdhMG9ZNVR2ZUFNb1lKdlQwNEN1NzJIWVJ1d3g4QkpHOEplam1TOHdSY3RuLU0yeTMxVmNWT0laOTEtd29pRmhqZ2l2ZXhDa3lyY0JtOUp3N2c5eWJkV1F1T29URXBmTVNvV2ViQ01DemJRZ0Nxb09UT0s1c2t0Ul9rdDdTZDFER2hiMlE?oc=5)
+
+## 【低】​康文署將移除一棵位於中環香港動植物公園的古樹名木
+- 類別：技術及藥劑、政府政策及執法；地區：中西區
+- 摘要：康樂及文化事務署（康文署）今日（十二月十四日）表示，將於十二月二十一日（星期一）移除香港動植物公園一棵健康及結構狀況欠佳的古樹名木，以保障公眾安全。 有關的古樹名木是一棵香椿，高約十七米，於《古樹名木冊》內的編號為L…
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/14/P2026121400247.htm)
 
 ## 【低】港鐵屯馬綫驚現老鼠蹤影 車廂內門邊快速竄過（有片）
 - 類別：鼠患；地區：未註明
