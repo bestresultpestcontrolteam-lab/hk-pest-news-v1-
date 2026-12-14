@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-14）
 
-過去24小時共 15 個事件；高關注 4 個。
+過去24小時共 13 個事件；高關注 3 個。
 
 ## 【高】東區出現人類感染大鼠戊型肝炎個案 食環署展開排查及滅鼠行動
 - 類別：鼠患、政府政策及執法；地區：東區
@@ -8,13 +8,6 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[TVB](https://news.google.com/rss/articles/CBMilwNBVV95cUxONGlGWHBES1J0UG1sY055eS1ZLXZ2UVRXOHlKU3duV0p0d0t1d1phaDdrYUk2NElUV183TVlHSWlCS2g1U3pCQklOQ1dhRk5RdDZ6a3pWWmdyNnBCQUhrVHhYT0NjWGo3dHF1VnJPVUlyR3h6aldyWjc4M0NOanJYdjR4Y0o3cDVoNGg4S0lUblllY3BGbzNsOUhuTDhqdHlDNGFaOFpkZjVFN0xPRldzaTNrWXZ4RHF2dXZKVzJkWERiX3pBMV8xSnNGTTNXcHR1a1NGaVIwQzhmcmpYcFhuc0FVX2FIOVJqM1FYWXBMZ3dRb0EyWUp6SGVPUW5WZ2ZDQ3ZmeVNrVGI4T1Iyd1VEcTdkc3ZLaEw0SHZ3N2hjcDFGUzEyeUx0NG4wLWJaazc4cFVLazhmLW9qVExQeE45T1RvTVdxWllUd1EtMUNRNVRFZ2J3dkZRUVZhbHdNVUdfOUFsUndYYXJyQmtSTUJHcVBKY05lZnZrZ3ZzemxBZ29DRVVkekg3V242c0NNeHZULW9OeDVjZw?oc=5)；[TVB](https://news.google.com/rss/articles/CBMirwNBVV95cUxPcmRBNU5hWmVGamdYdHY0XzIxS3J6djNZNTY5cGtHSnkwbEw3V1pZaEM3Umotd0t1UjNLcUZldXI2THBfRFpvODk4enBZQ0RjTGcxQ0dFSkxBRlRxdWxjbEVkQk8tMERxMWtUWVhTY0xpV1pkMUFvdTdlSjZCZHBDZkZCWXE4Uk1wLTh3b0ZtVzAtMl9sME12Ync5cGJsN0I3NTZEQmstYmxVV1NnRzg1Rkt4eDhvTXBUQV94clVMOXdWaUU3b3ZNME5meFQxTV9wZGxGVFRxajlUblo2X00tMHE0cU5aM3BURWlzQktMM25SNGE5c1BfaHhkSDM5bzlfSDREMzZYNzVyMUx3TFhqd1RnX2MyenF5NkdQWTdMVFFvVHFVZjJmaERfWHE4VU5UcEZJeTZ2ZzJ3OEZ4b1dlaXl3UGMwazhxTzdpcEpjYVVyZk5GNlpvVFRVTXBPNFdZMDBNWHN3QmZHODVGUUlJekg0RWJ4TVdMMnBTWUkyTDE3endLMktRT0U2QUxUTGRzWHY4UnZLTXYyUF80YXZFU185NzRvYzhVZkd3ZWhsaw?oc=5)
-
-## 【高】衞生防護中心調查一宗人類感染大鼠戊型肝炎個案
-- 類別：鼠患、政府政策及執法；地區：東區
-- 摘要：衞生署衞生防護中心（中心）今日（十二月十二日）表示，正調查一宗人類感染大鼠戊型肝炎的個案，並呼籲市民保持良好個人、食物和環境衞生，做好防治鼠患措施，以預防感染大鼠戊型肝炎。 個案資料 ———— 個案涉及一名有長期病患…（共 2 個來源報道）
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/12/P2026121200299.htm)；[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/13/P2026121300625.htm)
 
 ## 【高】泰本年累逾4萬登革熱病例
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -57,13 +50,6 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[am730](https://news.google.com/rss/articles/CBMi7gJBVV95cUxOVElsdkdudlBmNUNmRFVyRnUxSTNzdGk4OEVBNFRGejZ4dXJJRl9vLXVFbEx5Q1hsZm9yMk1TWS00ZHhHQjR2a2FQOEN6QnlhcVZpYzE3S0t5emk0cXNObmJ1d0ZkOGNreVl6SzlqQmotanBOSlo4cldtemNhZlRaZk5TWnRPczdLdVRzdWFXTXM1OVNaRk0yVzRzei1IWTQyWDVJT05KWnIxVHdPVy04UGFBeU40OHJrVE14U0o1NllrV3hycWFncEREcUJwSWZ4X05KN0pySXhEVk15T0I2LUN1R2pwMzJYeFJCRDVoZkxSTHlVZUtwNG9SSlJ0MVBOTmJieHIyY2FfLS1SUXc5WFJlX3c1VzA2WmxlZDBBQTBXR0JHWUhpNXdRTWlkY0owWVpOdHAtWFlnSHkycnJVaDBDaEp4MFNzR01aS01iWGtsbzRnbC14UmF1b0c3eWxjS1YzWklXSGk2UlBVVnc?oc=5)
-
-## 【低】毒雞蛋｜越南進口蛋被驗出殺蟲劑超標 一文睇清氟蟲腈危害及國際標準
-- 類別：技術及藥劑；地區：未註明
-- 摘要：毒雞蛋｜越南進口蛋被驗出殺蟲劑超標 一文睇清氟蟲腈危害及國際標準
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[am730](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDQUN5TDNSTGxicDNlRDlqeFBuLUpDS1g4MWhUVTNtMUZobzVDWTBZb216d3VONC0tVUoyaS1pc0pYOVFHbHpoZnBXdVMtQ2pORFE?oc=5)
 
 ## 【低】國泰航空台北返港航班疑有床蝨咬乘客 國泰指檢查沒發現蟲害跡象
 - 類別：蟑螂及室內害蟲；地區：未註明
