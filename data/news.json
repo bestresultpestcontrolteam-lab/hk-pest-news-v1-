@@ -1,7 +1,30 @@
 {
-  "generated": "2026-12-14T01:52:57.147004+00:00",
-  "count": 122,
+  "generated": "2026-12-14T03:48:39.708813+00:00",
+  "count": 123,
   "items": [
+    {
+      "id": "38e702a3065d",
+      "title": "港鐵屯馬綫驚現老鼠蹤影 車廂內門邊快速竄過（有片）",
+      "summary": "港鐵屯馬綫驚現老鼠蹤影 車廂內門邊快速竄過（有片）",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-14T03:01:41+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "港鐵屯馬綫驚現老鼠蹤影 車廂內門邊快速竄過（有片）",
+          "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOVElsdkdudlBmNUNmRFVyRnUxSTNzdGk4OEVBNFRGejZ4dXJJRl9vLXVFbEx5Q1hsZm9yMk1TWS00ZHhHQjR2a2FQOEN6QnlhcVZpYzE3S0t5emk0cXNObmJ1d0ZkOGNreVl6SzlqQmotanBOSlo4cldtemNhZlRaZk5TWnRPczdLdVRzdWFXTXM1OVNaRk0yVzRzei1IWTQyWDVJT05KWnIxVHdPVy04UGFBeU40OHJrVE14U0o1NllrV3hycWFncEREcUJwSWZ4X05KN0pySXhEVk15T0I2LUN1R2pwMzJYeFJCRDVoZkxSTHlVZUtwNG9SSlJ0MVBOTmJieHIyY2FfLS1SUXc5WFJlX3c1VzA2WmxlZDBBQTBXR0JHWUhpNXdRTWlkY0owWVpOdHAtWFlnSHkycnJVaDBDaEp4MFNzR01aS01iWGtsbzRnbC14UmF1b0c3eWxjS1YzWklXSGk2UlBVVnc?oc=5",
+          "media": "am730",
+          "published": "2026-12-14T03:01:41+00:00",
+          "tier": "media"
+        }
+      ]
+    },
     {
       "id": "a259cfb492b5",
       "title": "泰本年累逾4萬登革熱病例",

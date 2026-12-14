@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-14）
 
-過去24小時共 16 個事件；高關注 5 個。
+過去24小時共 16 個事件；高關注 4 個。
 
 ## 【高】東區出現人類感染大鼠戊型肝炎個案 食環署展開排查及滅鼠行動
 - 類別：鼠患、政府政策及執法；地區：東區
@@ -30,13 +30,6 @@
 - 狀態：已發布
 - 來源：[香港電台新聞網](https://news.google.com/rss/articles/CBMib0FVX3lxTE01OVZXb2hONG1HdTRGZ21qOHRkZmlmang4cTl2NkcxZE4yZl83dFQtTjRNWmJOT0NuV2d6VlBJWEVVOXR0aVAtM2hlVGhXcl9XbkVFcVpiRVBEUTc0UDVFalBVMklIOVpXaVUtTFNndw?oc=5)
 
-## 【高】登革熱病例今年累計逾4.1萬例 進入旱季仍需警惕
-- 類別：蚊患及病媒疾病；地區：未註明
-- 摘要：登革熱病例今年累計逾4.1萬例 進入旱季仍需警惕
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[on.cc東網](https://news.google.com/rss/articles/CBMijwFBVV95cUxPVUZGUFItSDR6MGlpam1JTlljQkkwaWtGR21hbFAwbW5FWVh4ck1Ub09pU1pxYkg3YURPU0g3alRobUNfSlFpSllXcVFnMmM0bUFTYm5fMm5mTVJZekV3blUwdFRmelRQamhBUm4zaVg2cXlkamdaQ29Vb21Ldi1ZY2piaWNRX01OV2FsSjNTNA?oc=5)
-
 ## 【中】首10月1.1萬鼠患投訴較往年嚴重食環署稱涉環境不佳傳媒報道惹關注
 - 類別：鼠患、政府政策及執法；地區：未註明
 - 摘要：首10月1.1萬鼠患投訴較往年嚴重食環署稱涉環境不佳傳媒報道惹關注
@@ -50,6 +43,13 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[東方日報](https://news.google.com/rss/articles/CBMi9AJBVV95cUxNSXVMTWtTOXJVTWp2SHlYMnNLZVZSUnctQS1zb0IwcGZYT2I3YWRVT1dTZm9DWVBWTEx6SmRVQTNqeXNuZkF5N3ZZU0g0dVBCS3ZHTXFfRnY1LXBxQjVodnBnOGVBcnJmb01UNHZ2ZkJrNWw5TFlXSGt3ZFdQOVpYdUtNVVpnbVhSenk1cG5XMjg1aVczRmNWV2VHRGFtRGI1LV9qdFM4ck1rekcyWGZYRVVfMTB5elVZTXNuandrOHhnaVVsLUF0MzgybndreEhCaFBFc0tKQlRXV2pKd2tVaTBQZEU3RHY4NFE0VHd1c0ExazVEVFM5NmJQSk1IS0FZMnhTd3VyRElvTEVLVTJ4VThmNFh2NThYc3I3WkQzY2xsbmFHLWJfT1lTX01td05PLXdEODNKbjhYTFVZYjZCNlVsMWVwQi1jZWpPeGwwTTVtbUVaaU9Wb3MxU1ZzTkc2TWdqaF91R0p5dTBxazZsQWxPekE?oc=5)
+
+## 【低】港鐵屯馬綫驚現老鼠蹤影 車廂內門邊快速竄過（有片）
+- 類別：鼠患；地區：未註明
+- 摘要：港鐵屯馬綫驚現老鼠蹤影 車廂內門邊快速竄過（有片）
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[am730](https://news.google.com/rss/articles/CBMi7gJBVV95cUxOVElsdkdudlBmNUNmRFVyRnUxSTNzdGk4OEVBNFRGejZ4dXJJRl9vLXVFbEx5Q1hsZm9yMk1TWS00ZHhHQjR2a2FQOEN6QnlhcVZpYzE3S0t5emk0cXNObmJ1d0ZkOGNreVl6SzlqQmotanBOSlo4cldtemNhZlRaZk5TWnRPczdLdVRzdWFXTXM1OVNaRk0yVzRzei1IWTQyWDVJT05KWnIxVHdPVy04UGFBeU40OHJrVE14U0o1NllrV3hycWFncEREcUJwSWZ4X05KN0pySXhEVk15T0I2LUN1R2pwMzJYeFJCRDVoZkxSTHlVZUtwNG9SSlJ0MVBOTmJieHIyY2FfLS1SUXc5WFJlX3c1VzA2WmxlZDBBQTBXR0JHWUhpNXdRTWlkY0owWVpOdHAtWFlnSHkycnJVaDBDaEp4MFNzR01aS01iWGtsbzRnbC14UmF1b0c3eWxjS1YzWklXSGk2UlBVVnc?oc=5)
 
 ## 【低】留學美國租房崩潰：天花板掉蟑螂精修圖藏惡臭木屋 速記6大鐵律
 - 類別：蟑螂及室內害蟲；地區：未註明
