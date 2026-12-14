@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T23:14:08.541496+00:00",
+  "generated": "2026-12-14T01:52:57.147004+00:00",
   "count": 122,
   "items": [
     {
@@ -34,8 +34,8 @@
         "鼠患",
         "政府政策及執法"
       ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
+      "priority": "高",
+      "priority_reason": "大鼠戊型肝炎",
       "districts": [
         "東區"
       ],
@@ -162,7 +162,7 @@
         "鼠患"
       ],
       "priority": "高",
-      "priority_reason": "商場",
+      "priority_reason": "大鼠戊型肝炎、商場",
       "districts": [
         "東區"
       ],
@@ -257,7 +257,7 @@
         "政府政策及執法"
       ],
       "priority": "高",
-      "priority_reason": "檢控、消除蟲鼠通知、商場",
+      "priority_reason": "大鼠戊型肝炎、檢控、消除蟲鼠通知",
       "districts": [
         "東區"
       ],
