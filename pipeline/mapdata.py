@@ -16,6 +16,11 @@ RAT_WORDS = ["老鼠", "鼠蹤", "鼠患", "鼠屍", "死鼠", "活鼠", "大鼠
 GOV_WORDS = ["食環署", "食署", "食物環境衞生署", "食物環境衛生署", "衞生署", "衛生署", "民政事務處", "民政處", "政府部門", "跨部門", "環境及生態局", "漁護署"]
 INSPECT_WORDS = ["巡查", "巡視", "巡邏", "排查", "滅鼠行動", "滅鼠工作", "防治鼠患", "鼠患巡查", "聯合行動", "執法行動", "雷霆行動", "天羅行動", "防治措施", "消除蟲鼠通知"]
 EXCLUDE = ["米老鼠", "老鼠仔搵窿捐", "倉鼠", "松鼠", "滑鼠", "機艙老鼠", "老鼠藥尋短", "食老鼠藥"]
+# Lau 指示不上地圖：立法會質詢鼠患、鼠患黑點地圖報道、發現老鼠藥
+MAP_EXCLUDE_PATTERNS = [r"立法會.*鼠", r"鼠患黑點地圖", r"黑點地圖.*鼠", r"老鼠藥", r"鼠藥"]
+
+def map_excluded(title):
+    return any(re.search(pat, title or "") for pat in MAP_EXCLUDE_PATTERNS)
 
 
 def load_json(p, default):
@@ -31,6 +36,8 @@ def item_text(item):
 def classify_type(item):
     """回傳 'inspection'（政府巡查）、'sighting'（發現老鼠/鼠蹤）或 None。"""
     text = item_text(item)
+    if map_excluded(item.get("title", "")):
+        return None
     if any(x in text for x in EXCLUDE) and not any(w in text for w in ["鼠患", "滅鼠", "鼠蹤"]):
         return None
     if not any(w in text for w in RAT_WORDS):
@@ -296,7 +303,7 @@ def update_map_data(published_items, now=None, search=True):
     now = now or datetime.now(timezone.utc)
     cfg = load_json(ROOT / "config/malls.json", {"malls": [], "radius_m": 300, "retention_days": 365})
     prev = load_json(DATA / "map_news.json", {})
-    existing = prev.get("items", [])
+    existing = [e for e in prev.get("items", []) if not map_excluded(e.get("title", ""))]
     for e in existing:
         e.setdefault("scope", "mall"); e.setdefault("location_name", e.get("mall_name"))
     by_key = {e["key"]: e for e in existing if e.get("key")}

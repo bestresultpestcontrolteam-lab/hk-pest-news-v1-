@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T02:40:53.935171+00:00",
+  "generated": "2026-12-14T02:49:37.906479+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -70,17 +70,48 @@
       "lng": 114.25161
     }
   ],
-  "count": 29,
+  "count": 26,
   "hk_stats": {
-    "rat_items": 63,
-    "located_title": 29,
+    "rat_items": 60,
+    "located_title": 26,
     "located_body": 1,
-    "body_tried": 32,
-    "body_ok": 3,
+    "body_tried": 30,
+    "body_ok": 2,
     "unlocated": 27,
     "non_hk": 6
   },
-  "body_checked": [],
+  "body_checked": [
+    "0f259d8db1c5",
+    "2dcadbaa897a",
+    "2e73400f697e",
+    "2f7460178350",
+    "33f4cfd8934b",
+    "4e77db494b4c",
+    "5a8f981ab74d",
+    "6b5234e38b72",
+    "6df6551e2de8",
+    "6e19239669ce",
+    "6f1a150bdad0",
+    "728000505d59",
+    "928710a38405",
+    "95f9525f28b1",
+    "9743ae320122",
+    "97b3b66a16cb",
+    "99cc484dca2b",
+    "a7bf1f4720aa",
+    "a9de2ead58fa",
+    "beb69d8b3423",
+    "c78509534dcb",
+    "ca9edf4b76bc",
+    "d30ff6224587",
+    "d694b01ab80d",
+    "d7ae3bcceeb4",
+    "e3d9f6de0d3e",
+    "e920152911a9",
+    "ec2906ae737d",
+    "f3a7afc3bf2c",
+    "f8274a29e3af"
+  ],
   "items": [
     {
       "key": "hk|cd880fc31d5f|新翠商場",
@@ -433,35 +464,6 @@
       "report_count": 4
     },
     {
-      "key": "hk|c78074faeb8e|油尖旺區",
-      "id": "c78074faeb8e",
-      "type": "inspection",
-      "scope": "hk",
-      "mall_id": null,
-      "mall_name": "油尖旺區",
-      "location_name": "油尖旺區",
-      "lat": 22.311,
-      "lng": 114.171,
-      "matched_keyword": "油尖旺",
-      "located_via": "district",
-      "title": "立法會十八題：追蹤及防治鼠患",
-      "summary": "以下是今日（十一月二十五日）在立法會會議上陳學鋒議員的提問和環境及生態局局長謝展寰的書面答覆︰ 問題： 食物環境衞生署早前公布本年上半年全港整體「無鼠百分比」為96.4%，與去年上半年（96.0%）及下半年（96.1…（共 2 個來源報道）",
-      "date": "2026-11-25T04:00:00+00:00",
-      "media": "政府新聞公報 RSS",
-      "url": "https://www.info.gov.hk/gia/general/202611/25/P2026112400497.htm",
-      "sources": [
-        {
-          "media": "政府新聞公報 RSS",
-          "url": "https://www.info.gov.hk/gia/general/202611/25/P2026112400497.htm"
-        },
-        {
-          "media": "香港政府資訊中心",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fMjhESHdiNmZnWlk4Nlk5UUJkZGNTRzZldDlmS0VWaWRpaTRjOHVyUTBSSlIyRDZQVmNMM24zZWY5bFdNZE5XOWV2LUpsTUlNRWNYVmZnOTNVaGpRZDRSQ2xWcG52YktGS1Vjd3ZyT2ZSQQ?oc=5"
-        }
-      ],
-      "report_count": 1
-    },
-    {
       "key": "hk|8309182d6107|香港仔",
       "id": "8309182d6107",
       "type": "sighting",
@@ -670,56 +672,6 @@
         }
       ],
       "report_count": 2
-    },
-    {
-      "key": "hk|94b8b2668647|馬灣",
-      "id": "94b8b2668647",
-      "type": "sighting",
-      "scope": "hk",
-      "mall_id": null,
-      "mall_name": "馬灣",
-      "location_name": "馬灣",
-      "lat": 22.349,
-      "lng": 114.061,
-      "matched_keyword": "珀麗灣",
-      "located_via": "title",
-      "title": "珀麗灣沙灘現老鼠藥 專家斥危害小童健康 管理處稱已提醒承辦商",
-      "summary": "珀麗灣沙灘現老鼠藥 專家斥危害小童健康 管理處稱已提醒承辦商",
-      "date": "2026-11-17T16:37:06+00:00",
-      "media": "香港01",
-      "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNa0pyZWVjYl9TNl84dlhmMmtEdDRkWlRkRF8xUDdRczd1NjBHVVRtekVBZDlfcjBZY2lpNms0WUdTUjFpZFpXcFlwUTBlLVpoRWtsay1CX0pfRlBSbGV6M3BoRVdLUDRDY0tQRXYyLW15T3VCYjNCTmtiSmFkYk41WUdhLXhwWmVWMnVUbW4wUGRxYjQwWW1yZy10THhmM1h4WTBhQVlpcENLVk1ubG1Sa3lINWhNaVZ4NDhRcGw1Y2tfQlNoYXJXS25leXFxRDljTkgzMUpzRmphV0ttekFCbjZvSmw2ZkFNN3VDVmR6N1c5NUx3MFNMSWpwblZSVzdyeldTMUUyNjQ0eG9UcXdLRFI3a3ZsNE4yLUxxVDdwdzZyR2lmTDVQZ1d2TDAwZU5ZQ2M3MVlQVFdIN1Jqd3VndllIc19VaDN1ZUNIT0RFVjRXNlNsbDFVUFFZVUtXYmhqRUFES1UxQWY0MGZCNXlUak9OUDdmZjdmZEtFZVVhYUtfSUxKMVdSYlpvU1Zza0V3MXN0WDBPVC1JN1p4Ynp6RHh4SnRuUVU0eHkzUVJJQlgwNjlVRmdZZXlyeDljUjRzLVRtZ1VqOGU?oc=5",
-      "sources": [
-        {
-          "media": "香港01",
-          "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNa0pyZWVjYl9TNl84dlhmMmtEdDRkWlRkRF8xUDdRczd1NjBHVVRtekVBZDlfcjBZY2lpNms0WUdTUjFpZFpXcFlwUTBlLVpoRWtsay1CX0pfRlBSbGV6M3BoRVdLUDRDY0tQRXYyLW15T3VCYjNCTmtiSmFkYk41WUdhLXhwWmVWMnVUbW4wUGRxYjQwWW1yZy10THhmM1h4WTBhQVlpcENLVk1ubG1Sa3lINWhNaVZ4NDhRcGw1Y2tfQlNoYXJXS25leXFxRDljTkgzMUpzRmphV0ttekFCbjZvSmw2ZkFNN3VDVmR6N1c5NUx3MFNMSWpwblZSVzdyeldTMUUyNjQ0eG9UcXdLRFI3a3ZsNE4yLUxxVDdwdzZyR2lmTDVQZ1d2TDAwZU5ZQ2M3MVlQVFdIN1Jqd3VndllIc19VaDN1ZUNIT0RFVjRXNlNsbDFVUFFZVUtXYmhqRUFES1UxQWY0MGZCNXlUak9OUDdmZjdmZEtFZVVhYUtfSUxKMVdSYlpvU1Zza0V3MXN0WDBPVC1JN1p4Ynp6RHh4SnRuUVU0eHkzUVJJQlgwNjlVRmdZZXlyeDljUjRzLVRtZ1VqOGU?oc=5"
-        }
-      ],
-      "report_count": 1
-    },
-    {
-      "key": "hk|42005dc74ea7|九龍城區",
-      "id": "42005dc74ea7",
-      "type": "sighting",
-      "scope": "hk",
-      "mall_id": null,
-      "mall_name": "九龍城區",
-      "location_name": "九龍城區",
-      "lat": 22.328,
-      "lng": 114.191,
-      "matched_keyword": "九龍城",
-      "located_via": "title",
-      "title": "全港鼠患黑點地圖上線灣仔16處佔最多九龍城13處居次- 香港",
-      "summary": "全港鼠患黑點地圖上線灣仔16處佔最多九龍城13處居次- 香港",
-      "date": "2026-11-14T07:05:42+00:00",
-      "media": "大公文匯網",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RQ19QSEpYQmxEY0cwSGQxUEdmSVdvTzBQV1lkUzdnSFdxcVdDVE0xV19CTU1qQ3NKS21SSWpKRDlDQXUybDZsUEttQnVfQkh0MWRCY0pVMFlSZm5YUmdmQThtM19HTkZGaGUzbXpmQkg?oc=5",
-      "sources": [
-        {
-          "media": "大公文匯網",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RQ19QSEpYQmxEY0cwSGQxUEdmSVdvTzBQV1lkUzdnSFdxcVdDVE0xV19CTU1qQ3NKS21SSWpKRDlDQXUybDZsUEttQnVfQkh0MWRCY0pVMFlSZm5YUmdmQThtM19HTkZGaGUzbXpmQkg?oc=5"
-        }
-      ],
-      "report_count": 1
     },
     {
       "key": "e61c10efb8c6|olympian-city-1",
