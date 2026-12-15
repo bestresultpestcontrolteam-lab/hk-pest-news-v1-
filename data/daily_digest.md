@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-15）
 
-過去24小時共 16 個事件；高關注 5 個。
+過去24小時共 15 個事件；高關注 4 個。
 
 ## 【高】東區出現人類感染大鼠戊型肝炎個案 食環署展開排查及滅鼠行動
 - 類別：鼠患、政府政策及執法；地區：東區
@@ -16,19 +16,12 @@
 - 狀態：已發布
 - 來源：[i-CABLE](https://news.google.com/rss/articles/CBMi6gJBVV95cUxOTXhtOHFQUTE5OE15ZGVlRDZRZDdDOUhOdHc2bUZlVU5hX003bkF2OVVZV1NmeVBrd1B2TlhmenlNRFl1dnA3bjJtTTVDbnprZmhrWGVoRmE0alUydXNlZ3dZMHlJaHR0czdmQ0dOLWV2QnFuOERfYVBLUTlKQkNHUGgtdHl6Rm5GbndKTTF1alh2ZjVTdC1mVTJLMGo4QXNHUjhXdVZaWW1MU1VnRC1rZ25YNFZmU2Z1ZUhhRUIxakxmV3VNMFRMVHYxMXJLWFZhSDVGNHZSRjhRWWJTcjFseEZKeWR6UlAyaXYyZjI5ODR0VDRualBXSHFGY2FjMmVnTkpPNFZCdmJBa0VTX3ladkRHeWZsNW0zbHBWaWpMN1lZUWVDZGI1NGV0N0NMZG9WQ3pYemtNRDI4WXEwbDFTTkNOVjhQbU5DSFI2T05xUGVWX21TaWtYSkVZZzBNZmpuZ3k3dmEzcDVBUQ?oc=5)
 
-## 【高】港鐵屯馬綫驚現老鼠蹤影 車廂內門邊快速竄過（有片）
-- 類別：鼠患；地區：未註明
-- 摘要：港鐵屯馬綫驚現老鼠蹤影 車廂內門邊快速竄過（有片）
+## 【高】衞生署過去一周錄得兩宗外地傳入登革熱個案 兩人曾到越南
+- 類別：蚊患及病媒疾病、政府政策及執法；地區：未註明
+- 摘要：衞生署過去一周錄得兩宗外地傳入登革熱個案 兩人曾到越南
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
-- 來源：[am730](https://news.google.com/rss/articles/CBMi7gJBVV95cUxOVElsdkdudlBmNUNmRFVyRnUxSTNzdGk4OEVBNFRGejZ4dXJJRl9vLXVFbEx5Q1hsZm9yMk1TWS00ZHhHQjR2a2FQOEN6QnlhcVZpYzE3S0t5emk0cXNObmJ1d0ZkOGNreVl6SzlqQmotanBOSlo4cldtemNhZlRaZk5TWnRPczdLdVRzdWFXTXM1OVNaRk0yVzRzei1IWTQyWDVJT05KWnIxVHdPVy04UGFBeU40OHJrVE14U0o1NllrV3hycWFncEREcUJwSWZ4X05KN0pySXhEVk15T0I2LUN1R2pwMzJYeFJCRDVoZkxSTHlVZUtwNG9SSlJ0MVBOTmJieHIyY2FfLS1SUXc5WFJlX3c1VzA2WmxlZDBBQTBXR0JHWUhpNXdRTWlkY0owWVpOdHAtWFlnSHkycnJVaDBDaEp4MFNzR01aS01iWGtsbzRnbC14UmF1b0c3eWxjS1YzWklXSGk2UlBVVnc?oc=5)
-
-## 【高】食環署於柴灣新翠商場食肆採取防治鼠患措施 提出10宗檢控
-- 類別：鼠患、政府政策及執法；地區：東區
-- 摘要：食環署於柴灣新翠商場食肆採取防治鼠患措施 提出10宗檢控
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[香港電台新聞網](https://news.google.com/rss/articles/CBMib0FVX3lxTE01OVZXb2hONG1HdTRGZ21qOHRkZmlmang4cTl2NkcxZE4yZl83dFQtTjRNWmJOT0NuV2d6VlBJWEVVOXR0aVAtM2hlVGhXcl9XbkVFcVpiRVBEUTc0UDVFalBVMklIOVpXaVUtTFNndw?oc=5)
+- 來源：[香港電台新聞網](https://news.google.com/rss/articles/CBMib0FVX3lxTE9SRXV3R19TakZpbHdJbkZIMHdJM0IzaE1kS1hFclBZSnlVTm4tSXhWcEpEZTc0aWpGRDZxZXRtdDlFVUs2OEJaV1R2TUxOMjAybFpXVDhLa2JXZ3dmcml5MVNFNk5Xa1JZQVhHUnVKaw?oc=5)
 
 ## 【高】高師大登革熱防疫拉警報! 師生怨:噴藥影響上課｜TVBS新聞 @TVBSNEWS01
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -46,10 +39,10 @@
 
 ## 【低】【透視代辦工程 系列之二】舊廈想逃出圍標網 誰知「代辦」變「代慢」 棚網遮天日拖兩年未完工 現鼠患蚊患夜夜驚竊匪
 - 類別：鼠患、蚊患及病媒疾病；地區：未註明
-- 摘要：【透視代辦工程 系列之二】舊廈想逃出圍標網 誰知「代辦」變「代慢」 棚網遮天日拖兩年未完工 現鼠患蚊患夜夜驚竊匪
+- 摘要：【透視代辦工程 系列之二】舊廈想逃出圍標網 誰知「代辦」變「代慢」 棚網遮天日拖兩年未完工 現鼠患蚊患夜夜驚竊匪（共 2 個來源報道）
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
-- 來源：[香港文匯報](https://news.google.com/rss/articles/CBMid0FVX3lxTE1qbU5NZUVzSU9aM2tBck1wZVc5RW9IbVZTR2lpVEh0Q29QS2l5V0hwalBoS0lxX3YwdUJqTXphZjhzd3gtNXVVSk1MeUZIWVhvZjNVS1pISDY3Z3M5NHRSVEd2eXotMF8xOFJCSWJpNHNMOWlFNnhZ?oc=5)
+- 來源：[香港文匯報](https://news.google.com/rss/articles/CBMid0FVX3lxTE1qbU5NZUVzSU9aM2tBck1wZVc5RW9IbVZTR2lpVEh0Q29QS2l5V0hwalBoS0lxX3YwdUJqTXphZjhzd3gtNXVVSk1MeUZIWVhvZjNVS1pISDY3Z3M5NHRSVEd2eXotMF8xOFJCSWJpNHNMOWlFNnhZ?oc=5)；[香港文匯報](https://news.google.com/rss/articles/CBMid0FVX3lxTE1ObzJuMExkaUQ2c0lmcUdwdlMtOWo2VDNJbE1SbVJidTVacXM1NmxIVDgxd0RuUjFyRl83Wjc5anZhOVk1dlo3bjFkdzV4c1NsV1B2cS1wXzJKbFl3a0UtbkdrU3lvaVdqclNWN01xNHRrX0VzODJz?oc=5)
 
 ## 【低】遊日訂房必查！日本即時床蝨地圖繁中介面教學 附入房自保貼士
 - 類別：蟑螂及室內害蟲；地區：未註明
