@@ -30,19 +30,19 @@
 - 狀態：已發布
 - 來源：[香港電台新聞網](https://news.google.com/rss/articles/CBMib0FVX3lxTE9SRXV3R19TakZpbHdJbkZIMHdJM0IzaE1kS1hFclBZSnlVTm4tSXhWcEpEZTc0aWpGRDZxZXRtdDlFVUs2OEJaV1R2TUxOMjAybFpXVDhLa2JXZ3dmcml5MVNFNk5Xa1JZQVhHUnVKaw?oc=5)
 
-## 【中】立法會十八題：追蹤及防治鼠患
-- 類別：鼠患、蚊患及病媒疾病、技術及藥劑、政府政策及執法；地區：灣仔、油尖旺、九龍城
-- 摘要：以下是今日（十一月二十五日）在立法會會議上陳學鋒議員的提問和環境及生態局局長謝展寰的書面答覆︰ 問題： 食物環境衞生署早前公布本年上半年全港整體「無鼠百分比」為96.4%，與去年上半年（96.0%）及下半年（96.1…（共 3 個來源報道）
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202611/25/P2026112400497.htm)；[香港政府資訊中心](https://news.google.com/rss/articles/CBMickFVX3lxTE5fMjhESHdiNmZnWlk4Nlk5UUJkZGNTRzZldDlmS0VWaWRpaTRjOHVyUTBSSlIyRDZQVmNMM24zZWY5bFdNZE5XOWV2LUpsTUlNRWNYVmZnOTNVaGpRZDRSQ2xWcG52YktGS1Vjd3ZyT2ZSQQ?oc=5)；[www.info.gov.hk](https://news.google.com/rss/articles/CBMic0FVX3lxTE11eTFkRDB2TTVaQUV2RlhZU2lPM1E0VEdNSlJCQkhPZXlYY3lmaUJKSzJRQVd3MVRvcjA3R0lmRmRXSGs0RS1TdEwyQ29OeGZRdGYwNlVLVjhxRVNDbkZwM09RMnlPcThBSndlRFViUEVBSWM?oc=5)
-
 ## 【低】【透視代辦工程 系列之二】舊廈想逃出圍標網 誰知「代辦」變「代慢」 棚網遮天日拖兩年未完工 現鼠患蚊患夜夜驚竊匪
 - 類別：鼠患、蚊患及病媒疾病；地區：未註明
 - 摘要：【透視代辦工程 系列之二】舊廈想逃出圍標網 誰知「代辦」變「代慢」 棚網遮天日拖兩年未完工 現鼠患蚊患夜夜驚竊匪（共 2 個來源報道）
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[香港文匯報](https://news.google.com/rss/articles/CBMid0FVX3lxTE1qbU5NZUVzSU9aM2tBck1wZVc5RW9IbVZTR2lpVEh0Q29QS2l5V0hwalBoS0lxX3YwdUJqTXphZjhzd3gtNXVVSk1MeUZIWVhvZjNVS1pISDY3Z3M5NHRSVEd2eXotMF8xOFJCSWJpNHNMOWlFNnhZ?oc=5)；[香港文匯報](https://news.google.com/rss/articles/CBMid0FVX3lxTE1ObzJuMExkaUQ2c0lmcUdwdlMtOWo2VDNJbE1SbVJidTVacXM1NmxIVDgxd0RuUjFyRl83Wjc5anZhOVk1dlo3bjFkdzV4c1NsV1B2cS1wXzJKbFl3a0UtbkdrU3lvaVdqclNWN01xNHRrX0VzODJz?oc=5)
+
+## 【低】鼠患丨食環署:精準打擊文化中心鼠穴 捕逾百隻老鼠
+- 類別：鼠患、政府政策及執法；地區：未註明
+- 摘要：鼠患丨食環署:精準打擊文化中心鼠穴 捕逾百隻老鼠（共 2 個來源報道）
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[信報網站](https://news.google.com/rss/articles/CBMi7AJBVV95cUxNMWN1bC1JU3pWRTRFSGxNSjlFOXVNZVBIZThBaFN6LTRlMkFKM3BjY1BoR2N2V0tmaVZtYlRGM2JhempZa2lkRlRYaDdKYUI4WWpoTHBWSVZ0ZXFuVmlLeFJGeFZzaG4tdXZsVXhGT05yem5XVUtEY3oxY0FxbVh2UHJDakUwWHVlb0NrdVE2QTVOdzB3MWUyYlJkN1BzMGdiSF9fNmd1akN1ZldzOXBxNGh3QTItYXJXWHcyWXg3OFBWeTZYcW5qWm0xTDlGSWw5X25kODhKU0FxY2gzQ3FWRy1heFBySldyUG5VZTVCMi1tU25wTFQ4a1RScFV1SDFVQlpGZ1lOWkZBczRBRThzQ0RfNnJ3eGw5Rk80dzdBM1A3ak5IcWc5dGxQbkwtbVJJVmFVOW5ZMUxfY2I3aHBzRFFzTDVHTnFRQ2ZSZFoyLWNsMngwTm9IbnFobWZ2VG9hZGlqbkpKcXBMWHB2?oc=5)；[香港01](https://news.google.com/rss/articles/CBMitANBVV95cUxPRWlYTEM5TUJDM1dMR3hDb2J4Z2lLQU4zWURmRUJ4UFY5QVRETF95elY0QUZrRmIyQ2tDbTM3V2JXWTdrVllGQjk4TlRXQl81d0ZhMTFoQzZnUUp5SDQ2RVJqOVJ5Zm5ZaHFXS2pUdVEyMEhPSlp6RXVncEVpSk44WVpKUktMMkU1RW9UbU1INzNOcjBqZm1lODRUaEl4VU82T2s0ZkVTdFY1cTcwTFozU0Rsekg4amE3bmsxbHQwN3AxQkVaOG9NMzNYSjlZNDFfcGY5SEpydjF4MVZlQUFaaDhvR0oxZEFubzA4SmhidTVCbzJoNUpYOXQ2RGp5bjdYd3MzQUZVNkRLdzJfSmszMnRWR0JwSEZrd2RSSm9yN2V0RGtuTWFNQ3NoSXVBbWVHdnVfLWZwV2N2MllYckg0aW85R1lGNl94YnZERGx5Sk1jYlk0cFJKZ2ZMaEVkbFk1X2FZMHdDRVY3VFBzSDJCUHhRdHlKRHpOTmxfNEZsOUVtUE1nLWx2MnE2Vk5OR1RyN0NLMTkxT3lhRVpkckF5V2R6a0JiZXFBX3pRTFhYWTIyNFIt?oc=5)
 
 ## 【低】遊日訂房必查！日本即時床蝨地圖繁中介面教學 附入房自保貼士
 - 類別：蟑螂及室內害蟲；地區：未註明
