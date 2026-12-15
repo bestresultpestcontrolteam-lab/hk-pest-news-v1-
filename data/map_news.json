@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T15:47:07.500294+00:00",
+  "generated": "2026-12-15T17:38:36.816582+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -1146,9 +1146,13 @@
         {
           "media": "香港01",
           "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxNNmVCR2t3YXlKb2U4MGJRWURFUDlOTkdzMzdQMkdVQkFPOHVzOW5yWDAtbTF3S1JwdHZXaTdnUTRFODdGWkRQUW1WS0hObnpNdXRMNWNTTEFORU96bHZYYTFOU28yRjJ2YkZfRU9zNkZpZHhxeEFLdHotY3dHWFRJM0x2VjV6ZEN2VV9xa2JhY2NvRzZ3c0VPa01jQmtyVFBXRTQ5OG1nMWxRTG4zZFNwYl9GcGRvaU5jaVdtSWNTMm14M1FjM1oxb1RSSE9nNFp3eHhfd3R4VzR3dXcxQnE2dU9rb2lGcy1DQmZsU2FIQlZhcXozQ3VxOFJIdlRUWmhEZkQ0eTluN2ZFN1ZUeXVzdDZIcmxLRGhGRHBFdGtwclRmcDllVkE2dDVpcmdBYmU2NmZFNGplbWxqMmZhaVRyWWh5UmNCcWN5ajhEM3ZpNFBxZk1GaVhWTjJWeUUxbTZMVFFQUzBjYXU0SkJuN1U5QkRiX1BQcTlpRW5GUzliN2hBYjNmeDJLVTJNX3NvQQ?oc=5"
+        },
+        {
+          "media": "香港01",
+          "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxQeTdmUVdueUcwSjlpLWtEOVZqV1JuUHkzeWdsSlRQcmlkN2hoNjdKSk5QdW42TGl2bTlZd0tEald6MVdFNlY2YlEwUjMwdkFfWDktcjg3akJWVDFQRU1PRzk1dDN6bDl6ZTJ0S29BZFZaeWhOQUhOazE2TVRIWjU2RkR3RnZBRUtGdzRadzQ5RmRkRTVBQUkxNXlsdnE3WEhHckVnUmZ5Y2lON0djZU9keUV2NXJ5c1g3MUp4OTZWNFZKdHpYa2syT0NYSk1TY0gybXBKN0Jpem5mc2N5aEc1Y1BCZWp2MjA4S3VmLVY0SnZfbzlCUkw2ME1CMHV2V2R4cXp4Y2J4cDdsTThSUk9HeE1oVURiazJGU2RXSVYzNmNmaExhUXh0TU1SRzZReDc5ajBaU2JPV2NVX2drUjBSLWMxNzVOV3RTQmV2b0xSLXRKN2hCTHhvdHJCcXlDbXgyTDNyQU9lYTZSMjRiaF9fRXk4Z19RbmUzZndlb00wZnQ4enhIWFFGd1dMODlwWkFBMFk3ck1yMXJUa1Q0b2tRcVh3?oc=5"
         }
       ],
-      "report_count": 4,
+      "report_count": 5,
       "scope": "mall",
       "location_name": "屯門市廣場一期"
     },
@@ -1182,9 +1186,13 @@
         {
           "media": "香港01",
           "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxNNmVCR2t3YXlKb2U4MGJRWURFUDlOTkdzMzdQMkdVQkFPOHVzOW5yWDAtbTF3S1JwdHZXaTdnUTRFODdGWkRQUW1WS0hObnpNdXRMNWNTTEFORU96bHZYYTFOU28yRjJ2YkZfRU9zNkZpZHhxeEFLdHotY3dHWFRJM0x2VjV6ZEN2VV9xa2JhY2NvRzZ3c0VPa01jQmtyVFBXRTQ5OG1nMWxRTG4zZFNwYl9GcGRvaU5jaVdtSWNTMm14M1FjM1oxb1RSSE9nNFp3eHhfd3R4VzR3dXcxQnE2dU9rb2lGcy1DQmZsU2FIQlZhcXozQ3VxOFJIdlRUWmhEZkQ0eTluN2ZFN1ZUeXVzdDZIcmxLRGhGRHBFdGtwclRmcDllVkE2dDVpcmdBYmU2NmZFNGplbWxqMmZhaVRyWWh5UmNCcWN5ajhEM3ZpNFBxZk1GaVhWTjJWeUUxbTZMVFFQUzBjYXU0SkJuN1U5QkRiX1BQcTlpRW5GUzliN2hBYjNmeDJLVTJNX3NvQQ?oc=5"
+        },
+        {
+          "media": "香港01",
+          "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxQeTdmUVdueUcwSjlpLWtEOVZqV1JuUHkzeWdsSlRQcmlkN2hoNjdKSk5QdW42TGl2bTlZd0tEald6MVdFNlY2YlEwUjMwdkFfWDktcjg3akJWVDFQRU1PRzk1dDN6bDl6ZTJ0S29BZFZaeWhOQUhOazE2TVRIWjU2RkR3RnZBRUtGdzRadzQ5RmRkRTVBQUkxNXlsdnE3WEhHckVnUmZ5Y2lON0djZU9keUV2NXJ5c1g3MUp4OTZWNFZKdHpYa2syT0NYSk1TY0gybXBKN0Jpem5mc2N5aEc1Y1BCZWp2MjA4S3VmLVY0SnZfbzlCUkw2ME1CMHV2V2R4cXp4Y2J4cDdsTThSUk9HeE1oVURiazJGU2RXSVYzNmNmaExhUXh0TU1SRzZReDc5ajBaU2JPV2NVX2drUjBSLWMxNzVOV3RTQmV2b0xSLXRKN2hCTHhvdHJCcXlDbXgyTDNyQU9lYTZSMjRiaF9fRXk4Z19RbmUzZndlb00wZnQ4enhIWFFGd1dMODlwWkFBMFk3ck1yMXJUa1Q0b2tRcVh3?oc=5"
         }
       ],
-      "report_count": 4,
+      "report_count": 5,
       "scope": "mall",
       "location_name": "屯門市廣場二期"
     }
