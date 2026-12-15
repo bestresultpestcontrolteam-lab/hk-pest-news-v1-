@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-15）
 
-過去24小時共 14 個事件；高關注 3 個。
+過去24小時共 13 個事件；高關注 3 個。
 
 ## 【高】東區出現人類感染大鼠戊型肝炎個案 食環署展開排查及滅鼠行動
 - 類別：鼠患、政府政策及執法；地區：東區
@@ -9,19 +9,19 @@
 - 狀態：已發布
 - 來源：[TVB](https://news.google.com/rss/articles/CBMilwNBVV95cUxONGlGWHBES1J0UG1sY055eS1ZLXZ2UVRXOHlKU3duV0p0d0t1d1phaDdrYUk2NElUV183TVlHSWlCS2g1U3pCQklOQ1dhRk5RdDZ6a3pWWmdyNnBCQUhrVHhYT0NjWGo3dHF1VnJPVUlyR3h6aldyWjc4M0NOanJYdjR4Y0o3cDVoNGg4S0lUblllY3BGbzNsOUhuTDhqdHlDNGFaOFpkZjVFN0xPRldzaTNrWXZ4RHF2dXZKVzJkWERiX3pBMV8xSnNGTTNXcHR1a1NGaVIwQzhmcmpYcFhuc0FVX2FIOVJqM1FYWXBMZ3dRb0EyWUp6SGVPUW5WZ2ZDQ3ZmeVNrVGI4T1Iyd1VEcTdkc3ZLaEw0SHZ3N2hjcDFGUzEyeUx0NG4wLWJaazc4cFVLazhmLW9qVExQeE45T1RvTVdxWllUd1EtMUNRNVRFZ2J3dkZRUVZhbHdNVUdfOUFsUndYYXJyQmtSTUJHcVBKY05lZnZrZ3ZzemxBZ29DRVVkekg3V242c0NNeHZULW9OeDVjZw?oc=5)；[TVB](https://news.google.com/rss/articles/CBMirwNBVV95cUxPcmRBNU5hWmVGamdYdHY0XzIxS3J6djNZNTY5cGtHSnkwbEw3V1pZaEM3Umotd0t1UjNLcUZldXI2THBfRFpvODk4enBZQ0RjTGcxQ0dFSkxBRlRxdWxjbEVkQk8tMERxMWtUWVhTY0xpV1pkMUFvdTdlSjZCZHBDZkZCWXE4Uk1wLTh3b0ZtVzAtMl9sME12Ync5cGJsN0I3NTZEQmstYmxVV1NnRzg1Rkt4eDhvTXBUQV94clVMOXdWaUU3b3ZNME5meFQxTV9wZGxGVFRxajlUblo2X00tMHE0cU5aM3BURWlzQktMM25SNGE5c1BfaHhkSDM5bzlfSDREMzZYNzVyMUx3TFhqd1RnX2MyenF5NkdQWTdMVFFvVHFVZjJmaERfWHE4VU5UcEZJeTZ2ZzJ3OEZ4b1dlaXl3UGMwazhxTzdpcEpjYVVyZk5GNlpvVFRVTXBPNFdZMDBNWHN3QmZHODVGUUlJekg0RWJ4TVdMMnBTWUkyTDE3endLMktRT0U2QUxUTGRzWHY4UnZLTXYyUF80YXZFU185NzRvYzhVZkd3ZWhsaw?oc=5)
 
+## 【高】港鐵屯馬綫驚現老鼠蹤影 車廂內門邊快速竄過（有片）
+- 類別：鼠患；地區：未註明
+- 摘要：港鐵屯馬綫驚現老鼠蹤影 車廂內門邊快速竄過（有片）
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[am730](https://news.google.com/rss/articles/CBMi7gJBVV95cUxOVElsdkdudlBmNUNmRFVyRnUxSTNzdGk4OEVBNFRGejZ4dXJJRl9vLXVFbEx5Q1hsZm9yMk1TWS00ZHhHQjR2a2FQOEN6QnlhcVZpYzE3S0t5emk0cXNObmJ1d0ZkOGNreVl6SzlqQmotanBOSlo4cldtemNhZlRaZk5TWnRPczdLdVRzdWFXTXM1OVNaRk0yVzRzei1IWTQyWDVJT05KWnIxVHdPVy04UGFBeU40OHJrVE14U0o1NllrV3hycWFncEREcUJwSWZ4X05KN0pySXhEVk15T0I2LUN1R2pwMzJYeFJCRDVoZkxSTHlVZUtwNG9SSlJ0MVBOTmJieHIyY2FfLS1SUXc5WFJlX3c1VzA2WmxlZDBBQTBXR0JHWUhpNXdRTWlkY0owWVpOdHAtWFlnSHkycnJVaDBDaEp4MFNzR01aS01iWGtsbzRnbC14UmF1b0c3eWxjS1YzWklXSGk2UlBVVnc?oc=5)
+
 ## 【高】衞生署過去一周錄得兩宗外地傳入登革熱個案 兩人曾到越南
 - 類別：蚊患及病媒疾病、政府政策及執法；地區：未註明
 - 摘要：衞生署過去一周錄得兩宗外地傳入登革熱個案 兩人曾到越南
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[香港電台新聞網](https://news.google.com/rss/articles/CBMib0FVX3lxTE9SRXV3R19TakZpbHdJbkZIMHdJM0IzaE1kS1hFclBZSnlVTm4tSXhWcEpEZTc0aWpGRDZxZXRtdDlFVUs2OEJaV1R2TUxOMjAybFpXVDhLa2JXZ3dmcml5MVNFNk5Xa1JZQVhHUnVKaw?oc=5)
-
-## 【高】高師大登革熱防疫拉警報! 師生怨:噴藥影響上課｜TVBS新聞 @TVBSNEWS01
-- 類別：蚊患及病媒疾病；地區：未註明
-- 摘要：高師大登革熱防疫拉警報! 師生怨:噴藥影響上課｜TVBS新聞 @TVBSNEWS01
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[TVBS新聞](https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wY0xZM3FiZHNYU3RXTWR6aFFNa2FwZ05WQ0lHWFlSdzZnTkgtZmxlMXM4bTJPWXZUS2dISjZjNHhrMkhrazR5TmhlTi13aFMwb0pwZ25n?oc=5)
 
 ## 【中】立法會十八題：追蹤及防治鼠患
 - 類別：鼠患、蚊患及病媒疾病、技術及藥劑、政府政策及執法；地區：灣仔、油尖旺、九龍城
@@ -43,13 +43,6 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[香港01](https://news.google.com/rss/articles/CBMiqgNBVV95cUxNVjY4TExkUXk2NDdRekxLZXQ0ZllTSXN2Ry1fZ05qT2M4Vjl0azFSTEVNUUU0bElKTHBzX0hpZ19jak4wcF8tX284YklMRmdwWXJaR1B2bWVkOWpRUGtQZlpHVVczaTg0MW5rR2pnYTNCeGFTT2d2anhmVl9HUTRvNE50b0F6ZHdVVks3YnpxdmFheW80Q1A5eTVoYXJKcXFKZDR6Vm9NbXdmeWNYTzBnQmh4X0xNZGZCUXc3VEczTzk1R3I4YVBiVE5BeUZyRXZqY2xEeWNoaERqSHZBd3RzY3J5YjZSdkdUaHQ3VTFIYkNJUF84MmJiWmRWY1B1NWhzRGpZUXVMYmlHWVBNb3h1d0hBcGs5S0pLMUNsOVd0VmxjQkdBSUdhMG9ZNVR2ZUFNb1lKdlQwNEN1NzJIWVJ1d3g4QkpHOEplam1TOHdSY3RuLU0yeTMxVmNWT0laOTEtd29pRmhqZ2l2ZXhDa3lyY0JtOUp3N2c5eWJkV1F1T29URXBmTVNvV2ViQ01DemJRZ0Nxb09UT0s1c2t0Ul9rdDdTZDFER2hiMlE?oc=5)
-
-## 【低】《後會友期》︱張萌廣東食魚生染肝吸蟲 醫生：勿信驅蟲妙招
-- 類別：技術及藥劑；地區：未註明
-- 摘要：《後會友期》︱張萌廣東食魚生染肝吸蟲 醫生：勿信驅蟲妙招
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[星島頭條](https://news.google.com/rss/articles/CBMi9AJBVV95cUxQTzhWUmlZT2RQVGd1OVhGeXJDTVZBT0V3UENHSkRyd2dWZ1pHM2pFQkkzT2drbnpFRXZaZ1BWMnBReXlqR1ZESHRGNmJab09vckFzWk9iMDZZTk0tN2w5QWMwVWZEUWpqS3ptaF9lVFhRRGgwNGFScXluSTQ2Vk1UTC1xVUNHaHE0b3ZGbzAtMHlZTWVNVUh4UTRaWGp6WkVHcFJKYzJqd3pEQURpRXVoY3ZsZXdhN0huWWp3b0lrVDRyYnh6QWlud0JxV1I5N0lhR0dma0h3NmFNczQyUnV5WWJPbTFBMGdIMDJpb3VDUHBnLVZURG9tWWlYajlmNUlIYVNFQk5HVzhXVlhTUEI1amU4a1hkcXhrU0EyMFRtWno4OUVWNnhjMWZhZWlpYk9ZdXpLZ3I3MERMZFphMUtJd21HZkpfYm4wVmZPWGdyOGZRN1dSbC1JUFBWZ09ScTZEVElSNFlsVHVFalMyajU5RW1tZlI?oc=5)
 
 ## 【低】東莞「神級老鼠」夜間「扭蓋」偷零食 網民：送牠上學｜有片
 - 類別：鼠患；地區：未註明
