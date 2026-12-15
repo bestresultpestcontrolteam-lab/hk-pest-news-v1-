@@ -52,8 +52,8 @@
       "鼠患"
     ],
     "districts": [],
-    "priority": "低",
-    "priority_reason": "一般資訊",
+    "priority": "高",
+    "priority_reason": "嚴重鼠患",
     "summary": "一線搜查｜綠置居宏緻苑入伙兩月爆嚴重鼠患 專家揭毗鄰工地、環保斗成兩大元兇",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
@@ -88,7 +88,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-14T23:32:53.357458+00:00"
+    "updated": "2026-12-15T01:50:48.901779+00:00"
   },
   {
     "id": "b81806d52107",
@@ -145,8 +145,8 @@
       "鼠患"
     ],
     "districts": [],
-    "priority": "低",
-    "priority_reason": "一般資訊",
+    "priority": "高",
+    "priority_reason": "公共交通工具現鼠蹤",
     "summary": "港鐵屯馬綫驚現老鼠蹤影 車廂內門邊快速竄過（有片）",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
@@ -221,7 +221,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-14T23:32:53.357458+00:00"
+    "updated": "2026-12-15T01:50:48.901779+00:00"
   },
   {
     "id": "cd880fc31d5f",
@@ -436,7 +436,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-14T23:32:53.357458+00:00"
+    "updated": "2026-12-15T01:50:48.901779+00:00"
   },
   {
     "id": "65ff325d2f3f",
@@ -626,7 +626,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-14T23:32:53.357458+00:00"
+    "updated": "2026-12-15T01:50:48.901779+00:00"
   },
   {
     "id": "f9db177b0445",
@@ -1434,7 +1434,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-14T23:32:53.357458+00:00"
+    "updated": "2026-12-15T01:50:48.901779+00:00"
   },
   {
     "id": "00b1ce7bbeee",
@@ -1528,7 +1528,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-14T23:32:53.357458+00:00"
+    "updated": "2026-12-15T01:50:48.901779+00:00"
   },
   {
     "id": "0165a10a6a49",
@@ -2158,7 +2158,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-14T23:32:53.357458+00:00"
+    "updated": "2026-12-15T01:50:48.901779+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -2713,8 +2713,8 @@
       "油尖旺",
       "九龍城"
     ],
-    "priority": "高",
-    "priority_reason": "商場、食肆、街市",
+    "priority": "中",
+    "priority_reason": "指數、巡查、防治",
     "summary": "以下是今日（十一月二十五日）在立法會會議上陳學鋒議員的提問和環境及生態局局長謝展寰的書面答覆︰ 問題： 食物環境衞生署早前公布本年上半年全港整體「無鼠百分比」為96.4%，與去年上半年（96.0%）及下半年（96.1…（共 3 個來源報道）",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
@@ -3767,8 +3767,8 @@
     "districts": [
       "油尖旺"
     ],
-    "priority": "低",
-    "priority_reason": "一般資訊",
+    "priority": "高",
+    "priority_reason": "公共交通工具現鼠蹤",
     "summary": "港鐵尖沙咀站扶手電梯旁發現老鼠 網民關注車站衛生情況",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",

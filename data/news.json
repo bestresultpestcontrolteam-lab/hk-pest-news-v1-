@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T23:32:53.357458+00:00",
+  "generated": "2026-12-15T01:50:48.901779+00:00",
   "count": 124,
   "items": [
     {
@@ -399,7 +399,7 @@
         "政府政策及執法"
       ],
       "priority": "高",
-      "priority_reason": "大鼠戊型肝炎",
+      "priority_reason": "大鼠戊型肝炎、檢控、消除蟲鼠通知",
       "districts": [
         "東區"
       ],
@@ -548,7 +548,7 @@
         "政府政策及執法"
       ],
       "priority": "高",
-      "priority_reason": "登革熱、基孔肯雅熱",
+      "priority_reason": "登革熱、基孔肯雅熱、本地個案",
       "districts": [],
       "first_seen": "2026-12-11T09:30:00+00:00",
       "tier": "official",
@@ -648,8 +648,8 @@
         "技術及藥劑",
         "政府政策及執法"
       ],
-      "priority": "中",
-      "priority_reason": "指數",
+      "priority": "高",
+      "priority_reason": "登革熱、基孔肯雅熱、學校",
       "districts": [],
       "first_seen": "2026-12-10T09:00:00+00:00",
       "tier": "official",
@@ -709,8 +709,8 @@
         "技術及藥劑",
         "政府政策及執法"
       ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
+      "priority": "中",
+      "priority_reason": "警告、提醒、清潔",
       "districts": [],
       "first_seen": "2026-12-09T04:45:00+00:00",
       "tier": "official",
@@ -904,7 +904,7 @@
         "政府政策及執法"
       ],
       "priority": "高",
-      "priority_reason": "登革熱、基孔肯雅熱",
+      "priority_reason": "登革熱、基孔肯雅熱、本地個案",
       "districts": [],
       "first_seen": "2026-12-04T09:30:00+00:00",
       "tier": "official",
@@ -1015,8 +1015,8 @@
         "鼠患",
         "政府政策及執法"
       ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
+      "priority": "中",
+      "priority_reason": "防治、清潔",
       "districts": [],
       "first_seen": "2026-12-02T10:45:00+00:00",
       "tier": "official",
@@ -1256,8 +1256,8 @@
         "技術及藥劑",
         "政府政策及執法"
       ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
+      "priority": "中",
+      "priority_reason": "提醒",
       "districts": [],
       "first_seen": "2026-11-30T07:00:00+00:00",
       "tier": "official",
@@ -1550,7 +1550,7 @@
         "政府政策及執法"
       ],
       "priority": "高",
-      "priority_reason": "登革熱、基孔肯雅熱",
+      "priority_reason": "登革熱、基孔肯雅熱、本地個案",
       "districts": [],
       "first_seen": "2026-11-27T09:30:00+00:00",
       "tier": "official",
@@ -2104,7 +2104,7 @@
         "政府政策及執法"
       ],
       "priority": "中",
-      "priority_reason": "防治",
+      "priority_reason": "指數、巡查、防治",
       "districts": [
         "灣仔",
         "油尖旺",
@@ -2351,8 +2351,8 @@
         "蚊患及病媒疾病",
         "政府政策及執法"
       ],
-      "priority": "中",
-      "priority_reason": "防治",
+      "priority": "高",
+      "priority_reason": "登革熱、基孔肯雅熱、醫院",
       "districts": [],
       "first_seen": "2026-11-24T11:30:00+00:00",
       "tier": "official",
@@ -2792,8 +2792,8 @@
         "鼠患",
         "政府政策及執法"
       ],
-      "priority": "中",
-      "priority_reason": "巡查",
+      "priority": "高",
+      "priority_reason": "檢控、消除蟲鼠通知、商場",
       "districts": [
         "油尖旺",
         "九龍城",
@@ -2909,7 +2909,7 @@
         "政府政策及執法"
       ],
       "priority": "高",
-      "priority_reason": "登革熱、基孔肯雅熱",
+      "priority_reason": "登革熱、基孔肯雅熱、本地個案",
       "districts": [],
       "first_seen": "2026-11-20T09:45:00+00:00",
       "tier": "official",
@@ -3019,8 +3019,8 @@
         "技術及藥劑",
         "政府政策及執法"
       ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
+      "priority": "中",
+      "priority_reason": "警告、提醒、清潔",
       "districts": [],
       "first_seen": "2026-11-20T03:18:06+00:00",
       "tier": "official",
@@ -3226,8 +3226,8 @@
         "鼠患",
         "政府政策及執法"
       ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
+      "priority": "高",
+      "priority_reason": "鼠疫、醫院、爆發",
       "districts": [
         "南區"
       ],

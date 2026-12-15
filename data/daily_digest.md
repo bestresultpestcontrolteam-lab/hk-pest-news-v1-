@@ -1,13 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-15）
 
-過去24小時共 16 個事件；高關注 4 個。
-
-## 【高】立法會十八題：追蹤及防治鼠患
-- 類別：鼠患、蚊患及病媒疾病、技術及藥劑、政府政策及執法；地區：灣仔、油尖旺、九龍城
-- 摘要：以下是今日（十一月二十五日）在立法會會議上陳學鋒議員的提問和環境及生態局局長謝展寰的書面答覆︰ 問題： 食物環境衞生署早前公布本年上半年全港整體「無鼠百分比」為96.4%，與去年上半年（96.0%）及下半年（96.1…（共 3 個來源報道）
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202611/25/P2026112400497.htm)；[香港政府資訊中心](https://news.google.com/rss/articles/CBMickFVX3lxTE5fMjhESHdiNmZnWlk4Nlk5UUJkZGNTRzZldDlmS0VWaWRpaTRjOHVyUTBSSlIyRDZQVmNMM24zZWY5bFdNZE5XOWV2LUpsTUlNRWNYVmZnOTNVaGpRZDRSQ2xWcG52YktGS1Vjd3ZyT2ZSQQ?oc=5)；[www.info.gov.hk](https://news.google.com/rss/articles/CBMic0FVX3lxTE11eTFkRDB2TTVaQUV2RlhZU2lPM1E0VEdNSlJCQkhPZXlYY3lmaUJKSzJRQVd3MVRvcjA3R0lmRmRXSGs0RS1TdEwyQ29OeGZRdGYwNlVLVjhxRVNDbkZwM09RMnlPcThBSndlRFViUEVBSWM?oc=5)
+過去24小時共 16 個事件；高關注 5 個。
 
 ## 【高】東區出現人類感染大鼠戊型肝炎個案 食環署展開排查及滅鼠行動
 - 類別：鼠患、政府政策及執法；地區：東區
@@ -15,6 +8,20 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[TVB](https://news.google.com/rss/articles/CBMilwNBVV95cUxONGlGWHBES1J0UG1sY055eS1ZLXZ2UVRXOHlKU3duV0p0d0t1d1phaDdrYUk2NElUV183TVlHSWlCS2g1U3pCQklOQ1dhRk5RdDZ6a3pWWmdyNnBCQUhrVHhYT0NjWGo3dHF1VnJPVUlyR3h6aldyWjc4M0NOanJYdjR4Y0o3cDVoNGg4S0lUblllY3BGbzNsOUhuTDhqdHlDNGFaOFpkZjVFN0xPRldzaTNrWXZ4RHF2dXZKVzJkWERiX3pBMV8xSnNGTTNXcHR1a1NGaVIwQzhmcmpYcFhuc0FVX2FIOVJqM1FYWXBMZ3dRb0EyWUp6SGVPUW5WZ2ZDQ3ZmeVNrVGI4T1Iyd1VEcTdkc3ZLaEw0SHZ3N2hjcDFGUzEyeUx0NG4wLWJaazc4cFVLazhmLW9qVExQeE45T1RvTVdxWllUd1EtMUNRNVRFZ2J3dkZRUVZhbHdNVUdfOUFsUndYYXJyQmtSTUJHcVBKY05lZnZrZ3ZzemxBZ29DRVVkekg3V242c0NNeHZULW9OeDVjZw?oc=5)；[TVB](https://news.google.com/rss/articles/CBMirwNBVV95cUxPcmRBNU5hWmVGamdYdHY0XzIxS3J6djNZNTY5cGtHSnkwbEw3V1pZaEM3Umotd0t1UjNLcUZldXI2THBfRFpvODk4enBZQ0RjTGcxQ0dFSkxBRlRxdWxjbEVkQk8tMERxMWtUWVhTY0xpV1pkMUFvdTdlSjZCZHBDZkZCWXE4Uk1wLTh3b0ZtVzAtMl9sME12Ync5cGJsN0I3NTZEQmstYmxVV1NnRzg1Rkt4eDhvTXBUQV94clVMOXdWaUU3b3ZNME5meFQxTV9wZGxGVFRxajlUblo2X00tMHE0cU5aM3BURWlzQktMM25SNGE5c1BfaHhkSDM5bzlfSDREMzZYNzVyMUx3TFhqd1RnX2MyenF5NkdQWTdMVFFvVHFVZjJmaERfWHE4VU5UcEZJeTZ2ZzJ3OEZ4b1dlaXl3UGMwazhxTzdpcEpjYVVyZk5GNlpvVFRVTXBPNFdZMDBNWHN3QmZHODVGUUlJekg0RWJ4TVdMMnBTWUkyTDE3endLMktRT0U2QUxUTGRzWHY4UnZLTXYyUF80YXZFU185NzRvYzhVZkd3ZWhsaw?oc=5)
+
+## 【高】一線搜查｜綠置居宏緻苑入伙兩月爆嚴重鼠患 專家揭毗鄰工地、環保斗成兩大元兇
+- 類別：鼠患；地區：未註明
+- 摘要：一線搜查｜綠置居宏緻苑入伙兩月爆嚴重鼠患 專家揭毗鄰工地、環保斗成兩大元兇
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[i-CABLE](https://news.google.com/rss/articles/CBMi6gJBVV95cUxOTXhtOHFQUTE5OE15ZGVlRDZRZDdDOUhOdHc2bUZlVU5hX003bkF2OVVZV1NmeVBrd1B2TlhmenlNRFl1dnA3bjJtTTVDbnprZmhrWGVoRmE0alUydXNlZ3dZMHlJaHR0czdmQ0dOLWV2QnFuOERfYVBLUTlKQkNHUGgtdHl6Rm5GbndKTTF1alh2ZjVTdC1mVTJLMGo4QXNHUjhXdVZaWW1MU1VnRC1rZ25YNFZmU2Z1ZUhhRUIxakxmV3VNMFRMVHYxMXJLWFZhSDVGNHZSRjhRWWJTcjFseEZKeWR6UlAyaXYyZjI5ODR0VDRualBXSHFGY2FjMmVnTkpPNFZCdmJBa0VTX3ladkRHeWZsNW0zbHBWaWpMN1lZUWVDZGI1NGV0N0NMZG9WQ3pYemtNRDI4WXEwbDFTTkNOVjhQbU5DSFI2T05xUGVWX21TaWtYSkVZZzBNZmpuZ3k3dmEzcDVBUQ?oc=5)
+
+## 【高】港鐵屯馬綫驚現老鼠蹤影 車廂內門邊快速竄過（有片）
+- 類別：鼠患；地區：未註明
+- 摘要：港鐵屯馬綫驚現老鼠蹤影 車廂內門邊快速竄過（有片）
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[am730](https://news.google.com/rss/articles/CBMi7gJBVV95cUxOVElsdkdudlBmNUNmRFVyRnUxSTNzdGk4OEVBNFRGejZ4dXJJRl9vLXVFbEx5Q1hsZm9yMk1TWS00ZHhHQjR2a2FQOEN6QnlhcVZpYzE3S0t5emk0cXNObmJ1d0ZkOGNreVl6SzlqQmotanBOSlo4cldtemNhZlRaZk5TWnRPczdLdVRzdWFXTXM1OVNaRk0yVzRzei1IWTQyWDVJT05KWnIxVHdPVy04UGFBeU40OHJrVE14U0o1NllrV3hycWFncEREcUJwSWZ4X05KN0pySXhEVk15T0I2LUN1R2pwMzJYeFJCRDVoZkxSTHlVZUtwNG9SSlJ0MVBOTmJieHIyY2FfLS1SUXc5WFJlX3c1VzA2WmxlZDBBQTBXR0JHWUhpNXdRTWlkY0owWVpOdHAtWFlnSHkycnJVaDBDaEp4MFNzR01aS01iWGtsbzRnbC14UmF1b0c3eWxjS1YzWklXSGk2UlBVVnc?oc=5)
 
 ## 【高】食環署於柴灣新翠商場食肆採取防治鼠患措施 提出10宗檢控
 - 類別：鼠患、政府政策及執法；地區：東區
@@ -30,19 +37,19 @@
 - 狀態：已發布
 - 來源：[TVBS新聞](https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wY0xZM3FiZHNYU3RXTWR6aFFNa2FwZ05WQ0lHWFlSdzZnTkgtZmxlMXM4bTJPWXZUS2dISjZjNHhrMkhrazR5TmhlTi13aFMwb0pwZ25n?oc=5)
 
+## 【中】立法會十八題：追蹤及防治鼠患
+- 類別：鼠患、蚊患及病媒疾病、技術及藥劑、政府政策及執法；地區：灣仔、油尖旺、九龍城
+- 摘要：以下是今日（十一月二十五日）在立法會會議上陳學鋒議員的提問和環境及生態局局長謝展寰的書面答覆︰ 問題： 食物環境衞生署早前公布本年上半年全港整體「無鼠百分比」為96.4%，與去年上半年（96.0%）及下半年（96.1…（共 3 個來源報道）
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202611/25/P2026112400497.htm)；[香港政府資訊中心](https://news.google.com/rss/articles/CBMickFVX3lxTE5fMjhESHdiNmZnWlk4Nlk5UUJkZGNTRzZldDlmS0VWaWRpaTRjOHVyUTBSSlIyRDZQVmNMM24zZWY5bFdNZE5XOWV2LUpsTUlNRWNYVmZnOTNVaGpRZDRSQ2xWcG52YktGS1Vjd3ZyT2ZSQQ?oc=5)；[www.info.gov.hk](https://news.google.com/rss/articles/CBMic0FVX3lxTE11eTFkRDB2TTVaQUV2RlhZU2lPM1E0VEdNSlJCQkhPZXlYY3lmaUJKSzJRQVd3MVRvcjA3R0lmRmRXSGs0RS1TdEwyQ29OeGZRdGYwNlVLVjhxRVNDbkZwM09RMnlPcThBSndlRFViUEVBSWM?oc=5)
+
 ## 【低】【透視代辦工程 系列之二】舊廈想逃出圍標網 誰知「代辦」變「代慢」 棚網遮天日拖兩年未完工 現鼠患蚊患夜夜驚竊匪
 - 類別：鼠患、蚊患及病媒疾病；地區：未註明
 - 摘要：【透視代辦工程 系列之二】舊廈想逃出圍標網 誰知「代辦」變「代慢」 棚網遮天日拖兩年未完工 現鼠患蚊患夜夜驚竊匪
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[香港文匯報](https://news.google.com/rss/articles/CBMid0FVX3lxTE1qbU5NZUVzSU9aM2tBck1wZVc5RW9IbVZTR2lpVEh0Q29QS2l5V0hwalBoS0lxX3YwdUJqTXphZjhzd3gtNXVVSk1MeUZIWVhvZjNVS1pISDY3Z3M5NHRSVEd2eXotMF8xOFJCSWJpNHNMOWlFNnhZ?oc=5)
-
-## 【低】一線搜查｜綠置居宏緻苑入伙兩月爆嚴重鼠患 專家揭毗鄰工地、環保斗成兩大元兇
-- 類別：鼠患；地區：未註明
-- 摘要：一線搜查｜綠置居宏緻苑入伙兩月爆嚴重鼠患 專家揭毗鄰工地、環保斗成兩大元兇
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[i-CABLE](https://news.google.com/rss/articles/CBMi6gJBVV95cUxOTXhtOHFQUTE5OE15ZGVlRDZRZDdDOUhOdHc2bUZlVU5hX003bkF2OVVZV1NmeVBrd1B2TlhmenlNRFl1dnA3bjJtTTVDbnprZmhrWGVoRmE0alUydXNlZ3dZMHlJaHR0czdmQ0dOLWV2QnFuOERfYVBLUTlKQkNHUGgtdHl6Rm5GbndKTTF1alh2ZjVTdC1mVTJLMGo4QXNHUjhXdVZaWW1MU1VnRC1rZ25YNFZmU2Z1ZUhhRUIxakxmV3VNMFRMVHYxMXJLWFZhSDVGNHZSRjhRWWJTcjFseEZKeWR6UlAyaXYyZjI5ODR0VDRualBXSHFGY2FjMmVnTkpPNFZCdmJBa0VTX3ladkRHeWZsNW0zbHBWaWpMN1lZUWVDZGI1NGV0N0NMZG9WQ3pYemtNRDI4WXEwbDFTTkNOVjhQbU5DSFI2T05xUGVWX21TaWtYSkVZZzBNZmpuZ3k3dmEzcDVBUQ?oc=5)
 
 ## 【低】遊日訂房必查！日本即時床蝨地圖繁中介面教學 附入房自保貼士
 - 類別：蟑螂及室內害蟲；地區：未註明
@@ -57,13 +64,6 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/14/P2026121400247.htm)
-
-## 【低】港鐵屯馬綫驚現老鼠蹤影 車廂內門邊快速竄過（有片）
-- 類別：鼠患；地區：未註明
-- 摘要：港鐵屯馬綫驚現老鼠蹤影 車廂內門邊快速竄過（有片）
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[am730](https://news.google.com/rss/articles/CBMi7gJBVV95cUxOVElsdkdudlBmNUNmRFVyRnUxSTNzdGk4OEVBNFRGejZ4dXJJRl9vLXVFbEx5Q1hsZm9yMk1TWS00ZHhHQjR2a2FQOEN6QnlhcVZpYzE3S0t5emk0cXNObmJ1d0ZkOGNreVl6SzlqQmotanBOSlo4cldtemNhZlRaZk5TWnRPczdLdVRzdWFXTXM1OVNaRk0yVzRzei1IWTQyWDVJT05KWnIxVHdPVy04UGFBeU40OHJrVE14U0o1NllrV3hycWFncEREcUJwSWZ4X05KN0pySXhEVk15T0I2LUN1R2pwMzJYeFJCRDVoZkxSTHlVZUtwNG9SSlJ0MVBOTmJieHIyY2FfLS1SUXc5WFJlX3c1VzA2WmxlZDBBQTBXR0JHWUhpNXdRTWlkY0owWVpOdHAtWFlnSHkycnJVaDBDaEp4MFNzR01aS01iWGtsbzRnbC14UmF1b0c3eWxjS1YzWklXSGk2UlBVVnc?oc=5)
 
 ## 【低】《後會友期》︱張萌廣東食魚生染肝吸蟲 醫生：勿信驅蟲妙招
 - 類別：技術及藥劑；地區：未註明
