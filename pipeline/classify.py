@@ -45,6 +45,12 @@ def classify(item, rules):
     venue = {"商場","食肆","酒樓","街市","熟食","屋苑","學校","醫院"}
     if high and all(w in venue for w in high) and not _hits(item["title"], ["老鼠","鼠蹤","鼠患","鼠屍","蟑螂","曱甴","蚊患","蟲患","白蟻","登革熱","基孔肯雅"]):
         high = []
+    # 立法會質詢類不列高優先（Lau 指示）
+    if "立法會" in item["title"] and _hits(item["title"], ["鼠"]):
+        high = []
+    # 公共交通工具現鼠蹤列高優先
+    if _hits(item["title"], ["港鐵","車廂","巴士","小巴","電車","渡輪"]) and _hits(item["title"], ["老鼠","鼠蹤","鼠患","鼠屍"]):
+        high = high or ["公共交通工具現鼠蹤"]
     med = _hits(text, rules["medium_priority_keywords"])
     if high:
         item["priority"], item["priority_reason"] = "高", "、".join(high[:3])
