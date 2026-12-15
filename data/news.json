@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T03:49:37.184076+00:00",
-  "count": 124,
+  "generated": "2026-12-15T05:53:55.836727+00:00",
+  "count": 125,
   "items": [
     {
       "id": "42f67783577c",
@@ -3247,6 +3247,29 @@
           "media": "政府新聞公報 RSS",
           "published": "2026-11-17T11:55:00+00:00",
           "tier": "official"
+        }
+      ]
+    },
+    {
+      "id": "6ade5f94eae8",
+      "title": "影音／殯葬蟑螂「搶先到場」內幕曝！駭客架AI系統竊消防救護資訊",
+      "summary": "影音／殯葬蟑螂「搶先到場」內幕曝！駭客架AI系統竊消防救護資訊",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蟑螂及室內害蟲"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-11-16T08:00:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "影音／殯葬蟑螂「搶先到場」內幕曝！駭客架AI系統竊消防救護資訊",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ieE1qbG5aSGdJbVhxZW96TVYtdEMyN0Rfc0NOQS1ZNU5vOGkyYnZjSlo4cTljOE05Z0xXcXM2Qi1LT1l1OUVIellQdFJyc1U?oc=5",
+          "media": "TVBS新聞",
+          "published": "2026-11-16T08:00:00+00:00",
+          "tier": "media"
         }
       ]
     },

@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-15）
 
-過去24小時共 15 個事件；高關注 4 個。
+過去24小時共 16 個事件；高關注 4 個。
 
 ## 【高】東區出現人類感染大鼠戊型肝炎個案 食環署展開排查及滅鼠行動
 - 類別：鼠患、政府政策及執法；地區：東區
@@ -106,3 +106,10 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[TVB](https://news.google.com/rss/articles/CBMi8wJBVV95cUxQZnFVamlvMlk5R3BwU3Rnd2FRSHlvRWJPdkxIeXRMR2pPNlVNeFpDOFl3V25SaURnWVVudDdiaHhoM2dTWE1nYzJvN2FtZkVoMEtBSTRON21UeWdNUWxxclRmb3NOWUFwdVZOZ0NZQ01KbjBGRWVZSzkyTXpjN2tfMS0zczZwZkk5TTdwb01uQW1kcjFJREoyMWI2ZkJaTEZ3LVJfcC1QY1RRQjY1UFczeWQ4cWJvT0NzbFlsMW5wUUdOYkNsU2dVME5neVJUb202Vko4NVZMWDFfMnhVR2piN2lEYjNGbE05aVAzVXBZbUZPMF80UlBfRzdPNkphUVV4M3VQX3Y4X1h3X05yczR5V0U1QVFxWlVLR2tUdmNHcXZKQWV5MUF4Q2pQRFJOQWtoSV8zS3ZqdF9hQWZONGdWVm9la2VsbUFocVB5dURzbFloUE14QVhtSjlYSEhMYW13dDRNb2JoeEo2V21WOWNNOWxJZw?oc=5)
+
+## 【低】影音／殯葬蟑螂「搶先到場」內幕曝！駭客架AI系統竊消防救護資訊
+- 類別：蟑螂及室內害蟲；地區：未註明
+- 摘要：影音／殯葬蟑螂「搶先到場」內幕曝！駭客架AI系統竊消防救護資訊
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[TVBS新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ieE1qbG5aSGdJbVhxZW96TVYtdEMyN0Rfc0NOQS1ZNU5vOGkyYnZjSlo4cTljOE05Z0xXcXM2Qi1LT1l1OUVIellQdFJyc1U?oc=5)

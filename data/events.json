@@ -95,7 +95,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-15T03:49:37.184076+00:00"
+    "updated": "2026-12-15T05:53:55.836727+00:00"
   },
   {
     "id": "b81806d52107",
@@ -633,7 +633,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-15T03:49:37.184076+00:00"
+    "updated": "2026-12-15T05:53:55.836727+00:00"
   },
   {
     "id": "f9db177b0445",
@@ -1441,7 +1441,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-15T03:49:37.184076+00:00"
+    "updated": "2026-12-15T05:53:55.836727+00:00"
   },
   {
     "id": "00b1ce7bbeee",
@@ -1535,7 +1535,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-15T03:49:37.184076+00:00"
+    "updated": "2026-12-15T05:53:55.836727+00:00"
   },
   {
     "id": "0165a10a6a49",
@@ -2165,7 +2165,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-15T03:49:37.184076+00:00"
+    "updated": "2026-12-15T05:53:55.836727+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -4191,6 +4191,36 @@
     "summary_method": "rule",
     "status": "excluded",
     "updated": "2026-11-17T04:19:26.018317+00:00"
+  },
+  {
+    "id": "6ade5f94eae8",
+    "title": "影音／殯葬蟑螂「搶先到場」內幕曝！駭客架AI系統竊消防救護資訊",
+    "description": "",
+    "first_seen": "2026-11-16T08:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "影音／殯葬蟑螂「搶先到場」內幕曝！駭客架AI系統竊消防救護資訊",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ieE1qbG5aSGdJbVhxZW96TVYtdEMyN0Rfc0NOQS1ZNU5vOGkyYnZjSlo4cTljOE05Z0xXcXM2Qi1LT1l1OUVIellQdFJyc1U?oc=5",
+        "media": "TVBS新聞",
+        "published": "2026-11-16T08:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": "蟑螂及室內害蟲",
+    "categories": [
+      "蟑螂及室內害蟲"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "影音／殯葬蟑螂「搶先到場」內幕曝！駭客架AI系統竊消防救護資訊",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-15T05:53:55.836727+00:00"
   },
   {
     "id": "2dbd3e52f9a0",
