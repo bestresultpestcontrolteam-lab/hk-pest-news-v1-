@@ -1,5 +1,35 @@
 [
   {
+    "id": "af36b2b372b5",
+    "title": "安徽婦因瑣事怨恨鄰居 煮食油「摻老鼠藥」致1死1傷 終判囚10年",
+    "description": "",
+    "first_seen": "2026-12-16T07:02:30+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "安徽婦因瑣事怨恨鄰居 煮食油「摻老鼠藥」致1死1傷 終判囚10年",
+        "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxOUE9PVXhtRnhDUHJvSnJtODVoYVM5bVdNbm5PUlRVcGJ5RlBDNHZLbHEtMU82VmVvVFlZUlZ0cE1MR29VbmhFdlduNXUyajZzb3F3a3JzVDIzZk1BS1NjbGhhZ2xDTXZldjNwcWZZQXF5Y092bS1zcl9Fdy1NVFgyMF9yNmNZWnJXVHRoYUR6VkxPcGpoYWtteTdXbHZzaU1RUnhMeU01SGpyQ0taaUhpeVh0OGdobEFUWVhvZHNNZm9JLU5kSHFHU2hVbEpCcHRWQjh4bUZVZVZhX0lZdVgzTnBUbGdZTXNBdDVoNDFCSVBIb29lUjJ4cWM4dW0zbXo1V3RSWU5DYW1NR3RScUx4bEJTVExyQzBzMUlrNVViRHhWLWI4alhHOFRiNW01YTQ2VXd4YzFJTmRnYUlWLWtRQnprWlY3ZDZHNGNqUC1iQy1aZllRYlhoZEJIdFJNeVJicFBzcmZVMWI4bnJPYVp3V2oxem9reEM4WEUtSjY5bXppRkVnSTJUNml1YlRFNWZJU2tMR3IzQ1E4MzFESEpZdQ?oc=5",
+        "media": "香港01",
+        "published": "2026-12-16T07:02:30+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 6,
+    "topic": null,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "安徽婦因瑣事怨恨鄰居 煮食油「摻老鼠藥」致1死1傷 終判囚10年",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-16T14:57:43.680352+00:00"
+  },
+  {
     "id": "48b443ed6710",
     "title": "九龍城廣場附近驚現群鼠 貼主 ： 人生第一次見到咁大堆鼠",
     "description": "",
@@ -29,7 +59,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-16T13:03:47.747289+00:00"
+    "updated": "2026-12-16T14:57:43.680352+00:00"
   },
   {
     "id": "25a64cdbb0bd",
@@ -143,7 +173,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-16T13:03:47.747289+00:00"
+    "updated": "2026-12-16T14:57:43.680352+00:00"
   },
   {
     "id": "23a36fe86c23",
@@ -203,7 +233,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-16T13:03:47.747289+00:00"
+    "updated": "2026-12-16T14:57:43.680352+00:00"
   },
   {
     "id": "b81806d52107",
@@ -266,7 +296,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-16T01:23:10.006415+00:00"
+    "updated": "2026-12-16T14:57:43.680352+00:00"
   },
   {
     "id": "dc269afa9db6",
@@ -404,7 +434,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-16T13:03:47.747289+00:00"
+    "updated": "2026-12-16T14:57:43.680352+00:00"
   },
   {
     "id": "2dbceb6ceaa7",
@@ -687,7 +717,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-16T13:03:47.747289+00:00"
+    "updated": "2026-12-16T14:57:43.680352+00:00"
   },
   {
     "id": "0733c954a339",
@@ -841,7 +871,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-16T13:03:47.747289+00:00"
+    "updated": "2026-12-16T14:57:43.680352+00:00"
   },
   {
     "id": "413f7a0814cb",
@@ -1818,7 +1848,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-16T13:03:47.747289+00:00"
+    "updated": "2026-12-16T14:57:43.680352+00:00"
   },
   {
     "id": "00b1ce7bbeee",
@@ -1912,7 +1942,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-16T13:03:47.747289+00:00"
+    "updated": "2026-12-16T14:57:43.680352+00:00"
   },
   {
     "id": "0165a10a6a49",
@@ -2604,7 +2634,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-16T13:03:47.747289+00:00"
+    "updated": "2026-12-16T14:57:43.680352+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -4422,7 +4452,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-16T13:03:47.747289+00:00"
+    "updated": "2026-12-16T14:57:43.680352+00:00"
   },
   {
     "id": "0a1dc2439536",
@@ -4702,34 +4732,6 @@
     "priority": "低",
     "priority_reason": "一般資訊",
     "summary": "梁振英率團到東非吉布提 考察難民營捐贈物資",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "excluded",
-    "updated": "2026-11-17T04:19:26.018317+00:00"
-  },
-  {
-    "id": "f8130bed2f14",
-    "title": "張員瑛空降迪士尼為聖誕樹亮燈 「冬日公主」大騷長腿廣東話打招呼",
-    "description": "",
-    "first_seen": "2026-11-16T14:34:48+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "張員瑛空降迪士尼為聖誕樹亮燈 「冬日公主」大騷長腿廣東話打招呼",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWdGEyUmZZNEtYT1A2WGdMVFYzajhZNmEzdWttenlwVXRxMTNnMlVwLWdGSWJ3c3dNWDl5MkJJVHdQel9RMVJhNTZ0Mmd2OHYtN3c?oc=5",
-        "media": "AM730",
-        "published": "2026-11-16T14:34:48+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 3,
-    "topic": "鼠患",
-    "categories": [],
-    "districts": [],
-    "priority": "低",
-    "priority_reason": "一般資訊",
-    "summary": "張員瑛空降迪士尼為聖誕樹亮燈 「冬日公主」大騷長腿廣東話打招呼",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "excluded",

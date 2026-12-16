@@ -3291,5 +3291,33 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-12-16T04:53:03.548703+00:00"
+  },
+  {
+    "id": "f8130bed2f14",
+    "title": "張員瑛空降迪士尼為聖誕樹亮燈 「冬日公主」大騷長腿廣東話打招呼",
+    "description": "",
+    "first_seen": "2026-11-16T14:34:48+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "張員瑛空降迪士尼為聖誕樹亮燈 「冬日公主」大騷長腿廣東話打招呼",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWdGEyUmZZNEtYT1A2WGdMVFYzajhZNmEzdWttenlwVXRxMTNnMlVwLWdGSWJ3c3dNWDl5MkJJVHdQel9RMVJhNTZ0Mmd2OHYtN3c?oc=5",
+        "media": "AM730",
+        "published": "2026-11-16T14:34:48+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": "鼠患",
+    "categories": [],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "張員瑛空降迪士尼為聖誕樹亮燈 「冬日公主」大騷長腿廣東話打招呼",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "excluded",
+    "updated": "2026-11-17T04:19:26.018317+00:00"
   }
 ]
