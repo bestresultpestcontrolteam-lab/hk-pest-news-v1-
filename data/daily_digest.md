@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-16）
 
-過去24小時共 31 個事件；高關注 14 個。
+過去24小時共 29 個事件；高關注 13 個。
 
 ## 【高】土瓜灣快餐店現兩老鼠｜食環：食物室衛生欠佳 已向負責人提檢控
 - 類別：鼠患、政府政策及執法；地區：九龍城
@@ -86,13 +86,6 @@
 - 狀態：已發布
 - 來源：[香港01](https://news.google.com/rss/articles/CBMivwNBVV95cUxQQnplMUJDUW5lSG9BRVRLTWFYQk9UeV9sVEt2aWlwN0RNTHNDQUptS21KNjE2ZjZPamVELV9USVJLMzF5UzljRlRRMHNLLVkwTUhsS0FEM1JhTHhsMmhfMnFBN25NVGFjQlMxanpWUmxfcGgxR1VQLTlYUzQzN25TU3drX3FWeWt2X21nOWVzQjVmNEdaN3VOU0x5bGFJRlFKNmRBeDJBSV8xYVdFRDdBejlfc3hsUlhFc3BTc0hnMU5wZmRCRXNVSHhmejdzT1J3T0dmQm5NY0tZYmFfUDc3ckU4VXIyaHd1V2poU0hBLWw5RHVDTTVkSnFhUUFJMWhVcWp3RjZ4NlRTZ2RmR3M5NE5DaHJ1WlRlWG5uUnRvM0ZNZjVzNVo0Uno4bDdZZ3NDSE5GNTFNUGJVTEM3RzVRUTBfVnV2MmRlQVpNcER6UzlkZmJhYUtYX3N0Ukh1M1hVeFpMMm1XYWRBVzRQZGZsclhxeDE3WkVVM0tiRHo0SDNVaUd5TnIxM3l2WFNjdko5bzZtajBjWDU2bWwwaEhTTFk5dHpTMUpucnZ0VnpDWVBTVVFPSW16OF9CTnNzbXc?oc=5)
 
-## 【高】衞生署過去一周錄得兩宗外地傳入登革熱個案 兩人曾到越南
-- 類別：蚊患及病媒疾病、政府政策及執法；地區：未註明
-- 摘要：衞生署過去一周錄得兩宗外地傳入登革熱個案 兩人曾到越南
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[香港電台新聞網](https://news.google.com/rss/articles/CBMib0FVX3lxTE9SRXV3R19TakZpbHdJbkZIMHdJM0IzaE1kS1hFclBZSnlVTm4tSXhWcEpEZTc0aWpGRDZxZXRtdDlFVUs2OEJaV1R2TUxOMjAybFpXVDhLa2JXZ3dmcml5MVNFNk5Xa1JZQVhHUnVKaw?oc=5)
-
 ## 【高】屯門快餐店現鼠蹤｜食環署發改善清潔通知 另檢控兩間食肆持牌人
 - 類別：鼠患、政府政策及執法；地區：屯門
 - 摘要：屯門快餐店現鼠蹤｜食環署發改善清潔通知 另檢控兩間食肆持牌人
@@ -106,13 +99,6 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[香港01](https://news.google.com/rss/articles/CBMimwNBVV95cUxPbWJyeTA5Y0lSRHJRaTJ0bnFMbE1sVTBEOHNPLUh5OEtER2RPSThzcU1hX3JneC1jdTdYYkU5TTJGLXJVd29Uc1B3NV82aVhub0dzX2QtTVJWY0ZOVWxackktamhHUWh5LXozc1RsTDF5LXBUR244ek04TDh6UWxvcUVyWkxnRHEwRFU3VTFfaXctS0oxTUQ2Vm1BVE9oTjFqYmxnbWZNT3prN1RBNi04TkNjWmJDVkV6Rnl1Z2ZidS0zQkZPSXJEcGUwUnZISThQb1g0Yy1WeEY1Q0ZRVXMtSm1QUXpvVkVlV1E0ZVhST3BSQzlRYXF4ckxVM2ZoTDhCQk04ZENzbkNDLVE4NkMxMndkelBNaEgtY0NBbmw4TUlqWm94WFJLc0hGSGVMMG83dUlyTjUxTlZnZGx5eTMxWlJSZktJWERfMnQtTk5MWW5xbm1ObHJ4WmN1VTdDNTl6TklXeHlySGhPcnNQTWFUNS1ueEtUTWJpalNkb1ZfcXBQbklzSkpFaThmaWIzZGdhQWk0Q3BXM3J0X1E?oc=5)；[星島頭條](https://news.google.com/rss/articles/CBMi1ANBVV95cUxPTm9xZk53YXRETEw2WnN1eGIwNFRHSVFRYWZFclFLb1ZoSjIwaVlyX3dkb3JpRTl5cHhQM3NDdWNHMXRMcnJtOHYwSHVJSmpWb3dla2tRUDhlMVE2NVI5RHBieDVCLUdmaUdZWHYybG1RMlBxdVl1MDdDQWIxYWxTU0RIM2hPM2NiX3VoQ1l0X2FIWldVdWc0eV85X0UzZ2tXQ2g1WlVUdTNHcDFfQUVDV1RzOGFTRzdsNG5GZGU0TnFWeFZjWHNfWlhsMUFPejdwZFlRajBYXzZ6T2NzenE4NGhiQkVvQkJ2eTJHWlZYRG5LSXpfUUh2VWIwMW1CSlpfeUM0VzJMUUJob3lxQjFIVlU2UkxYdUczbnoweGNsbldLTXdreTRFREVGTzdPR09wbWxHeVprU0I5MzFnclc1a0Fwemc4dWN3ZGh1Qm1NNDVQYm1xbTg5clNocFdvbE9zX0xuWHBkZ2FpS19NTG0zRUk0MEtFV3ZXbldibmQ5S1BZWUJVZkFNeXFMd1VTbzd0VmRaSm1Sd1N1ai1yNUoyMHA2amVOTm1QaGpBc25XUFVNWDZnbVIzX0J6bS1UQ1gyWDRyQzZOM2pRQW9UbkFOT1VEUGo?oc=5)
-
-## 【低】【透視代辦工程 系列之二】舊廈想逃出圍標網 誰知「代辦」變「代慢」 棚網遮天日拖兩年未完工 現鼠患蚊患夜夜驚竊匪
-- 類別：鼠患、蚊患及病媒疾病；地區：未註明
-- 摘要：【透視代辦工程 系列之二】舊廈想逃出圍標網 誰知「代辦」變「代慢」 棚網遮天日拖兩年未完工 現鼠患蚊患夜夜驚竊匪（共 2 個來源報道）
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[香港文匯報](https://news.google.com/rss/articles/CBMid0FVX3lxTE1qbU5NZUVzSU9aM2tBck1wZVc5RW9IbVZTR2lpVEh0Q29QS2l5V0hwalBoS0lxX3YwdUJqTXphZjhzd3gtNXVVSk1MeUZIWVhvZjNVS1pISDY3Z3M5NHRSVEd2eXotMF8xOFJCSWJpNHNMOWlFNnhZ?oc=5)；[香港文匯報](https://news.google.com/rss/articles/CBMid0FVX3lxTE1ObzJuMExkaUQ2c0lmcUdwdlMtOWo2VDNJbE1SbVJidTVacXM1NmxIVDgxd0RuUjFyRl83Wjc5anZhOVk1dlo3bjFkdzV4c1NsV1B2cS1wXzJKbFl3a0UtbkdrU3lvaVdqclNWN01xNHRrX0VzODJz?oc=5)
 
 ## 【低】鼠患丨食環署:精準打擊文化中心鼠穴 捕逾百隻老鼠
 - 類別：鼠患、政府政策及執法；地區：未註明
@@ -141,13 +127,6 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[香港文匯報](https://news.google.com/rss/articles/CBMid0FVX3lxTE80QVlOdzR4WXhGTkNsZUJEcG00TEs3Wi11YVZLVXdiNjFRZDRNQTRnQXpsdXlsVDJfNzZ3RnVlWHN4Z25jTWJtTWhxWUVzV0s2UTJfT3p5cmZxQnUtM2ROM0dfVWVGajdXX0R4cWx4RU9RQV9PZTdJ?oc=5)
-
-## 【低】東莞「神級老鼠」夜間「扭蓋」偷零食 網民：送牠上學｜有片
-- 類別：鼠患；地區：未註明
-- 摘要：東莞「神級老鼠」夜間「扭蓋」偷零食 網民：送牠上學｜有片
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[星島頭條](https://news.google.com/rss/articles/CBMi2gJBVV95cUxOYXdkTUotNjVWRHIxVG05TVV3dkVWUEpQNmNHUVJNMFVYZHVFdVduandkclY4UC1ZSVZBQkN4UHhEczNuUUIwUy1oaEV3Z2NJVjBiaHMydnVQQm9MQ2ZxNjk0ejhFeERoUHBVaEd3WFRLb0FnTjNaMFlTUGlKanZLd2FqTzVIOGY3RVREZjV0dlVMQi1JUThmeVBRcmNHSnZtdEF5NVVIQXFXY0czVkNMdUY5WThHdEJvcVJyU1JhVXBLREwwTmxWd0ZRZE9nY0IyWEZ4MU0zSGk2aUo5eUI2T2o5eVVqZHB1TzVVenhTSC0taUFsb040YWxuZGhRdTY3R2VjTUE3Q3ozY1VnVjdSd1dSVUNJSDItYVJrMl9UblNZT3hlTjd4elhqNHFLUVdNREtVbDU0Z3ZLa18xZGtEd0RxMUtMd2s0QmxPaTJsanFtd3BzUlc2dDR3?oc=5)
 
 ## 【低】國泰航空台北返港航班疑有床蝨咬乘客 國泰指檢查沒發現蟲害跡象
 - 類別：蟑螂及室內害蟲；地區：未註明
@@ -218,3 +197,10 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[TVBS新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ieE1qbG5aSGdJbVhxZW96TVYtdEMyN0Rfc0NOQS1ZNU5vOGkyYnZjSlo4cTljOE05Z0xXcXM2Qi1LT1l1OUVIellQdFJyc1U?oc=5)
+
+## 【低】北角七旬男圖食老鼠藥尋短 兒子及時發現清醒送院檢查
+- 類別：鼠患；地區：東區
+- 摘要：北角七旬男圖食老鼠藥尋短 兒子及時發現清醒送院檢查
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPalJObFhzQ3pIVFpjTklUejBIZURpemtIVEFXNVc4NmJiUUxxa0o3TTgwQU9FUTJGcms1eWt2RnpNa3BEWmZFNU1zR1RVZU9FRnIyYkc1a3FTeURPZjAya05nTHhKUVcxSU9qeWg0TTBZMDFnd1VHMGszRWRkLW9JZzFkNW1pU3ZXamRj?oc=5)
