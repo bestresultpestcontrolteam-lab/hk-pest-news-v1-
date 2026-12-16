@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T00:41:14.438359+00:00",
+  "generated": "2026-12-16T01:23:10.006415+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -70,14 +70,14 @@
       "lng": 114.25161
     }
   ],
-  "count": 37,
+  "count": 36,
   "hk_stats": {
     "rat_items": 76,
-    "located_title": 38,
-    "located_body": 4,
-    "body_tried": 7,
-    "body_ok": 6,
-    "unlocated": 28,
+    "located_title": 39,
+    "located_body": 0,
+    "body_tried": 0,
+    "body_ok": 0,
+    "unlocated": 31,
     "non_hk": 6
   },
   "body_checked": [
@@ -124,31 +124,6 @@
   ],
   "items": [
     {
-      "key": "hk|48b443ed6710|九龍城區",
-      "id": "48b443ed6710",
-      "type": "sighting",
-      "scope": "hk",
-      "mall_id": null,
-      "mall_name": "九龍城區",
-      "location_name": "九龍城區",
-      "lat": 22.328,
-      "lng": 114.191,
-      "matched_keyword": "九龍城",
-      "located_via": "title",
-      "title": "九龍城廣場附近驚現群鼠 貼主 ： 人生第一次見到咁大堆鼠",
-      "summary": "九龍城廣場附近驚現群鼠 貼主 ： 人生第一次見到咁大堆鼠",
-      "date": "2026-12-15T22:44:36+00:00",
-      "media": "on.cc東網",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYkpnNW5KNlNtRllITkwwdllzVk1ORVhuM2Rsc2dBZF9VUUZvV0QzV3pKQzJDc3JyQjcyVW5SaDhUMTYxVEFpblZoQ3BITUVxbDhjVkhHUEJteTFJVk5GeDJSTTBRMmdvZmtTcmg1aklsOVVfYnppNmxROC0wdjZhMUFxcjNXa2ZPRmZV?oc=5",
-      "sources": [
-        {
-          "media": "on.cc東網",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYkpnNW5KNlNtRllITkwwdllzVk1ORVhuM2Rsc2dBZF9VUUZvV0QzV3pKQzJDc3JyQjcyVW5SaDhUMTYxVEFpblZoQ3BITUVxbDhjVkhHUEJteTFJVk5GeDJSTTBRMmdvZmtTcmg1aklsOVVfYnppNmxROC0wdjZhMUFxcjNXa2ZPRmZV?oc=5"
-        }
-      ],
-      "report_count": 1
-    },
-    {
       "key": "hk|25a64cdbb0bd|九龍城區",
       "id": "25a64cdbb0bd",
       "type": "sighting",
@@ -158,8 +133,8 @@
       "location_name": "九龍城區",
       "lat": 22.328,
       "lng": 114.191,
-      "matched_keyword": "九龍城區",
-      "located_via": "body",
+      "matched_keyword": "九龍城",
+      "located_via": "title",
       "title": "九龍城廣場附近 鼠群爬垃圾袋鑽通風口 目擊者：旁若無人｜有片",
       "summary": "九龍城廣場附近 鼠群爬垃圾袋鑽通風口 目擊者：旁若無人｜有片（共 2 個來源報道）",
       "date": "2026-12-15T20:38:57+00:00",
@@ -173,9 +148,13 @@
         {
           "media": "星島頭條",
           "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPTm9xZk53YXRETEw2WnN1eGIwNFRHSVFRYWZFclFLb1ZoSjIwaVlyX3dkb3JpRTl5cHhQM3NDdWNHMXRMcnJtOHYwSHVJSmpWb3dla2tRUDhlMVE2NVI5RHBieDVCLUdmaUdZWHYybG1RMlBxdVl1MDdDQWIxYWxTU0RIM2hPM2NiX3VoQ1l0X2FIWldVdWc0eV85X0UzZ2tXQ2g1WlVUdTNHcDFfQUVDV1RzOGFTRzdsNG5GZGU0TnFWeFZjWHNfWlhsMUFPejdwZFlRajBYXzZ6T2NzenE4NGhiQkVvQkJ2eTJHWlZYRG5LSXpfUUh2VWIwMW1CSlpfeUM0VzJMUUJob3lxQjFIVlU2UkxYdUczbnoweGNsbldLTXdreTRFREVGTzdPR09wbWxHeVprU0I5MzFnclc1a0Fwemc4dWN3ZGh1Qm1NNDVQYm1xbTg5clNocFdvbE9zX0xuWHBkZ2FpS19NTG0zRUk0MEtFV3ZXbldibmQ5S1BZWUJVZkFNeXFMd1VTbzd0VmRaSm1Sd1N1ai1yNUoyMHA2amVOTm1QaGpBc25XUFVNWDZnbVIzX0J6bS1UQ1gyWDRyQzZOM2pRQW9UbkFOT1VEUGo?oc=5"
+        },
+        {
+          "media": "on.cc東網",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYkpnNW5KNlNtRllITkwwdllzVk1ORVhuM2Rsc2dBZF9VUUZvV0QzV3pKQzJDc3JyQjcyVW5SaDhUMTYxVEFpblZoQ3BITUVxbDhjVkhHUEJteTFJVk5GeDJSTTBRMmdvZmtTcmg1aklsOVVfYnppNmxROC0wdjZhMUFxcjNXa2ZPRmZV?oc=5"
         }
       ],
-      "report_count": 1
+      "report_count": 2
     },
     {
       "key": "hk|42f67783577c|香港仔",
