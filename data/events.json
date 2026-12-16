@@ -29,7 +29,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-16T00:41:14.438359+00:00"
+    "updated": "2026-12-16T02:51:04.540868+00:00"
   },
   {
     "id": "25a64cdbb0bd",
@@ -136,7 +136,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-16T00:41:14.438359+00:00"
+    "updated": "2026-12-16T02:51:04.540868+00:00"
   },
   {
     "id": "23a36fe86c23",
@@ -196,7 +196,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-16T01:23:10.006415+00:00"
+    "updated": "2026-12-16T02:51:04.540868+00:00"
   },
   {
     "id": "b81806d52107",
@@ -397,7 +397,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-16T01:23:10.006415+00:00"
+    "updated": "2026-12-16T02:51:04.540868+00:00"
   },
   {
     "id": "2dbceb6ceaa7",
@@ -680,7 +680,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-16T01:23:10.006415+00:00"
+    "updated": "2026-12-16T02:51:04.540868+00:00"
   },
   {
     "id": "0733c954a339",
@@ -834,7 +834,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-16T01:23:10.006415+00:00"
+    "updated": "2026-12-16T02:51:04.540868+00:00"
   },
   {
     "id": "413f7a0814cb",
@@ -1811,7 +1811,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-16T01:23:10.006415+00:00"
+    "updated": "2026-12-16T02:51:04.540868+00:00"
   },
   {
     "id": "00b1ce7bbeee",
@@ -1905,7 +1905,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-16T01:23:10.006415+00:00"
+    "updated": "2026-12-16T02:51:04.540868+00:00"
   },
   {
     "id": "0165a10a6a49",
@@ -2597,7 +2597,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-16T01:23:10.006415+00:00"
+    "updated": "2026-12-16T02:51:04.540868+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -4415,7 +4415,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-16T01:23:10.006415+00:00"
+    "updated": "2026-12-16T02:51:04.540868+00:00"
   },
   {
     "id": "0a1dc2439536",
@@ -4785,37 +4785,5 @@
     "summary_method": "rule",
     "status": "excluded",
     "updated": "2026-11-17T04:19:26.018317+00:00"
-  },
-  {
-    "id": "3cf44fbeff8e",
-    "title": "北角七旬男圖食老鼠藥尋短 兒子及時發現清醒送院檢查",
-    "description": "",
-    "first_seen": "2026-11-16T01:24:08+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "北角七旬男圖食老鼠藥尋短 兒子及時發現清醒送院檢查",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPalJObFhzQ3pIVFpjTklUejBIZURpemtIVEFXNVc4NmJiUUxxa0o3TTgwQU9FUTJGcms1eWt2RnpNa3BEWmZFNU1zR1RVZU9FRnIyYkc1a3FTeURPZjAya05nTHhKUVcxSU9qeWg0TTBZMDFnd1VHMGszRWRkLW9JZzFkNW1pU3ZXamRj?oc=5",
-        "media": "on.cc東網",
-        "published": "2026-11-16T01:24:08+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 6,
-    "topic": "鼠患",
-    "categories": [
-      "鼠患"
-    ],
-    "districts": [
-      "東區"
-    ],
-    "priority": "低",
-    "priority_reason": "一般資訊",
-    "summary": "北角七旬男圖食老鼠藥尋短 兒子及時發現清醒送院檢查",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-11-17T06:33:00.168405+00:00"
   }
 ]
