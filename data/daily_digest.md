@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-16）
 
-過去24小時共 29 個事件；高關注 13 個。
+過去24小時共 28 個事件；高關注 13 個。
 
 ## 【高】土瓜灣快餐店現兩老鼠｜食環：食物室衛生欠佳 已向負責人提檢控
 - 類別：鼠患、政府政策及執法；地區：九龍城
@@ -190,13 +190,6 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[東方日報](https://news.google.com/rss/articles/CBMizgJBVV95cUxORzFGTmdFTVN2aHhBMnZaMkVtcEp5NmxwNHBXOXpSNkMtd1hGbkV4SWNETHJEeUxtMXN4VHotOWItUHRMWGJwanZjV0dTRTNJYnV3LXpIQng4UmoxR2VXUWlITUp3M24xbjBCUFpxRXZ2UVFiamlMMXVUbWxBSWVZLTdWOGE0ZUJmaTFoMTA2ZWFzR1Nwb3JpSV93Y3FKSVplSjNrWFBTWk9Uc3dXdEcwQ2k3cFMyTmxoNjk3NmNVUWZ5S2ExU3RpS05nNUlac0Y4RzRvTFFQMTZHUVRkZlM2aS1kbHdGRm4wanVIYXpYUjhLaEpuRzlXY2o4bmd6M3Y2R1BqVEJYRVptOTJtS1pybVF6cnFwV0dZQUVfQ083OUUwcURtcV8wVXlRQXpZZWpzTkZaMnVwQ1MzZXNFZnQ1SWtmcmxSYTNWN1NvM0dR?oc=5)
-
-## 【低】影音／殯葬蟑螂「搶先到場」內幕曝！駭客架AI系統竊消防救護資訊
-- 類別：蟑螂及室內害蟲；地區：未註明
-- 摘要：影音／殯葬蟑螂「搶先到場」內幕曝！駭客架AI系統竊消防救護資訊
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[TVBS新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ieE1qbG5aSGdJbVhxZW96TVYtdEMyN0Rfc0NOQS1ZNU5vOGkyYnZjSlo4cTljOE05Z0xXcXM2Qi1LT1l1OUVIellQdFJyc1U?oc=5)
 
 ## 【低】北角七旬男圖食老鼠藥尋短 兒子及時發現清醒送院檢查
 - 類別：鼠患；地區：東區

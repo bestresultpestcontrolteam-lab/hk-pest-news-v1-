@@ -29,7 +29,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-16T04:53:03.548703+00:00"
+    "updated": "2026-12-16T07:06:26.748215+00:00"
   },
   {
     "id": "25a64cdbb0bd",
@@ -136,7 +136,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-16T04:53:03.548703+00:00"
+    "updated": "2026-12-16T07:06:26.748215+00:00"
   },
   {
     "id": "23a36fe86c23",
@@ -196,7 +196,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-16T04:53:03.548703+00:00"
+    "updated": "2026-12-16T07:06:26.748215+00:00"
   },
   {
     "id": "b81806d52107",
@@ -296,7 +296,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-16T00:41:14.438359+00:00"
+    "updated": "2026-12-16T07:06:26.748215+00:00"
   },
   {
     "id": "a259cfb492b5",
@@ -397,7 +397,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-16T04:53:03.548703+00:00"
+    "updated": "2026-12-16T07:06:26.748215+00:00"
   },
   {
     "id": "2dbceb6ceaa7",
@@ -680,7 +680,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-16T04:53:03.548703+00:00"
+    "updated": "2026-12-16T07:06:26.748215+00:00"
   },
   {
     "id": "0733c954a339",
@@ -834,7 +834,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-16T04:53:03.548703+00:00"
+    "updated": "2026-12-16T07:06:26.748215+00:00"
   },
   {
     "id": "413f7a0814cb",
@@ -1811,7 +1811,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-16T04:53:03.548703+00:00"
+    "updated": "2026-12-16T07:06:26.748215+00:00"
   },
   {
     "id": "00b1ce7bbeee",
@@ -1905,7 +1905,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-16T04:53:03.548703+00:00"
+    "updated": "2026-12-16T07:06:26.748215+00:00"
   },
   {
     "id": "0165a10a6a49",
@@ -2597,7 +2597,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-16T04:53:03.548703+00:00"
+    "updated": "2026-12-16T07:06:26.748215+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -4415,7 +4415,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-16T04:53:03.548703+00:00"
+    "updated": "2026-12-16T07:06:26.748215+00:00"
   },
   {
     "id": "0a1dc2439536",
@@ -4789,33 +4789,5 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-12-16T04:53:03.548703+00:00"
-  },
-  {
-    "id": "2dbd3e52f9a0",
-    "title": "李龍基與王青霞分手後人財兩傷？認要從頭再來 嘆舊愛一句道歉都冇",
-    "description": "",
-    "first_seen": "2026-11-16T06:38:00+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "李龍基與王青霞分手後人財兩傷？認要從頭再來 嘆舊愛一句道歉都冇",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94cVRFbzNjNnNILV8xM1FZQ3NYWlZ0TkdOY2FPTUhEaFlKWkxzZjJ6YkRmM01VallnRUx5Z0U4UE9NYnhuM05GWUN3dk90NGJ2M3ZVZlQ4b3QtU2g2ODlZRG1RT0wyQTNYOVBhMU9jdUVyOTZPa1E?oc=5",
-        "media": "Now 新聞",
-        "published": "2026-11-16T06:38:00+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 3,
-    "topic": "鼠患",
-    "categories": [],
-    "districts": [],
-    "priority": "低",
-    "priority_reason": "一般資訊",
-    "summary": "李龍基與王青霞分手後人財兩傷？認要從頭再來 嘆舊愛一句道歉都冇",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "excluded",
-    "updated": "2026-11-17T04:19:26.018317+00:00"
   }
 ]
