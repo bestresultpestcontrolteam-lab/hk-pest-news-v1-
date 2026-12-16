@@ -1,7 +1,32 @@
 {
-  "generated": "2026-12-16T18:53:42.837571+00:00",
-  "count": 140,
+  "generated": "2026-12-16T20:50:28.973648+00:00",
+  "count": 141,
   "items": [
+    {
+      "id": "8e0ee0e058c4",
+      "title": "九龍城廣場附近 群鼠出沒嚇煞人",
+      "summary": "九龍城廣場附近 群鼠出沒嚇煞人",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [
+        "九龍城"
+      ],
+      "first_seen": "2026-12-16T19:40:38+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "九龍城廣場附近 群鼠出沒嚇煞人",
+          "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNZGlzdUg4TjRXM0ZuaVVsOW95MVFHa0V5VTVIcHBSVFBIQ09YeVczbGN6VDZuSW1DcmstSU1Qbk5xZnc4S1R3OGtvVlBNcVEtajBrVFB2cmo1eHdFRjduTDZtZkVIVS1FdmZ6MVJkbG4xMXp4TURQTjBLaDZqYl9ZRk43bzhUeWo1QnN1SkRYWldqbVNOODNfR3oyU2g0SVhKQXM5UjdqRzR1eWhHelhnbHlnWGQ3QTNLdllDZ01pVzZVeDRoUHB2aXI1MEdEVlhkclphYW1iS3ZfYmRZaUJfZWRsc0Y3c3pqQlF3R2JmVzhQZFpTdDVmUUhPUjFaMEVxbFFMSTFiNXdtdmFQLTNIMUM4RG5EcEtYenFucVlpcUdBd0RCWjJGZkpta3UtcExJOXE1TmhtMGQ3MTAyRmpfaFhZWjhSTVRvMkdvZnhB?oc=5",
+          "media": "東方日報",
+          "published": "2026-12-16T19:40:38+00:00",
+          "tier": "media"
+        }
+      ]
+    },
     {
       "id": "af36b2b372b5",
       "title": "安徽婦因瑣事怨恨鄰居 煮食油「摻老鼠藥」致1死1傷 終判囚10年",
