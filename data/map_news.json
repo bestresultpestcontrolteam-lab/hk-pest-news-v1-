@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T07:06:26.748215+00:00",
+  "generated": "2026-12-16T09:04:49.953713+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -136,7 +136,7 @@
       "matched_keyword": "九龍城",
       "located_via": "title",
       "title": "九龍城廣場附近 鼠群爬垃圾袋鑽通風口 目擊者：旁若無人｜有片",
-      "summary": "九龍城廣場附近 鼠群爬垃圾袋鑽通風口 目擊者：旁若無人｜有片（共 2 個來源報道）",
+      "summary": "九龍城廣場附近 鼠群爬垃圾袋鑽通風口 目擊者：旁若無人｜有片（共 3 個來源報道）",
       "date": "2026-12-15T20:38:57+00:00",
       "media": "香港01",
       "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPbWJyeTA5Y0lSRHJRaTJ0bnFMbE1sVTBEOHNPLUh5OEtER2RPSThzcU1hX3JneC1jdTdYYkU5TTJGLXJVd29Uc1B3NV82aVhub0dzX2QtTVJWY0ZOVWxackktamhHUWh5LXozc1RsTDF5LXBUR244ek04TDh6UWxvcUVyWkxnRHEwRFU3VTFfaXctS0oxTUQ2Vm1BVE9oTjFqYmxnbWZNT3prN1RBNi04TkNjWmJDVkV6Rnl1Z2ZidS0zQkZPSXJEcGUwUnZISThQb1g0Yy1WeEY1Q0ZRVXMtSm1QUXpvVkVlV1E0ZVhST3BSQzlRYXF4ckxVM2ZoTDhCQk04ZENzbkNDLVE4NkMxMndkelBNaEgtY0NBbmw4TUlqWm94WFJLc0hGSGVMMG83dUlyTjUxTlZnZGx5eTMxWlJSZktJWERfMnQtTk5MWW5xbm1ObHJ4WmN1VTdDNTl6TklXeHlySGhPcnNQTWFUNS1ueEtUTWJpalNkb1ZfcXBQbklzSkpFaThmaWIzZGdhQWk0Q3BXM3J0X1E?oc=5",
@@ -148,6 +148,10 @@
         {
           "media": "星島頭條",
           "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPTm9xZk53YXRETEw2WnN1eGIwNFRHSVFRYWZFclFLb1ZoSjIwaVlyX3dkb3JpRTl5cHhQM3NDdWNHMXRMcnJtOHYwSHVJSmpWb3dla2tRUDhlMVE2NVI5RHBieDVCLUdmaUdZWHYybG1RMlBxdVl1MDdDQWIxYWxTU0RIM2hPM2NiX3VoQ1l0X2FIWldVdWc0eV85X0UzZ2tXQ2g1WlVUdTNHcDFfQUVDV1RzOGFTRzdsNG5GZGU0TnFWeFZjWHNfWlhsMUFPejdwZFlRajBYXzZ6T2NzenE4NGhiQkVvQkJ2eTJHWlZYRG5LSXpfUUh2VWIwMW1CSlpfeUM0VzJMUUJob3lxQjFIVlU2UkxYdUczbnoweGNsbldLTXdreTRFREVGTzdPR09wbWxHeVprU0I5MzFnclc1a0Fwemc4dWN3ZGh1Qm1NNDVQYm1xbTg5clNocFdvbE9zX0xuWHBkZ2FpS19NTG0zRUk0MEtFV3ZXbldibmQ5S1BZWUJVZkFNeXFMd1VTbzd0VmRaSm1Sd1N1ai1yNUoyMHA2amVOTm1QaGpBc25XUFVNWDZnbVIzX0J6bS1UQ1gyWDRyQzZOM2pRQW9UbkFOT1VEUGo?oc=5"
+        },
+        {
+          "media": "星島頭條",
+          "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxPdktnUjN1NFlHR2piMk9OeVZCN3Y2cmRaQ25ZalFWZ1ZvMW14cDR1UzIzYnFpNTZ4WlRrcFJOT1B2TzFfQy1KeTFJblBEOHpGSWhWVHFaY2pydDRMSWhWeVRxQmFTakdBOFZOUUZHemVoUmFGT3VwbXNXU2ZuTVdMckliLUNHYXVOYmtwZWJZeG5CbG5IOC1mQVBrSTBzN0tKU0RJZzZ0NVRPbnRrZUlzNTRkelpJOE14RlVKTzZRanJXQjFoZWR1RXFzdDNZYzBKYmJnT2NER0dQekx2VG4zMUJBSnlOa2wzV21JQVB6Sjd5SkxFel9wS3JabjJXbHRCNVU2My1MVVd2bFJLNTcyVWJWNDVMR2hmYnItOEI3YkdNN0hKVDhreWVlMlRVWDE2MjQtS1NFZlltcnBJTFM3NnJJMnVPRDlZbjJSb0lCWlg3SG5LaTZqZXhycFMxMzBKT19xX1pkX2RtcGl0VkszT1BSU1JsU2s5SVJuTkVtM1hQQ3NVb3lmV3RuVkRRdW1meGRMalRWYlFBai1JcFI1R1dsczYxUV8xOG05ckxKVTY2Sm1lUUNDcDROeWw?oc=5"
         },
         {
           "media": "on.cc東網",

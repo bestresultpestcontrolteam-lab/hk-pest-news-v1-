@@ -3229,5 +3229,67 @@
     "summary_method": "rule",
     "status": "excluded",
     "updated": "2026-11-17T04:19:26.018317+00:00"
+  },
+  {
+    "id": "6ade5f94eae8",
+    "title": "影音／殯葬蟑螂「搶先到場」內幕曝！駭客架AI系統竊消防救護資訊",
+    "description": "",
+    "first_seen": "2026-11-16T08:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "影音／殯葬蟑螂「搶先到場」內幕曝！駭客架AI系統竊消防救護資訊",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ieE1qbG5aSGdJbVhxZW96TVYtdEMyN0Rfc0NOQS1ZNU5vOGkyYnZjSlo4cTljOE05Z0xXcXM2Qi1LT1l1OUVIellQdFJyc1U?oc=5",
+        "media": "TVBS新聞",
+        "published": "2026-11-16T08:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": "蟑螂及室內害蟲",
+    "categories": [
+      "蟑螂及室內害蟲"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "影音／殯葬蟑螂「搶先到場」內幕曝！駭客架AI系統竊消防救護資訊",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-15T05:53:55.836727+00:00"
+  },
+  {
+    "id": "3cf44fbeff8e",
+    "title": "北角七旬男圖食老鼠藥尋短 兒子及時發現清醒送院檢查",
+    "description": "",
+    "first_seen": "2026-11-16T08:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "北角七旬男圖食老鼠藥尋短 兒子及時發現清醒送院檢查",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPalJObFhzQ3pIVFpjTklUejBIZURpemtIVEFXNVc4NmJiUUxxa0o3TTgwQU9FUTJGcms1eWt2RnpNa3BEWmZFNU1zR1RVZU9FRnIyYkc1a3FTeURPZjAya05nTHhKUVcxSU9qeWg0TTBZMDFnd1VHMGszRWRkLW9JZzFkNW1pU3ZXamRj?oc=5",
+        "media": "on.cc東網",
+        "published": "2026-11-16T08:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 8,
+    "topic": "鼠患",
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [
+      "東區"
+    ],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "北角七旬男圖食老鼠藥尋短 兒子及時發現清醒送院檢查",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-16T04:53:03.548703+00:00"
   }
 ]
