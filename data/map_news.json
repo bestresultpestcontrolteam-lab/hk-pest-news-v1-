@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T02:29:10.694014+00:00",
+  "generated": "2026-12-17T02:53:23.239215+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -1163,7 +1163,7 @@
           "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxQeTdmUVdueUcwSjlpLWtEOVZqV1JuUHkzeWdsSlRQcmlkN2hoNjdKSk5QdW42TGl2bTlZd0tEald6MVdFNlY2YlEwUjMwdkFfWDktcjg3akJWVDFQRU1PRzk1dDN6bDl6ZTJ0S29BZFZaeWhOQUhOazE2TVRIWjU2RkR3RnZBRUtGdzRadzQ5RmRkRTVBQUkxNXlsdnE3WEhHckVnUmZ5Y2lON0djZU9keUV2NXJ5c1g3MUp4OTZWNFZKdHpYa2syT0NYSk1TY0gybXBKN0Jpem5mc2N5aEc1Y1BCZWp2MjA4S3VmLVY0SnZfbzlCUkw2ME1CMHV2V2R4cXp4Y2J4cDdsTThSUk9HeE1oVURiazJGU2RXSVYzNmNmaExhUXh0TU1SRzZReDc5ajBaU2JPV2NVX2drUjBSLWMxNzVOV3RTQmV2b0xSLXRKN2hCTHhvdHJCcXlDbXgyTDNyQU9lYTZSMjRiaF9fRXk4Z19RbmUzZndlb00wZnQ4enhIWFFGd1dMODlwWkFBMFk3ck1yMXJUa1Q0b2tRcVh3?oc=5"
         }
       ],
-      "report_count": 1,
+      "report_count": 2,
       "scope": "mall",
       "location_name": "屯門市廣場一期"
     },
@@ -1203,7 +1203,7 @@
           "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxQeTdmUVdueUcwSjlpLWtEOVZqV1JuUHkzeWdsSlRQcmlkN2hoNjdKSk5QdW42TGl2bTlZd0tEald6MVdFNlY2YlEwUjMwdkFfWDktcjg3akJWVDFQRU1PRzk1dDN6bDl6ZTJ0S29BZFZaeWhOQUhOazE2TVRIWjU2RkR3RnZBRUtGdzRadzQ5RmRkRTVBQUkxNXlsdnE3WEhHckVnUmZ5Y2lON0djZU9keUV2NXJ5c1g3MUp4OTZWNFZKdHpYa2syT0NYSk1TY0gybXBKN0Jpem5mc2N5aEc1Y1BCZWp2MjA4S3VmLVY0SnZfbzlCUkw2ME1CMHV2V2R4cXp4Y2J4cDdsTThSUk9HeE1oVURiazJGU2RXSVYzNmNmaExhUXh0TU1SRzZReDc5ajBaU2JPV2NVX2drUjBSLWMxNzVOV3RTQmV2b0xSLXRKN2hCTHhvdHJCcXlDbXgyTDNyQU9lYTZSMjRiaF9fRXk4Z19RbmUzZndlb00wZnQ4enhIWFFGd1dMODlwWkFBMFk3ck1yMXJUa1Q0b2tRcVh3?oc=5"
         }
       ],
-      "report_count": 1,
+      "report_count": 2,
       "scope": "mall",
       "location_name": "屯門市廣場二期"
     }
