@@ -3347,5 +3347,33 @@
     "summary_method": "rule",
     "status": "excluded",
     "updated": "2026-11-17T04:19:26.018317+00:00"
+  },
+  {
+    "id": "c84cb258a7ae",
+    "title": "梁振英訪吉布提難民營 籲港人踴躍捐款援戰爭難民",
+    "description": "",
+    "first_seen": "2026-11-17T02:06:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "梁振英訪吉布提難民營 籲港人踴躍捐款援戰爭難民",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CMTZQRUlFX3UzcFlLam91QnI0RzYyQWlsYnJrNWRvRHp4MUpqN3ZEYUx0VnZXMExWWlNLV2QtRkExckFWcnY3YzRsV0FTdzBaaEJjQ1Q4RVNSYVhuT0o1bm82akMtTnpqZVVTcVFZUXJrcnA0MlE?oc=5",
+        "media": "香港商报",
+        "published": "2026-11-17T02:06:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": "蚊患及病媒疾病",
+    "categories": [],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "梁振英訪吉布提難民營 籲港人踴躍捐款援戰爭難民",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "excluded",
+    "updated": "2026-11-17T04:19:26.018317+00:00"
   }
 ]

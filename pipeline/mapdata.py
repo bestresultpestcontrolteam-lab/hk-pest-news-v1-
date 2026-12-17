@@ -13,11 +13,11 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 
 RAT_WORDS = ["老鼠", "鼠蹤", "鼠患", "鼠屍", "死鼠", "活鼠", "大鼠", "小鼠", "鼠群", "群鼠", "滅鼠", "捕鼠", "鼠板", "鼠洞", "碩鼠", "巨鼠", "現鼠", "鼠隨", "鼠跡"]
-GOV_WORDS = ["食環署", "食署", "食物環境衞生署", "食物環境衛生署", "衞生署", "衛生署", "民政事務處", "民政處", "政府部門", "跨部門", "環境及生態局", "漁護署"]
-INSPECT_WORDS = ["巡查", "巡視", "巡邏", "排查", "滅鼠行動", "滅鼠工作", "防治鼠患", "鼠患巡查", "聯合行動", "執法行動", "雷霆行動", "天羅行動", "防治措施", "消除蟲鼠通知"]
+GOV_WORDS = ["食環署","食環", "食署", "食物環境衞生署", "食物環境衛生署", "衞生署", "衛生署", "民政事務處", "民政處", "政府部門", "跨部門", "環境及生態局", "漁護署"]
+INSPECT_WORDS = ["巡查", "巡視", "巡邏", "排查", "滅鼠行動", "滅鼠工作", "防治鼠患", "鼠患巡查", "聯合行動", "執法行動", "雷霆行動", "天羅行動", "防治措施", "消除蟲鼠通知","檢控","追擊","巡"]
 EXCLUDE = ["米老鼠", "老鼠仔搵窿捐", "倉鼠", "松鼠", "滑鼠", "機艙老鼠", "老鼠藥尋短", "食老鼠藥"]
 # Lau 指示不上地圖：立法會質詢鼠患、鼠患黑點地圖報道、發現老鼠藥
-MAP_EXCLUDE_PATTERNS = [r"立法會.*鼠", r"鼠患黑點地圖", r"黑點地圖.*鼠", r"老鼠藥", r"鼠藥"]
+MAP_EXCLUDE_PATTERNS = [r"立法會.*鼠", r"鼠患黑點地圖", r"黑點地圖.*鼠", r"老鼠藥", r"鼠藥", r"黑點定義"]
 
 def map_excluded(title):
     return any(re.search(pat, title or "") for pat in MAP_EXCLUDE_PATTERNS)
@@ -43,6 +43,8 @@ def classify_type(item):
     if not any(w in text for w in RAT_WORDS):
         return None
     if any(g in text for g in GOV_WORDS) and any(w in text for w in INSPECT_WORDS):
+        return "inspection"
+    if re.search(r"巡.*檢控|提\d*宗檢控|捉\d*活鼠", text):
         return "inspection"
     return "sighting"
 
@@ -91,13 +93,17 @@ def merge_duplicates(entries, window_days=7, threshold=0.25):
     for e in sorted(entries, key=lambda x: x["date"]):
         target = None
         for o in out:
-            if o.get("scope","mall") != e.get("scope","mall") or o.get("mall_id") != e.get("mall_id") or o.get("location_name") != e.get("location_name") or o["matched_keyword"] != e["matched_keyword"]:
+            same_place = o.get("mall_id") == e.get("mall_id") and o.get("location_name") == e.get("location_name") and o["matched_keyword"] == e["matched_keyword"]
+            if o.get("scope","mall") != e.get("scope","mall"):
                 continue
             try:
                 gap = abs((datetime.fromisoformat(e["date"]) - datetime.fromisoformat(o["date"])).days)
             except ValueError:
                 continue
-            if gap <= window_days and (gap <= 2 or D.similarity(e["title"], o["title"]) >= threshold):
+            if same_place and gap <= window_days and (gap <= 2 or D.similarity(e["title"], o["title"]) >= threshold):
+                target = o
+                break
+            if not same_place and e.get("scope")=="hk" and gap <= 2 and D.similarity(e["title"], o["title"]) >= threshold:
                 target = o
                 break
         if target is None:
@@ -316,6 +322,8 @@ def update_map_data(published_items, now=None, search=True):
     existing = [e for e in prev.get("items", []) if not map_excluded(e.get("title", ""))]
     for e in existing:
         e.setdefault("scope", "mall"); e.setdefault("location_name", e.get("mall_name"))
+        if re.search(r"巡.*檢控|提\d*宗檢控", e.get("title", "")):
+            e["type"] = "inspection"
     by_key = {e["key"]: e for e in existing if e.get("key")}
     for e in to_map_entries(published_items, cfg["malls"]):
         by_key[e["key"]] = e

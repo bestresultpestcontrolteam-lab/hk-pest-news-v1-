@@ -33,13 +33,13 @@ def _swarm_same_event(a, b):
     na, nb = norm(a), norm(b)
     return any(na[i:i+4] in nb for i in range(len(na)-3))
 
-def merge(new_items, existing_events, threshold=0.55, window_hours=72):
+def merge(new_items, existing_events, threshold=0.45, window_hours=72):
     # 先合併既有事件中同一鼠群事件的拆分報道
     collapsed = []
     for e in existing_events:
         target = None
         for c in collapsed:
-            if abs(_dt(c["first_seen"]) - _dt(e["first_seen"])) <= timedelta(hours=window_hours) and _swarm_same_event(c["title"], e["title"]):
+            if abs(_dt(c["first_seen"]) - _dt(e["first_seen"])) <= timedelta(hours=window_hours) and (_swarm_same_event(c["title"], e["title"]) or similarity(c["title"], e["title"]) >= 0.45):
                 target = c; break
         if target:
             for src in e["sources"]:

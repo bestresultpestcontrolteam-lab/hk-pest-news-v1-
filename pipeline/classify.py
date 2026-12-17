@@ -52,8 +52,11 @@ def classify(item, rules):
     if _hits(item["title"], ["港鐵","車廂","巴士","小巴","電車","渡輪"]) and _hits(item["title"], ["老鼠","鼠蹤","鼠患","鼠屍"]):
         high = high or ["公共交通工具現鼠蹤"]
     # 純海外登革熱不列高優先（香港／外地傳入個案維持）
-    if "登革熱" in text and _hits(text, ["泰國","高雄","高師大","巴西","台灣","日本","韓國","新加坡","馬來西亞","菲律賓","越南","印尼","印度","澳洲","美國","英國"]) and not _hits(text, ["香港","本地","外地傳入","傳入個案","衞生防護中心"]):
+    if "登革熱" in text and not _hits(text, ["香港","本港","本地","外地傳入","傳入","輸入","衞生署","衞生防護中心","食環署"]):
         high = [w for w in high if w not in ("登革熱","本地個案","基孔肯雅熱")]
+    # 演習、會議、指數回落不列高優先
+    if _hits(item["title"], ["演習","聯席會議"]) or ("指數" in item["title"] and _hits(item["title"], ["回落","下降"])):
+        high = []
     med = _hits(text, rules["medium_priority_keywords"])
     if high:
         item["priority"], item["priority_reason"] = "高", "、".join(high[:3])

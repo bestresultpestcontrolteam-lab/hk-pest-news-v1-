@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T01:06:46.919091+00:00",
-  "count": 139,
+  "generated": "2026-12-17T02:16:19.251865+00:00",
+  "count": 124,
   "items": [
     {
       "id": "8e0ee0e058c4",
@@ -207,7 +207,7 @@
     {
       "id": "38e702a3065d",
       "title": "港鐵屯馬綫驚現老鼠蹤影 車廂內門邊快速竄過（有片）",
-      "summary": "港鐵屯馬綫驚現老鼠蹤影 車廂內門邊快速竄過（有片）",
+      "summary": "港鐵屯馬綫驚現老鼠蹤影 車廂內門邊快速竄過（有片）（共 3 個來源報道）",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -224,23 +224,7 @@
           "media": "am730",
           "published": "2026-12-14T03:01:41+00:00",
           "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "dc269afa9db6",
-      "title": "有片｜港鐵屯馬綫現鼠蹤 車廂內快速竄過 網民笑言：轉迪士尼綫",
-      "summary": "有片｜港鐵屯馬綫現鼠蹤 車廂內快速竄過 網民笑言：轉迪士尼綫（共 2 個來源報道）",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患"
-      ],
-      "priority": "高",
-      "priority_reason": "公共交通工具現鼠蹤",
-      "districts": [],
-      "first_seen": "2026-12-14T01:26:44+00:00",
-      "tier": "media",
-      "sources": [
+        },
         {
           "title": "有片｜港鐵屯馬綫現鼠蹤 車廂內快速竄過 網民笑言：轉迪士尼綫",
           "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxOVjE3Y3ItYzlvTTJPWnl1S1VGeU1xMHB4S0xyT1EwZ0w0Uk1EVzg5ZUp6V2dNQkkteDl4c0ZuV0tpY0s3VzRzMWNMN0xkYzZtZjQ0cGMtMUFVUVBWWUIwNnFWdlo4dFFIbEpsTy1oaVVGZnJGbWJTUWRXNWZfdUVoSl80YVR3TFZaOUxYWF9acXRDWlFfZXIzQnZ0UHcxTWhfVkJJWEh2ZVM5SVpUZ0RyZ2lmazlxY25XUXliSWpISVVWV0c2MkZFZ1BQbHVqNnhGYjFWUldXbDhscE1IM1B6TzJXZTZKUmV6bVNCS2dWSmFtNDA1RVM3VFFiNTBXLWM2Ync5SWdGMGhSbG5RVFBoaGduWDNzeGtOd2tfdmh1aHQxY0UtY2doeFI0cTJOSHRtUHl6N3lscHNNSThsb1BCTVdaellINXp3YUk4U1g5WkRPRzZBUlBNLU40dGExcmltNmthTnBTVmhZbnhmdVhxYnhSQk1VZ0hkOVI5cnNXWlluWGZ3VllNV09kSHpiaUVIdGpKNl9CTXExcjA?oc=5",
@@ -260,13 +244,13 @@
     {
       "id": "a259cfb492b5",
       "title": "泰本年累逾4萬登革熱病例",
-      "summary": "泰本年累逾4萬登革熱病例",
+      "summary": "泰本年累逾4萬登革熱病例（共 2 個來源報道）",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "蚊患及病媒疾病"
       ],
-      "priority": "高",
-      "priority_reason": "登革熱",
+      "priority": "低",
+      "priority_reason": "一般資訊",
       "districts": [],
       "first_seen": "2026-12-13T19:54:54+00:00",
       "tier": "media",
@@ -276,6 +260,13 @@
           "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPR1JkYTVheEZVMGNxQkxLU3VBYVJDb0trN1ZMTDhOR3ppWUtydlF4WTBOTGZ3ZmJqZGFSWkF0STlDTzVqMDRHQURnMm5PRWpJLVM2T2RCRjdheGdTVDFLamRrNUI1cWJwQWVZdFlLT3hKN2Ewa0hZdmtOU1UxX0t2QXdyNGFQcXdKbTJGWmpETEJjdXdQa1ZTc0lfaTRNVV9YSHBJSUxncGo3QTFVSnhZUWxNVmtNZy1RQzdINzRXYnNRMVkzRE5JbWVJUE92ZjJ2OW9EdE1nUldtRjh0Z18yNmtpbXRsZEt5QmJ2aThVWlRCdTBLUlhmVUpzS2NLTFB2cHpOUVdYWjlQdUw0QWV1RHhxR2Q5bzBJc2NaWEZLQVNiS2Z3ZDdNMw?oc=5",
           "media": "東方日報",
           "published": "2026-12-13T19:54:54+00:00",
+          "tier": "media"
+        },
+        {
+          "title": "登革熱病例今年累計逾4.1萬例 進入旱季仍需警惕",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVUZGUFItSDR6MGlpam1JTlljQkkwaWtGR21hbFAwbW5FWVh4ck1Ub09pU1pxYkg3YURPU0g3alRobUNfSlFpSllXcVFnMmM0bUFTYm5fMm5mTVJZekV3blUwdFRmelRQamhBUm4zaVg2cXlkamdaQ29Vb21Ldi1ZY2piaWNRX01OV2FsSjNTNA?oc=5",
+          "media": "on.cc東網",
+          "published": "2026-12-13T01:30:00+00:00",
           "tier": "media"
         }
       ]
@@ -307,7 +298,7 @@
     {
       "id": "97b3b66a16cb",
       "title": "東區出現人類感染大鼠戊型肝炎個案 食環署展開排查及滅鼠行動",
-      "summary": "東區出現人類感染大鼠戊型肝炎個案 食環署展開排查及滅鼠行動（共 2 個來源報道）",
+      "summary": "東區出現人類感染大鼠戊型肝炎個案 食環署展開排查及滅鼠行動（共 4 個來源報道）",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患",
@@ -334,13 +325,27 @@
           "media": "TVB",
           "published": "2026-12-13T13:26:00+00:00",
           "tier": "media"
+        },
+        {
+          "title": "衞生防護中心調查一宗人類感染大鼠戊型肝炎個案",
+          "url": "https://www.info.gov.hk/gia/general/202612/12/P2026121200299.htm",
+          "media": "政府新聞公報 RSS",
+          "published": "2026-12-12T05:00:00+00:00",
+          "tier": "official"
+        },
+        {
+          "title": "食環署高度關注東區一宗人類感染大鼠戊型肝炎個案 即時展開片區排查及源頭治理（附圖）",
+          "url": "https://www.info.gov.hk/gia/general/202612/13/P2026121300625.htm",
+          "media": "政府新聞公報 RSS",
+          "published": "2026-12-13T10:47:00+00:00",
+          "tier": "official"
         }
       ]
     },
     {
       "id": "2dbceb6ceaa7",
       "title": "大鼠戊型肝炎｜食環署再訪柴灣食肆 累計提16檢控 捕獲多五隻活鼠",
-      "summary": "大鼠戊型肝炎｜食環署再訪柴灣食肆 累計提16檢控 捕獲多五隻活鼠",
+      "summary": "大鼠戊型肝炎｜食環署再訪柴灣食肆 累計提16檢控 捕獲多五隻活鼠（共 2 個來源報道）",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患",
@@ -359,6 +364,13 @@
           "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOdHhWLXkzT2JGeGw0aV9UZkhyUWFKeGRDcmVxeU1rM1BmRmF2bmV1V2FUYkUzbmo0Q2xLWExyQlZiYjNkMmlLeDJDaHprZjBhSlVKdDkzYVB4SmxTVDdwWWsza0syLTNUQUVPbi1TeldXLTVtajFkZGtVYklGSFM2ZllGMUZRVmxCdl8tQkk1YTF2VzVobmRVR09UZE5EY3VhYk9ERFduTmV6VFc3SDZIbWVTMUc0em9TWVp4X2w3QnNVY1Ixd1N3cFBIcWJGbVlDQXlzMkxUOVdQVG5zVzNOMnE4RVJRTENReGdyT1BVVXNpNWFrRE5BTWNuMWpUVXYwek5Cc25ON3ZjUVZqUzJuazZ4Tmt5MVlOaUdYSWROZjFjdnl6R2lUWDlhT0VjR0hOYXprc21fLTFPdVpUVF9wY2M2TjJiREFpeUNPY1dHSUJzOEktT3M3WlJjRXU3eDhTSG50YnBNdlBrWm9G?oc=5",
           "media": "i-CABLE",
           "published": "2026-12-13T12:23:08+00:00",
+          "tier": "media"
+        },
+        {
+          "title": "東區女子感染大鼠戊型肝炎 食環署區內捕獲5隻活鼠 向食物業處所提10宗檢控 (19:10) - 20261213 - 港聞",
+          "url": "https://news.google.com/rss/articles/CBMilgRBVV95cUxNZ1NmbGVoNEpadTNmWTRJX1RpaWVVd1I3Tml3cXFEa2stLVlhcWpldzJMc0h2QmpRVWhZOWc1eWlQcEVpWkotendidzhuamJMcnVmNk5jVW0wMktZbGNtNkVIWGQzRF9GeWRNdzkyMkRfRTFiT05YOWx5dW5Ucmp3VmR6MzJoSUcza3dBS0NTbHZOSklqRFBUUExaS3BoeTY5bkQ0dDc2U2NGWDhmZ1ozMHk3WlA3bEdLMEhfVmY1NFFvTmVGVWd1ckF1dE1oSHZPMy1wWkFRMjUwOURlR2tpVG1xNjJOTjNlZ2stUUpEVlFET0RxV2hZSUxRZGVnZDhHTTRqSnZQQUYtSG55bGlUdi1ZSXBZZHhaTGI5QUN3YTJNdmd6VnZKTzNvd2hBckptbk01UGNpaVJ6T0o1ZDN3Z3NObVRjLXFoV2FKTGx4S1hWbEtrcFdlT0ZDbHE1WGNPemhPTmNsWjNNNXVfWDRaak1jVEN5a0ZZdXctUWNZUGV5STJYNnJ6ak5oT2s0VjF3WWIzY21jTWdZU2toUjZxUnlodHpONDFjd1gxbF84OEN4VElCR2hMd242Y1RKOFFtcDhfWnJ4ZWtGRGxidzZYdHJjZ3lEQWM3UGotVUNMSXRDcVNTQXdJTFNGRnFqOThxUWZqd01uTEJ0NkNKMkdkeDVyVGpsOVpOSTlKLVhRYVp1WkJ5M3c?oc=5",
+          "media": "明報新聞網",
+          "published": "2026-12-13T11:10:10+00:00",
           "tier": "media"
         }
       ]
@@ -385,32 +397,6 @@
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01OVZXb2hONG1HdTRGZ21qOHRkZmlmang4cTl2NkcxZE4yZl83dFQtTjRNWmJOT0NuV2d6VlBJWEVVOXR0aVAtM2hlVGhXcl9XbkVFcVpiRVBEUTc0UDVFalBVMklIOVpXaVUtTFNndw?oc=5",
           "media": "香港電台新聞網",
           "published": "2026-12-13T12:10:00+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "56f34f612aa5",
-      "title": "東區女子感染大鼠戊型肝炎 食環署區內捕獲5隻活鼠 向食物業處所提10宗檢控 (19:10) - 20261213 - 港聞",
-      "summary": "東區女子感染大鼠戊型肝炎 食環署區內捕獲5隻活鼠 向食物業處所提10宗檢控 (19:10) - 20261213 - 港聞",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患",
-        "政府政策及執法"
-      ],
-      "priority": "高",
-      "priority_reason": "大鼠戊型肝炎、檢控",
-      "districts": [
-        "東區"
-      ],
-      "first_seen": "2026-12-13T11:10:10+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "東區女子感染大鼠戊型肝炎 食環署區內捕獲5隻活鼠 向食物業處所提10宗檢控 (19:10) - 20261213 - 港聞",
-          "url": "https://news.google.com/rss/articles/CBMilgRBVV95cUxNZ1NmbGVoNEpadTNmWTRJX1RpaWVVd1I3Tml3cXFEa2stLVlhcWpldzJMc0h2QmpRVWhZOWc1eWlQcEVpWkotendidzhuamJMcnVmNk5jVW0wMktZbGNtNkVIWGQzRF9GeWRNdzkyMkRfRTFiT05YOWx5dW5Ucmp3VmR6MzJoSUcza3dBS0NTbHZOSklqRFBUUExaS3BoeTY5bkQ0dDc2U2NGWDhmZ1ozMHk3WlA3bEdLMEhfVmY1NFFvTmVGVWd1ckF1dE1oSHZPMy1wWkFRMjUwOURlR2tpVG1xNjJOTjNlZ2stUUpEVlFET0RxV2hZSUxRZGVnZDhHTTRqSnZQQUYtSG55bGlUdi1ZSXBZZHhaTGI5QUN3YTJNdmd6VnZKTzNvd2hBckptbk01UGNpaVJ6T0o1ZDN3Z3NObVRjLXFoV2FKTGx4S1hWbEtrcFdlT0ZDbHE1WGNPemhPTmNsWjNNNXVfWDRaak1jVEN5a0ZZdXctUWNZUGV5STJYNnJ6ak5oT2s0VjF3WWIzY21jTWdZU2toUjZxUnlodHpONDFjd1gxbF84OEN4VElCR2hMd242Y1RKOFFtcDhfWnJ4ZWtGRGxidzZYdHJjZ3lEQWM3UGotVUNMSXRDcVNTQXdJTFNGRnFqOThxUWZqd01uTEJ0NkNKMkdkeDVyVGpsOVpOSTlKLVhRYVp1WkJ5M3c?oc=5",
-          "media": "明報新聞網",
-          "published": "2026-12-13T11:10:10+00:00",
           "tier": "media"
         }
       ]
@@ -457,29 +443,6 @@
           "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxPSWdRcVZRNDhHMVJJbXNqcjNIQjhfSHpjdFpWWGVsTHoxSTFJR3RpS0RuMTBwX1NvUWw5ZllGN3N3VksxUnVGS0dFMkp3dDVTeGpZX0tjTlpCNURfY296aHl3UXdRSHo5YkxfbDJDSlNQS2xtME1HdkMyVkhhTVoyRmQ5NkVjS0V1bkJrRlQ3ZHNRSVlWaFVVelFybEl0RFY5ZkdMb0JIWGxhNTZJd0dXQTNMdC1OTkxDc1RCMk8zN2YxNmdOMWs3NG5DT3FQd0w0QkZMNnZFcVowajNTWkZ2MTNKRDdMQ0dySU9tazRuTHB3ZTI4WWs2ZzVzakJJT1FvS1QyaXd0MDB4RmM3dTlBaEhxRDQ0eFl1SFN5QVpROXFYUnY3UmJNX2s1RlB5N0NIUGNvZmlfTm0talNHbTA4R05SRFpYd3diX0dJZjhXUGlpaGRYeC11dGNic2lGRzZoMVVQZFNjaXp4NWRiOU5pSDR3MGtQNjJFcFpDM0tZdzU1RGRaNEZoc3hza1VyOUgzYUZvYkNZMHd4endQZFYyZFJBN3FmOHpBU0dNR3JTTjI0MkZ3NVRRYnBmeFhqZw?oc=5",
           "media": "香港01",
           "published": "2026-12-13T05:30:00+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "4138fc77aa84",
-      "title": "登革熱病例今年累計逾4.1萬例 進入旱季仍需警惕",
-      "summary": "登革熱病例今年累計逾4.1萬例 進入旱季仍需警惕",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "蚊患及病媒疾病"
-      ],
-      "priority": "高",
-      "priority_reason": "登革熱",
-      "districts": [],
-      "first_seen": "2026-12-13T01:30:00+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "登革熱病例今年累計逾4.1萬例 進入旱季仍需警惕",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVUZGUFItSDR6MGlpam1JTlljQkkwaWtGR21hbFAwbW5FWVh4ck1Ub09pU1pxYkg3YURPU0g3alRobUNfSlFpSllXcVFnMmM0bUFTYm5fMm5mTVJZekV3blUwdFRmelRQamhBUm4zaVg2cXlkamdaQ29Vb21Ldi1ZY2piaWNRX01OV2FsSjNTNA?oc=5",
-          "media": "on.cc東網",
-          "published": "2026-12-13T01:30:00+00:00",
           "tier": "media"
         }
       ]
@@ -654,7 +617,7 @@
     {
       "id": "5b00942047bc",
       "title": "64歲女子染大鼠戊型肝炎 為今年第五宗 曾訪四間柴灣食肆現鼠跡",
-      "summary": "64歲女子染大鼠戊型肝炎 為今年第五宗 曾訪四間柴灣食肆現鼠跡",
+      "summary": "64歲女子染大鼠戊型肝炎 為今年第五宗 曾訪四間柴灣食肆現鼠跡（共 3 個來源報道）",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -673,25 +636,7 @@
           "media": "香港01",
           "published": "2026-12-12T06:01:25+00:00",
           "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "413f7a0814cb",
-      "title": "64歲女子感染大鼠戊型肝炎 所住樓宇垃圾房、柴灣活動範圍及4曾到食肆現鼠跡 (13:18) - 20261212 - 港聞",
-      "summary": "64歲女子感染大鼠戊型肝炎 所住樓宇垃圾房、柴灣活動範圍及4曾到食肆現鼠跡 (13:18) - 20261212 - 港聞（共 2 個來源報道）",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患"
-      ],
-      "priority": "高",
-      "priority_reason": "大鼠戊型肝炎、食肆",
-      "districts": [
-        "東區"
-      ],
-      "first_seen": "2026-12-12T05:18:01+00:00",
-      "tier": "media",
-      "sources": [
+        },
         {
           "title": "64歲女子感染大鼠戊型肝炎 所住樓宇垃圾房、柴灣活動範圍及4曾到食肆現鼠跡 (13:18) - 20261212 - 港聞",
           "url": "https://news.google.com/rss/articles/CBMilgRBVV95cUxNYWc5bnJIRnNCMWo0b1NjYkNXZWY1YkFrWDRhZ0s2YkJuZGhSeWY0VWk3SnNuNkpxT0N5d2lNanY0U1NUOTVvVUhIOGJVSllRZHR1aXhYeEU2U2pHTWw2MEdQbHZQVkpYNHFma0FYVzZNYy02akJ6ZjFRVzA5Wlg2czRRX3NXb3JtbFVKeHNoNDNMVC1icXN0N2J1OW9UZURuck1RQ3NIUlNuMHY4eVBTZEdjcHhYUldHd3FROEdheXh6QzdXX3dtYVpaenFfaXpHQjBHQmlwRHZNdFNFb1B0am9RRXBleW5yaENkcFRoTFNMRm9fREs0ZElhd090bks2dFJHdGpxYXAtYWZ0M1NyYldubXJIQi1ZX1Q2OThvWVE2TENVRE5KUE1kTkZIUXJ1dHI5YzRtbHkwOTZGTURIal9OVEROajBhR3ZYSGRuMHpodnZsQVdwM0tqMkd5UHFmTEhvRmJOVElwRW4tVzhGU0RvVXhCUEVuTGFySUp4N2tmb1NFc0ljOVNxX2t0THBDeTlpVnZJdEdNdS1ldHpvZk43dzY4bGtleHE0ZTBScU03ME4yU3YtMFNDQWtscHFleVc2eTlSTnd4cnBnY1U1YWROM1I0alBmM1dHR0Z1RGFibTNkMjVRSzkwcnhLRDRsOGstTEFnZFc3U3RiUWxzQTZVdW1nUUNaU0dwX3g1WHFTUXN5aGc?oc=5",
@@ -705,39 +650,6 @@
           "media": "星島頭條",
           "published": "2026-12-12T19:00:00+00:00",
           "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "99cc484dca2b",
-      "title": "衞生防護中心調查一宗人類感染大鼠戊型肝炎個案",
-      "summary": "衞生署衞生防護中心（中心）今日（十二月十二日）表示，正調查一宗人類感染大鼠戊型肝炎的個案，並呼籲市民保持良好個人、食物和環境衞生，做好防治鼠患措施，以預防感染大鼠戊型肝炎。 個案資料 ———— 個案涉及一名有長期病患…（共 2 個來源報道）",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患",
-        "政府政策及執法"
-      ],
-      "priority": "高",
-      "priority_reason": "大鼠戊型肝炎、檢控、消除蟲鼠通知",
-      "districts": [
-        "東區"
-      ],
-      "first_seen": "2026-12-12T05:00:00+00:00",
-      "tier": "official",
-      "sources": [
-        {
-          "title": "衞生防護中心調查一宗人類感染大鼠戊型肝炎個案",
-          "url": "https://www.info.gov.hk/gia/general/202612/12/P2026121200299.htm",
-          "media": "政府新聞公報 RSS",
-          "published": "2026-12-12T05:00:00+00:00",
-          "tier": "official"
-        },
-        {
-          "title": "食環署高度關注東區一宗人類感染大鼠戊型肝炎個案 即時展開片區排查及源頭治理（附圖）",
-          "url": "https://www.info.gov.hk/gia/general/202612/13/P2026121300625.htm",
-          "media": "政府新聞公報 RSS",
-          "published": "2026-12-13T10:47:00+00:00",
-          "tier": "official"
         }
       ]
     },
@@ -842,8 +754,8 @@
       "categories": [
         "蚊患及病媒疾病"
       ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
+      "priority": "高",
+      "priority_reason": "登革熱",
       "districts": [],
       "first_seen": "2026-12-11T09:45:00+00:00",
       "tier": "media",
@@ -967,8 +879,8 @@
         "技術及藥劑",
         "政府政策及執法"
       ],
-      "priority": "高",
-      "priority_reason": "登革熱、基孔肯雅熱、學校",
+      "priority": "中",
+      "priority_reason": "指數、防治、提醒",
       "districts": [],
       "first_seen": "2026-12-10T09:00:00+00:00",
       "tier": "official",
@@ -1519,7 +1431,7 @@
     {
       "id": "0165a10a6a49",
       "title": "黃大仙下邨老鼠爬水渠跳窗入屋 網民驚呼：嚇死人！",
-      "summary": "黃大仙下邨老鼠爬水渠跳窗入屋 網民驚呼：嚇死人！",
+      "summary": "黃大仙下邨老鼠爬水渠跳窗入屋 網民驚呼：嚇死人！（共 2 個來源報道）",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -1538,25 +1450,7 @@
           "media": "TVB",
           "published": "2026-12-01T01:31:21+00:00",
           "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "d715adde1ad9",
-      "title": "黃大仙下邨老鼠爬水管入屋 街坊「咩窗都唔敢開」",
-      "summary": "黃大仙下邨老鼠爬水管入屋 街坊「咩窗都唔敢開」",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [
-        "黃大仙"
-      ],
-      "first_seen": "2026-12-01T00:45:13+00:00",
-      "tier": "media",
-      "sources": [
+        },
         {
           "title": "黃大仙下邨老鼠爬水管入屋 街坊「咩窗都唔敢開」",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSmx6b0g0Z2lpQVNJRnlLYnVpS3c4OHZaZnA2ZDRrTnJtazkzVVpDMGViWXNsNlBNcHRiTFlyWVlNRGpUOExvckM4b3dhdHpDWFNkN1dEV1pKMUJaV1JPZ1ZNb1dKUjNyRW5kYi02VzZLLWlEVjA2cWl4N01UWjRhODB6Y29aYnhpVER3?oc=5",
@@ -1701,7 +1595,7 @@
     {
       "id": "82aa5b3cd8da",
       "title": "理大校園餐廳驚現鼠蹤 老鼠橫行陪食 目擊者：食完反胃｜有片",
-      "summary": "理大校園餐廳驚現鼠蹤 老鼠橫行陪食 目擊者：食完反胃｜有片（共 2 個來源報道）",
+      "summary": "理大校園餐廳驚現鼠蹤 老鼠橫行陪食 目擊者：食完反胃｜有片（共 3 個來源報道）",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -1725,23 +1619,7 @@
           "media": "香港01",
           "published": "2026-11-28T20:31:29+00:00",
           "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "5c1d7e12d182",
-      "title": "理大3處有鼠蹤包括飯堂內 老鼠橫行陪食 目擊者呻：反胃｜有片",
-      "summary": "理大3處有鼠蹤包括飯堂內 老鼠橫行陪食 目擊者呻：反胃｜有片",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [],
-      "first_seen": "2026-11-28T20:31:29+00:00",
-      "tier": "media",
-      "sources": [
+        },
         {
           "title": "理大3處有鼠蹤包括飯堂內 老鼠橫行陪食 目擊者呻：反胃｜有片",
           "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxORlVVcmcyR0RaYTZzaEN2UGRLYmk4VUNpRDEyR2Zlc0E0TGdWTmRxemExdi03WTZpMGplYlplbkpHenZydHZFdEQzZVBUQnZXS3g0Z3lKaF9ObEkwbDlNUmd6UXhuajVGSVVnaENzSVl1STJzb09OSWE3Z3IxemRyTzFrdG5oX0ZzdWowbGY0bldldUZTX1hYaS1DRnh4MGFPaWZtU0wtc2xNdW94YmpfcXFlbGFpMlZDY1REVGVZTnNPbUJmX1NfdVNSa0UzaFVUVmVkalJIT0V5RDFsX2N0ZlNCVEc2cWo4ZUxaQ19wb2hNYy05UU9RWkQtT210V2N5ZmlrMVloWkxkVG55emJEbUNHYlhLU1lzUTdRcmlzT1Niajc1ckQ2NDVObEhGS05DczBnLWNBM0hLVk1fWHlpUWlkck1Lejc3LVZ5S0JpWUx0QnJoc3ljMUYyM184bFdpa2hpclVfbnhMVTdYZ3MxZGlyQlplM08yalVhRHZvN0tkRFpKaXgtLTFKQ3NUeEFw?oc=5",
@@ -1754,7 +1632,7 @@
     {
       "id": "14ff2ab54002",
       "title": "屯門超市鮮肉部驚現老鼠 爬上木砧板亂竄 網民嘆：鼠不勝數｜有片",
-      "summary": "屯門超市鮮肉部驚現老鼠 爬上木砧板亂竄 網民嘆：鼠不勝數｜有片",
+      "summary": "屯門超市鮮肉部驚現老鼠 爬上木砧板亂竄 網民嘆：鼠不勝數｜有片（共 2 個來源報道）",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -1773,25 +1651,7 @@
           "media": "星島頭條",
           "published": "2026-11-28T19:22:46+00:00",
           "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "82485122ed86",
-      "title": "屯門超市老鼠出沒 爬上切肉砧板 目擊者慨嘆：鼠不勝數｜有片",
-      "summary": "屯門超市老鼠出沒 爬上切肉砧板 目擊者慨嘆：鼠不勝數｜有片",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [
-        "屯門"
-      ],
-      "first_seen": "2026-11-28T18:34:48+00:00",
-      "tier": "media",
-      "sources": [
+        },
         {
           "title": "屯門超市老鼠出沒 爬上切肉砧板 目擊者慨嘆：鼠不勝數｜有片",
           "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPcFB2d3d0ZkdFQmdtbGxycDFjRzRHd3VveGtkQmdIazVGSUV2YjFDMGdwX05yOWJxTGpWQjE3cTVBREU5amRzOWNfQlJGSnZoMDVxaElLZ0JUaUFVWUg4VG5tb29GZ3lKX003NU0tcjQzakdtSnRPYzZPa21PRFRQV0FaUEdTa2UtV0NSLUhFTjMxQkhTN0NkaElsaXN1Tk5NNmx4YlZySG5Vb2ptZUFPNTdycU9SY00tVGc1c255VXlDSHQ4d2NRMUJPZ0ZCYnpjQlh1d1d1bG1veXVhaEFPazlyU05LSGY3djFycVkxeWpRdW9Eam1QSENDLUo1UjFfWDNJWTR3RmFpcFBjMnFQZkJVZWNNZGJRa2NYeWdTTWlPbHJoN25ZdVFPbDlWTzVULWhOZzZueDNnbGNnWFAzUU9fajhqeFVObWo3aEpTYnA3MHhoQTE4TnFQRHgtOW82bTAySFMyOXlacV9yNlVDaWR4N2ozZjhjV05ZNDRlLTk2N3ExMHFqLVhUQlR1UHM?oc=5",
@@ -1994,7 +1854,7 @@
     {
       "id": "b56b67a0e5b5",
       "title": "白蟻食禮金｜重慶父紙箱儲20萬遭蛀爛 銀行花5小時救回近3/4",
-      "summary": "白蟻食禮金｜重慶父紙箱儲20萬遭蛀爛 銀行花5小時救回近3/4",
+      "summary": "白蟻食禮金｜重慶父紙箱儲20萬遭蛀爛 銀行花5小時救回近3/4（共 2 個來源報道）",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "白蟻及木材害蟲"
@@ -2011,23 +1871,7 @@
           "media": "星島頭條",
           "published": "2026-11-27T04:15:00+00:00",
           "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "2a96c1e6fc18",
-      "title": "重慶父為仔儲20萬禮金慘遭白蟻蛀爛 銀行耗5小時鑑別挽回近15萬",
-      "summary": "重慶父為仔儲20萬禮金慘遭白蟻蛀爛 銀行耗5小時鑑別挽回近15萬",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "白蟻及木材害蟲"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [],
-      "first_seen": "2026-11-27T01:30:42+00:00",
-      "tier": "media",
-      "sources": [
+        },
         {
           "title": "重慶父為仔儲20萬禮金慘遭白蟻蛀爛 銀行耗5小時鑑別挽回近15萬",
           "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxNal83eWpWcVdRS0lDNFZ1RlNxM0p4cklxdXI5dzRMXzhuRUo5VlNUeDBEZEdmVnJiekRhNUNBQVZ4WUpERHV0UHNQOHlJZWJBMjBrSV93cTRvUFZGSE5rcllJbVlBUUc2TzVmOGlkSXBGNzJTck52Q2d1LWpRY2pBWmlqTlZqZHBlMkdrOW1mMzdsTnkySWFJMTNFaFhkWTZaNmtKNExiSi11bVZIS3ozVUJkeVpKV21ZNkd5S3dETTBfUkZrSUhKVGR4d0pmYlR3TVFmQ202M3pMbkRRX05Bd19Xb3hQWDZUMDNFUS1JUFNRNXllT3htOXB1U2RiNml5LWUzaXBXclJ3Zmp6YUFEMll6bGxSSGZrSmRQNW1HWkx1WVVQSVFiVnNqbjNMX1ZYOEQwWXFkbWJKU1RfZ1VOTm1iUGZ4RTUtMkptTFhZSUJlcU9tSElOWWctZ0F1a0JSTzZQdWU5MjVuZU1rYi0wSGMtckNscnl1Zk1hRld3OTNfVjM1Mkc5ampYZkdsRlY2MFRjcXdTeGRYU1RqbDNSUFZyVXgzVE5Ec2ZpR09zLUJlODFnWXc?oc=5",
@@ -2312,7 +2156,7 @@
     {
       "id": "ec2906ae737d",
       "title": "食環署今年捕獲逾14萬隻老鼠 較去年同期增加約10%",
-      "summary": "食環署今年捕獲逾14萬隻老鼠 較去年同期增加約10%",
+      "summary": "食環署今年捕獲逾14萬隻老鼠 較去年同期增加約10%（共 2 個來源報道）",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患",
@@ -2329,6 +2173,13 @@
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rV1g1X2U4WE9pR1dYcU1TRWkzWlRvMXREQUhpSUZuaDhVeGFHWUVkQmR4MmdsaE45YnZnVjJ6THdJT1BsX3VMYi1yRGxxdkZFUWVSRW16UGUxUDdnamtEeXFn?oc=5",
           "media": "Now 新聞",
           "published": "2026-11-25T13:31:32+00:00",
+          "tier": "media"
+        },
+        {
+          "title": "食環署今年至10月檢獲逾14萬隻老鼠 目標年底前鼠患黑點減6成",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVnJ1Wi1DNnE0N3E1U3dLUnBFX0JER2huOVpfMmdDbnJJNUpDd0haOXBTOThDYUc1RElLMEgycXQ4RGtYMWdnaWRnT254X0pUMS04Z1F0aWtpMjBmalBxZkxxcmNvUkY3Yzh3RXFkRVl5alZNX1BGT0FQQV83WEl3MjQ2ZVJzbEhzRzVj?oc=5",
+          "media": "on.cc東網",
+          "published": "2026-11-25T08:14:42+00:00",
           "tier": "media"
         }
       ]
@@ -2398,30 +2249,6 @@
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSmtiUkRucXlONGhzVlNiR3l6dXc5M29YNVhqOHpoaTFKVXRFb0wwNV85YXJ5OFBreWx3aTQzZFh3di1tWTBOUHQxOFR3SUNULVF0S3EzTXFIaHhicWZJNUNnMXg5c3E5Y2p1TVo0SlZKV0J4bFBYU1MzbWtHSWg1R2xsWExsX0htREd4aG1jdlV0Nl96LXRiYkJ2U1NwXzZRcmJJ?oc=5",
           "media": "香港電台",
           "published": "2026-11-25T08:33:00+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "0f259d8db1c5",
-      "title": "食環署今年至10月檢獲逾14萬隻老鼠 目標年底前鼠患黑點減6成",
-      "summary": "食環署今年至10月檢獲逾14萬隻老鼠 目標年底前鼠患黑點減6成",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患",
-        "政府政策及執法"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [],
-      "first_seen": "2026-11-25T08:14:42+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "食環署今年至10月檢獲逾14萬隻老鼠 目標年底前鼠患黑點減6成",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVnJ1Wi1DNnE0N3E1U3dLUnBFX0JER2huOVpfMmdDbnJJNUpDd0haOXBTOThDYUc1RElLMEgycXQ4RGtYMWdnaWRnT254X0pUMS04Z1F0aWtpMjBmalBxZkxxcmNvUkY3Yzh3RXFkRVl5alZNX1BGT0FQQV83WEl3MjQ2ZVJzbEhzRzVj?oc=5",
-          "media": "on.cc東網",
-          "published": "2026-11-25T08:14:42+00:00",
           "tier": "media"
         }
       ]
@@ -2581,7 +2408,7 @@
     {
       "id": "4d3198573232",
       "title": "濱崎真緒搭飛機回港遇「機艙老鼠」 發文稱失手錶及首飾盒約值15萬元",
-      "summary": "濱崎真緒搭飛機回港遇「機艙老鼠」 發文稱失手錶及首飾盒約值15萬元（共 3 個來源報道）",
+      "summary": "濱崎真緒搭飛機回港遇「機艙老鼠」 發文稱失手錶及首飾盒約值15萬元（共 4 個來源報道）",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -2612,23 +2439,7 @@
           "media": "星島頭條",
           "published": "2026-11-25T08:00:00+00:00",
           "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "9333d7047ad7",
-      "title": "前AV女優濱崎真緒乘航班回港遇「機艙老鼠」 失15萬元首飾及手錶",
-      "summary": "前AV女優濱崎真緒乘航班回港遇「機艙老鼠」 失15萬元首飾及手錶",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [],
-      "first_seen": "2026-11-25T02:04:47+00:00",
-      "tier": "media",
-      "sources": [
+        },
         {
           "title": "前AV女優濱崎真緒乘航班回港遇「機艙老鼠」 失15萬元首飾及手錶",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcldfaEJtemRxYVZHNm4wSFNTbzl1SGFSVmlsdmlBYTJLX29KcFJkenRRLVNDZEpZU2YwZEtkTHVNOG9xQUszUTRJVnRHaGVPTXh3WnQ0RjYxdmVWcXFKWVZSaWh4b29yc1QtZEFES1JKQW5RckVjaHNJVHR5WlVsQkZIaW91ZUZ6c3Qw?oc=5",
@@ -2769,8 +2580,8 @@
         "蚊患及病媒疾病",
         "政府政策及執法"
       ],
-      "priority": "高",
-      "priority_reason": "登革熱、基孔肯雅熱、醫院",
+      "priority": "中",
+      "priority_reason": "防治",
       "districts": [],
       "first_seen": "2026-11-24T11:30:00+00:00",
       "tier": "official",
@@ -3021,7 +2832,7 @@
     {
       "id": "3930f2298d71",
       "title": "增2宗登革熱1宗基孔熱 均屬輸入",
-      "summary": "增2宗登革熱1宗基孔熱 均屬輸入",
+      "summary": "增2宗登革熱1宗基孔熱 均屬輸入（共 4 個來源報道）",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "蚊患及病媒疾病"
@@ -3037,6 +2848,27 @@
           "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOZFp6akw2Ni1mdG5NTDF3a0ZjVWRFNjdVSV9CYkk4SmhkRXQzYV9LWmlubXA4VFRrTHdOSU1COVRwMm5kWDBaTXVvVmprRE41SUZ2cUVQRHoyYlpnSVJLSy1qNEE0blZVU2duYzlJSFc4ZDdIcXlJTExrRWFNVEROdFdJd2lOaGhEbFdOMDZjd244cFZfbndNNEM2Rm1rQ3NtV0I4OFZsam5kRDdqa0hpVm1oWl90b3QteHdyUFJNaV92ZnpXNjJqY2tSMklYNHVYeUFEaUxzZXJwVDV5MlFVYUR6dFVzdHRSSjVNanRTaVhoWXJUUTB1TnRUVTZQaExPbE9wY1pHLW95cDFsbzZYWmJFb1lZYjQ2aU5IaGpYSVJfMFdWU0xrazZqQmVHZldhbFZPNEFVeHdLUFJsRFZwdHZBLVA?oc=5",
           "media": "東方日報",
           "published": "2026-11-21T19:40:21+00:00",
+          "tier": "media"
+        },
+        {
+          "title": "本港增兩宗登革熱及一宗基孔肯雅熱 均為外地輸入個案",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObF9oTkpJUUNWbTdpY2c3WUgxY1g4WE9fa1I0ZGYzdGJGSVBxZHJiX01MN2h5cnpYNkNZTGJFYUVPYVctRHhLazFpWmVIalJCOWdvR0N5NHJTclJqRUpMLVQzTmdzVzBPRVg3YjVneDBIZVlXTWJnZmpvOWxQNVFJZnJxV0dtLXp5TUo0?oc=5",
+          "media": "on.cc東網",
+          "published": "2026-11-20T09:57:24+00:00",
+          "tier": "media"
+        },
+        {
+          "title": "本港錄得兩宗登革熱及一宗基孔肯雅熱個案 均為外地傳入",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80eEstVm1BR1VvaFdGZjBvVmM0cXowNy1YU1FZNmNodEkwbmZqUTJ0T2pWUlFQWXJQWDFxN0N0X3ptQlZRMXRTMkR1SFIzQWZWZ3dwdy1aLXRoeWFlbUNqMkowWnlwN0xKMXg2UVZmQQ?oc=5",
+          "media": "RTHK News",
+          "published": "2026-11-20T12:17:00+00:00",
+          "tier": "media"
+        },
+        {
+          "title": "新增一宗基孔肯雅熱及兩宗登革熱個案 全由外地傳入",
+          "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPUzBreFlJM1B3YUdwU1NLaGoxRlN5dDVCRWs0YWNudVNCSkZiS2l1UEhCYTNUVVdSeVhMZG5objF4a0pxc0lzZ3c4c3VCUk5IbkpWUXNqS01KUXdqQllwUEJjbXVfcjU2T0tYME9lZm41RTE0UjdjUjNKYVpsT1lNMWExdHBxckppdXljb1F3WDJKREloZFFRMkxOS2l2NGNlVDhtRmtveXpLbThpa1BCZWhBLXNhdVU3TExJZHY4djdlT2htOWdlUG1seFQ1UEVQeG1SRXlod09aQXdEOHVxOTFaU1FFMzZDa1VRTkM3SlI3ZDY5YUhXRHVPSHQ3V0VfMGFZYVhjWXVwQzVyNEJBY2RhOEU2M01sRlZfS19PMTdjR2RWTGJpMWdqUDN5MVNoeFdndDVvYlpfUzRtUU12Unk0YjZRNnlWMGhCTFlsalBnSEpMc1FoMTVRSQ?oc=5",
+          "media": "TVB",
+          "published": "2026-11-20T15:26:00+00:00",
           "tier": "media"
         }
       ]
@@ -3101,7 +2933,7 @@
     {
       "id": "6e19239669ce",
       "title": "食環署「雷霆」遏鼠患捕逾百隻活鼠- 香港",
-      "summary": "食環署「雷霆」遏鼠患捕逾百隻活鼠- 香港",
+      "summary": "食環署「雷霆」遏鼠患捕逾百隻活鼠- 香港（共 2 個來源報道）",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患",
@@ -3119,23 +2951,7 @@
           "media": "香港文匯報",
           "published": "2026-11-20T20:20:19+00:00",
           "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "5a8f981ab74d",
-      "title": "食環持續「雷霆」滅鼠直搗鼠患黑點捕161隻活鼠收集119隻死鼠- 香港",
-      "summary": "食環持續「雷霆」滅鼠直搗鼠患黑點捕161隻活鼠收集119隻死鼠- 香港",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [],
-      "first_seen": "2026-11-20T12:57:24+00:00",
-      "tier": "media",
-      "sources": [
+        },
         {
           "title": "食環持續「雷霆」滅鼠直搗鼠患黑點捕161隻活鼠收集119隻死鼠- 香港",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9SRFlfM2ttQzBqak9MX1RSN0Y1S1NZQXZDSzdHOUR0OUFDVTV0TTF4MXAxS2h2ZGhncDl4V0J5bE5NbDhNYTdTSzN5LVVGS25ueWdFWDJFWS1jX1ZjT3BQREx1QUh0b2R2Q3M2SVFQdzlET2FyVzAw?oc=5",
@@ -3297,8 +3113,8 @@
       "categories": [
         "蚊患及病媒疾病"
       ],
-      "priority": "高",
-      "priority_reason": "登革熱、基孔肯雅熱",
+      "priority": "低",
+      "priority_reason": "一般資訊",
       "districts": [],
       "first_seen": "2026-11-20T10:04:01+00:00",
       "tier": "media",
@@ -3308,43 +3124,6 @@
           "url": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxPbm9vVGJGbHhSZlEtRnczckNCeldsek5PXy00SF9BWjRzSmVXdDZlbVVpZkxCYzVYMHZYZjZERFBGRlJuQUJJdWpJenpZYXdCY1FSRURpVC1aZWVtX1VPa1ZxSG1lUjJuYkxKZWVReHl6WG12Z3RRdXlKODEtQm8xZWxvcWREMUlrVUR0RFNYVXFLZXZYWk5EQUh2UTRkaUtISjNLQm4xN0JIUW5nSEhyV0ZiSGs4VXRwZDQ0UU5wckxLaEJOd0FFd0swcHp2bjlvWjFFbEVUWGl3RWZGNHE3M1BmZ3hWQWNvdERMR21Fc01nQkpEQjQxcUljeFN1NE9DOTVhMUFmNEVhdnI1eWN1VWdzVmhDYXJHczk2QTJMOTd2eXJnRHNCWW8xc1hZYmVsa3E2OFNfTUdIUU5vck45NlNfb1lzR3hMb1d5RU1iMjhDSjlLa1ZqMWlYQWI2VGZ2YWdjRWRYZWR3b3BTVHBJNnJzNjNFUkd3WWVsYTFsQ3ZjblBXaUswdDZXZTBDS05KM09LMkczaU4yZEs2eTZ4NVRJbGxWUUdXbGNUVFI4OThqazdfLW4wNHVlQWdJWXJuRHBWWlo0WFJSYUJLNHBmbGFDdTBsOFJZTF9uQ0dHeU9zZEZTWVVDeEwtVQ?oc=5",
           "media": "香港經濟日報HKET",
           "published": "2026-11-20T10:04:01+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "e0fb8bf3ce30",
-      "title": "本港增兩宗登革熱及一宗基孔肯雅熱 均為外地輸入個案",
-      "summary": "本港增兩宗登革熱及一宗基孔肯雅熱 均為外地輸入個案（共 3 個來源報道）",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "蚊患及病媒疾病"
-      ],
-      "priority": "高",
-      "priority_reason": "登革熱、基孔肯雅熱",
-      "districts": [],
-      "first_seen": "2026-11-20T09:57:24+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "本港增兩宗登革熱及一宗基孔肯雅熱 均為外地輸入個案",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObF9oTkpJUUNWbTdpY2c3WUgxY1g4WE9fa1I0ZGYzdGJGSVBxZHJiX01MN2h5cnpYNkNZTGJFYUVPYVctRHhLazFpWmVIalJCOWdvR0N5NHJTclJqRUpMLVQzTmdzVzBPRVg3YjVneDBIZVlXTWJnZmpvOWxQNVFJZnJxV0dtLXp5TUo0?oc=5",
-          "media": "on.cc東網",
-          "published": "2026-11-20T09:57:24+00:00",
-          "tier": "media"
-        },
-        {
-          "title": "本港錄得兩宗登革熱及一宗基孔肯雅熱個案 均為外地傳入",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80eEstVm1BR1VvaFdGZjBvVmM0cXowNy1YU1FZNmNodEkwbmZqUTJ0T2pWUlFQWXJQWDFxN0N0X3ptQlZRMXRTMkR1SFIzQWZWZ3dwdy1aLXRoeWFlbUNqMkowWnlwN0xKMXg2UVZmQQ?oc=5",
-          "media": "RTHK News",
-          "published": "2026-11-20T12:17:00+00:00",
-          "tier": "media"
-        },
-        {
-          "title": "新增一宗基孔肯雅熱及兩宗登革熱個案 全由外地傳入",
-          "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPUzBreFlJM1B3YUdwU1NLaGoxRlN5dDVCRWs0YWNudVNCSkZiS2l1UEhCYTNUVVdSeVhMZG5objF4a0pxc0lzZ3c4c3VCUk5IbkpWUXNqS01KUXdqQllwUEJjbXVfcjU2T0tYME9lZm41RTE0UjdjUjNKYVpsT1lNMWExdHBxckppdXljb1F3WDJKREloZFFRMkxOS2l2NGNlVDhtRmtveXpLbThpa1BCZWhBLXNhdVU3TExJZHY4djdlT2htOWdlUG1seFQ1UEVQeG1SRXlod09aQXdEOHVxOTFaU1FFMzZDa1VRTkM3SlI3ZDY5YUhXRHVPSHQ3V0VfMGFZYVhjWXVwQzVyNEJBY2RhOEU2M01sRlZfS19PMTdjR2RWTGJpMWdqUDN5MVNoeFdndDVvYlpfUzRtUU12Unk0YjZRNnlWMGhCTFlsalBnSEpMc1FoMTVRSQ?oc=5",
-          "media": "TVB",
-          "published": "2026-11-20T15:26:00+00:00",
           "tier": "media"
         }
       ]
@@ -3487,7 +3266,7 @@
     {
       "id": "3ff1b293302a",
       "title": "鼠患丨食環署:精準打擊文化中心鼠穴 捕逾百隻老鼠",
-      "summary": "鼠患丨食環署:精準打擊文化中心鼠穴 捕逾百隻老鼠（共 2 個來源報道）",
+      "summary": "鼠患丨食環署:精準打擊文化中心鼠穴 捕逾百隻老鼠（共 3 個來源報道）",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患",
@@ -3512,26 +3291,7 @@
           "media": "香港01",
           "published": "2026-11-20T15:44:58+00:00",
           "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "0a1dc2439536",
-      "title": "食環署追擊尖沙咀文化中心一帶鼠穴 初步點算捕獲逾百隻老鼠",
-      "summary": "食環署追擊尖沙咀文化中心一帶鼠穴 初步點算捕獲逾百隻老鼠",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患",
-        "政府政策及執法"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [
-        "油尖旺"
-      ],
-      "first_seen": "2026-11-20T02:16:55+00:00",
-      "tier": "media",
-      "sources": [
+        },
         {
           "title": "食環署追擊尖沙咀文化中心一帶鼠穴 初步點算捕獲逾百隻老鼠",
           "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQYjNlVG5Qc2VsS0hFWTR1VHVVckdMQXlXTFYxOTlRVHZJYzdzVDhIM3RsQkVPUVVtV1dtbHVPMjdpSDRHeWNjcXlBOUxDVVE2T1JNWnVBZ0N1UDZnQ2hmaGlVTmUzM1BGVDFSOFV3SzBXZXlGYjRlNkVieE9yRnZZYjNPMXlNZk5pWW5QNTgyd0dUb3JoSDJGQjlsbERwUEhPWGF0TDFSd2RlLS1WUGFvazFIMllCSTNoeHllVm0zSUF2eEtLVy1mNl9RTVJyRFU1ZGVzc0Z1VE9aLU9sd25wYnlkUm02YkVFd0hISTBlWmQzRW1FU3prb0xaZHBVVDZaUU41U19uNXlnbm9aVF9zUjRpcEdNMVhyMEpfV2RtaVVnRmpYZkJWZHYxNlZVbkMyM0xWemtlc25sdkJCS2pEUWluV0Q4S1JrQWlEaFBhMjRlQWRpZmJZWDNkd2JROFBoeDA3dHp6QzluRVFRZk9SYUNxdXdsYktQUmdIOF9uY3U?oc=5",
@@ -3544,7 +3304,7 @@
     {
       "id": "f0307d1e0e98",
       "title": "香港仔老鼠逛商場 網民慨嘆：愈嚟愈污糟",
-      "summary": "香港仔老鼠逛商場 網民慨嘆：愈嚟愈污糟（共 2 個來源報道）",
+      "summary": "香港仔老鼠逛商場 網民慨嘆：愈嚟愈污糟（共 3 個來源報道）",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -3570,25 +3330,7 @@
           "media": "AM730",
           "published": "2026-11-19T23:58:00+00:00",
           "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "ab55e88c5244",
-      "title": "香港仔商場有老鼠 當眾行走零懼色 網民慨嘆：越嚟越污糟",
-      "summary": "香港仔商場有老鼠 當眾行走零懼色 網民慨嘆：越嚟越污糟",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患"
-      ],
-      "priority": "高",
-      "priority_reason": "商場",
-      "districts": [
-        "南區"
-      ],
-      "first_seen": "2026-11-19T16:04:36+00:00",
-      "tier": "media",
-      "sources": [
+        },
         {
           "title": "香港仔商場有老鼠 當眾行走零懼色 網民慨嘆：越嚟越污糟",
           "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxOVEZybVpfVTZRdDBLV0VfcG0tdHpRVDN2UGhLUllhMmJhbG40SVFlLW10NmhkQnhUMDJfM0NFUTE4c2R4MzFQbTFfUlJ6VnhJTzlTUGIyMkplOExzMXByaXhuYkkxV0xuZkNuZGZQT1FRd3l1YWhMWTA2NkhjYnBIaU03OVZMcE8tZGttNzNlakVXWFVyMVFLV0hTMDRQR25uMTNtZWJ4Z2RYVVlWazd4MG1MTUR0MGZUbTRhVmRPZng2cW1HaktublR4VG1ZWGltSEx4bEwxZTFiMnZmWmZHX09lcnlRUGp5U3U4ZXJQLUROT3IzVWJXcUlwUDF3UzAyVEhNZFh6VGFoUDc2SllPVV9yWFF0ekhQMUZCeVBKMWtIZHFGMUVWZTg3X2JJQ3kzOUlGTHllU2E4ZGx6eDAzRDFZWElPZWppdERTQVhXYWlxbmQyclNRTExhWGp4azh5X1hRSkhXd0VzckFpY1ZWdEpJWkV6Y3YwbUcyaGp6azFfZw?oc=5",
@@ -3676,8 +3418,8 @@
         "鼠患",
         "政府政策及執法"
       ],
-      "priority": "高",
-      "priority_reason": "鼠疫、醫院、爆發",
+      "priority": "低",
+      "priority_reason": "一般資訊",
       "districts": [
         "南區"
       ],
