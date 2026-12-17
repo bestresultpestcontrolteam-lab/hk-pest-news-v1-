@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T02:53:23.239215+00:00",
+  "generated": "2026-12-17T04:55:05.090643+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -72,11 +72,11 @@
   ],
   "count": 29,
   "hk_stats": {
-    "rat_items": 60,
-    "located_title": 28,
+    "rat_items": 62,
+    "located_title": 30,
     "located_body": 0,
-    "body_tried": 0,
-    "body_ok": 0,
+    "body_tried": 2,
+    "body_ok": 2,
     "unlocated": 26,
     "non_hk": 6
   },
@@ -89,6 +89,7 @@
     "2dcadbaa897a",
     "2e73400f697e",
     "2f7460178350",
+    "334bb104f7fe",
     "33f4cfd8934b",
     "38e702a3065d",
     "42f67783577c",
@@ -108,6 +109,7 @@
     "9743ae320122",
     "97b3b66a16cb",
     "99cc484dca2b",
+    "9cc00ea87c44",
     "a7bf1f4720aa",
     "a9de2ead58fa",
     "beb69d8b3423",
@@ -161,9 +163,17 @@
         {
           "media": "東方日報",
           "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNZGlzdUg4TjRXM0ZuaVVsOW95MVFHa0V5VTVIcHBSVFBIQ09YeVczbGN6VDZuSW1DcmstSU1Qbk5xZnc4S1R3OGtvVlBNcVEtajBrVFB2cmo1eHdFRjduTDZtZkVIVS1FdmZ6MVJkbG4xMXp4TURQTjBLaDZqYl9ZRk43bzhUeWo1QnN1SkRYWldqbVNOODNfR3oyU2g0SVhKQXM5UjdqRzR1eWhHelhnbHlnWGQ3QTNLdllDZ01pVzZVeDRoUHB2aXI1MEdEVlhkclphYW1iS3ZfYmRZaUJfZWRsc0Y3c3pqQlF3R2JmVzhQZFpTdDVmUUhPUjFaMEVxbFFMSTFiNXdtdmFQLTNIMUM4RG5EcEtYenFucVlpcUdBd0RCWjJGZkpta3UtcExJOXE1TmhtMGQ3MTAyRmpfaFhZWjhSTVRvMkdvZnhB?oc=5"
+        },
+        {
+          "media": "香港01",
+          "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQT0ViOEhtcnI3eXNCNE9meUpvX0c2Rnk4YS1HUmFkUWw2X2VyTWI4Y25Udlp3Y3Y1WHhZTkVaQm1LVU9LcTlWSEU1ODE3bG0zN2F6aVdUQzI2VDEwUlZMa2U0WW5DR21WQUdaMjBQSHJOU0lUblJCMGNHOXJvcVBZLWNobE9hYlZLbHpIS2lBMDBTTVVUYXZJUzBWd0xNZTVHa1Zka2VVYnpqRGVZYzVXcEx0U2tnRW56T294UEZqQzByYlZHMG5BUzl4Ny1lcTlaUHhLb2hHRVczaWgteW9VOXg0NFpnQTVoY3RfeXd0VkJaQS01LVM0SjJoNGt2cmlwV3VKb3hRU2hjbEhUcUhVZWYtVzdHRTJlTnNGbFRiMTBiUnR6TGZQUFB2eUtGWlYxSFNnNW9PLUtuNHBVNTZ5ZXR5V3phMGhTTlBkZzRlbzZZM1lPa1ZvZTNSSXl0OGp0NkNZX0N3OEJ4dVJ2LVYxQUFjbjdXZllNektLZUVIWEo?oc=5"
+        },
+        {
+          "media": "am730",
+          "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxOZXdHc0hXQTl4X255RVNzNmtSZmZFWjBpZHJUbUFmNlhUaGxVdnFMYzBvZk9fZkRvUTEtZUxZZng1cEpKWG1CSDVfLXhvbFVlN0hDT1Z0UVVwZ1lxdWVRZ2VQNjZya2IyQ2ptdWRBUGY5aTNodkVvMTBZUTdlUE5zNHVobU0wZlRBZjZpRXl3c1JPclBTNkVOQWZJTUYxNlBTR3M2WGZpamd1X2dmemdrR3hrQjMwaWh1QUhiM0pTUDZCYWYyY2JNYWQzQTEyWnhhek10REhYWlUwemp1bjA3MGc5NENSaHRJYWtqSUt6SjBuMWczWEp5d0UxNlUtaEhjV2plWkNXa2ZIY1kwaGtJMW5xYzMwUUNpeU4wcUV0Rm5DMHBhSl83N2xna3NEeDVETHk1QWQ3MGNfamZsaWFEMWpvV0FwYmhFNmkwOThmQlk0SHV6MGlCemNCSjZWcEVobWxWWjlmOS1tcmFDZ045M3NoeTNINGxxZGc?oc=5"
         }
       ],
-      "report_count": 2
+      "report_count": 4
     },
     {
       "key": "hk|42f67783577c|香港仔",

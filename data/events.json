@@ -1,5 +1,70 @@
 [
   {
+    "id": "9cc00ea87c44",
+    "title": "九龍城垃圾堆鼠群通風口出入 隔日「食花生」觀摩老鼠籠",
+    "description": "",
+    "first_seen": "2026-12-17T04:39:31+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "九龍城垃圾堆鼠群通風口出入 隔日「食花生」觀摩老鼠籠",
+        "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxOZXdHc0hXQTl4X255RVNzNmtSZmZFWjBpZHJUbUFmNlhUaGxVdnFMYzBvZk9fZkRvUTEtZUxZZng1cEpKWG1CSDVfLXhvbFVlN0hDT1Z0UVVwZ1lxdWVRZ2VQNjZya2IyQ2ptdWRBUGY5aTNodkVvMTBZUTdlUE5zNHVobU0wZlRBZjZpRXl3c1JPclBTNkVOQWZJTUYxNlBTR3M2WGZpamd1X2dmemdrR3hrQjMwaWh1QUhiM0pTUDZCYWYyY2JNYWQzQTEyWnhhek10REhYWlUwemp1bjA3MGc5NENSaHRJYWtqSUt6SjBuMWczWEp5d0UxNlUtaEhjV2plWkNXa2ZIY1kwaGtJMW5xYzMwUUNpeU4wcUV0Rm5DMHBhSl83N2xna3NEeDVETHk1QWQ3MGNfamZsaWFEMWpvV0FwYmhFNmkwOThmQlk0SHV6MGlCemNCSjZWcEVobWxWWjlmOS1tcmFDZ045M3NoeTNINGxxZGc?oc=5",
+        "media": "am730",
+        "published": "2026-12-17T04:39:31+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 8,
+    "topic": null,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [
+      "九龍城"
+    ],
+    "priority": "高",
+    "priority_reason": "鼠群",
+    "summary": "九龍城垃圾堆鼠群通風口出入 隔日「食花生」觀摩老鼠籠",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-17T04:55:05.090643+00:00"
+  },
+  {
+    "id": "334bb104f7fe",
+    "title": "九龍城廣場鼠患｜食環署增設鼠餌盒等 老鼠依然橫行無忌",
+    "description": "",
+    "first_seen": "2026-12-17T04:28:41+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "九龍城廣場鼠患｜食環署增設鼠餌盒等 老鼠依然橫行無忌",
+        "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQT0ViOEhtcnI3eXNCNE9meUpvX0c2Rnk4YS1HUmFkUWw2X2VyTWI4Y25Udlp3Y3Y1WHhZTkVaQm1LVU9LcTlWSEU1ODE3bG0zN2F6aVdUQzI2VDEwUlZMa2U0WW5DR21WQUdaMjBQSHJOU0lUblJCMGNHOXJvcVBZLWNobE9hYlZLbHpIS2lBMDBTTVVUYXZJUzBWd0xNZTVHa1Zka2VVYnpqRGVZYzVXcEx0U2tnRW56T294UEZqQzByYlZHMG5BUzl4Ny1lcTlaUHhLb2hHRVczaWgteW9VOXg0NFpnQTVoY3RfeXd0VkJaQS01LVM0SjJoNGt2cmlwV3VKb3hRU2hjbEhUcUhVZWYtVzdHRTJlTnNGbFRiMTBiUnR6TGZQUFB2eUtGWlYxSFNnNW9PLUtuNHBVNTZ5ZXR5V3phMGhTTlBkZzRlbzZZM1lPa1ZvZTNSSXl0OGp0NkNZX0N3OEJ4dVJ2LVYxQUFjbjdXZllNektLZUVIWEo?oc=5",
+        "media": "香港01",
+        "published": "2026-12-17T04:28:41+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 8,
+    "topic": null,
+    "categories": [
+      "鼠患",
+      "政府政策及執法"
+    ],
+    "districts": [
+      "九龍城"
+    ],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "九龍城廣場鼠患｜食環署增設鼠餌盒等 老鼠依然橫行無忌",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-17T04:55:05.090643+00:00"
+  },
+  {
     "id": "8e0ee0e058c4",
     "title": "九龍城廣場附近 群鼠出沒嚇煞人",
     "description": "",
@@ -57,7 +122,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-17T02:53:23.239215+00:00"
+    "updated": "2026-12-17T04:55:05.090643+00:00"
   },
   {
     "id": "af36b2b372b5",
@@ -176,7 +241,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-17T02:53:23.239215+00:00"
+    "updated": "2026-12-17T04:55:05.090643+00:00"
   },
   {
     "id": "23a36fe86c23",
@@ -391,7 +456,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-17T02:53:23.239215+00:00"
+    "updated": "2026-12-17T04:55:05.090643+00:00"
   },
   {
     "id": "2dbceb6ceaa7",
@@ -618,7 +683,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-17T02:53:23.239215+00:00"
+    "updated": "2026-12-17T04:55:05.090643+00:00"
   },
   {
     "id": "0733c954a339",
@@ -786,7 +851,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-17T02:53:23.239215+00:00"
+    "updated": "2026-12-17T04:55:05.090643+00:00"
   },
   {
     "id": "d30ff6224587",
@@ -1684,7 +1749,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-17T02:53:23.239215+00:00"
+    "updated": "2026-12-17T04:55:05.090643+00:00"
   },
   {
     "id": "00b1ce7bbeee",
@@ -1778,7 +1843,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-17T02:53:23.239215+00:00"
+    "updated": "2026-12-17T04:55:05.090643+00:00"
   },
   {
     "id": "0165a10a6a49",
@@ -2374,7 +2439,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-17T02:53:23.239215+00:00"
+    "updated": "2026-12-17T04:55:05.090643+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -4056,7 +4121,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-17T02:53:23.239215+00:00"
+    "updated": "2026-12-17T04:55:05.090643+00:00"
   },
   {
     "id": "f0307d1e0e98",
