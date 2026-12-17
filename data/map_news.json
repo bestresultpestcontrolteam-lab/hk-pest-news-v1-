@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T04:55:05.090643+00:00",
+  "generated": "2026-12-17T07:07:56.546408+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -75,8 +75,8 @@
     "rat_items": 62,
     "located_title": 30,
     "located_body": 0,
-    "body_tried": 2,
-    "body_ok": 2,
+    "body_tried": 0,
+    "body_ok": 0,
     "unlocated": 26,
     "non_hk": 6
   },
