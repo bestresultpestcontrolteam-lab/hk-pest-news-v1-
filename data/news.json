@@ -1,7 +1,57 @@
 {
-  "generated": "2026-12-17T07:07:56.546408+00:00",
-  "count": 123,
+  "generated": "2026-12-17T15:04:12.331535+00:00",
+  "count": 125,
   "items": [
+    {
+      "id": "54977ac3c392",
+      "title": "九龍城後巷現鼠患 群鼠捕鼠籠中覓食 (14:12) - 20261217 - 港聞",
+      "summary": "九龍城後巷現鼠患 群鼠捕鼠籠中覓食 (14:12) - 20261217 - 港聞",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患",
+        "技術及藥劑"
+      ],
+      "priority": "高",
+      "priority_reason": "群鼠",
+      "districts": [
+        "九龍城"
+      ],
+      "first_seen": "2026-12-17T13:07:58+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "九龍城後巷現鼠患 群鼠捕鼠籠中覓食 (14:12) - 20261217 - 港聞",
+          "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQenFBTU5neG9lZ3NKZmFTY1JyeEhKVmFIWl9tWVdwalluamFET2o1d2h1ZElNdy1VYVR6d2ZJVVdENUVwN25jNHlRQ0EtQ3Zyd1lqTEdwckpmQ1RLTGwxTEZTMjV0dmdRUnExMzNQNkw1bUlEdHBxSng1d1dlTTBzWXZFRXFIVElGX3h3ZjZaNGFtV09MUnAyTTdhZk5XeFRvZ1I5enBVdzRRQ2lFMVVXUlZfMGRMaTJEZllTVFM3eUdpWTNCcHIwcmdSTmVEX1dya3ZtYlpmNlAtakU2Zk1NdFgwaS1hdlhXOExjWTlRTUtYZ2J6NGdXSXVSbFlOWUk1WE5WVkl3SG9OQXRLSFNjeGRtVERqTmxXNmdGbGd0d3NRcmVVZEJ6VlZ3T19SYnc5dHZ1R2VWMkZ0dDdjOHNLY1R6SW5va2hpLWJXLTRjUmE?oc=5",
+          "media": "明報新聞網",
+          "published": "2026-12-17T13:07:58+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "e715c578bcff",
+      "title": "衞生署提醒市民歡度節日仍需防範傳染病",
+      "summary": "聖誕及新年假期將至，衞生署衞生防護中心（中心）今日（十二月十七日）提醒市民，不論是留港或到外地歡度節日亦要時刻注意個人、食物及環境衞生，以預防各種在冬季較常見或與旅遊相關的傳染病。由於本港和全球多處地區流感活躍程度均…",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病",
+        "政府政策及執法"
+      ],
+      "priority": "高",
+      "priority_reason": "登革熱、基孔肯雅熱、熟食",
+      "districts": [],
+      "first_seen": "2026-12-17T08:15:00+00:00",
+      "tier": "official",
+      "sources": [
+        {
+          "title": "衞生署提醒市民歡度節日仍需防範傳染病",
+          "url": "https://www.info.gov.hk/gia/general/202612/17/P2026121700446.htm",
+          "media": "政府新聞公報 RSS",
+          "published": "2026-12-17T08:15:00+00:00",
+          "tier": "official"
+        }
+      ]
+    },
     {
       "id": "9cc00ea87c44",
       "title": "九龍城垃圾堆鼠群通風口出入 隔日「食花生」觀摩老鼠籠",
@@ -2289,6 +2339,29 @@
       ]
     },
     {
+      "id": "382e6f88005e",
+      "title": "濱崎真緒搭機返港遇機艙老鼠 失15萬首飾名表已報警 (19:02) - 20261125",
+      "summary": "濱崎真緒搭機返港遇機艙老鼠 失15萬首飾名表已報警 (19:02) - 20261125",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-11-25T08:00:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "濱崎真緒搭機返港遇機艙老鼠 失15萬首飾名表已報警 (19:02) - 20261125",
+          "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxNaTBnVHhOcjJHMVhrd0l3aFRrY2NQUjBveE9MRFFrQnN0T2lieWZRd3R4dWh6MFZfRW9jUnFpMXRHNzRib1BCTUt6ZzdGQmFMZGNGeTZJY3VKR1lBQ0pRMXoyUzUzMnpYY3JsS1hnSmp6bjVRUlMwV2dPTEZyWVNpS3NWcklJaTVmUWkwSUJtN25WNV9PcmxwTGxjcTYtRWFkMTc4bG5WM0lQRU81b0lKci00OGMzQnd5MmFkUktyR1M3TkdLM3hndS1FWXdQRmR3SWxyU1N3MVpTNF9NcnVEOFhQeWFTeEppdVJsc054RDEydzZ2Q1pYVG92WVZjeElId191Z3lNczNZNHNtUTdtUjhGT3ZHWTNtN1BxdVhReTYyaVo5R09kSkx3YmJ0TGhIRk0tNXFfT0FMVTBFaEpiWUJxazB0Qlp6akl2Wkg2R2ZtUHJfWFRTbHE0UndQcVVhYlhncHRqN1o0UEVZcTlQRXdObk1iRENzdlBwVF8wVQ?oc=5",
+          "media": "明報 Our Lifestyle",
+          "published": "2026-11-25T08:00:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
       "id": "29b02f49241f",
       "title": "DJ浜崎真緒日本返港疑遇「機艙老鼠」 手錶珠寶等逾15萬元財物不翼而飛- 香港",
       "summary": "DJ浜崎真緒日本返港疑遇「機艙老鼠」 手錶珠寶等逾15萬元財物不翼而飛- 香港",
@@ -3405,32 +3478,6 @@
           "media": "香港01",
           "published": "2026-11-17T16:37:06+00:00",
           "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "119d741f1af6",
-      "title": "衞生署舉行「白水晶」跨部門公共衞生演習 提升防控新型傳染病的應變能力和防範意識（附圖）",
-      "summary": "衞生署衞生防護中心（中心）今日（十一月十七日）聯同多個政府部門和輔助部隊舉行代號「白水晶」的公共衞生演習，旨在提升本港應對新型傳染病的應變能力，並加強持份者對突發公共衞生事件的防範意識。是次實地演習約有110名代表參…",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患",
-        "政府政策及執法"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [
-        "南區"
-      ],
-      "first_seen": "2026-11-17T11:55:00+00:00",
-      "tier": "official",
-      "sources": [
-        {
-          "title": "衞生署舉行「白水晶」跨部門公共衞生演習 提升防控新型傳染病的應變能力和防範意識（附圖）",
-          "url": "https://www.info.gov.hk/gia/general/202611/17/P2026111700409.htm",
-          "media": "政府新聞公報 RSS",
-          "published": "2026-11-17T11:55:00+00:00",
-          "tier": "official"
         }
       ]
     }

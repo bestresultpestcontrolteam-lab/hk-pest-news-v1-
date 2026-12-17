@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T07:07:56.546408+00:00",
+  "generated": "2026-12-17T15:04:12.331535+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -72,10 +72,10 @@
   ],
   "count": 29,
   "hk_stats": {
-    "rat_items": 62,
-    "located_title": 30,
+    "rat_items": 63,
+    "located_title": 31,
     "located_body": 0,
-    "body_tried": 0,
+    "body_tried": 1,
     "body_ok": 0,
     "unlocated": 26,
     "non_hk": 6
@@ -95,6 +95,7 @@
     "42f67783577c",
     "48b443ed6710",
     "4e77db494b4c",
+    "54977ac3c392",
     "56f34f612aa5",
     "5a8f981ab74d",
     "6b5234e38b72",
@@ -171,9 +172,13 @@
         {
           "media": "am730",
           "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxOZXdHc0hXQTl4X255RVNzNmtSZmZFWjBpZHJUbUFmNlhUaGxVdnFMYzBvZk9fZkRvUTEtZUxZZng1cEpKWG1CSDVfLXhvbFVlN0hDT1Z0UVVwZ1lxdWVRZ2VQNjZya2IyQ2ptdWRBUGY5aTNodkVvMTBZUTdlUE5zNHVobU0wZlRBZjZpRXl3c1JPclBTNkVOQWZJTUYxNlBTR3M2WGZpamd1X2dmemdrR3hrQjMwaWh1QUhiM0pTUDZCYWYyY2JNYWQzQTEyWnhhek10REhYWlUwemp1bjA3MGc5NENSaHRJYWtqSUt6SjBuMWczWEp5d0UxNlUtaEhjV2plWkNXa2ZIY1kwaGtJMW5xYzMwUUNpeU4wcUV0Rm5DMHBhSl83N2xna3NEeDVETHk1QWQ3MGNfamZsaWFEMWpvV0FwYmhFNmkwOThmQlk0SHV6MGlCemNCSjZWcEVobWxWWjlmOS1tcmFDZ045M3NoeTNINGxxZGc?oc=5"
+        },
+        {
+          "media": "明報新聞網",
+          "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQenFBTU5neG9lZ3NKZmFTY1JyeEhKVmFIWl9tWVdwalluamFET2o1d2h1ZElNdy1VYVR6d2ZJVVdENUVwN25jNHlRQ0EtQ3Zyd1lqTEdwckpmQ1RLTGwxTEZTMjV0dmdRUnExMzNQNkw1bUlEdHBxSng1d1dlTTBzWXZFRXFIVElGX3h3ZjZaNGFtV09MUnAyTTdhZk5XeFRvZ1I5enBVdzRRQ2lFMVVXUlZfMGRMaTJEZllTVFM3eUdpWTNCcHIwcmdSTmVEX1dya3ZtYlpmNlAtakU2Zk1NdFgwaS1hdlhXOExjWTlRTUtYZ2J6NGdXSXVSbFlOWUk1WE5WVkl3SG9OQXRLSFNjeGRtVERqTmxXNmdGbGd0d3NRcmVVZEJ6VlZ3T19SYnc5dHZ1R2VWMkZ0dDdjOHNLY1R6SW5va2hpLWJXLTRjUmE?oc=5"
         }
       ],
-      "report_count": 4
+      "report_count": 5
     },
     {
       "key": "hk|42f67783577c|香港仔",
