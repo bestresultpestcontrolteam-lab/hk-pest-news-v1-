@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T15:04:12.331535+00:00",
+  "generated": "2026-12-17T20:33:44.496390+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -70,13 +70,13 @@
       "lng": 114.25161
     }
   ],
-  "count": 29,
+  "count": 30,
   "hk_stats": {
-    "rat_items": 63,
+    "rat_items": 64,
     "located_title": 31,
-    "located_body": 0,
+    "located_body": 1,
     "body_tried": 1,
-    "body_ok": 0,
+    "body_ok": 1,
     "unlocated": 26,
     "non_hk": 6
   },
@@ -103,6 +103,7 @@
     "6e19239669ce",
     "6f1a150bdad0",
     "728000505d59",
+    "7aedb924d25e",
     "89c33e7e8e92",
     "8e0ee0e058c4",
     "928710a38405",
@@ -127,6 +128,31 @@
     "f8274a29e3af"
   ],
   "items": [
+    {
+      "key": "hk|7aedb924d25e|啟德",
+      "id": "7aedb924d25e",
+      "type": "sighting",
+      "scope": "hk",
+      "mall_id": null,
+      "mall_name": "啟德",
+      "location_name": "啟德",
+      "lat": 22.328,
+      "lng": 114.2,
+      "matched_keyword": "啟德",
+      "located_via": "body",
+      "title": "科學滅鼠追蹤剿「大本營」 跨部門片區防治",
+      "summary": "科學滅鼠追蹤剿「大本營」 跨部門片區防治",
+      "date": "2026-12-17T19:00:00+00:00",
+      "media": "星島頭條",
+      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNamI1bU0zWWx3NnBjU1VQVnRGa2h6R3MwR2Y0Wlc1R0pWbVN3cnA0RkVKbkxvcVZVTGEtckF6NDZHNU8yU1J6V1VZQ0RwUFcwWFJlN196ZFp2c1hCZVg3X0lxOVhiLVZmVGlPdkliLS1ESWZzS3hwaWkxcTYyeFU1Z3hCcnhrbUU3eFk1c1dtRUJvcHcxYlRjSmpHV3FQOWlBaFVoNGtVVTVxM0ZLSGNidmZfQTFncHdPQzg3RjVOZFV6ZndTZjR2SzZycE9PYVBtNE9NdmtZMjllX3FlOWpzWXNhdWppYjhiYUlYU1h3dmFTZlBOQVBPUk1yZkFaME1PUlUzcmkzdFFlSGlkNGh0YmhCUkw1RTZaUGxVMm5WVGNwcHF2ZDZPVG1yNzhpODI4R0FSZVgxUS1FUnJ5cktudnF5OA?oc=5",
+      "sources": [
+        {
+          "media": "星島頭條",
+          "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNamI1bU0zWWx3NnBjU1VQVnRGa2h6R3MwR2Y0Wlc1R0pWbVN3cnA0RkVKbkxvcVZVTGEtckF6NDZHNU8yU1J6V1VZQ0RwUFcwWFJlN196ZFp2c1hCZVg3X0lxOVhiLVZmVGlPdkliLS1ESWZzS3hwaWkxcTYyeFU1Z3hCcnhrbUU3eFk1c1dtRUJvcHcxYlRjSmpHV3FQOWlBaFVoNGtVVTVxM0ZLSGNidmZfQTFncHdPQzg3RjVOZFV6ZndTZjR2SzZycE9PYVBtNE9NdmtZMjllX3FlOWpzWXNhdWppYjhiYUlYU1h3dmFTZlBOQVBPUk1yZkFaME1PUlUzcmkzdFFlSGlkNGh0YmhCUkw1RTZaUGxVMm5WVGNwcHF2ZDZPVG1yNzhpODI4R0FSZVgxUS1FUnJ5cktudnF5OA?oc=5"
+        }
+      ],
+      "report_count": 1
+    },
     {
       "key": "hk|25a64cdbb0bd|九龍城區",
       "id": "25a64cdbb0bd",

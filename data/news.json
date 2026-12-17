@@ -1,7 +1,30 @@
 {
-  "generated": "2026-12-17T15:04:12.331535+00:00",
-  "count": 125,
+  "generated": "2026-12-17T20:33:44.496390+00:00",
+  "count": 124,
   "items": [
+    {
+      "id": "7aedb924d25e",
+      "title": "科學滅鼠追蹤剿「大本營」 跨部門片區防治",
+      "summary": "科學滅鼠追蹤剿「大本營」 跨部門片區防治",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "中",
+      "priority_reason": "防治",
+      "districts": [],
+      "first_seen": "2026-12-17T19:00:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "科學滅鼠追蹤剿「大本營」 跨部門片區防治",
+          "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNamI1bU0zWWx3NnBjU1VQVnRGa2h6R3MwR2Y0Wlc1R0pWbVN3cnA0RkVKbkxvcVZVTGEtckF6NDZHNU8yU1J6V1VZQ0RwUFcwWFJlN196ZFp2c1hCZVg3X0lxOVhiLVZmVGlPdkliLS1ESWZzS3hwaWkxcTYyeFU1Z3hCcnhrbUU3eFk1c1dtRUJvcHcxYlRjSmpHV3FQOWlBaFVoNGtVVTVxM0ZLSGNidmZfQTFncHdPQzg3RjVOZFV6ZndTZjR2SzZycE9PYVBtNE9NdmtZMjllX3FlOWpzWXNhdWppYjhiYUlYU1h3dmFTZlBOQVBPUk1yZkFaME1PUlUzcmkzdFFlSGlkNGh0YmhCUkw1RTZaUGxVMm5WVGNwcHF2ZDZPVG1yNzhpODI4R0FSZVgxUS1FUnJ5cktudnF5OA?oc=5",
+          "media": "星島頭條",
+          "published": "2026-12-17T19:00:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
     {
       "id": "54977ac3c392",
       "title": "九龍城後巷現鼠患 群鼠捕鼠籠中覓食 (14:12) - 20261217 - 港聞",
@@ -2341,7 +2364,7 @@
     {
       "id": "382e6f88005e",
       "title": "濱崎真緒搭機返港遇機艙老鼠 失15萬首飾名表已報警 (19:02) - 20261125",
-      "summary": "濱崎真緒搭機返港遇機艙老鼠 失15萬首飾名表已報警 (19:02) - 20261125",
+      "summary": "濱崎真緒搭機返港遇機艙老鼠 失15萬首飾名表已報警 (19:02) - 20261125（共 2 個來源報道）",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -2357,6 +2380,13 @@
           "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxNaTBnVHhOcjJHMVhrd0l3aFRrY2NQUjBveE9MRFFrQnN0T2lieWZRd3R4dWh6MFZfRW9jUnFpMXRHNzRib1BCTUt6ZzdGQmFMZGNGeTZJY3VKR1lBQ0pRMXoyUzUzMnpYY3JsS1hnSmp6bjVRUlMwV2dPTEZyWVNpS3NWcklJaTVmUWkwSUJtN25WNV9PcmxwTGxjcTYtRWFkMTc4bG5WM0lQRU81b0lKci00OGMzQnd5MmFkUktyR1M3TkdLM3hndS1FWXdQRmR3SWxyU1N3MVpTNF9NcnVEOFhQeWFTeEppdVJsc054RDEydzZ2Q1pYVG92WVZjeElId191Z3lNczNZNHNtUTdtUjhGT3ZHWTNtN1BxdVhReTYyaVo5R09kSkx3YmJ0TGhIRk0tNXFfT0FMVTBFaEpiWUJxazB0Qlp6akl2Wkg2R2ZtUHJfWFRTbHE0UndQcVVhYlhncHRqN1o0UEVZcTlQRXdObk1iRENzdlBwVF8wVQ?oc=5",
           "media": "明報 Our Lifestyle",
           "published": "2026-11-25T08:00:00+00:00",
+          "tier": "media"
+        },
+        {
+          "title": "濱崎真緒遇機艙老鼠 失$15萬首飾手錶 經理人：擺行李架即出事",
+          "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxQOFJZb3Z4d0xhc21KNmRlSUVrSzVsQVVRM1pvYmRxQ2ZONTloLUhBWUxfMElHd1AyTEpRMUJ1eEhyZUE4enlrc1hCbUVvMTZrVlVLNTBnU3JQZmJVYkhXS3l0MDg1MzV5WW1VbUd1bnBVaGljUmJVTEtPaDhTQXQ4eGZUSjZvNWZBcElKcC1GdmR2VVBncllxOEFWeVZwaERSRkxiTkZvNnpMcC15N0M5enhYd2tlZ1hFN3VObmFXeGRaOUthbUo5RjZGSEVjLUQtUTRGblpzVEZXdHBpVXBUVi1FZ2V3YzRydFh4X3d4bl9XT2NzdDJHQ3psak5DczRMN1V3dDhVNm9HZGRjNkZoakhkbEZNcjM4Vkk2aTBxQ3d6SU1Da21neUczajB3Y3Zjb1VvYURIMjJmUC1FNThkVFYwbjRkV29EYVJNYl85dWh3U3pEQUpoNHZIOFN4MzNHU2oySjg2MXhHM0paT3VnU3VPUjVwaE91TjRhNGRScHlVazB2OTNKSG4yQWEyNjVyaHc?oc=5",
+          "media": "香港01",
+          "published": "2026-11-25T01:05:45+00:00",
           "tier": "media"
         }
       ]
@@ -2553,29 +2583,6 @@
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcldfaEJtemRxYVZHNm4wSFNTbzl1SGFSVmlsdmlBYTJLX29KcFJkenRRLVNDZEpZU2YwZEtkTHVNOG9xQUszUTRJVnRHaGVPTXh3WnQ0RjYxdmVWcXFKWVZSaWh4b29yc1QtZEFES1JKQW5RckVjaHNJVHR5WlVsQkZIaW91ZUZ6c3Qw?oc=5",
           "media": "on.cc東網",
           "published": "2026-11-25T02:04:47+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "d6e6ced9276d",
-      "title": "濱崎真緒遇機艙老鼠 失$15萬首飾手錶 經理人：擺行李架即出事",
-      "summary": "濱崎真緒遇機艙老鼠 失$15萬首飾手錶 經理人：擺行李架即出事",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [],
-      "first_seen": "2026-11-25T01:05:45+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "濱崎真緒遇機艙老鼠 失$15萬首飾手錶 經理人：擺行李架即出事",
-          "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxQOFJZb3Z4d0xhc21KNmRlSUVrSzVsQVVRM1pvYmRxQ2ZONTloLUhBWUxfMElHd1AyTEpRMUJ1eEhyZUE4enlrc1hCbUVvMTZrVlVLNTBnU3JQZmJVYkhXS3l0MDg1MzV5WW1VbUd1bnBVaGljUmJVTEtPaDhTQXQ4eGZUSjZvNWZBcElKcC1GdmR2VVBncllxOEFWeVZwaERSRkxiTkZvNnpMcC15N0M5enhYd2tlZ1hFN3VObmFXeGRaOUthbUo5RjZGSEVjLUQtUTRGblpzVEZXdHBpVXBUVi1FZ2V3YzRydFh4X3d4bl9XT2NzdDJHQ3psak5DczRMN1V3dDhVNm9HZGRjNkZoakhkbEZNcjM4Vkk2aTBxQ3d6SU1Da21neUczajB3Y3Zjb1VvYURIMjJmUC1FNThkVFYwbjRkV29EYVJNYl85dWh3U3pEQUpoNHZIOFN4MzNHU2oySjg2MXhHM0paT3VnU3VPUjVwaE91TjRhNGRScHlVazB2OTNKSG4yQWEyNjVyaHc?oc=5",
-          "media": "香港01",
-          "published": "2026-11-25T01:05:45+00:00",
           "tier": "media"
         }
       ]
@@ -3454,29 +3461,6 @@
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcjRkaGxWaGE3V0d2ZlBreHE0Qjd0MFA5TG9pcC1Dd0NjSi16dkR6ZkczT1V0Z3hVU2w1ejFTblhnNDEwWWI5eXNYLWtHY3RhQ2UwRUxGcEtFbzlQaTNCUHEwb0RfSG9Wd0pIdlNBQ3JDQmhfbWdrb1FXeWJVVXQxVm1Ea1dPZGotUERR?oc=5",
           "media": "on.cc東網",
           "published": "2026-11-18T11:13:53+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "94b8b2668647",
-      "title": "珀麗灣沙灘現老鼠藥 專家斥危害小童健康 管理處稱已提醒承辦商",
-      "summary": "珀麗灣沙灘現老鼠藥 專家斥危害小童健康 管理處稱已提醒承辦商",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患"
-      ],
-      "priority": "中",
-      "priority_reason": "提醒",
-      "districts": [],
-      "first_seen": "2026-11-17T16:37:06+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "珀麗灣沙灘現老鼠藥 專家斥危害小童健康 管理處稱已提醒承辦商",
-          "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNa0pyZWVjYl9TNl84dlhmMmtEdDRkWlRkRF8xUDdRczd1NjBHVVRtekVBZDlfcjBZY2lpNms0WUdTUjFpZFpXcFlwUTBlLVpoRWtsay1CX0pfRlBSbGV6M3BoRVdLUDRDY0tQRXYyLW15T3VCYjNCTmtiSmFkYk41WUdhLXhwWmVWMnVUbW4wUGRxYjQwWW1yZy10THhmM1h4WTBhQVlpcENLVk1ubG1Sa3lINWhNaVZ4NDhRcGw1Y2tfQlNoYXJXS25leXFxRDljTkgzMUpzRmphV0ttekFCbjZvSmw2ZkFNN3VDVmR6N1c5NUx3MFNMSWpwblZSVzdyeldTMUUyNjQ0eG9UcXdLRFI3a3ZsNE4yLUxxVDdwdzZyR2lmTDVQZ1d2TDAwZU5ZQ2M3MVlQVFdIN1Jqd3VndllIc19VaDN1ZUNIT0RFVjRXNlNsbDFVUFFZVUtXYmhqRUFES1UxQWY0MGZCNXlUak9OUDdmZjdmZEtFZVVhYUtfSUxKMVdSYlpvU1Zza0V3MXN0WDBPVC1JN1p4Ynp6RHh4SnRuUVU0eHkzUVJJQlgwNjlVRmdZZXlyeDljUjRzLVRtZ1VqOGU?oc=5",
-          "media": "香港01",
-          "published": "2026-11-17T16:37:06+00:00",
           "tier": "media"
         }
       ]
