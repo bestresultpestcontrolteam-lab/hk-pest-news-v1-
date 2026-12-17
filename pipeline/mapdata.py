@@ -281,10 +281,20 @@ def search_mall_news(malls, log=print):
                   "first_seen": it["published"], "status": "published",
                   "sources": [{"media": it["media"], "url": it["url"], "title": it["title"]}]}
                  for it in raw if it.get("published")]
-        # 標題要有鼠患字眼；配對位置當商場本身（Google 已喺內文配對到商場名）
+        # 標題要有鼠患字眼；商場名須喺標題/摘要/內文確認，非香港地點不上圖
+        _, non_hk = load_locations()
         for it in items:
             if classify_type(it) is None:
                 continue
+            text = item_text(it)
+            if any(k in text for k in non_hk):
+                continue
+            if base not in text and mall.get("name_en", base) not in text:
+                body = fetch_body_text(it)
+                if not body or base not in body:
+                    continue
+                if any(k in body[:2000] for k in non_hk):
+                    continue
             for m in malls:
                 if m["name"].rstrip("一二三期") != base:
                     continue

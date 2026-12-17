@@ -70,7 +70,7 @@
       "lng": 114.25161
     }
   ],
-  "count": 36,
+  "count": 34,
   "hk_stats": {
     "rat_items": 75,
     "located_title": 38,
@@ -963,54 +963,6 @@
         }
       ],
       "report_count": 3
-    },
-    {
-      "key": "8d3579b9079a|tmtplaza-1",
-      "id": "8d3579b9079a",
-      "type": "sighting",
-      "scope": "mall",
-      "mall_id": "tmtplaza-1",
-      "mall_name": "屯門市廣場一期",
-      "location_name": "屯門市廣場一期",
-      "lat": 22.39277,
-      "lng": 113.97636,
-      "matched_keyword": "屯門市廣場",
-      "title": "壽司郎一門店驚現活老鼠嚇壞食客 涉事門店回應：立即停業整頓",
-      "summary": "壽司郎一門店驚現活老鼠嚇壞食客 涉事門店回應：立即停業整頓",
-      "date": "2026-10-26T07:00:00+00:00",
-      "media": "堅料網",
-      "url": "https://news.google.com/rss/articles/CBMilARBVV95cUxQZjBya2Y4S3E2Vnk3eTRqZnhMU3BBQ3FxV0Z4SUhHWmQ4aWROODZRNGJkal9uZHJmMGJ6NHZsbF9nNDB6MjR0aGxvbllNZndOMVA5a0JOMzFDLUJTcW5IX0tINGotVFRwNldBX1VYSC1vbFN3alM4bmF2SDZ5a0t6emp1ZFA5bnRJcHFoX3RVSGcwQ2E3dnVQQjFETzB3NkhQLTUtQTVqaW1MZk5xLWM4S0hBV1p0T0xQMGNHTFJaWjJyeVVwS1lMaUotWDJ4ak1GWjZhbUlWanlwVU1WZE92VWdKWHNmWTYtb3EyWTU0MW1HNERhLVV6QldGRUZ3LTVMN05JbU1JdGlaZG1UUVY4dFdLbkNvZzBIY05EUzNaWXFMWmRHZU01YVlGWF9KOEkwbTFJRFQ3Y0pYTTVpM25xTzFGbjlqTHhvblFOczd2amtVcHZSTmRPZEgtdEFaY09GN1c5aTI1OURQcThMME1nb2JtZndTYlZva1JqRkRjNlVSRm9Ra0RoOXFPbXFCRXl1TTRBZjBNbWlTTnFzbk1US09KQVNUdWRQNXdvWU5qY0l0VDBFa044c0RJT0ZMT0NLajhTT1RubUQ2by0tMUFGRGR1Yzk2aDBIUFVpNGdUT0NQYWN4YUtNZWpDeVpQZ3dYQ0s5ZXdWYjk2dXBnMmFzUWdoUnFmV3ZwYzZmamRYU0lXU0s4?oc=5",
-      "sources": [
-        {
-          "media": "堅料網",
-          "url": "https://news.google.com/rss/articles/CBMilARBVV95cUxQZjBya2Y4S3E2Vnk3eTRqZnhMU3BBQ3FxV0Z4SUhHWmQ4aWROODZRNGJkal9uZHJmMGJ6NHZsbF9nNDB6MjR0aGxvbllNZndOMVA5a0JOMzFDLUJTcW5IX0tINGotVFRwNldBX1VYSC1vbFN3alM4bmF2SDZ5a0t6emp1ZFA5bnRJcHFoX3RVSGcwQ2E3dnVQQjFETzB3NkhQLTUtQTVqaW1MZk5xLWM4S0hBV1p0T0xQMGNHTFJaWjJyeVVwS1lMaUotWDJ4ak1GWjZhbUlWanlwVU1WZE92VWdKWHNmWTYtb3EyWTU0MW1HNERhLVV6QldGRUZ3LTVMN05JbU1JdGlaZG1UUVY4dFdLbkNvZzBIY05EUzNaWXFMWmRHZU01YVlGWF9KOEkwbTFJRFQ3Y0pYTTVpM25xTzFGbjlqTHhvblFOczd2amtVcHZSTmRPZEgtdEFaY09GN1c5aTI1OURQcThMME1nb2JtZndTYlZva1JqRkRjNlVSRm9Ra0RoOXFPbXFCRXl1TTRBZjBNbWlTTnFzbk1US09KQVNUdWRQNXdvWU5qY0l0VDBFa044c0RJT0ZMT0NLajhTT1RubUQ2by0tMUFGRGR1Yzk2aDBIUFVpNGdUT0NQYWN4YUtNZWpDeVpQZ3dYQ0s5ZXdWYjk2dXBnMmFzUWdoUnFmV3ZwYzZmamRYU0lXU0s4?oc=5"
-        }
-      ],
-      "report_count": 1
-    },
-    {
-      "key": "8d3579b9079a|tmtplaza-2",
-      "id": "8d3579b9079a",
-      "type": "sighting",
-      "scope": "mall",
-      "mall_id": "tmtplaza-2",
-      "mall_name": "屯門市廣場二期",
-      "location_name": "屯門市廣場二期",
-      "lat": 22.3936,
-      "lng": 113.9786,
-      "matched_keyword": "屯門市廣場",
-      "title": "壽司郎一門店驚現活老鼠嚇壞食客 涉事門店回應：立即停業整頓",
-      "summary": "壽司郎一門店驚現活老鼠嚇壞食客 涉事門店回應：立即停業整頓",
-      "date": "2026-10-26T07:00:00+00:00",
-      "media": "堅料網",
-      "url": "https://news.google.com/rss/articles/CBMilARBVV95cUxQZjBya2Y4S3E2Vnk3eTRqZnhMU3BBQ3FxV0Z4SUhHWmQ4aWROODZRNGJkal9uZHJmMGJ6NHZsbF9nNDB6MjR0aGxvbllNZndOMVA5a0JOMzFDLUJTcW5IX0tINGotVFRwNldBX1VYSC1vbFN3alM4bmF2SDZ5a0t6emp1ZFA5bnRJcHFoX3RVSGcwQ2E3dnVQQjFETzB3NkhQLTUtQTVqaW1MZk5xLWM4S0hBV1p0T0xQMGNHTFJaWjJyeVVwS1lMaUotWDJ4ak1GWjZhbUlWanlwVU1WZE92VWdKWHNmWTYtb3EyWTU0MW1HNERhLVV6QldGRUZ3LTVMN05JbU1JdGlaZG1UUVY4dFdLbkNvZzBIY05EUzNaWXFMWmRHZU01YVlGWF9KOEkwbTFJRFQ3Y0pYTTVpM25xTzFGbjlqTHhvblFOczd2amtVcHZSTmRPZEgtdEFaY09GN1c5aTI1OURQcThMME1nb2JtZndTYlZva1JqRkRjNlVSRm9Ra0RoOXFPbXFCRXl1TTRBZjBNbWlTTnFzbk1US09KQVNUdWRQNXdvWU5qY0l0VDBFa044c0RJT0ZMT0NLajhTT1RubUQ2by0tMUFGRGR1Yzk2aDBIUFVpNGdUT0NQYWN4YUtNZWpDeVpQZ3dYQ0s5ZXdWYjk2dXBnMmFzUWdoUnFmV3ZwYzZmamRYU0lXU0s4?oc=5",
-      "sources": [
-        {
-          "media": "堅料網",
-          "url": "https://news.google.com/rss/articles/CBMilARBVV95cUxQZjBya2Y4S3E2Vnk3eTRqZnhMU3BBQ3FxV0Z4SUhHWmQ4aWROODZRNGJkal9uZHJmMGJ6NHZsbF9nNDB6MjR0aGxvbllNZndOMVA5a0JOMzFDLUJTcW5IX0tINGotVFRwNldBX1VYSC1vbFN3alM4bmF2SDZ5a0t6emp1ZFA5bnRJcHFoX3RVSGcwQ2E3dnVQQjFETzB3NkhQLTUtQTVqaW1MZk5xLWM4S0hBV1p0T0xQMGNHTFJaWjJyeVVwS1lMaUotWDJ4ak1GWjZhbUlWanlwVU1WZE92VWdKWHNmWTYtb3EyWTU0MW1HNERhLVV6QldGRUZ3LTVMN05JbU1JdGlaZG1UUVY4dFdLbkNvZzBIY05EUzNaWXFMWmRHZU01YVlGWF9KOEkwbTFJRFQ3Y0pYTTVpM25xTzFGbjlqTHhvblFOczd2amtVcHZSTmRPZEgtdEFaY09GN1c5aTI1OURQcThMME1nb2JtZndTYlZva1JqRkRjNlVSRm9Ra0RoOXFPbXFCRXl1TTRBZjBNbWlTTnFzbk1US09KQVNUdWRQNXdvWU5qY0l0VDBFa044c0RJT0ZMT0NLajhTT1RubUQ2by0tMUFGRGR1Yzk2aDBIUFVpNGdUT0NQYWN4YUtNZWpDeVpQZ3dYQ0s5ZXdWYjk2dXBnMmFzUWdoUnFmV3ZwYzZmamRYU0lXU0s4?oc=5"
-        }
-      ],
-      "report_count": 1
     },
     {
       "key": "e61c10efb8c6|olympian-city-1",
