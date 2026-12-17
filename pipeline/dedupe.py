@@ -27,8 +27,28 @@ def _dt(s):
     return datetime.fromisoformat(s) if s else datetime.now(timezone.utc)
 
 
+def _swarm_same_event(a, b):
+    if not (any(w in a for w in ("鼠群","群鼠")) and any(w in b for w in ("鼠群","群鼠"))):
+        return False
+    na, nb = norm(a), norm(b)
+    return any(na[i:i+4] in nb for i in range(len(na)-3))
+
 def merge(new_items, existing_events, threshold=0.55, window_hours=72):
-    events = list(existing_events)
+    # 先合併既有事件中同一鼠群事件的拆分報道
+    collapsed = []
+    for e in existing_events:
+        target = None
+        for c in collapsed:
+            if abs(_dt(c["first_seen"]) - _dt(e["first_seen"])) <= timedelta(hours=window_hours) and _swarm_same_event(c["title"], e["title"]):
+                target = c; break
+        if target:
+            for src in e["sources"]:
+                if not any(s["url"] == src["url"] for s in target["sources"]):
+                    target["sources"].append(src)
+            target["needs_resummary"] = True
+        else:
+            collapsed.append(e)
+    events = collapsed
     url_index = {s["url"]: e for e in events for s in e["sources"]}
     added = merged = 0
     for it in sorted(new_items, key=lambda x: x.get("published") or ""):
@@ -43,7 +63,7 @@ def merge(new_items, existing_events, threshold=0.55, window_hours=72):
             if sim > best_sim:
                 best, best_sim = e, sim
         src = {k: it[k] for k in ("title", "url", "media", "published", "tier")}
-        if best and best_sim >= threshold:
+        if best and (best_sim >= threshold or _swarm_same_event(it["title"], best["title"])):
             if not any(s["media"] == it["media"] and s["title"] == it["title"] for s in best["sources"]):
                 best["sources"].append(src)
                 merged += 1

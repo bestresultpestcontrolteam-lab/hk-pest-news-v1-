@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-16T22:43:40.214151+00:00",
-  "count": 141,
+  "generated": "2026-12-17T00:34:39.046502+00:00",
+  "count": 139,
   "items": [
     {
       "id": "8e0ee0e058c4",
       "title": "九龍城廣場附近 群鼠出沒嚇煞人",
-      "summary": "九龍城廣場附近 群鼠出沒嚇煞人",
+      "summary": "九龍城廣場附近 群鼠出沒嚇煞人（共 5 個來源報道）",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
       ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
+      "priority": "高",
+      "priority_reason": "群鼠",
       "districts": [
         "九龍城"
       ],
@@ -23,6 +23,34 @@
           "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNZGlzdUg4TjRXM0ZuaVVsOW95MVFHa0V5VTVIcHBSVFBIQ09YeVczbGN6VDZuSW1DcmstSU1Qbk5xZnc4S1R3OGtvVlBNcVEtajBrVFB2cmo1eHdFRjduTDZtZkVIVS1FdmZ6MVJkbG4xMXp4TURQTjBLaDZqYl9ZRk43bzhUeWo1QnN1SkRYWldqbVNOODNfR3oyU2g0SVhKQXM5UjdqRzR1eWhHelhnbHlnWGQ3QTNLdllDZ01pVzZVeDRoUHB2aXI1MEdEVlhkclphYW1iS3ZfYmRZaUJfZWRsc0Y3c3pqQlF3R2JmVzhQZFpTdDVmUUhPUjFaMEVxbFFMSTFiNXdtdmFQLTNIMUM4RG5EcEtYenFucVlpcUdBd0RCWjJGZkpta3UtcExJOXE1TmhtMGQ3MTAyRmpfaFhZWjhSTVRvMkdvZnhB?oc=5",
           "media": "東方日報",
           "published": "2026-12-16T19:40:38+00:00",
+          "tier": "media"
+        },
+        {
+          "title": "九龍城廣場附近驚現群鼠 貼主 ： 人生第一次見到咁大堆鼠",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYkpnNW5KNlNtRllITkwwdllzVk1ORVhuM2Rsc2dBZF9VUUZvV0QzV3pKQzJDc3JyQjcyVW5SaDhUMTYxVEFpblZoQ3BITUVxbDhjVkhHUEJteTFJVk5GeDJSTTBRMmdvZmtTcmg1aklsOVVfYnppNmxROC0wdjZhMUFxcjNXa2ZPRmZV?oc=5",
+          "media": "on.cc東網",
+          "published": "2026-12-15T22:44:36+00:00",
+          "tier": "media"
+        },
+        {
+          "title": "九龍城廣場附近 鼠群爬垃圾袋鑽通風口 目擊者：旁若無人｜有片",
+          "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPbWJyeTA5Y0lSRHJRaTJ0bnFMbE1sVTBEOHNPLUh5OEtER2RPSThzcU1hX3JneC1jdTdYYkU5TTJGLXJVd29Uc1B3NV82aVhub0dzX2QtTVJWY0ZOVWxackktamhHUWh5LXozc1RsTDF5LXBUR244ek04TDh6UWxvcUVyWkxnRHEwRFU3VTFfaXctS0oxTUQ2Vm1BVE9oTjFqYmxnbWZNT3prN1RBNi04TkNjWmJDVkV6Rnl1Z2ZidS0zQkZPSXJEcGUwUnZISThQb1g0Yy1WeEY1Q0ZRVXMtSm1QUXpvVkVlV1E0ZVhST3BSQzlRYXF4ckxVM2ZoTDhCQk04ZENzbkNDLVE4NkMxMndkelBNaEgtY0NBbmw4TUlqWm94WFJLc0hGSGVMMG83dUlyTjUxTlZnZGx5eTMxWlJSZktJWERfMnQtTk5MWW5xbm1ObHJ4WmN1VTdDNTl6TklXeHlySGhPcnNQTWFUNS1ueEtUTWJpalNkb1ZfcXBQbklzSkpFaThmaWIzZGdhQWk0Q3BXM3J0X1E?oc=5",
+          "media": "香港01",
+          "published": "2026-12-15T20:38:57+00:00",
+          "tier": "media"
+        },
+        {
+          "title": "九龍城廣場附近驚現鼠群 巨鼠爬垃圾袋通風口出入 拍攝者：旁若無人｜有片",
+          "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPTm9xZk53YXRETEw2WnN1eGIwNFRHSVFRYWZFclFLb1ZoSjIwaVlyX3dkb3JpRTl5cHhQM3NDdWNHMXRMcnJtOHYwSHVJSmpWb3dla2tRUDhlMVE2NVI5RHBieDVCLUdmaUdZWHYybG1RMlBxdVl1MDdDQWIxYWxTU0RIM2hPM2NiX3VoQ1l0X2FIWldVdWc0eV85X0UzZ2tXQ2g1WlVUdTNHcDFfQUVDV1RzOGFTRzdsNG5GZGU0TnFWeFZjWHNfWlhsMUFPejdwZFlRajBYXzZ6T2NzenE4NGhiQkVvQkJ2eTJHWlZYRG5LSXpfUUh2VWIwMW1CSlpfeUM0VzJMUUJob3lxQjFIVlU2UkxYdUczbnoweGNsbldLTXdreTRFREVGTzdPR09wbWxHeVprU0I5MzFnclc1a0Fwemc4dWN3ZGh1Qm1NNDVQYm1xbTg5clNocFdvbE9zX0xuWHBkZ2FpS19NTG0zRUk0MEtFV3ZXbldibmQ5S1BZWUJVZkFNeXFMd1VTbzd0VmRaSm1Sd1N1ai1yNUoyMHA2amVOTm1QaGpBc25XUFVNWDZnbVIzX0J6bS1UQ1gyWDRyQzZOM2pRQW9UbkFOT1VEUGo?oc=5",
+          "media": "星島頭條",
+          "published": "2026-12-15T21:54:09+00:00",
+          "tier": "media"
+        },
+        {
+          "title": "九龍城廣場附近驚現鼠群 巨鼠爬垃圾袋通風口出入 拍攝者：旁若無人",
+          "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxPdktnUjN1NFlHR2piMk9OeVZCN3Y2cmRaQ25ZalFWZ1ZvMW14cDR1UzIzYnFpNTZ4WlRrcFJOT1B2TzFfQy1KeTFJblBEOHpGSWhWVHFaY2pydDRMSWhWeVRxQmFTakdBOFZOUUZHemVoUmFGT3VwbXNXU2ZuTVdMckliLUNHYXVOYmtwZWJZeG5CbG5IOC1mQVBrSTBzN0tKU0RJZzZ0NVRPbnRrZUlzNTRkelpJOE14RlVKTzZRanJXQjFoZWR1RXFzdDNZYzBKYmJnT2NER0dQekx2VG4zMUJBSnlOa2wzV21JQVB6Sjd5SkxFel9wS3JabjJXbHRCNVU2My1MVVd2bFJLNTcyVWJWNDVMR2hmYnItOEI3YkdNN0hKVDhreWVlMlRVWDE2MjQtS1NFZlltcnBJTFM3NnJJMnVPRDlZbjJSb0lCWlg3SG5LaTZqZXhycFMxMzBKT19xX1pkX2RtcGl0VkszT1BSU1JsU2s5SVJuTkVtM1hQQ3NVb3lmV3RuVkRRdW1meGRMalRWYlFBai1JcFI1R1dsczYxUV8xOG05ckxKVTY2Sm1lUUNDcDROeWw?oc=5",
+          "media": "星島頭條",
+          "published": "2026-12-15T21:54:09+00:00",
           "tier": "media"
         }
       ]
@@ -46,70 +74,6 @@
           "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxOUE9PVXhtRnhDUHJvSnJtODVoYVM5bVdNbm5PUlRVcGJ5RlBDNHZLbHEtMU82VmVvVFlZUlZ0cE1MR29VbmhFdlduNXUyajZzb3F3a3JzVDIzZk1BS1NjbGhhZ2xDTXZldjNwcWZZQXF5Y092bS1zcl9Fdy1NVFgyMF9yNmNZWnJXVHRoYUR6VkxPcGpoYWtteTdXbHZzaU1RUnhMeU01SGpyQ0taaUhpeVh0OGdobEFUWVhvZHNNZm9JLU5kSHFHU2hVbEpCcHRWQjh4bUZVZVZhX0lZdVgzTnBUbGdZTXNBdDVoNDFCSVBIb29lUjJ4cWM4dW0zbXo1V3RSWU5DYW1NR3RScUx4bEJTVExyQzBzMUlrNVViRHhWLWI4alhHOFRiNW01YTQ2VXd4YzFJTmRnYUlWLWtRQnprWlY3ZDZHNGNqUC1iQy1aZllRYlhoZEJIdFJNeVJicFBzcmZVMWI4bnJPYVp3V2oxem9reEM4WEUtSjY5bXppRkVnSTJUNml1YlRFNWZJU2tMR3IzQ1E4MzFESEpZdQ?oc=5",
           "media": "香港01",
           "published": "2026-12-16T07:02:30+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "48b443ed6710",
-      "title": "九龍城廣場附近驚現群鼠 貼主 ： 人生第一次見到咁大堆鼠",
-      "summary": "九龍城廣場附近驚現群鼠 貼主 ： 人生第一次見到咁大堆鼠",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [
-        "九龍城"
-      ],
-      "first_seen": "2026-12-15T22:44:36+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "九龍城廣場附近驚現群鼠 貼主 ： 人生第一次見到咁大堆鼠",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYkpnNW5KNlNtRllITkwwdllzVk1ORVhuM2Rsc2dBZF9VUUZvV0QzV3pKQzJDc3JyQjcyVW5SaDhUMTYxVEFpblZoQ3BITUVxbDhjVkhHUEJteTFJVk5GeDJSTTBRMmdvZmtTcmg1aklsOVVfYnppNmxROC0wdjZhMUFxcjNXa2ZPRmZV?oc=5",
-          "media": "on.cc東網",
-          "published": "2026-12-15T22:44:36+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "25a64cdbb0bd",
-      "title": "九龍城廣場附近 鼠群爬垃圾袋鑽通風口 目擊者：旁若無人｜有片",
-      "summary": "九龍城廣場附近 鼠群爬垃圾袋鑽通風口 目擊者：旁若無人｜有片（共 3 個來源報道）",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [
-        "九龍城"
-      ],
-      "first_seen": "2026-12-15T20:38:57+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "九龍城廣場附近 鼠群爬垃圾袋鑽通風口 目擊者：旁若無人｜有片",
-          "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPbWJyeTA5Y0lSRHJRaTJ0bnFMbE1sVTBEOHNPLUh5OEtER2RPSThzcU1hX3JneC1jdTdYYkU5TTJGLXJVd29Uc1B3NV82aVhub0dzX2QtTVJWY0ZOVWxackktamhHUWh5LXozc1RsTDF5LXBUR244ek04TDh6UWxvcUVyWkxnRHEwRFU3VTFfaXctS0oxTUQ2Vm1BVE9oTjFqYmxnbWZNT3prN1RBNi04TkNjWmJDVkV6Rnl1Z2ZidS0zQkZPSXJEcGUwUnZISThQb1g0Yy1WeEY1Q0ZRVXMtSm1QUXpvVkVlV1E0ZVhST3BSQzlRYXF4ckxVM2ZoTDhCQk04ZENzbkNDLVE4NkMxMndkelBNaEgtY0NBbmw4TUlqWm94WFJLc0hGSGVMMG83dUlyTjUxTlZnZGx5eTMxWlJSZktJWERfMnQtTk5MWW5xbm1ObHJ4WmN1VTdDNTl6TklXeHlySGhPcnNQTWFUNS1ueEtUTWJpalNkb1ZfcXBQbklzSkpFaThmaWIzZGdhQWk0Q3BXM3J0X1E?oc=5",
-          "media": "香港01",
-          "published": "2026-12-15T20:38:57+00:00",
-          "tier": "media"
-        },
-        {
-          "title": "九龍城廣場附近驚現鼠群 巨鼠爬垃圾袋通風口出入 拍攝者：旁若無人｜有片",
-          "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPTm9xZk53YXRETEw2WnN1eGIwNFRHSVFRYWZFclFLb1ZoSjIwaVlyX3dkb3JpRTl5cHhQM3NDdWNHMXRMcnJtOHYwSHVJSmpWb3dla2tRUDhlMVE2NVI5RHBieDVCLUdmaUdZWHYybG1RMlBxdVl1MDdDQWIxYWxTU0RIM2hPM2NiX3VoQ1l0X2FIWldVdWc0eV85X0UzZ2tXQ2g1WlVUdTNHcDFfQUVDV1RzOGFTRzdsNG5GZGU0TnFWeFZjWHNfWlhsMUFPejdwZFlRajBYXzZ6T2NzenE4NGhiQkVvQkJ2eTJHWlZYRG5LSXpfUUh2VWIwMW1CSlpfeUM0VzJMUUJob3lxQjFIVlU2UkxYdUczbnoweGNsbldLTXdreTRFREVGTzdPR09wbWxHeVprU0I5MzFnclc1a0Fwemc4dWN3ZGh1Qm1NNDVQYm1xbTg5clNocFdvbE9zX0xuWHBkZ2FpS19NTG0zRUk0MEtFV3ZXbldibmQ5S1BZWUJVZkFNeXFMd1VTbzd0VmRaSm1Sd1N1ai1yNUoyMHA2amVOTm1QaGpBc25XUFVNWDZnbVIzX0J6bS1UQ1gyWDRyQzZOM2pRQW9UbkFOT1VEUGo?oc=5",
-          "media": "星島頭條",
-          "published": "2026-12-15T21:54:09+00:00",
-          "tier": "media"
-        },
-        {
-          "title": "九龍城廣場附近驚現鼠群 巨鼠爬垃圾袋通風口出入 拍攝者：旁若無人",
-          "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxPdktnUjN1NFlHR2piMk9OeVZCN3Y2cmRaQ25ZalFWZ1ZvMW14cDR1UzIzYnFpNTZ4WlRrcFJOT1B2TzFfQy1KeTFJblBEOHpGSWhWVHFaY2pydDRMSWhWeVRxQmFTakdBOFZOUUZHemVoUmFGT3VwbXNXU2ZuTVdMckliLUNHYXVOYmtwZWJZeG5CbG5IOC1mQVBrSTBzN0tKU0RJZzZ0NVRPbnRrZUlzNTRkelpJOE14RlVKTzZRanJXQjFoZWR1RXFzdDNZYzBKYmJnT2NER0dQekx2VG4zMUJBSnlOa2wzV21JQVB6Sjd5SkxFel9wS3JabjJXbHRCNVU2My1MVVd2bFJLNTcyVWJWNDVMR2hmYnItOEI3YkdNN0hKVDhreWVlMlRVWDE2MjQtS1NFZlltcnBJTFM3NnJJMnVPRDlZbjJSb0lCWlg3SG5LaTZqZXhycFMxMzBKT19xX1pkX2RtcGl0VkszT1BSU1JsU2s5SVJuTkVtM1hQQ3NVb3lmV3RuVkRRdW1meGRMalRWYlFBai1JcFI1R1dsczYxUV8xOG05ckxKVTY2Sm1lUUNDcDROeWw?oc=5",
-          "media": "星島頭條",
-          "published": "2026-12-15T21:54:09+00:00",
           "tier": "media"
         }
       ]
@@ -878,8 +842,8 @@
       "categories": [
         "蚊患及病媒疾病"
       ],
-      "priority": "高",
-      "priority_reason": "登革熱",
+      "priority": "低",
+      "priority_reason": "一般資訊",
       "districts": [],
       "first_seen": "2026-12-11T09:45:00+00:00",
       "tier": "media",
@@ -1112,8 +1076,8 @@
       "categories": [
         "鼠患"
       ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
+      "priority": "高",
+      "priority_reason": "群鼠",
       "districts": [],
       "first_seen": "2026-12-08T19:15:04+00:00",
       "tier": "media",
@@ -1441,8 +1405,8 @@
       "categories": [
         "蚊患及病媒疾病"
       ],
-      "priority": "高",
-      "priority_reason": "登革熱",
+      "priority": "低",
+      "priority_reason": "一般資訊",
       "districts": [],
       "first_seen": "2026-12-02T08:00:00+00:00",
       "tier": "media",
@@ -1891,8 +1855,8 @@
       "categories": [
         "蚊患及病媒疾病"
       ],
-      "priority": "高",
-      "priority_reason": "登革熱",
+      "priority": "低",
+      "priority_reason": "一般資訊",
       "districts": [],
       "first_seen": "2026-11-27T10:17:10+00:00",
       "tier": "media",
@@ -2160,8 +2124,8 @@
       "categories": [
         "蚊患及病媒疾病"
       ],
-      "priority": "高",
-      "priority_reason": "登革熱",
+      "priority": "低",
+      "priority_reason": "一般資訊",
       "districts": [],
       "first_seen": "2026-11-26T08:00:00+00:00",
       "tier": "media",
@@ -2377,8 +2341,8 @@
       "categories": [
         "蚊患及病媒疾病"
       ],
-      "priority": "高",
-      "priority_reason": "登革熱",
+      "priority": "低",
+      "priority_reason": "一般資訊",
       "districts": [],
       "first_seen": "2026-11-25T09:46:16+00:00",
       "tier": "media",
@@ -2884,8 +2848,8 @@
       "categories": [
         "蚊患及病媒疾病"
       ],
-      "priority": "高",
-      "priority_reason": "登革熱",
+      "priority": "低",
+      "priority_reason": "一般資訊",
       "districts": [],
       "first_seen": "2026-11-23T11:35:33+00:00",
       "tier": "media",
@@ -3007,8 +2971,8 @@
       "categories": [
         "蚊患及病媒疾病"
       ],
-      "priority": "高",
-      "priority_reason": "登革熱",
+      "priority": "低",
+      "priority_reason": "一般資訊",
       "districts": [],
       "first_seen": "2026-11-22T08:00:00+00:00",
       "tier": "media",

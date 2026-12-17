@@ -3319,5 +3319,33 @@
     "summary_method": "rule",
     "status": "excluded",
     "updated": "2026-11-17T04:19:26.018317+00:00"
+  },
+  {
+    "id": "b9944920ba37",
+    "title": "梁振英率團到東非吉布提 考察難民營捐贈物資",
+    "description": "",
+    "first_seen": "2026-11-16T23:33:29+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "梁振英率團到東非吉布提 考察難民營捐贈物資",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE40dm9yZ1dmdUJBb09CUkhXbDBtZUJHYTRsM1YwelltRXkyanlPUkgyUEhPcFRIQnRMMkYzMXNWV0hiSVN1c0NNQ1djWUhzcFotSEZ0OW9SUWE5dlhSc0pzQTdR?oc=5",
+        "media": "Now 新聞",
+        "published": "2026-11-16T23:33:29+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": "蚊患及病媒疾病",
+    "categories": [],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "梁振英率團到東非吉布提 考察難民營捐贈物資",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "excluded",
+    "updated": "2026-11-17T04:19:26.018317+00:00"
   }
 ]

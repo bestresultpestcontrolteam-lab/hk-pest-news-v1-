@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T22:43:40.214151+00:00",
+  "generated": "2026-12-17T00:34:39.046502+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -72,8 +72,8 @@
   ],
   "count": 36,
   "hk_stats": {
-    "rat_items": 77,
-    "located_title": 40,
+    "rat_items": 75,
+    "located_title": 38,
     "located_body": 0,
     "body_tried": 0,
     "body_ok": 0,
@@ -163,7 +163,7 @@
           "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNZGlzdUg4TjRXM0ZuaVVsOW95MVFHa0V5VTVIcHBSVFBIQ09YeVczbGN6VDZuSW1DcmstSU1Qbk5xZnc4S1R3OGtvVlBNcVEtajBrVFB2cmo1eHdFRjduTDZtZkVIVS1FdmZ6MVJkbG4xMXp4TURQTjBLaDZqYl9ZRk43bzhUeWo1QnN1SkRYWldqbVNOODNfR3oyU2g0SVhKQXM5UjdqRzR1eWhHelhnbHlnWGQ3QTNLdllDZ01pVzZVeDRoUHB2aXI1MEdEVlhkclphYW1iS3ZfYmRZaUJfZWRsc0Y3c3pqQlF3R2JmVzhQZFpTdDVmUUhPUjFaMEVxbFFMSTFiNXdtdmFQLTNIMUM4RG5EcEtYenFucVlpcUdBd0RCWjJGZkpta3UtcExJOXE1TmhtMGQ3MTAyRmpfaFhZWjhSTVRvMkdvZnhB?oc=5"
         }
       ],
-      "report_count": 3
+      "report_count": 2
     },
     {
       "key": "hk|42f67783577c|香港仔",
