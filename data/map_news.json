@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T02:16:19.251865+00:00",
+  "generated": "2026-12-17T02:29:10.694014+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -72,12 +72,12 @@
   ],
   "count": 29,
   "hk_stats": {
-    "rat_items": 63,
-    "located_title": 30,
+    "rat_items": 60,
+    "located_title": 28,
     "located_body": 0,
     "body_tried": 0,
     "body_ok": 0,
-    "unlocated": 27,
+    "unlocated": 26,
     "non_hk": 6
   },
   "body_checked": [
@@ -246,7 +246,7 @@
           "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOVElsdkdudlBmNUNmRFVyRnUxSTNzdGk4OEVBNFRGejZ4dXJJRl9vLXVFbEx5Q1hsZm9yMk1TWS00ZHhHQjR2a2FQOEN6QnlhcVZpYzE3S0t5emk0cXNObmJ1d0ZkOGNreVl6SzlqQmotanBOSlo4cldtemNhZlRaZk5TWnRPczdLdVRzdWFXTXM1OVNaRk0yVzRzei1IWTQyWDVJT05KWnIxVHdPVy04UGFBeU40OHJrVE14U0o1NllrV3hycWFncEREcUJwSWZ4X05KN0pySXhEVk15T0I2LUN1R2pwMzJYeFJCRDVoZkxSTHlVZUtwNG9SSlJ0MVBOTmJieHIyY2FfLS1SUXc5WFJlX3c1VzA2WmxlZDBBQTBXR0JHWUhpNXdRTWlkY0owWVpOdHAtWFlnSHkycnJVaDBDaEp4MFNzR01aS01iWGtsbzRnbC14UmF1b0c3eWxjS1YzWklXSGk2UlBVVnc?oc=5"
         }
       ],
-      "report_count": 2
+      "report_count": 1
     },
     {
       "key": "hk|89c33e7e8e92|環翠商場",
@@ -402,7 +402,7 @@
           "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOdHhWLXkzT2JGeGw0aV9UZkhyUWFKeGRDcmVxeU1rM1BmRmF2bmV1V2FUYkUzbmo0Q2xLWExyQlZiYjNkMmlLeDJDaHprZjBhSlVKdDkzYVB4SmxTVDdwWWsza0syLTNUQUVPbi1TeldXLTVtajFkZGtVYklGSFM2ZllGMUZRVmxCdl8tQkk1YTF2VzVobmRVR09UZE5EY3VhYk9ERFduTmV6VFc3SDZIbWVTMUc0em9TWVp4X2w3QnNVY1Ixd1N3cFBIcWJGbVlDQXlzMkxUOVdQVG5zVzNOMnE4RVJRTENReGdyT1BVVXNpNWFrRE5BTWNuMWpUVXYwek5Cc25ON3ZjUVZqUzJuazZ4Tmt5MVlOaUdYSWROZjFjdnl6R2lUWDlhT0VjR0hOYXprc21fLTFPdVpUVF9wY2M2TjJiREFpeUNPY1dHSUJzOEktT3M3WlJjRXU3eDhTSG50YnBNdlBrWm9G?oc=5"
         }
       ],
-      "report_count": 4
+      "report_count": 3
     },
     {
       "key": "hk|e76eeefb0241|美景樓",
@@ -586,7 +586,7 @@
           "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxOdDRoclFubWx3YzM4UnFMcE53T3lZV0wxVzBxaFJ4M093cmJ0LUVWRFJFalBvaUJ3OG93YTd5Um50ck1yQzVtcEx4Mld6N3NNbk9majFXWUh6bVBiNzVmU2xIdko4cGJZV2F1dWlqaS1zNjRPTVhNdlF1QkFMRGJIMElOV1M1ZFlWMy12WUJETjAxRmdmWlR5MFA5aUdoaGJERzBkVWJHc19nbjF0bzlvZFU5NVY1NmtJeVdtWEtxTVR1LW1uRkdQYkRYTzZ1Sk5PSUlfY2xQUnIwQ3RtQnp1VWprRFQ3OGVXYjdaZ0VwdmVSV2JLQktrMkQ1eUJjdGNZNlkySVFXNHZld0ZlV2dwaVoweTI5aGtCMGl4Umo1ZVo5Y2JiekpjRTFqZHhpb3NXWFhiSnloeUxoUEFGNFdjanctRUN5dFlqNXo5cGM4RUhxVk5ZaEtYYzNkcEZ5Ym84WE9XREhTeHRMc2d1T1FjVWxVb1NhaEVqYnpsZEhTSl9adzNYcXpXamFlX01FNVJYb1RsRkFlS1dPZXZvX0pLazVzWnRzcUp6Rk1GRm1CRWhWWnBoQWhyaldIU1Q?oc=5"
         }
       ],
-      "report_count": 3
+      "report_count": 2
     },
     {
       "key": "hk|e9f455f58f22|屯門",
@@ -713,7 +713,7 @@
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1WZktIQ19RV3lMeFFhSUNVV2lOcW9UOHdFR19Icm1QSy1keE5FVDY4Y29HZWdpdlpMOVJ2anlQTkw1c3J5eGoxMHViU1gxQzhZQS0tZGdxMENSTFhfbFhwRldxaUJMTVpiak13Z3V0NDBEclVvXzcw?oc=5"
         }
       ],
-      "report_count": 3
+      "report_count": 2
     },
     {
       "key": "hk|6f1a150bdad0|九龍城區",
@@ -1163,7 +1163,7 @@
           "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxQeTdmUVdueUcwSjlpLWtEOVZqV1JuUHkzeWdsSlRQcmlkN2hoNjdKSk5QdW42TGl2bTlZd0tEald6MVdFNlY2YlEwUjMwdkFfWDktcjg3akJWVDFQRU1PRzk1dDN6bDl6ZTJ0S29BZFZaeWhOQUhOazE2TVRIWjU2RkR3RnZBRUtGdzRadzQ5RmRkRTVBQUkxNXlsdnE3WEhHckVnUmZ5Y2lON0djZU9keUV2NXJ5c1g3MUp4OTZWNFZKdHpYa2syT0NYSk1TY0gybXBKN0Jpem5mc2N5aEc1Y1BCZWp2MjA4S3VmLVY0SnZfbzlCUkw2ME1CMHV2V2R4cXp4Y2J4cDdsTThSUk9HeE1oVURiazJGU2RXSVYzNmNmaExhUXh0TU1SRzZReDc5ajBaU2JPV2NVX2drUjBSLWMxNzVOV3RTQmV2b0xSLXRKN2hCTHhvdHJCcXlDbXgyTDNyQU9lYTZSMjRiaF9fRXk4Z19RbmUzZndlb00wZnQ4enhIWFFGd1dMODlwWkFBMFk3ck1yMXJUa1Q0b2tRcVh3?oc=5"
         }
       ],
-      "report_count": 2,
+      "report_count": 1,
       "scope": "mall",
       "location_name": "屯門市廣場一期"
     },
@@ -1203,7 +1203,7 @@
           "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxQeTdmUVdueUcwSjlpLWtEOVZqV1JuUHkzeWdsSlRQcmlkN2hoNjdKSk5QdW42TGl2bTlZd0tEald6MVdFNlY2YlEwUjMwdkFfWDktcjg3akJWVDFQRU1PRzk1dDN6bDl6ZTJ0S29BZFZaeWhOQUhOazE2TVRIWjU2RkR3RnZBRUtGdzRadzQ5RmRkRTVBQUkxNXlsdnE3WEhHckVnUmZ5Y2lON0djZU9keUV2NXJ5c1g3MUp4OTZWNFZKdHpYa2syT0NYSk1TY0gybXBKN0Jpem5mc2N5aEc1Y1BCZWp2MjA4S3VmLVY0SnZfbzlCUkw2ME1CMHV2V2R4cXp4Y2J4cDdsTThSUk9HeE1oVURiazJGU2RXSVYzNmNmaExhUXh0TU1SRzZReDc5ajBaU2JPV2NVX2drUjBSLWMxNzVOV3RTQmV2b0xSLXRKN2hCTHhvdHJCcXlDbXgyTDNyQU9lYTZSMjRiaF9fRXk4Z19RbmUzZndlb00wZnQ4enhIWFFGd1dMODlwWkFBMFk3ck1yMXJUa1Q0b2tRcVh3?oc=5"
         }
       ],
-      "report_count": 2,
+      "report_count": 1,
       "scope": "mall",
       "location_name": "屯門市廣場二期"
     }
