@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T15:00:10.194190+00:00",
+  "generated": "2026-12-18T20:30:43.557949+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -72,12 +72,12 @@
   ],
   "count": 29,
   "hk_stats": {
-    "rat_items": 66,
+    "rat_items": 65,
     "located_title": 31,
-    "located_body": 2,
-    "body_tried": 2,
-    "body_ok": 2,
-    "unlocated": 27,
+    "located_body": 0,
+    "body_tried": 0,
+    "body_ok": 0,
+    "unlocated": 28,
     "non_hk": 6
   },
   "body_checked": [
@@ -198,7 +198,7 @@
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTTcwZFlwRE5pNXVCNmdpcVpRRXpaV3BrRi0yYjdOVUlwY0RUTVNtS04taTNlb2Y1OGFfVkZScDV5SndlZXBoSjFja3hxSmEzREQ4SENBeWQ1OUZYZ1VkNUhGRkNjQjdUdzROb3I3SGVMYTlzZno1YTJHb2JkanIybTNnakRlWnlU?oc=5"
         }
       ],
-      "report_count": 6
+      "report_count": 5
     },
     {
       "key": "hk|42f67783577c|香港仔",
@@ -285,7 +285,7 @@
           "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQTFZ0Nl9NcVUyRXcyWVNqTGd1YXI2dXFObDBxdE83cTlpS1gtOGZYSVdnTUZqbncyMHZSVFUwUXFXUFJBSF9OWkRGUHVYQ195RC1BbXBBTmVtUjMwTlRMWWRpSzlodEIyaHdzRjFwcldlbUxtU1doYmtzN0x3cWRGa1pJZzR3cHZIOUtKczc5cHduNDV1aUFEa2FlUmtyNV9TRmY1bnc2ZTdHcVNIeVZiWmZQd3FFYWgxSzB4MXR0enBsb0RlTTFmWER4d01vZFE0TXNkeWVFdTdoM1p0ZVlad0JLVi1LZm1wVVhjU2FEVTcxQlUyT0FzZlMyMHpnbXRjZ0N2ckRWSDFyOUtDNkhKa3k4azJtdkVicEg4OGQyMA?oc=5"
         }
       ],
-      "report_count": 2
+      "report_count": 1
     },
     {
       "key": "hk|89c33e7e8e92|環翠商場",
@@ -886,6 +886,10 @@
         {
           "media": "東方日報",
           "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxORzFGTmdFTVN2aHhBMnZaMkVtcEp5NmxwNHBXOXpSNkMtd1hGbkV4SWNETHJEeUxtMXN4VHotOWItUHRMWGJwanZjV0dTRTNJYnV3LXpIQng4UmoxR2VXUWlITUp3M24xbjBCUFpxRXZ2UVFiamlMMXVUbWxBSWVZLTdWOGE0ZUJmaTFoMTA2ZWFzR1Nwb3JpSV93Y3FKSVplSjNrWFBTWk9Uc3dXdEcwQ2k3cFMyTmxoNjk3NmNVUWZ5S2ExU3RpS05nNUlac0Y4RzRvTFFQMTZHUVRkZlM2aS1kbHdGRm4wanVIYXpYUjhLaEpuRzlXY2o4bmd6M3Y2R1BqVEJYRVptOTJtS1pybVF6cnFwV0dZQUVfQ083OUUwcURtcV8wVXlRQXpZZWpzTkZaMnVwQ1MzZXNFZnQ1SWtmcmxSYTNWN1NvM0dR?oc=5"
+        },
+        {
+          "media": "on.cc東網",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZEZjUzNpVXVUTHdta1RHMm1kWDNZbXp3VW93RF9wQkhuMVp4TG5IUEwtZHJ2VUpOS0N1SlhHMXV3djdlc2lHWE1ILVVvM2xhbzB6d1lLQlY5Nk5LWE5nR1pRYzB4bXZKLVRvVkNDbjgtaGhsYV9GMlROeGsyZHJHLWp0akJqbV9QOHQw?oc=5"
         }
       ],
       "report_count": 3
@@ -1200,9 +1204,13 @@
         {
           "media": "香港01",
           "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxQeTdmUVdueUcwSjlpLWtEOVZqV1JuUHkzeWdsSlRQcmlkN2hoNjdKSk5QdW42TGl2bTlZd0tEald6MVdFNlY2YlEwUjMwdkFfWDktcjg3akJWVDFQRU1PRzk1dDN6bDl6ZTJ0S29BZFZaeWhOQUhOazE2TVRIWjU2RkR3RnZBRUtGdzRadzQ5RmRkRTVBQUkxNXlsdnE3WEhHckVnUmZ5Y2lON0djZU9keUV2NXJ5c1g3MUp4OTZWNFZKdHpYa2syT0NYSk1TY0gybXBKN0Jpem5mc2N5aEc1Y1BCZWp2MjA4S3VmLVY0SnZfbzlCUkw2ME1CMHV2V2R4cXp4Y2J4cDdsTThSUk9HeE1oVURiazJGU2RXSVYzNmNmaExhUXh0TU1SRzZReDc5ajBaU2JPV2NVX2drUjBSLWMxNzVOV3RTQmV2b0xSLXRKN2hCTHhvdHJCcXlDbXgyTDNyQU9lYTZSMjRiaF9fRXk4Z19RbmUzZndlb00wZnQ4enhIWFFGd1dMODlwWkFBMFk3ck1yMXJUa1Q0b2tRcVh3?oc=5"
+        },
+        {
+          "media": "堅料網",
+          "url": "https://news.google.com/rss/articles/CBMiuwRBVV95cUxNZnRCZzFCaklqdWszV1N4N0RCWnNFTDZEbktKYWEtX1RIZUFHS2pQSG9mVHdndEI2THQ5amQ5cDdFczdEMzAyX0NrcGd2N0pDSmRMZ2FEWDhOOWpRaV9GWFdVQ0ktWDZuQXFJZl85clNuaVRSRjZOMWJfZHM1WThTYWJaVng1aklVZC1qQ2JSOXVnZ1hyMnM0czN3Z2ZDaFRweDZKYkxvQnZRb1loeUtTNkRkeGN0MUdZdmNHeE84cEgyRTJoeWYzNnQzSkVZSmNIdWNZTFkxcVV2eW8xVlJPcUF5WHVLeWUwUFlodml6SmZQZ3V4bjVHb2p4alVqdUFPWTMxQkE2Q0tUMEV6eHNUWTZISThNMVlYQUxwaExTT1FEbGJlSXZkYXVFUHFOMDkyR0pySmgyNjU5My0xTFQ4SW5TYjRtaFhPOHRJSUo1ZHpHbU1DZUduSV9FTGVuM2dnZ1MwaWxuOHhnWWpZbFJSQm9uYnhHbXBqOXk2WDZLTzZ1aUZZcXFweFNwaGV6ZEk0eEFJclFnRGhzVGpaM2tralVZa0oxNS1zb2Q1b2Y1RUhjVVpIOUV3eTdzRFIySlVsM1lVWGtiWTJQbmVkaWpNcm5jYk0tVG5BRUI0MXhkcmtKMlQzMW5TMjR2X2JIVUE4MVZoV3NfNldlaTJ4d2E0R3FWc1R4c1BfVXFnZFFkRWF2VFkxU3VsQ0JrYU9zMUZfZGhYNjJNMkRHMkdGZkFlYmxuYlV3WDk0V2t3?oc=5"
         }
       ],
-      "report_count": 2,
+      "report_count": 3,
       "scope": "mall",
       "location_name": "屯門市廣場一期"
     },
@@ -1240,9 +1248,13 @@
         {
           "media": "香港01",
           "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxQeTdmUVdueUcwSjlpLWtEOVZqV1JuUHkzeWdsSlRQcmlkN2hoNjdKSk5QdW42TGl2bTlZd0tEald6MVdFNlY2YlEwUjMwdkFfWDktcjg3akJWVDFQRU1PRzk1dDN6bDl6ZTJ0S29BZFZaeWhOQUhOazE2TVRIWjU2RkR3RnZBRUtGdzRadzQ5RmRkRTVBQUkxNXlsdnE3WEhHckVnUmZ5Y2lON0djZU9keUV2NXJ5c1g3MUp4OTZWNFZKdHpYa2syT0NYSk1TY0gybXBKN0Jpem5mc2N5aEc1Y1BCZWp2MjA4S3VmLVY0SnZfbzlCUkw2ME1CMHV2V2R4cXp4Y2J4cDdsTThSUk9HeE1oVURiazJGU2RXSVYzNmNmaExhUXh0TU1SRzZReDc5ajBaU2JPV2NVX2drUjBSLWMxNzVOV3RTQmV2b0xSLXRKN2hCTHhvdHJCcXlDbXgyTDNyQU9lYTZSMjRiaF9fRXk4Z19RbmUzZndlb00wZnQ4enhIWFFGd1dMODlwWkFBMFk3ck1yMXJUa1Q0b2tRcVh3?oc=5"
+        },
+        {
+          "media": "堅料網",
+          "url": "https://news.google.com/rss/articles/CBMiuwRBVV95cUxNZnRCZzFCaklqdWszV1N4N0RCWnNFTDZEbktKYWEtX1RIZUFHS2pQSG9mVHdndEI2THQ5amQ5cDdFczdEMzAyX0NrcGd2N0pDSmRMZ2FEWDhOOWpRaV9GWFdVQ0ktWDZuQXFJZl85clNuaVRSRjZOMWJfZHM1WThTYWJaVng1aklVZC1qQ2JSOXVnZ1hyMnM0czN3Z2ZDaFRweDZKYkxvQnZRb1loeUtTNkRkeGN0MUdZdmNHeE84cEgyRTJoeWYzNnQzSkVZSmNIdWNZTFkxcVV2eW8xVlJPcUF5WHVLeWUwUFlodml6SmZQZ3V4bjVHb2p4alVqdUFPWTMxQkE2Q0tUMEV6eHNUWTZISThNMVlYQUxwaExTT1FEbGJlSXZkYXVFUHFOMDkyR0pySmgyNjU5My0xTFQ4SW5TYjRtaFhPOHRJSUo1ZHpHbU1DZUduSV9FTGVuM2dnZ1MwaWxuOHhnWWpZbFJSQm9uYnhHbXBqOXk2WDZLTzZ1aUZZcXFweFNwaGV6ZEk0eEFJclFnRGhzVGpaM2tralVZa0oxNS1zb2Q1b2Y1RUhjVVpIOUV3eTdzRFIySlVsM1lVWGtiWTJQbmVkaWpNcm5jYk0tVG5BRUI0MXhkcmtKMlQzMW5TMjR2X2JIVUE4MVZoV3NfNldlaTJ4d2E0R3FWc1R4c1BfVXFnZFFkRWF2VFkxU3VsQ0JrYU9zMUZfZGhYNjJNMkRHMkdGZkFlYmxuYlV3WDk0V2t3?oc=5"
         }
       ],
-      "report_count": 2,
+      "report_count": 3,
       "scope": "mall",
       "location_name": "屯門市廣場二期"
     }

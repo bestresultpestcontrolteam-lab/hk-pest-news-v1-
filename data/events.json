@@ -163,7 +163,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-18T15:00:10.194190+00:00"
+    "updated": "2026-12-18T20:30:43.557949+00:00"
   },
   {
     "id": "54977ac3c392",
@@ -266,7 +266,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-18T15:00:10.194190+00:00"
+    "updated": "2026-12-18T20:30:43.557949+00:00"
   },
   {
     "id": "334bb104f7fe",
@@ -366,7 +366,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-18T15:00:10.194190+00:00"
+    "updated": "2026-12-18T20:30:43.557949+00:00"
   },
   {
     "id": "af36b2b372b5",
@@ -470,6 +470,13 @@
         "media": "星島頭條",
         "published": "2026-12-14T02:04:01+00:00",
         "tier": "media"
+      },
+      {
+        "title": "港鐵屯馬綫驚現老鼠蹤影 車廂內門邊快速竄過（有片）",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43OXljaXIxUkhMWTJuejRXSHRnYlVRQVJIbmphNVJ5MU53TVBOc1Q4Vm9yd1p5ZTRhRVdLamJDR1RMRWZwQ1YzWEtodmtLV2x3OGc?oc=5",
+        "media": "am730",
+        "published": "2026-12-14T03:01:41+00:00",
+        "tier": "media"
       }
     ],
     "needs_resummary": false,
@@ -481,11 +488,11 @@
     "districts": [],
     "priority": "高",
     "priority_reason": "公共交通工具現鼠蹤",
-    "summary": "屯馬線車廂現鼠蹤 緊貼車門邊縫隙探頭張望 網民：見到都驚（共 4 個來源報道）",
+    "summary": "屯馬線車廂現鼠蹤 緊貼車門邊縫隙探頭張望 網民：見到都驚（共 5 個來源報道）",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-18T15:00:10.194190+00:00"
+    "updated": "2026-12-18T20:30:43.557949+00:00"
   },
   {
     "id": "23a36fe86c23",
@@ -579,36 +586,6 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-12-14T06:00:00.279507+00:00"
-  },
-  {
-    "id": "38e702a3065d",
-    "title": "港鐵屯馬綫驚現老鼠蹤影 車廂內門邊快速竄過（有片）",
-    "description": "",
-    "first_seen": "2026-12-14T03:01:41+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "港鐵屯馬綫驚現老鼠蹤影 車廂內門邊快速竄過（有片）",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43OXljaXIxUkhMWTJuejRXSHRnYlVRQVJIbmphNVJ5MU53TVBOc1Q4Vm9yd1p5ZTRhRVdLamJDR1RMRWZwQ1YzWEtodmtLV2x3OGc?oc=5",
-        "media": "am730",
-        "published": "2026-12-14T03:01:41+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 6,
-    "topic": null,
-    "categories": [
-      "鼠患"
-    ],
-    "districts": [],
-    "priority": "高",
-    "priority_reason": "公共交通工具現鼠蹤",
-    "summary": "港鐵屯馬綫驚現老鼠蹤影 車廂內門邊快速竄過（有片）",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-12-18T15:00:10.194190+00:00"
   },
   {
     "id": "63374c2a4a73",
@@ -760,7 +737,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-18T15:00:10.194190+00:00"
+    "updated": "2026-12-18T20:30:43.557949+00:00"
   },
   {
     "id": "2dbceb6ceaa7",
@@ -1155,7 +1132,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-18T15:00:10.194190+00:00"
+    "updated": "2026-12-18T20:30:43.557949+00:00"
   },
   {
     "id": "d30ff6224587",
@@ -2053,7 +2030,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-18T15:00:10.194190+00:00"
+    "updated": "2026-12-18T20:30:43.557949+00:00"
   },
   {
     "id": "00b1ce7bbeee",
@@ -2147,7 +2124,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-18T15:00:10.194190+00:00"
+    "updated": "2026-12-18T20:30:43.557949+00:00"
   },
   {
     "id": "0165a10a6a49",
@@ -2743,7 +2720,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-18T15:00:10.194190+00:00"
+    "updated": "2026-12-18T20:30:43.557949+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -4432,7 +4409,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-18T15:00:10.194190+00:00"
+    "updated": "2026-12-18T20:30:43.557949+00:00"
   },
   {
     "id": "f0307d1e0e98",
@@ -4461,6 +4438,13 @@
         "media": "香港01",
         "published": "2026-11-19T16:04:36+00:00",
         "tier": "media"
+      },
+      {
+        "title": "香港仔巨鼠逛商場 網民：愈嚟愈污糟",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZEZjUzNpVXVUTHdta1RHMm1kWDNZbXp3VW93RF9wQkhuMVp4TG5IUEwtZHJ2VUpOS0N1SlhHMXV3djdlc2lHWE1ILVVvM2xhbzB6d1lLQlY5Nk5LWE5nR1pRYzB4bXZKLVRvVkNDbjgtaGhsYV9GMlROeGsyZHJHLWp0akJqbV9QOHQw?oc=5",
+        "media": "on.cc東網",
+        "published": "2026-11-20T08:00:00+00:00",
+        "tier": "media"
       }
     ],
     "needs_resummary": false,
@@ -4474,11 +4458,11 @@
     ],
     "priority": "高",
     "priority_reason": "商場",
-    "summary": "香港仔老鼠逛商場 網民慨嘆：愈嚟愈污糟（共 3 個來源報道）",
+    "summary": "香港仔老鼠逛商場 網民慨嘆：愈嚟愈污糟（共 4 個來源報道）",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-17T02:16:19.251865+00:00"
+    "updated": "2026-12-18T20:30:43.557949+00:00"
   },
   {
     "id": "6cdf92552465",
