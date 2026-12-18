@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T20:33:44.496390+00:00",
+  "generated": "2026-12-18T01:29:27.596649+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -72,12 +72,12 @@
   ],
   "count": 30,
   "hk_stats": {
-    "rat_items": 64,
+    "rat_items": 65,
     "located_title": 31,
-    "located_body": 1,
+    "located_body": 0,
     "body_tried": 1,
-    "body_ok": 1,
-    "unlocated": 26,
+    "body_ok": 0,
+    "unlocated": 28,
     "non_hk": 6
   },
   "body_checked": [
@@ -93,6 +93,7 @@
     "33f4cfd8934b",
     "38e702a3065d",
     "42f67783577c",
+    "458d2c3f98ed",
     "48b443ed6710",
     "4e77db494b4c",
     "54977ac3c392",
@@ -202,6 +203,10 @@
         {
           "media": "明報新聞網",
           "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQenFBTU5neG9lZ3NKZmFTY1JyeEhKVmFIWl9tWVdwalluamFET2o1d2h1ZElNdy1VYVR6d2ZJVVdENUVwN25jNHlRQ0EtQ3Zyd1lqTEdwckpmQ1RLTGwxTEZTMjV0dmdRUnExMzNQNkw1bUlEdHBxSng1d1dlTTBzWXZFRXFIVElGX3h3ZjZaNGFtV09MUnAyTTdhZk5XeFRvZ1I5enBVdzRRQ2lFMVVXUlZfMGRMaTJEZllTVFM3eUdpWTNCcHIwcmdSTmVEX1dya3ZtYlpmNlAtakU2Zk1NdFgwaS1hdlhXOExjWTlRTUtYZ2J6NGdXSXVSbFlOWUk1WE5WVkl3SG9OQXRLSFNjeGRtVERqTmxXNmdGbGd0d3NRcmVVZEJ6VlZ3T19SYnc5dHZ1R2VWMkZ0dDdjOHNLY1R6SW5va2hpLWJXLTRjUmE?oc=5"
+        },
+        {
+          "media": "星島頭條",
+          "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPQko3ZHRfc3MtN2ZveFM2X1hrSUloZk41VWdqdjVXLTRSMlhFSHFSTlN5Q2x3anNRUmJuY2pKMWRnNEk2NnNXQWRhZ050RmU2MmxRWjFMWVd4THZRWlAyWHE3S29UYXpqaGgtcmtOUXlwYUxULXFkQTl0MzJnYXFZOHl3eUFHb0JVdW8za2dPTV9Ic1gyb1JvNjlOMlB6RVJYT1dBN19NX2JrY1RDNnBkS3VmMkJ1MDNIRmFwcDEtaGNXY29LRmYyaDN4Rl90UE9qbTZDVTd3Q0NJaFlGdFUtbGI4NjhfS09xWXZZVVNDSF9oaFQ0Qzhwdmk5Mko5RDFtS0tnV2owdVhtNzNDdFhEOHFndDRSWEpmVlN1RjVYRzg5RndvakU4VmpKaUF4Zjd3OWtUQWZwRjFHaFhXdm4tb1VyTHNhdFE4UVlUdUZJMGRlOVVUYm5Rcnh6Wmh5ZXNjVEVvNkJkUE50SFRuSHVwdC10eWtCZlQxLTBNbkRFV0NFRFJkemxpeW5zQkZnb090eFhidjRRaWdtOXN2al9MdmpMdkM4QVRNcTRSdVB1RTN2eDExWFMxRU5NX3M4cnkycXg5bFl0UVJyWnc5Y3J2dFRMUHU?oc=5"
         }
       ],
       "report_count": 5

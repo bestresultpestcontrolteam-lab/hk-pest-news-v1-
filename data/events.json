@@ -1,5 +1,35 @@
 [
   {
+    "id": "458d2c3f98ed",
+    "title": "借外婆狸花貓滅鼠 老人為看毛孩苦學視訊連線 網笑：貓才是親生",
+    "description": "",
+    "first_seen": "2026-12-18T00:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "借外婆狸花貓滅鼠 老人為看毛孩苦學視訊連線 網笑：貓才是親生",
+        "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxNdkhUdXpLbWlGMkJqdW9EbDVhdXZ4S3hVVThsblpQd2NnZm1SOFBjN09tQjI5MktEc21SRl80Unhhbzc1bEJ6bmJnQUsxQUZaUHRScU41OU51ZWpuZ2tCenlqRE81N2xaVXlidDFQOGpqMlNtTVZhQllNcU8zQXhJNExwbkZVUDBfYWdoWEkwR3V6NTJhXzdJN2JRZFpuQXpxS2JKQmJLcjdzcmExQU1TYnVyOENBbDQyTkVtd3F6eTZBN0xoVmdHeTR2R1Bab3FQWVRDQktHLWNWZ3lGVDhFZ0x0Y3ROOUpneldZRnRQZEhkdmNISXpScWRlOWxaT2VwWnNkakY5ODZ1cm80dmdmQ1RpckNLWHhmYTc0aGwxcU5HeFVJUjBKc2dEMkVOdTBia3MtaEVmVVJfSGZHXzVsTG1NNGlXUGw4eERnYzVQNFpZT1l3SXBjcmJSNEhhRlVYUTBYVEFxQ2R5eXpJVHY1dks3YmJMNFc2M3ZmME9qV3pQMERZN21GNGRmWW0yOGJhMzVqTEVJdlluYkl1WlRuYWotN1lnUQ?oc=5",
+        "media": "香港01",
+        "published": "2026-12-18T00:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": null,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "借外婆狸花貓滅鼠 老人為看毛孩苦學視訊連線 網笑：貓才是親生",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-18T01:29:27.596649+00:00"
+  },
+  {
     "id": "7aedb924d25e",
     "title": "科學滅鼠追蹤剿「大本營」 跨部門片區防治",
     "description": "",
@@ -27,7 +57,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-17T20:33:44.496390+00:00"
+    "updated": "2026-12-18T01:29:27.596649+00:00"
   },
   {
     "id": "54977ac3c392",
@@ -106,6 +136,13 @@
         "media": "am730",
         "published": "2026-12-17T04:39:31+00:00",
         "tier": "media"
+      },
+      {
+        "title": "九龍城賈炳達道屋苑附近驚現鼠群 爬垃圾袋通風口出入 拍攝者：旁若無人",
+        "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPQko3ZHRfc3MtN2ZveFM2X1hrSUloZk41VWdqdjVXLTRSMlhFSHFSTlN5Q2x3anNRUmJuY2pKMWRnNEk2NnNXQWRhZ050RmU2MmxRWjFMWVd4THZRWlAyWHE3S29UYXpqaGgtcmtOUXlwYUxULXFkQTl0MzJnYXFZOHl3eUFHb0JVdW8za2dPTV9Ic1gyb1JvNjlOMlB6RVJYT1dBN19NX2JrY1RDNnBkS3VmMkJ1MDNIRmFwcDEtaGNXY29LRmYyaDN4Rl90UE9qbTZDVTd3Q0NJaFlGdFUtbGI4NjhfS09xWXZZVVNDSF9oaFQ0Qzhwdmk5Mko5RDFtS0tnV2owdVhtNzNDdFhEOHFndDRSWEpmVlN1RjVYRzg5RndvakU4VmpKaUF4Zjd3OWtUQWZwRjFHaFhXdm4tb1VyTHNhdFE4UVlUdUZJMGRlOVVUYm5Rcnh6Wmh5ZXNjVEVvNkJkUE50SFRuSHVwdC10eWtCZlQxLTBNbkRFV0NFRFJkemxpeW5zQkZnb090eFhidjRRaWdtOXN2al9MdmpMdkM4QVRNcTRSdVB1RTN2eDExWFMxRU5NX3M4cnkycXg5bFl0UVJyWnc5Y3J2dFRMUHU?oc=5",
+        "media": "星島頭條",
+        "published": "2026-12-15T21:54:09+00:00",
+        "tier": "media"
       }
     ],
     "needs_resummary": false,
@@ -119,11 +156,11 @@
     ],
     "priority": "高",
     "priority_reason": "鼠群",
-    "summary": "九龍城垃圾堆鼠群通風口出入 隔日「食花生」觀摩老鼠籠",
+    "summary": "九龍城垃圾堆鼠群通風口出入 隔日「食花生」觀摩老鼠籠（共 2 個來源報道）",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-17T04:55:05.090643+00:00"
+    "updated": "2026-12-18T01:29:27.596649+00:00"
   },
   {
     "id": "334bb104f7fe",
@@ -216,7 +253,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-17T20:33:44.496390+00:00"
+    "updated": "2026-12-18T01:29:27.596649+00:00"
   },
   {
     "id": "af36b2b372b5",
@@ -335,7 +372,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-17T20:33:44.496390+00:00"
+    "updated": "2026-12-18T01:29:27.596649+00:00"
   },
   {
     "id": "23a36fe86c23",
@@ -550,7 +587,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-17T20:33:44.496390+00:00"
+    "updated": "2026-12-18T01:29:27.596649+00:00"
   },
   {
     "id": "2dbceb6ceaa7",
@@ -945,7 +982,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-17T20:33:44.496390+00:00"
+    "updated": "2026-12-18T01:29:27.596649+00:00"
   },
   {
     "id": "d30ff6224587",
@@ -1843,7 +1880,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-17T20:33:44.496390+00:00"
+    "updated": "2026-12-18T01:29:27.596649+00:00"
   },
   {
     "id": "00b1ce7bbeee",
@@ -1937,7 +1974,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-17T20:33:44.496390+00:00"
+    "updated": "2026-12-18T01:29:27.596649+00:00"
   },
   {
     "id": "0165a10a6a49",
@@ -2533,7 +2570,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-17T20:33:44.496390+00:00"
+    "updated": "2026-12-18T01:29:27.596649+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -4222,7 +4259,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-17T20:33:44.496390+00:00"
+    "updated": "2026-12-18T01:29:27.596649+00:00"
   },
   {
     "id": "f0307d1e0e98",
@@ -4329,5 +4366,35 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-11-18T11:50:01.403225+00:00"
+  },
+  {
+    "id": "94b8b2668647",
+    "title": "珀麗灣沙灘現老鼠藥 專家斥危害小童健康 管理處稱已提醒承辦商",
+    "description": "",
+    "first_seen": "2026-11-18T08:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "珀麗灣沙灘現老鼠藥 專家斥危害小童健康 管理處稱已提醒承辦商",
+        "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNa0pyZWVjYl9TNl84dlhmMmtEdDRkWlRkRF8xUDdRczd1NjBHVVRtekVBZDlfcjBZY2lpNms0WUdTUjFpZFpXcFlwUTBlLVpoRWtsay1CX0pfRlBSbGV6M3BoRVdLUDRDY0tQRXYyLW15T3VCYjNCTmtiSmFkYk41WUdhLXhwWmVWMnVUbW4wUGRxYjQwWW1yZy10THhmM1h4WTBhQVlpcENLVk1ubG1Sa3lINWhNaVZ4NDhRcGw1Y2tfQlNoYXJXS25leXFxRDljTkgzMUpzRmphV0ttekFCbjZvSmw2ZkFNN3VDVmR6N1c5NUx3MFNMSWpwblZSVzdyeldTMUUyNjQ0eG9UcXdLRFI3a3ZsNE4yLUxxVDdwdzZyR2lmTDVQZ1d2TDAwZU5ZQ2M3MVlQVFdIN1Jqd3VndllIc19VaDN1ZUNIT0RFVjRXNlNsbDFVUFFZVUtXYmhqRUFES1UxQWY0MGZCNXlUak9OUDdmZjdmZEtFZVVhYUtfSUxKMVdSYlpvU1Zza0V3MXN0WDBPVC1JN1p4Ynp6RHh4SnRuUVU0eHkzUVJJQlgwNjlVRmdZZXlyeDljUjRzLVRtZ1VqOGU?oc=5",
+        "media": "香港01",
+        "published": "2026-11-18T08:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 6,
+    "topic": "鼠患",
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [],
+    "priority": "中",
+    "priority_reason": "提醒",
+    "summary": "珀麗灣沙灘現老鼠藥 專家斥危害小童健康 管理處稱已提醒承辦商",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-18T01:29:27.596649+00:00"
   }
 ]
