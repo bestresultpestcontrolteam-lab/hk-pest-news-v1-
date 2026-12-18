@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T08:12:54.377297+00:00",
+  "generated": "2026-12-18T15:00:10.194190+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -72,11 +72,11 @@
   ],
   "count": 29,
   "hk_stats": {
-    "rat_items": 64,
+    "rat_items": 66,
     "located_title": 31,
-    "located_body": 0,
-    "body_tried": 0,
-    "body_ok": 0,
+    "located_body": 2,
+    "body_tried": 2,
+    "body_ok": 2,
     "unlocated": 27,
     "non_hk": 6
   },
@@ -99,12 +99,14 @@
     "54977ac3c392",
     "56f34f612aa5",
     "5a8f981ab74d",
+    "63374c2a4a73",
     "6b5234e38b72",
     "6df6551e2de8",
     "6e19239669ce",
     "6f1a150bdad0",
     "728000505d59",
     "7aedb924d25e",
+    "86e2020f27ee",
     "89c33e7e8e92",
     "8e0ee0e058c4",
     "928710a38405",
@@ -186,9 +188,17 @@
         {
           "media": "on.cc東網",
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNU2ZpaDllU2kwMFVqQUtneHdzaUxENEdERXRTMGQxNnUxVDdpX200UzgxYmcxZEZqVjhnek9YUXZOajBMcUI2ME1wWjR6M3ZOOHlCSWpUOWFubDkzS005aDU3ajZ4eEVvaXg4MkszenpkRDJxTk51MGw3WjZUMWQyZWpwemZSMGgwYmZzTXRCNXFFTTlKOE9BU1FfcXhiX2VpVGszclgzVlNqbEpRWld6QWVuaThmOV9KVDF6YWc5RHppR1JPX0RnQlpJd0FJTDZvVEgwUXBHYUdWeGpfaHBvRG1Hbw?oc=5"
+        },
+        {
+          "media": "am730",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83eWlBb0FoZ1hROVlaMFdoalQzR2VDYXFUZDQxM0h4NGFvQm9tSkxCNXBsU3g4ZEwyR2hMeFMxTXJ2d01lXzBkUkZWUThRRElZS3c?oc=5"
+        },
+        {
+          "media": "am730",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTTcwZFlwRE5pNXVCNmdpcVpRRXpaV3BrRi0yYjdOVUlwY0RUTVNtS04taTNlb2Y1OGFfVkZScDV5SndlZXBoSjFja3hxSmEzREQ4SENBeWQ1OUZYZ1VkNUhGRkNjQjdUdzROb3I3SGVMYTlzZno1YTJHb2JkanIybTNnakRlWnlU?oc=5"
         }
       ],
-      "report_count": 5
+      "report_count": 6
     },
     {
       "key": "hk|42f67783577c|香港仔",
@@ -269,9 +279,13 @@
         {
           "media": "am730",
           "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOVElsdkdudlBmNUNmRFVyRnUxSTNzdGk4OEVBNFRGejZ4dXJJRl9vLXVFbEx5Q1hsZm9yMk1TWS00ZHhHQjR2a2FQOEN6QnlhcVZpYzE3S0t5emk0cXNObmJ1d0ZkOGNreVl6SzlqQmotanBOSlo4cldtemNhZlRaZk5TWnRPczdLdVRzdWFXTXM1OVNaRk0yVzRzei1IWTQyWDVJT05KWnIxVHdPVy04UGFBeU40OHJrVE14U0o1NllrV3hycWFncEREcUJwSWZ4X05KN0pySXhEVk15T0I2LUN1R2pwMzJYeFJCRDVoZkxSTHlVZUtwNG9SSlJ0MVBOTmJieHIyY2FfLS1SUXc5WFJlX3c1VzA2WmxlZDBBQTBXR0JHWUhpNXdRTWlkY0owWVpOdHAtWFlnSHkycnJVaDBDaEp4MFNzR01aS01iWGtsbzRnbC14UmF1b0c3eWxjS1YzWklXSGk2UlBVVnc?oc=5"
+        },
+        {
+          "media": "星島頭條",
+          "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQTFZ0Nl9NcVUyRXcyWVNqTGd1YXI2dXFObDBxdE83cTlpS1gtOGZYSVdnTUZqbncyMHZSVFUwUXFXUFJBSF9OWkRGUHVYQ195RC1BbXBBTmVtUjMwTlRMWWRpSzlodEIyaHdzRjFwcldlbUxtU1doYmtzN0x3cWRGa1pJZzR3cHZIOUtKczc5cHduNDV1aUFEa2FlUmtyNV9TRmY1bnc2ZTdHcVNIeVZiWmZQd3FFYWgxSzB4MXR0enBsb0RlTTFmWER4d01vZFE0TXNkeWVFdTdoM1p0ZVlad0JLVi1LZm1wVVhjU2FEVTcxQlUyT0FzZlMyMHpnbXRjZ0N2ckRWSDFyOUtDNkhKa3k4azJtdkVicEg4OGQyMA?oc=5"
         }
       ],
-      "report_count": 1
+      "report_count": 2
     },
     {
       "key": "hk|89c33e7e8e92|環翠商場",

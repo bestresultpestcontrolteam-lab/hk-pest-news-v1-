@@ -3468,5 +3468,35 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-12-18T01:29:27.596649+00:00"
+  },
+  {
+    "id": "c78509534dcb",
+    "title": "區議員質疑無鼠指數有盲點 專家點評民間滅鼠法邊樣最work",
+    "description": "",
+    "first_seen": "2026-11-18T11:13:53+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "區議員質疑無鼠指數有盲點 專家點評民間滅鼠法邊樣最work",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcjRkaGxWaGE3V0d2ZlBreHE0Qjd0MFA5TG9pcC1Dd0NjSi16dkR6ZkczT1V0Z3hVU2w1ejFTblhnNDEwWWI5eXNYLWtHY3RhQ2UwRUxGcEtFbzlQaTNCUHEwb0RfSG9Wd0pIdlNBQ3JDQmhfbWdrb1FXeWJVVXQxVm1Ea1dPZGotUERR?oc=5",
+        "media": "on.cc東網",
+        "published": "2026-11-18T11:13:53+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": null,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [],
+    "priority": "中",
+    "priority_reason": "指數",
+    "summary": "區議員質疑無鼠指數有盲點 專家點評民間滅鼠法邊樣最work",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-11-18T11:50:01.403225+00:00"
   }
 ]

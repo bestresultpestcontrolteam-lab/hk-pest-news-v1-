@@ -1,7 +1,92 @@
 {
-  "generated": "2026-12-18T08:12:54.377297+00:00",
-  "count": 125,
+  "generated": "2026-12-18T15:00:10.194190+00:00",
+  "count": 129,
   "items": [
+    {
+      "id": "0e7c90949492",
+      "title": "新增一宗外地傳入登革熱個案 病人潛伏期曾到越南",
+      "summary": "新增一宗外地傳入登革熱個案 病人潛伏期曾到越南",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病"
+      ],
+      "priority": "高",
+      "priority_reason": "登革熱",
+      "districts": [],
+      "first_seen": "2026-12-18T09:46:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "新增一宗外地傳入登革熱個案 病人潛伏期曾到越南",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jZ0NGUTgwTjdsaU9Oa3l3TnlpeWs1d0RlSEE2M2hTTnA2dGltZThzbHQ2OURPS3BjSGt0TnY0dmdHUlRNbTJEWXMwNzBiTnZBWjJZYmhYTU0wNTRCT2czelNDdDVkRVlxdXBEeTl5VQ?oc=5",
+          "media": "香港電台新聞網",
+          "published": "2026-12-18T09:46:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "8d99d1709ab0",
+      "title": "蚊傳疾病登革熱和基孔肯雅熱的最新情況",
+      "summary": "衞生署衞生防護中心（中心）今日（十二月十八日）公布登革熱和基孔肯雅熱的最新情況。中心提醒市民雖然已踏入冬季，但有時氣温仍然溫和，間中亦有驟雨，令蚊子有機會滋生。另外、聖誕及新年假期將至，不少市民會前往東南亞等蚊傳疾病…（共 2 個來源報道）",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病",
+        "政府政策及執法"
+      ],
+      "priority": "高",
+      "priority_reason": "登革熱、基孔肯雅熱、本地個案",
+      "districts": [],
+      "first_seen": "2026-12-18T09:15:00+00:00",
+      "tier": "official",
+      "sources": [
+        {
+          "title": "蚊傳疾病登革熱和基孔肯雅熱的最新情況",
+          "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800470.htm",
+          "media": "政府新聞公報 RSS",
+          "published": "2026-12-18T09:15:00+00:00",
+          "tier": "official"
+        },
+        {
+          "title": "蚊傳疾病登革熱和基孔肯雅熱的最新情況",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBEZW4wWmU1bnVJZ3pmNWNYTkdObm5ST01lV05wUHQyamY1OURlR1Y0bkhqNVRUNUZFNDBKX0Vlc1lzZ1dYYlRfZHQ5NGxRVjk1VkRDaUNpMVd4QXBoM2VnVklhdjdvenhFNXlnWmpXRWM5Z0U?oc=5",
+          "media": "www.info.gov.hk",
+          "published": "2026-12-18T10:12:15+00:00",
+          "tier": "official"
+        }
+      ]
+    },
+    {
+      "id": "86e2020f27ee",
+      "title": "食環署成立「滅鼠特遣隊」 署長主持誓師儀式",
+      "summary": "食環署成立「滅鼠特遣隊」 署長主持誓師儀式（共 2 個來源報道）",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患",
+        "政府政策及執法"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-18T08:31:28+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "食環署成立「滅鼠特遣隊」 署長主持誓師儀式",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83eWlBb0FoZ1hROVlaMFdoalQzR2VDYXFUZDQxM0h4NGFvQm9tSkxCNXBsU3g4ZEwyR2hMeFMxTXJ2d01lXzBkUkZWUThRRElZS3c?oc=5",
+          "media": "am730",
+          "published": "2026-12-18T08:31:28+00:00",
+          "tier": "media"
+        },
+        {
+          "title": "滅鼠特遣隊",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTTcwZFlwRE5pNXVCNmdpcVpRRXpaV3BrRi0yYjdOVUlwY0RUTVNtS04taTNlb2Y1OGFfVkZScDV5SndlZXBoSjFja3hxSmEzREQ4SENBeWQ1OUZYZ1VkNUhGRkNjQjdUdzROb3I3SGVMYTlzZno1YTJHb2JkanIybTNnakRlWnlU?oc=5",
+          "media": "am730",
+          "published": "2026-12-18T08:48:21+00:00",
+          "tier": "media"
+        }
+      ]
+    },
     {
       "id": "458d2c3f98ed",
       "title": "借外婆狸花貓滅鼠 老人為看毛孩苦學視訊連線 網笑：貓才是親生",
@@ -383,6 +468,52 @@
           "media": "政府新聞公報 RSS",
           "published": "2026-12-14T04:00:00+00:00",
           "tier": "official"
+        }
+      ]
+    },
+    {
+      "id": "38e702a3065d",
+      "title": "港鐵屯馬綫驚現老鼠蹤影 車廂內門邊快速竄過（有片）",
+      "summary": "港鐵屯馬綫驚現老鼠蹤影 車廂內門邊快速竄過（有片）",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "高",
+      "priority_reason": "公共交通工具現鼠蹤",
+      "districts": [],
+      "first_seen": "2026-12-14T03:01:41+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "港鐵屯馬綫驚現老鼠蹤影 車廂內門邊快速竄過（有片）",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43OXljaXIxUkhMWTJuejRXSHRnYlVRQVJIbmphNVJ5MU53TVBOc1Q4Vm9yd1p5ZTRhRVdLamJDR1RMRWZwQ1YzWEtodmtLV2x3OGc?oc=5",
+          "media": "am730",
+          "published": "2026-12-14T03:01:41+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "63374c2a4a73",
+      "title": "有片｜港鐵屯馬綫驚現鼠蹤 網民：咁恐怖",
+      "summary": "有片｜港鐵屯馬綫驚現鼠蹤 網民：咁恐怖",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "高",
+      "priority_reason": "公共交通工具現鼠蹤",
+      "districts": [],
+      "first_seen": "2026-12-14T02:04:01+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "有片｜港鐵屯馬綫驚現鼠蹤 網民：咁恐怖",
+          "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQTFZ0Nl9NcVUyRXcyWVNqTGd1YXI2dXFObDBxdE83cTlpS1gtOGZYSVdnTUZqbncyMHZSVFUwUXFXUFJBSF9OWkRGUHVYQ195RC1BbXBBTmVtUjMwTlRMWWRpSzlodEIyaHdzRjFwcldlbUxtU1doYmtzN0x3cWRGa1pJZzR3cHZIOUtKczc5cHduNDV1aUFEa2FlUmtyNV9TRmY1bnc2ZTdHcVNIeVZiWmZQd3FFYWgxSzB4MXR0enBsb0RlTTFmWER4d01vZFE0TXNkeWVFdTdoM1p0ZVlad0JLVi1LZm1wVVhjU2FEVTcxQlUyT0FzZlMyMHpnbXRjZ0N2ckRWSDFyOUtDNkhKa3k4azJtdkVicEg4OGQyMA?oc=5",
+          "media": "星島頭條",
+          "published": "2026-12-14T02:04:01+00:00",
+          "tier": "media"
         }
       ]
     },
@@ -3475,29 +3606,6 @@
           "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxQWExPSDdqazJtNHMxbVJEMzBFMjhxVG9pS2lUd05ZeHFtM2FROVktYkFBb25mQmMwdXJFNTRlWXhiMkJtbWpVRDdYWVF3aXpSZE43Y2QxQzhHcXd5cmsta1pBOW02MG9abzE3N3M0czgxOFBQUEp5dXpEbzF5bmV3d3FTSUl6Y2N4ZFBxNUdpQUI0TkdjV25iOHl2MlpTMF9kLWdwNjczdjlMTk1XcHRNRS1LWDctUTE4NXpLMGdaWHZEM0dVaThvbWl2bUh3UjQtS2F3dTNJbWpPbTdKMkNZd0lFRjV5eDFGRHZHTzlJR3FQQjc1NVFFR01TSWhIREVrMkJEcGFMMzhiUmtMaFB6SFNVODR2NWdubktndmZucjctSTVyMGJyZ0NfOFpvNk0wbllQU1l4OGxRcGx5Z2d4NEtxd3RZUF9LYzZ6RHdqSnU0U3NZUnN1WDQ5NTZ2OE1jazBzZHoyLWltU090Q20xQWY3SVh1Yy1qUm91a2dIVzI0MTRJLUQ2dVFoZkNLUUxJUGRRSzF6R1lxS1RMck5kd3I3dHdmdw?oc=5",
           "media": "星島頭條",
           "published": "2026-11-18T23:00:46+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "c78509534dcb",
-      "title": "區議員質疑無鼠指數有盲點 專家點評民間滅鼠法邊樣最work",
-      "summary": "區議員質疑無鼠指數有盲點 專家點評民間滅鼠法邊樣最work",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患"
-      ],
-      "priority": "中",
-      "priority_reason": "指數",
-      "districts": [],
-      "first_seen": "2026-11-18T11:13:53+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "區議員質疑無鼠指數有盲點 專家點評民間滅鼠法邊樣最work",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcjRkaGxWaGE3V0d2ZlBreHE0Qjd0MFA5TG9pcC1Dd0NjSi16dkR6ZkczT1V0Z3hVU2w1ejFTblhnNDEwWWI5eXNYLWtHY3RhQ2UwRUxGcEtFbzlQaTNCUHEwb0RfSG9Wd0pIdlNBQ3JDQmhfbWdrb1FXeWJVVXQxVm1Ea1dPZGotUERR?oc=5",
-          "media": "on.cc東網",
-          "published": "2026-11-18T11:13:53+00:00",
           "tier": "media"
         }
       ]
