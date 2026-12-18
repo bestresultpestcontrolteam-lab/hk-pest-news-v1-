@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-18）
 
-過去24小時共 17 個事件；高關注 7 個。
+過去24小時共 16 個事件；高關注 7 個。
 
 ## 【高】九龍城廣場附近 群鼠出沒嚇煞人
 - 類別：鼠患；地區：九龍城
@@ -57,13 +57,6 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[星島頭條](https://news.google.com/rss/articles/CBMiwwJBVV95cUxNamI1bU0zWWx3NnBjU1VQVnRGa2h6R3MwR2Y0Wlc1R0pWbVN3cnA0RkVKbkxvcVZVTGEtckF6NDZHNU8yU1J6V1VZQ0RwUFcwWFJlN196ZFp2c1hCZVg3X0lxOVhiLVZmVGlPdkliLS1ESWZzS3hwaWkxcTYyeFU1Z3hCcnhrbUU3eFk1c1dtRUJvcHcxYlRjSmpHV3FQOWlBaFVoNGtVVTVxM0ZLSGNidmZfQTFncHdPQzg3RjVOZFV6ZndTZjR2SzZycE9PYVBtNE9NdmtZMjllX3FlOWpzWXNhdWppYjhiYUlYU1h3dmFTZlBOQVBPUk1yZkFaME1PUlUzcmkzdFFlSGlkNGh0YmhCUkw1RTZaUGxVMm5WVGNwcHF2ZDZPVG1yNzhpODI4R0FSZVgxUS1FUnJ5cktudnF5OA?oc=5)
-
-## 【中】珀麗灣沙灘現老鼠藥 專家斥危害小童健康 管理處稱已提醒承辦商
-- 類別：鼠患；地區：未註明
-- 摘要：珀麗灣沙灘現老鼠藥 專家斥危害小童健康 管理處稱已提醒承辦商
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[香港01](https://news.google.com/rss/articles/CBMiyANBVV95cUxNa0pyZWVjYl9TNl84dlhmMmtEdDRkWlRkRF8xUDdRczd1NjBHVVRtekVBZDlfcjBZY2lpNms0WUdTUjFpZFpXcFlwUTBlLVpoRWtsay1CX0pfRlBSbGV6M3BoRVdLUDRDY0tQRXYyLW15T3VCYjNCTmtiSmFkYk41WUdhLXhwWmVWMnVUbW4wUGRxYjQwWW1yZy10THhmM1h4WTBhQVlpcENLVk1ubG1Sa3lINWhNaVZ4NDhRcGw1Y2tfQlNoYXJXS25leXFxRDljTkgzMUpzRmphV0ttekFCbjZvSmw2ZkFNN3VDVmR6N1c5NUx3MFNMSWpwblZSVzdyeldTMUUyNjQ0eG9UcXdLRFI3a3ZsNE4yLUxxVDdwdzZyR2lmTDVQZ1d2TDAwZU5ZQ2M3MVlQVFdIN1Jqd3VndllIc19VaDN1ZUNIT0RFVjRXNlNsbDFVUFFZVUtXYmhqRUFES1UxQWY0MGZCNXlUak9OUDdmZjdmZEtFZVVhYUtfSUxKMVdSYlpvU1Zza0V3MXN0WDBPVC1JN1p4Ynp6RHh4SnRuUVU0eHkzUVJJQlgwNjlVRmdZZXlyeDljUjRzLVRtZ1VqOGU?oc=5)
 
 ## 【低】鼠患丨食環署:精準打擊文化中心鼠穴 捕逾百隻老鼠
 - 類別：鼠患、政府政策及執法；地區：未註明
