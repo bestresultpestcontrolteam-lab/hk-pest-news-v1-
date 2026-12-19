@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-19）
 
-過去24小時共 18 個事件；高關注 9 個。
+過去24小時共 17 個事件；高關注 9 個。
 
 ## 【高】九龍城廣場附近 群鼠出沒嚇煞人
 - 類別：鼠患；地區：九龍城
@@ -65,6 +65,13 @@
 - 狀態：已發布
 - 來源：[星島頭條](https://news.google.com/rss/articles/CBMinwJBVV95cUxQTFZ0Nl9NcVUyRXcyWVNqTGd1YXI2dXFObDBxdE83cTlpS1gtOGZYSVdnTUZqbncyMHZSVFUwUXFXUFJBSF9OWkRGUHVYQ195RC1BbXBBTmVtUjMwTlRMWWRpSzlodEIyaHdzRjFwcldlbUxtU1doYmtzN0x3cWRGa1pJZzR3cHZIOUtKczc5cHduNDV1aUFEa2FlUmtyNV9TRmY1bnc2ZTdHcVNIeVZiWmZQd3FFYWgxSzB4MXR0enBsb0RlTTFmWER4d01vZFE0TXNkeWVFdTdoM1p0ZVlad0JLVi1LZm1wVVhjU2FEVTcxQlUyT0FzZlMyMHpnbXRjZ0N2ckRWSDFyOUtDNkhKa3k4azJtdkVicEg4OGQyMA?oc=5)
 
+## 【中】天氣寒冷市民應注意健康
+- 類別：技術及藥劑、政府政策及執法；地區：未註明
+- 摘要：衞生署今日（十二月十九日）表示，由於天氣寒冷，市民特別是重點人群包括長者、長期病患者、戶外工作人士、孕婦、嬰幼兒和兒童應採取適當措施，保障健康。 長者和長期病患者 ———————— 一般而言，長者皮下脂肪較少，加上體…
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202612/19/P2026121900289.htm)
+
 ## 【中】科學滅鼠追蹤剿「大本營」 跨部門片區防治
 - 類別：鼠患；地區：未註明
 - 摘要：科學滅鼠追蹤剿「大本營」 跨部門片區防治
@@ -92,20 +99,6 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[明報新聞網](https://news.google.com/rss/articles/CBMi-wJBVV95cUxOSHJNOUZ4WTRuSnh1eFdBSk9qOEZaUnVBaG9XWEZuMXFLWVZ5YVNuSHRLdkdqZEN1UURmTVpGX0VERnhpYVBibW1pUFBoRldMa3JqdGRnQm9QOUFOZHZLMlhKT2VNLTZpb2tjX0xzMjBzWk1vNDlkSEFFRGhmT1VwR2ZmSnNVdXFZNFYybFliemVoekF6MHpZU095LVpGblF5S1RGTzRJeDRDX1lLcWRKT01mNHR6NTRhUW9lMmo5RnpNdHVCMU00SGxwSWdrZzl0NlZOcFJQeWZtTkNkdnZFX0dhTlQzME5XbjR4Yndya0R5TFBTYUJOYWlXMGdXYTk5VDJ5clFpbGRPNm9sT0pFS0gzUXkwU19Sel81bzI1RDUwTFhwRVV2d0otTV81RlFPaWtaZUZocGdIX0g1SDlIdVh3MkhRdkp1WEFUYmN1NmI4RkJMUzBmN2hwU2ctWHM4V1ZuLTM3MGQtdFVHWnBZRjJaUUhSZkJiWDNZ?oc=5)
-
-## 【低】借外婆狸花貓滅鼠 老人為看毛孩苦學視訊連線 網笑：貓才是親生
-- 類別：鼠患；地區：未註明
-- 摘要：借外婆狸花貓滅鼠 老人為看毛孩苦學視訊連線 網笑：貓才是親生
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[香港01](https://news.google.com/rss/articles/CBMipgNBVV95cUxNdkhUdXpLbWlGMkJqdW9EbDVhdXZ4S3hVVThsblpQd2NnZm1SOFBjN09tQjI5MktEc21SRl80Unhhbzc1bEJ6bmJnQUsxQUZaUHRScU41OU51ZWpuZ2tCenlqRE81N2xaVXlidDFQOGpqMlNtTVZhQllNcU8zQXhJNExwbkZVUDBfYWdoWEkwR3V6NTJhXzdJN2JRZFpuQXpxS2JKQmJLcjdzcmExQU1TYnVyOENBbDQyTkVtd3F6eTZBN0xoVmdHeTR2R1Bab3FQWVRDQktHLWNWZ3lGVDhFZ0x0Y3ROOUpneldZRnRQZEhkdmNISXpScWRlOWxaT2VwWnNkakY5ODZ1cm80dmdmQ1RpckNLWHhmYTc0aGwxcU5HeFVJUjBKc2dEMkVOdTBia3MtaEVmVVJfSGZHXzVsTG1NNGlXUGw4eERnYzVQNFpZT1l3SXBjcmJSNEhhRlVYUTBYVEFxQ2R5eXpJVHY1dks3YmJMNFc2M3ZmME9qV3pQMERZN21GNGRmWW0yOGJhMzVqTEVJdlluYkl1WlRuYWotN1lnUQ?oc=5)
-
-## 【低】東莞「神級老鼠」夜間「扭蓋」偷零食 網民：送牠上學｜有片
-- 類別：鼠患；地區：未註明
-- 摘要：東莞「神級老鼠」夜間「扭蓋」偷零食 網民：送牠上學｜有片
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[星島頭條](https://news.google.com/rss/articles/CBMi2gJBVV95cUxOYXdkTUotNjVWRHIxVG05TVV3dkVWUEpQNmNHUVJNMFVYZHVFdVduandkclY4UC1ZSVZBQkN4UHhEczNuUUIwUy1oaEV3Z2NJVjBiaHMydnVQQm9MQ2ZxNjk0ejhFeERoUHBVaEd3WFRLb0FnTjNaMFlTUGlKanZLd2FqTzVIOGY3RVREZjV0dlVMQi1JUThmeVBRcmNHSnZtdEF5NVVIQXFXY0czVkNMdUY5WThHdEJvcVJyU1JhVXBLREwwTmxWd0ZRZE9nY0IyWEZ4MU0zSGk2aUo5eUI2T2o5eVVqZHB1TzVVenhTSC0taUFsb040YWxuZGhRdTY3R2VjTUE3Q3ozY1VnVjdSd1dSVUNJSDItYVJrMl9UblNZT3hlTjd4elhqNHFLUVdNREtVbDU0Z3ZLa18xZGtEd0RxMUtMd2s0QmxPaTJsanFtd3BzUlc2dDR3?oc=5)
 
 ## 【低】國家藥監局將驅蚊酯納入化妝品禁用原料目錄 新增三項准用染髮劑
 - 類別：技術及藥劑；地區：未註明
