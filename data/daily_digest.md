@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-19）
 
-過去24小時共 17 個事件；高關注 9 個。
+過去24小時共 18 個事件；高關注 9 個。
 
 ## 【高】九龍城廣場附近 群鼠出沒嚇煞人
 - 類別：鼠患；地區：九龍城
@@ -120,3 +120,10 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[TVB](https://news.google.com/rss/articles/CBMiuwNBVV95cUxQUlo3N1RMZmZ2UzB4TlZrNDRvZWM3NGFycFpfTVgzV1NJaDVXdFlaLWV5YndodjdfVHRnRDhaY2FkQllzdlpXY0prSlI4bGhGR3I1RDVMMU16WEljeWdaeVZyQ2JwOXl3UWNhZE9Xb2Joa1F0bzBtNlFwVFpsdlhlZF9JR2l6WmZDSkhZNFY1X1pJTUwyQzRYWUZHTldqakd1Zm5hOVVHbllackJkRFNFaTBIb0E0RFdLX2FSVzVabVhxc0tfUDNsc1NJQmp1Ym9vUFBibDJqandHWTdjaUg4UzltTGhtOEN2dFBISHNOc1ZNLUhjWU9pRHMtSnpEMkg1Ujl4czhJOTlxdlJpV3dMYW9UYzRwTHNFQ1lUSm13Qm93ZzVic25rTHd4cUhNRzZPdWR5aEdzOXlrdldibFBaQ3piNDlfajFyZHlBOENiTG8tc0djLWRmcUNmSC1GVFNodzJHWEVjU0hIdk0zMnZrV2lBeTNXQUloYzQtcjRnal9mbWY0bVJMMldobU5TNFVhRjZiem1Udm5GV3dkZU5adjFwVnZBMlpKYW9Cd1JFQXA2d3hoWGlab3QwZw?oc=5)
+
+## 【低】屯門快餐店現大鼠爬行 食客受驚大叫 網民指附近鼠患嚴重
+- 類別：鼠患；地區：屯門
+- 摘要：屯門快餐店現大鼠爬行 食客受驚大叫 網民指附近鼠患嚴重
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[TVB](https://news.google.com/rss/articles/CBMi8wJBVV95cUxQZnFVamlvMlk5R3BwU3Rnd2FRSHlvRWJPdkxIeXRMR2pPNlVNeFpDOFl3V25SaURnWVVudDdiaHhoM2dTWE1nYzJvN2FtZkVoMEtBSTRON21UeWdNUWxxclRmb3NOWUFwdVZOZ0NZQ01KbjBGRWVZSzkyTXpjN2tfMS0zczZwZkk5TTdwb01uQW1kcjFJREoyMWI2ZkJaTEZ3LVJfcC1QY1RRQjY1UFczeWQ4cWJvT0NzbFlsMW5wUUdOYkNsU2dVME5neVJUb202Vko4NVZMWDFfMnhVR2piN2lEYjNGbE05aVAzVXBZbUZPMF80UlBfRzdPNkphUVV4M3VQX3Y4X1h3X05yczR5V0U1QVFxWlVLR2tUdmNHcXZKQWV5MUF4Q2pQRFJOQWtoSV8zS3ZqdF9hQWZONGdWVm9la2VsbUFocVB5dURzbFloUE14QVhtSjlYSEhMYW13dDRNb2JoeEo2V21WOWNNOWxJZw?oc=5)
