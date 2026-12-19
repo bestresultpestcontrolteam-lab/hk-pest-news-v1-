@@ -1,7 +1,30 @@
 {
-  "generated": "2026-12-18T20:30:43.557949+00:00",
+  "generated": "2026-12-19T01:16:38.273725+00:00",
   "count": 128,
   "items": [
+    {
+      "id": "98b5ec108e8d",
+      "title": "【Emily】食環滅鼠隊誓師 袁旭健勉「追根究底」 - 20261219 - 港聞",
+      "summary": "【Emily】食環滅鼠隊誓師 袁旭健勉「追根究底」 - 20261219 - 港聞",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-18T20:30:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "【Emily】食環滅鼠隊誓師 袁旭健勉「追根究底」 - 20261219 - 港聞",
+          "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxOSHJNOUZ4WTRuSnh1eFdBSk9qOEZaUnVBaG9XWEZuMXFLWVZ5YVNuSHRLdkdqZEN1UURmTVpGX0VERnhpYVBibW1pUFBoRldMa3JqdGRnQm9QOUFOZHZLMlhKT2VNLTZpb2tjX0xzMjBzWk1vNDlkSEFFRGhmT1VwR2ZmSnNVdXFZNFYybFliemVoekF6MHpZU095LVpGblF5S1RGTzRJeDRDX1lLcWRKT01mNHR6NTRhUW9lMmo5RnpNdHVCMU00SGxwSWdrZzl0NlZOcFJQeWZtTkNkdnZFX0dhTlQzME5XbjR4Yndya0R5TFBTYUJOYWlXMGdXYTk5VDJ5clFpbGRPNm9sT0pFS0gzUXkwU19Sel81bzI1RDUwTFhwRVV2d0otTV81RlFPaWtaZUZocGdIX0g1SDlIdVh3MkhRdkp1WEFUYmN1NmI4RkJMUzBmN2hwU2ctWHM4V1ZuLTM3MGQtdFVHWnBZRjJaUUhSZkJiWDNZ?oc=5",
+          "media": "明報新聞網",
+          "published": "2026-12-18T20:30:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
     {
       "id": "0e7c90949492",
       "title": "新增一宗外地傳入登革熱個案 病人潛伏期曾到越南",
@@ -186,7 +209,7 @@
     {
       "id": "9cc00ea87c44",
       "title": "九龍城垃圾堆鼠群通風口出入 隔日「食花生」觀摩老鼠籠",
-      "summary": "九龍城垃圾堆鼠群通風口出入 隔日「食花生」觀摩老鼠籠（共 2 個來源報道）",
+      "summary": "九龍城垃圾堆鼠群通風口出入 隔日「食花生」觀摩老鼠籠（共 3 個來源報道）",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -211,6 +234,13 @@
           "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPQko3ZHRfc3MtN2ZveFM2X1hrSUloZk41VWdqdjVXLTRSMlhFSHFSTlN5Q2x3anNRUmJuY2pKMWRnNEk2NnNXQWRhZ050RmU2MmxRWjFMWVd4THZRWlAyWHE3S29UYXpqaGgtcmtOUXlwYUxULXFkQTl0MzJnYXFZOHl3eUFHb0JVdW8za2dPTV9Ic1gyb1JvNjlOMlB6RVJYT1dBN19NX2JrY1RDNnBkS3VmMkJ1MDNIRmFwcDEtaGNXY29LRmYyaDN4Rl90UE9qbTZDVTd3Q0NJaFlGdFUtbGI4NjhfS09xWXZZVVNDSF9oaFQ0Qzhwdmk5Mko5RDFtS0tnV2owdVhtNzNDdFhEOHFndDRSWEpmVlN1RjVYRzg5RndvakU4VmpKaUF4Zjd3OWtUQWZwRjFHaFhXdm4tb1VyTHNhdFE4UVlUdUZJMGRlOVVUYm5Rcnh6Wmh5ZXNjVEVvNkJkUE50SFRuSHVwdC10eWtCZlQxLTBNbkRFV0NFRFJkemxpeW5zQkZnb090eFhidjRRaWdtOXN2al9MdmpMdkM4QVRNcTRSdVB1RTN2eDExWFMxRU5NX3M4cnkycXg5bFl0UVJyWnc5Y3J2dFRMUHU?oc=5",
           "media": "星島頭條",
           "published": "2026-12-15T21:54:09+00:00",
+          "tier": "media"
+        },
+        {
+          "title": "九龍城垃圾堆鼠群通風口出入 隔日「食花生」觀摩老鼠籠",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IVTBRbTBHYVVqV2ZxV1BFZWI2N01tdnJkTmxKUzZoN25XTERtWGkwMkw5SWs0dmRqY3dZMS1DbmtaMkxSZmxLbV9tSXpYWFZrcVE?oc=5",
+          "media": "AM730",
+          "published": "2026-12-17T04:39:31+00:00",
           "tier": "media"
         }
       ]
@@ -3574,29 +3604,6 @@
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZEZjUzNpVXVUTHdta1RHMm1kWDNZbXp3VW93RF9wQkhuMVp4TG5IUEwtZHJ2VUpOS0N1SlhHMXV3djdlc2lHWE1ILVVvM2xhbzB6d1lLQlY5Nk5LWE5nR1pRYzB4bXZKLVRvVkNDbjgtaGhsYV9GMlROeGsyZHJHLWp0akJqbV9QOHQw?oc=5",
           "media": "on.cc東網",
           "published": "2026-11-20T08:00:00+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "6cdf92552465",
-      "title": "5架的士「死城」︱甘肅小縣慢活節奏爆紅 居民：這裡連老鼠都沒有︱有片",
-      "summary": "5架的士「死城」︱甘肅小縣慢活節奏爆紅 居民：這裡連老鼠都沒有︱有片",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [],
-      "first_seen": "2026-11-18T23:00:46+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "5架的士「死城」︱甘肅小縣慢活節奏爆紅 居民：這裡連老鼠都沒有︱有片",
-          "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxQWExPSDdqazJtNHMxbVJEMzBFMjhxVG9pS2lUd05ZeHFtM2FROVktYkFBb25mQmMwdXJFNTRlWXhiMkJtbWpVRDdYWVF3aXpSZE43Y2QxQzhHcXd5cmsta1pBOW02MG9abzE3N3M0czgxOFBQUEp5dXpEbzF5bmV3d3FTSUl6Y2N4ZFBxNUdpQUI0TkdjV25iOHl2MlpTMF9kLWdwNjczdjlMTk1XcHRNRS1LWDctUTE4NXpLMGdaWHZEM0dVaThvbWl2bUh3UjQtS2F3dTNJbWpPbTdKMkNZd0lFRjV5eDFGRHZHTzlJR3FQQjc1NVFFR01TSWhIREVrMkJEcGFMMzhiUmtMaFB6SFNVODR2NWdubktndmZucjctSTVyMGJyZ0NfOFpvNk0wbllQU1l4OGxRcGx5Z2d4NEtxd3RZUF9LYzZ6RHdqSnU0U3NZUnN1WDQ5NTZ2OE1jazBzZHoyLWltU090Q20xQWY3SVh1Yy1qUm91a2dIVzI0MTRJLUQ2dVFoZkNLUUxJUGRRSzF6R1lxS1RMck5kd3I3dHdmdw?oc=5",
-          "media": "星島頭條",
-          "published": "2026-11-18T23:00:46+00:00",
           "tier": "media"
         }
       ]

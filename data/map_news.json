@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T20:30:43.557949+00:00",
+  "generated": "2026-12-19T01:16:38.273725+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -75,10 +75,10 @@
     "rat_items": 65,
     "located_title": 31,
     "located_body": 0,
-    "body_tried": 0,
+    "body_tried": 1,
     "body_ok": 0,
-    "unlocated": 28,
-    "non_hk": 6
+    "unlocated": 29,
+    "non_hk": 5
   },
   "body_checked": [
     "0f259d8db1c5",
@@ -113,6 +113,7 @@
     "95f9525f28b1",
     "9743ae320122",
     "97b3b66a16cb",
+    "98b5ec108e8d",
     "99cc484dca2b",
     "9cc00ea87c44",
     "a7bf1f4720aa",
@@ -196,6 +197,10 @@
         {
           "media": "am730",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTTcwZFlwRE5pNXVCNmdpcVpRRXpaV3BrRi0yYjdOVUlwY0RUTVNtS04taTNlb2Y1OGFfVkZScDV5SndlZXBoSjFja3hxSmEzREQ4SENBeWQ1OUZYZ1VkNUhGRkNjQjdUdzROb3I3SGVMYTlzZno1YTJHb2JkanIybTNnakRlWnlU?oc=5"
+        },
+        {
+          "media": "AM730",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IVTBRbTBHYVVqV2ZxV1BFZWI2N01tdnJkTmxKUzZoN25XTERtWGkwMkw5SWs0dmRqY3dZMS1DbmtaMkxSZmxLbV9tSXpYWFZrcVE?oc=5"
         }
       ],
       "report_count": 5
@@ -1210,7 +1215,7 @@
           "url": "https://news.google.com/rss/articles/CBMiuwRBVV95cUxNZnRCZzFCaklqdWszV1N4N0RCWnNFTDZEbktKYWEtX1RIZUFHS2pQSG9mVHdndEI2THQ5amQ5cDdFczdEMzAyX0NrcGd2N0pDSmRMZ2FEWDhOOWpRaV9GWFdVQ0ktWDZuQXFJZl85clNuaVRSRjZOMWJfZHM1WThTYWJaVng1aklVZC1qQ2JSOXVnZ1hyMnM0czN3Z2ZDaFRweDZKYkxvQnZRb1loeUtTNkRkeGN0MUdZdmNHeE84cEgyRTJoeWYzNnQzSkVZSmNIdWNZTFkxcVV2eW8xVlJPcUF5WHVLeWUwUFlodml6SmZQZ3V4bjVHb2p4alVqdUFPWTMxQkE2Q0tUMEV6eHNUWTZISThNMVlYQUxwaExTT1FEbGJlSXZkYXVFUHFOMDkyR0pySmgyNjU5My0xTFQ4SW5TYjRtaFhPOHRJSUo1ZHpHbU1DZUduSV9FTGVuM2dnZ1MwaWxuOHhnWWpZbFJSQm9uYnhHbXBqOXk2WDZLTzZ1aUZZcXFweFNwaGV6ZEk0eEFJclFnRGhzVGpaM2tralVZa0oxNS1zb2Q1b2Y1RUhjVVpIOUV3eTdzRFIySlVsM1lVWGtiWTJQbmVkaWpNcm5jYk0tVG5BRUI0MXhkcmtKMlQzMW5TMjR2X2JIVUE4MVZoV3NfNldlaTJ4d2E0R3FWc1R4c1BfVXFnZFFkRWF2VFkxU3VsQ0JrYU9zMUZfZGhYNjJNMkRHMkdGZkFlYmxuYlV3WDk0V2t3?oc=5"
         }
       ],
-      "report_count": 3,
+      "report_count": 2,
       "scope": "mall",
       "location_name": "屯門市廣場一期"
     },
@@ -1254,7 +1259,7 @@
           "url": "https://news.google.com/rss/articles/CBMiuwRBVV95cUxNZnRCZzFCaklqdWszV1N4N0RCWnNFTDZEbktKYWEtX1RIZUFHS2pQSG9mVHdndEI2THQ5amQ5cDdFczdEMzAyX0NrcGd2N0pDSmRMZ2FEWDhOOWpRaV9GWFdVQ0ktWDZuQXFJZl85clNuaVRSRjZOMWJfZHM1WThTYWJaVng1aklVZC1qQ2JSOXVnZ1hyMnM0czN3Z2ZDaFRweDZKYkxvQnZRb1loeUtTNkRkeGN0MUdZdmNHeE84cEgyRTJoeWYzNnQzSkVZSmNIdWNZTFkxcVV2eW8xVlJPcUF5WHVLeWUwUFlodml6SmZQZ3V4bjVHb2p4alVqdUFPWTMxQkE2Q0tUMEV6eHNUWTZISThNMVlYQUxwaExTT1FEbGJlSXZkYXVFUHFOMDkyR0pySmgyNjU5My0xTFQ4SW5TYjRtaFhPOHRJSUo1ZHpHbU1DZUduSV9FTGVuM2dnZ1MwaWxuOHhnWWpZbFJSQm9uYnhHbXBqOXk2WDZLTzZ1aUZZcXFweFNwaGV6ZEk0eEFJclFnRGhzVGpaM2tralVZa0oxNS1zb2Q1b2Y1RUhjVVpIOUV3eTdzRFIySlVsM1lVWGtiWTJQbmVkaWpNcm5jYk0tVG5BRUI0MXhkcmtKMlQzMW5TMjR2X2JIVUE4MVZoV3NfNldlaTJ4d2E0R3FWc1R4c1BfVXFnZFFkRWF2VFkxU3VsQ0JrYU9zMUZfZGhYNjJNMkRHMkdGZkFlYmxuYlV3WDk0V2t3?oc=5"
         }
       ],
-      "report_count": 3,
+      "report_count": 2,
       "scope": "mall",
       "location_name": "屯門市廣場二期"
     }
