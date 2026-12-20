@@ -1,5 +1,35 @@
 [
   {
+    "id": "0a4215fa284d",
+    "title": "高雄爆「登革熱群聚」！去過苓雅國民市場 案例又增加",
+    "description": "",
+    "first_seen": "2026-12-20T13:23:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "高雄爆「登革熱群聚」！去過苓雅國民市場 案例又增加",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9GZlpua3VUMkl2UnJKNHI2NEpQa2N3R2VSaE5Wd2V4NVFEUmRhSGdMSnE2WElFT0NuWURaMXN1MTlxX0V3QjhqVFNLeWplQQ?oc=5",
+        "media": "TVBS新聞",
+        "published": "2026-12-20T13:23:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": "蚊患及病媒疾病",
+    "categories": [
+      "蚊患及病媒疾病"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "高雄爆「登革熱群聚」！去過苓雅國民市場 案例又增加",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-20T17:19:48.899916+00:00"
+  },
+  {
     "id": "4b7cf9a143e0",
     "title": "白紋伊蚊監察",
     "description": "",
@@ -258,7 +288,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-20T12:12:18.091916+00:00"
+    "updated": "2026-12-20T17:19:48.899916+00:00"
   },
   {
     "id": "54977ac3c392",
@@ -475,7 +505,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-20T12:12:18.091916+00:00"
+    "updated": "2026-12-20T17:19:48.899916+00:00"
   },
   {
     "id": "af36b2b372b5",
@@ -846,7 +876,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-20T12:12:18.091916+00:00"
+    "updated": "2026-12-20T17:19:48.899916+00:00"
   },
   {
     "id": "2dbceb6ceaa7",
@@ -2136,7 +2166,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-20T12:12:18.091916+00:00"
+    "updated": "2026-12-20T17:19:48.899916+00:00"
   },
   {
     "id": "00b1ce7bbeee",
@@ -2230,7 +2260,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-20T12:12:18.091916+00:00"
+    "updated": "2026-12-20T17:19:48.899916+00:00"
   },
   {
     "id": "0165a10a6a49",
@@ -2823,7 +2853,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-20T12:12:18.091916+00:00"
+    "updated": "2026-12-20T17:19:48.899916+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -3477,6 +3507,13 @@
         "media": "RTHK News",
         "published": "2026-11-25T03:39:00+00:00",
         "tier": "media"
+      },
+      {
+        "title": "港台電視 32 議政四方 - 議政四方｜方國珊冀政府助立案法團轉型業委會 陳學鋒倡統籌各部門處理鼠患",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9jeXhSRFlvUjM4dGxZa3g3RDcwTDc0d2QtaVFaQTBIT3pseEhna3RWdHFzUzd0M2JSTHJOT1lHdnlaV3cyN3pua05La083VHY1NmZZVDNyVTVlTzI1UWtxNi1weU5aSmxMUGYtWk5aaGtNclZjak1vMW5xVQ?oc=5",
+        "media": "香港電台",
+        "published": "2026-11-25T08:00:00+00:00",
+        "tier": "media"
       }
     ],
     "needs_resummary": false,
@@ -3489,11 +3526,11 @@
     "districts": [],
     "priority": "低",
     "priority_reason": "一般資訊",
-    "summary": "議政四方｜陳學鋒倡政府統籌各部門處理鼠患",
+    "summary": "議政四方｜陳學鋒倡政府統籌各部門處理鼠患（共 2 個來源報道）",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-11-25T05:20:19.250195+00:00"
+    "updated": "2026-12-20T17:19:48.899916+00:00"
   },
   {
     "id": "4d3198573232",
@@ -4128,106 +4165,5 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-12-17T02:16:19.251865+00:00"
-  },
-  {
-    "id": "645b325f0821",
-    "title": "新增一宗基孔肯雅熱及兩宗登革熱個案 全由外地傳入",
-    "description": "",
-    "first_seen": "2026-11-20T15:26:00+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "新增一宗基孔肯雅熱及兩宗登革熱個案 全由外地傳入",
-        "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPTUZBUUFwVlVSMUdodE54ZEowcEQ2TFdBNl9VVk9scE1YX1lDRy1sa0t2VVRTdDFHZGZXa2JnLVRpNnNRZVhrd3huTWtuS2VoLXM2bC03UWF6Vy16Rm9LOEhnWTllNmRnc0s1cmpDa2hxQmZIVjVhOWJuSG9NWFFRV1lJSDhxMUVSelBVV3Fpd2p1QU9Ndm12MGdkUkJKZ0d0MGljWjRmT0Nsa0hLNDlpdEVsa2JJQXdNR1VRMWJJRHVTeXh1TVFYTkFJS2tJVHBOdllOTHNsSkk4N01TVHVtUkViTGExWHAzaTVrc0pxeC13U3JnMWIxeHVPSnR2amxKdGZjbWM5clNwT1hLclZNeWdHMGNjRnJpenpEeDFOTlJxU1ppT3JKUU5kQWhOTjE2SVYtcmN4UE9XMFgyUk5yMld1V2VFOWtGbmcyc1NYb2NKcHJYTm0wQ28waw?oc=5",
-        "media": "TVB",
-        "published": "2026-11-20T15:26:00+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 6,
-    "topic": null,
-    "categories": [
-      "蚊患及病媒疾病"
-    ],
-    "districts": [],
-    "priority": "高",
-    "priority_reason": "登革熱、基孔肯雅熱",
-    "summary": "新增一宗基孔肯雅熱及兩宗登革熱個案 全由外地傳入",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-12-20T12:12:18.091916+00:00"
-  },
-  {
-    "id": "10bf18d9b63c",
-    "title": "將軍澳大家樂西多士疑現曱甴 生猛程度嚇窒網民 食環署：已檢控",
-    "description": "",
-    "first_seen": "2026-11-20T12:21:15+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "將軍澳大家樂西多士疑現曱甴 生猛程度嚇窒網民 食環署：已檢控",
-        "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxNMkswcmQyN1N0R1BhZUN3SEEwSHMtVXVRMDk0b0tQZE1Dcm1OQ3ltS01TUkJISm9jaWQxUlFEZWUySUpjS0daeU12dmpCRjlLUGNLSHZvY2xHTW1id0lfUFVzbDJnWTFYaUN0aGUzSkJMOVZCTmNxTGFYZER0U2dyczdkSUU0WlowSTJkT2tWOHpiUWhpT29iVEd1eXF5R2x4MFJKTW5tVzVXQXZKVGlfX0lMZkJhMDFkemhIaTZYbHJNbzBTRmVUNklEcl9BaTBuaWI3UllZYmlTLVJLUWNLdnYxZm5kcS1GQjZINlZVMWhyZklOSXpydzk1c1BNWmhwTzRySVRnMFFHaVFOZ0g4YmNyaUJESmY1ZlB2UllhQ281OEt4THVJM3BOU20yUnFCZGVoU09uT1FveDFqSm9Rd254TEU4VXZudTF5NEhLMnBESEcwUmpZXzRJZlJWZlAtUmVCZWdVMzVST0VfQXZDMXpWLW1QWDJXWmFvQzhsajVqcUd4M0sxWUZ5SWxIVUZIUzhYaHEzVElqUXVBbTRRNUlRc0lmM0x5c21FVGZwTnQ1M2d4SUVNbUJlbEpldw?oc=5",
-        "media": "香港01",
-        "published": "2026-11-20T12:21:15+00:00",
-        "tier": "media"
-      },
-      {
-        "title": "將軍澳快餐店西多士疑現曱甴 生猛程度嚇窒網民 食環署：已檢控",
-        "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxNejk3WGVManFjRnNFNFhTYmVwMHc0VTlIbk9BaFFHcmUzWnd6X2d5N0x5d1I1eGdlbjdQbjlkWl9BWUJiNXowYkwwZFlGZWVrM2tkZ0JFMkxyRTRpbDVnc3dtaVBCTm9UNkZqLUpfWTdxcjJyM1JBV3RXSEZSOE5TLTQ4OGpnNW9tQUVnNWpDa3pwUnNHVlVjMzRjUzVIN2tqMW9FTjJNdWVWalJxSWNTc2VNVkwzQWhMTDhtTmIwS093R0dyS2pibl9pRTZFbDE0Um5WODd5QThnSE5UTW9sdzVCckNveTBhWGtISzJXV3R6N2hTbnZucmVvX191c2tFd1poNWpfQmthc1pTcXZTUUt1R0JjazlzQ2pXaUVwWDZTcnBJRl9UUU9XeWJQZ2plTEtrMG9uMzN1ejVIVDBiazNZSWNMbG9lSVNDQU1Uc080SFRFaUhZN1NBMFFDWHdXNVN3QmxLcDdKT3dwNVdLME9yV1JRM0dXRFNxeEVCbVJjR285cmg2RFlFSlBkTU1ueUdsNUs5d3cyeHJmUU9ydjlWZUxBUmVRV1p5VDlMZXpqa3BELUJadnZZS0owZw?oc=5",
-        "media": "香港01",
-        "published": "2026-11-20T11:56:30+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 5,
-    "topic": "蟑螂及室內害蟲",
-    "categories": [
-      "蟑螂及室內害蟲",
-      "政府政策及執法"
-    ],
-    "districts": [
-      "西貢"
-    ],
-    "priority": "高",
-    "priority_reason": "檢控",
-    "summary": "將軍澳大家樂西多士疑現曱甴 生猛程度嚇窒網民 食環署：已檢控（共 2 個來源報道）",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-11-20T15:04:08.479563+00:00"
-  },
-  {
-    "id": "d7ae3bcceeb4",
-    "title": "食環署持續打擊鼠患 針對核查全港逾千個位置捕獲161隻活鼠",
-    "description": "",
-    "first_seen": "2026-11-20T12:20:00+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "食環署持續打擊鼠患 針對核查全港逾千個位置捕獲161隻活鼠",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kUWZZOEl5dDExV1BQZ3lwSlVhZDZYS05KUVp1NnBPUlR3NjdZV291ckI2dXFkUHpZNVRUa2JPVUlCRXJ3OFFsdXk5Y05wN0t5Wi1CYW5OTlFQVXNxaXNvOXBEMWp0REsyZzFkUk80bw?oc=5",
-        "media": "RTHK News",
-        "published": "2026-11-20T12:20:00+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 3,
-    "topic": null,
-    "categories": [
-      "鼠患",
-      "政府政策及執法"
-    ],
-    "districts": [],
-    "priority": "低",
-    "priority_reason": "一般資訊",
-    "summary": "食環署持續打擊鼠患 針對核查全港逾千個位置捕獲161隻活鼠",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-11-20T13:23:23.087377+00:00"
   }
 ]

@@ -1,6 +1,6 @@
-# 香港蟲害管理新聞每日摘要（2026-12-20）
+# 香港蟲害管理新聞每日摘要（2026-12-21）
 
-過去24小時共 12 個事件；高關注 5 個。
+過去24小時共 12 個事件；高關注 4 個。
 
 ## 【高】九龍城廣場附近 群鼠出沒嚇煞人
 - 類別：鼠患；地區：九龍城
@@ -30,13 +30,6 @@
 - 狀態：已發布
 - 來源：[香港01](https://news.google.com/rss/articles/CBMiggNBVV95cUxOVEZybVpfVTZRdDBLV0VfcG0tdHpRVDN2UGhLUllhMmJhbG40SVFlLW10NmhkQnhUMDJfM0NFUTE4c2R4MzFQbTFfUlJ6VnhJTzlTUGIyMkplOExzMXByaXhuYkkxV0xuZkNuZGZQT1FRd3l1YWhMWTA2NkhjYnBIaU03OVZMcE8tZGttNzNlakVXWFVyMVFLV0hTMDRQR25uMTNtZWJ4Z2RYVVlWazd4MG1MTUR0MGZUbTRhVmRPZng2cW1HaktublR4VG1ZWGltSEx4bEwxZTFiMnZmWmZHX09lcnlRUGp5U3U4ZXJQLUROT3IzVWJXcUlwUDF3UzAyVEhNZFh6VGFoUDc2SllPVV9yWFF0ekhQMUZCeVBKMWtIZHFGMUVWZTg3X2JJQ3kzOUlGTHllU2E4ZGx6eDAzRDFZWElPZWppdERTQVhXYWlxbmQyclNRTExhWGp4azh5X1hRSkhXd0VzckFpY1ZWdEpJWkV6Y3YwbUcyaGp6azFfZw?oc=5)
 
-## 【高】新增一宗基孔肯雅熱及兩宗登革熱個案 全由外地傳入
-- 類別：蚊患及病媒疾病；地區：未註明
-- 摘要：新增一宗基孔肯雅熱及兩宗登革熱個案 全由外地傳入
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[TVB](https://news.google.com/rss/articles/CBMi2wJBVV95cUxPTUZBUUFwVlVSMUdodE54ZEowcEQ2TFdBNl9VVk9scE1YX1lDRy1sa0t2VVRTdDFHZGZXa2JnLVRpNnNRZVhrd3huTWtuS2VoLXM2bC03UWF6Vy16Rm9LOEhnWTllNmRnc0s1cmpDa2hxQmZIVjVhOWJuSG9NWFFRV1lJSDhxMUVSelBVV3Fpd2p1QU9Ndm12MGdkUkJKZ0d0MGljWjRmT0Nsa0hLNDlpdEVsa2JJQXdNR1VRMWJJRHVTeXh1TVFYTkFJS2tJVHBOdllOTHNsSkk4N01TVHVtUkViTGExWHAzaTVrc0pxeC13U3JnMWIxeHVPSnR2amxKdGZjbWM5clNwT1hLclZNeWdHMGNjRnJpenpEeDFOTlJxU1ppT3JKUU5kQWhOTjE2SVYtcmN4UE9XMFgyUk5yMld1V2VFOWtGbmcyc1NYb2NKcHJYTm0wQ28waw?oc=5)
-
 ## 【中】科學滅鼠追蹤剿「大本營」 跨部門片區防治
 - 類別：鼠患；地區：未註明
 - 摘要：科學滅鼠追蹤剿「大本營」 跨部門片區防治
@@ -50,6 +43,20 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[明報新聞網](https://news.google.com/rss/articles/CBMi-wJBVV95cUxOSHJNOUZ4WTRuSnh1eFdBSk9qOEZaUnVBaG9XWEZuMXFLWVZ5YVNuSHRLdkdqZEN1UURmTVpGX0VERnhpYVBibW1pUFBoRldMa3JqdGRnQm9QOUFOZHZLMlhKT2VNLTZpb2tjX0xzMjBzWk1vNDlkSEFFRGhmT1VwR2ZmSnNVdXFZNFYybFliemVoekF6MHpZU095LVpGblF5S1RGTzRJeDRDX1lLcWRKT01mNHR6NTRhUW9lMmo5RnpNdHVCMU00SGxwSWdrZzl0NlZOcFJQeWZtTkNkdnZFX0dhTlQzME5XbjR4Yndya0R5TFBTYUJOYWlXMGdXYTk5VDJ5clFpbGRPNm9sT0pFS0gzUXkwU19Sel81bzI1RDUwTFhwRVV2d0otTV81RlFPaWtaZUZocGdIX0g1SDlIdVh3MkhRdkp1WEFUYmN1NmI4RkJMUzBmN2hwU2ctWHM4V1ZuLTM3MGQtdFVHWnBZRjJaUUhSZkJiWDNZ?oc=5)；[明報新聞網](https://news.google.com/rss/articles/CBMinwFBVV95cUxPb1o0TkhHYU9UaHI5SkF1UFdGc25yRHZhMU1XbjhSWGZXUDNob3ZmdEdDUE81WmRVTmdOWlpnM013X1VyY0ZTdDNPNHhMRmt2ZG43WWRQVzEtck9VX1JXM05qbEpxRFdqa2ZqZXYtWkQxbHlBVVZtaGdKQkFzTkxMLVBkNWRnSDVCM1NLUjZaR29pUmIxRVJuQUt5MVlMY3M?oc=5)
+
+## 【低】議政四方｜陳學鋒倡政府統籌各部門處理鼠患
+- 類別：鼠患、政府政策及執法；地區：未註明
+- 摘要：議政四方｜陳學鋒倡政府統籌各部門處理鼠患（共 2 個來源報道）
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[RTHK News](https://news.google.com/rss/articles/CBMib0FVX3lxTE1ad1ViTzdiU1ZnSU1uZl9KbUtzV0tqVDQxV0tjRkJaQWxRTGlQYVdvamc2TkFDdlRFOXVySEZBQTFMUDN6Vm5uXzBqcEdiYy13ckZERWJvVTRIQ0poY05DOEhlNk9LV3Fpa1YtTS1PYw?oc=5)；[香港電台](https://news.google.com/rss/articles/CBMie0FVX3lxTE9jeXhSRFlvUjM4dGxZa3g3RDcwTDc0d2QtaVFaQTBIT3pseEhna3RWdHFzUzd0M2JSTHJOT1lHdnlaV3cyN3pua05La083VHY1NmZZVDNyVTVlTzI1UWtxNi1weU5aSmxMUGYtWk5aaGtNclZjak1vMW5xVQ?oc=5)
+
+## 【低】高雄爆「登革熱群聚」！去過苓雅國民市場 案例又增加
+- 類別：蚊患及病媒疾病；地區：未註明
+- 摘要：高雄爆「登革熱群聚」！去過苓雅國民市場 案例又增加
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[TVBS新聞](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9GZlpua3VUMkl2UnJKNHI2NEpQa2N3R2VSaE5Wd2V4NVFEUmRhSGdMSnE2WElFT0NuWURaMXN1MTlxX0V3QjhqVFNLeWplQQ?oc=5)
 
 ## 【低】白紋伊蚊監察
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -78,10 +85,3 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[TVB](https://news.google.com/rss/articles/CBMiuwNBVV95cUxQUlo3N1RMZmZ2UzB4TlZrNDRvZWM3NGFycFpfTVgzV1NJaDVXdFlaLWV5YndodjdfVHRnRDhaY2FkQllzdlpXY0prSlI4bGhGR3I1RDVMMU16WEljeWdaeVZyQ2JwOXl3UWNhZE9Xb2Joa1F0bzBtNlFwVFpsdlhlZF9JR2l6WmZDSkhZNFY1X1pJTUwyQzRYWUZHTldqakd1Zm5hOVVHbllackJkRFNFaTBIb0E0RFdLX2FSVzVabVhxc0tfUDNsc1NJQmp1Ym9vUFBibDJqandHWTdjaUg4UzltTGhtOEN2dFBISHNOc1ZNLUhjWU9pRHMtSnpEMkg1Ujl4czhJOTlxdlJpV3dMYW9UYzRwTHNFQ1lUSm13Qm93ZzVic25rTHd4cUhNRzZPdWR5aEdzOXlrdldibFBaQ3piNDlfajFyZHlBOENiTG8tc0djLWRmcUNmSC1GVFNodzJHWEVjU0hIdk0zMnZrV2lBeTNXQUloYzQtcjRnal9mbWY0bVJMMldobU5TNFVhRjZiem1Udm5GV3dkZU5adjFwVnZBMlpKYW9Cd1JFQXA2d3hoWGlab3QwZw?oc=5)
-
-## 【低】屯門快餐店現大鼠爬行 食客受驚大叫 網民指附近鼠患嚴重
-- 類別：鼠患；地區：屯門
-- 摘要：屯門快餐店現大鼠爬行 食客受驚大叫 網民指附近鼠患嚴重
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[TVB](https://news.google.com/rss/articles/CBMi8wJBVV95cUxQZnFVamlvMlk5R3BwU3Rnd2FRSHlvRWJPdkxIeXRMR2pPNlVNeFpDOFl3V25SaURnWVVudDdiaHhoM2dTWE1nYzJvN2FtZkVoMEtBSTRON21UeWdNUWxxclRmb3NOWUFwdVZOZ0NZQ01KbjBGRWVZSzkyTXpjN2tfMS0zczZwZkk5TTdwb01uQW1kcjFJREoyMWI2ZkJaTEZ3LVJfcC1QY1RRQjY1UFczeWQ4cWJvT0NzbFlsMW5wUUdOYkNsU2dVME5neVJUb202Vko4NVZMWDFfMnhVR2piN2lEYjNGbE05aVAzVXBZbUZPMF80UlBfRzdPNkphUVV4M3VQX3Y4X1h3X05yczR5V0U1QVFxWlVLR2tUdmNHcXZKQWV5MUF4Q2pQRFJOQWtoSV8zS3ZqdF9hQWZONGdWVm9la2VsbUFocVB5dURzbFloUE14QVhtSjlYSEhMYW13dDRNb2JoeEo2V21WOWNNOWxJZw?oc=5)
