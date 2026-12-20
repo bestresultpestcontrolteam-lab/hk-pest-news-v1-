@@ -1,7 +1,30 @@
 {
-  "generated": "2026-12-20T07:18:12.392927+00:00",
-  "count": 126,
+  "generated": "2026-12-20T12:12:18.091916+00:00",
+  "count": 119,
   "items": [
+    {
+      "id": "4b7cf9a143e0",
+      "title": "白紋伊蚊監察",
+      "summary": "白紋伊蚊監察",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-20T08:11:23+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "白紋伊蚊監察",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbElVTmVacHZvVG11M0RhOGd4WnBZRThYcTVpeTNkd3laeGx2TzFPb0hUbjRoNjhPbVhFZUp4dDM0RTk1Y25FWU0wc2N3dGtxaVNwVEtycDBCSmVUMjE2Z0ZhY1dwWEk4OElqM0NkY21yc2p4ZmlEMjhkRFNMNlNKazBRVVpIRlFmOWJiSzU4V2UxOWp0?oc=5",
+          "media": "am730",
+          "published": "2026-12-20T08:11:23+00:00",
+          "tier": "media"
+        }
+      ]
+    },
     {
       "id": "98b5ec108e8d",
       "title": "【Emily】食環滅鼠隊誓師 袁旭健勉「追根究底」 - 20261219 - 港聞",
@@ -3214,6 +3237,29 @@
       ]
     },
     {
+      "id": "645b325f0821",
+      "title": "新增一宗基孔肯雅熱及兩宗登革熱個案 全由外地傳入",
+      "summary": "新增一宗基孔肯雅熱及兩宗登革熱個案 全由外地傳入",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病"
+      ],
+      "priority": "高",
+      "priority_reason": "登革熱、基孔肯雅熱",
+      "districts": [],
+      "first_seen": "2026-11-20T15:26:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "新增一宗基孔肯雅熱及兩宗登革熱個案 全由外地傳入",
+          "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPTUZBUUFwVlVSMUdodE54ZEowcEQ2TFdBNl9VVk9scE1YX1lDRy1sa0t2VVRTdDFHZGZXa2JnLVRpNnNRZVhrd3huTWtuS2VoLXM2bC03UWF6Vy16Rm9LOEhnWTllNmRnc0s1cmpDa2hxQmZIVjVhOWJuSG9NWFFRV1lJSDhxMUVSelBVV3Fpd2p1QU9Ndm12MGdkUkJKZ0d0MGljWjRmT0Nsa0hLNDlpdEVsa2JJQXdNR1VRMWJJRHVTeXh1TVFYTkFJS2tJVHBOdllOTHNsSkk4N01TVHVtUkViTGExWHAzaTVrc0pxeC13U3JnMWIxeHVPSnR2amxKdGZjbWM5clNwT1hLclZNeWdHMGNjRnJpenpEeDFOTlJxU1ppT3JKUU5kQWhOTjE2SVYtcmN4UE9XMFgyUk5yMld1V2VFOWtGbmcyc1NYb2NKcHJYTm0wQ28waw?oc=5",
+          "media": "TVB",
+          "published": "2026-11-20T15:26:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
       "id": "10bf18d9b63c",
       "title": "將軍澳大家樂西多士疑現曱甴 生猛程度嚇窒網民 食環署：已檢控",
       "summary": "將軍澳大家樂西多士疑現曱甴 生猛程度嚇窒網民 食環署：已檢控（共 2 個來源報道）",
@@ -3266,279 +3312,6 @@
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kUWZZOEl5dDExV1BQZ3lwSlVhZDZYS05KUVp1NnBPUlR3NjdZV291ckI2dXFkUHpZNVRUa2JPVUlCRXJ3OFFsdXk5Y05wN0t5Wi1CYW5OTlFQVXNxaXNvOXBEMWp0REsyZzFkUk80bw?oc=5",
           "media": "RTHK News",
           "published": "2026-11-20T12:20:00+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "928710a38405",
-      "title": "鼠患｜食環署推展兩大行動滅鼠 至今已發現282個鼠洞 捕捉161隻活鼠",
-      "summary": "鼠患｜食環署推展兩大行動滅鼠 至今已發現282個鼠洞 捕捉161隻活鼠（共 2 個來源報道）",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患",
-        "政府政策及執法"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [],
-      "first_seen": "2026-11-20T12:11:08+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "鼠患｜食環署推展兩大行動滅鼠 至今已發現282個鼠洞 捕捉161隻活鼠",
-          "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxPMWlQcWp0RlpwTDNVdmJ1b3RtNUJZeHFZU3FndmdUbHh3bDgwcHpzRWU0Y0NWeVBXRFlxbmJrV0tHdHphZnRzRkpQc0JaZ015enRpSnBJZkNmdk5aV2czNDlZTC1sTjlFM296azgzYkp0clJITmswZGVDQmFLZG0tZENKT2dBMTk1MG9ZTEtJdG5HRFRXWmJ4MDNOczBLVFhUQkhfY05rYjB0T0J6R1hjVlRUVlhFNkRDbTdfVGhjcEQ5Vll6TnplWUI0SWM1OUZRQWtPX3c4aFpWRVA1cWdPZks5Z0VSaS1HclVfMm5pNWF2bzBGb2dmNDY0NmZnTk9nRzYydmZPQ1dRUE5HVmZDR2t6VHBqX0Nia2kwRjBtRk1wc2ZQWjJpS2VhUVZXQU02R0hDSUtTY2FzeUJ4aGRvRkY5dFlLdmotUlZRZUtVSDRORVVRQ1h5TEtiRE5YYVJzT0c2ZXE5U1BobzA3ZXBZS2NPREtSV2FwbmFqbjFVWktMT1FhTWU0VnNGS1pFdmw4cWVnQjg4N3V3R2s5a3ZoNUNicWtOVHB4QlZQSUNveEJ4aFRsbzFYQW8wZXp6cWxJ?oc=5",
-          "media": "香港經濟日報HKET",
-          "published": "2026-11-20T12:11:08+00:00",
-          "tier": "media"
-        },
-        {
-          "title": "食環署滅鼠行動 發現逾280個鼠洞捕獲161隻活鼠",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE10TU15VGZfMVJqV0RNeENuX0hJbUx4UXNCRmFHOVpfcTljc1g1eUtvVkdYZVZRYzkzS1RmNGgtdllxZWdwdUlQSG1SZ1FKTGpCcjlpZ2pLdmM?oc=5",
-          "media": "www.881903.com",
-          "published": "2026-11-20T12:20:00+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "6f1a150bdad0",
-      "title": "​食環署持續推展「雷霆行動」和「天羅行動」打擊鼠患 （附圖）",
-      "summary": "食物環境衞生署（食環署）發言人今日（十一月二十日）表示，署方持續在全港各區推展「雷霆行動」和「天羅行動」，以專項巡查和精準措施全方位打擊鼠患問題，旨在堵截鼠患源頭，改善社區環境衞生。 自十一月四日開展的「雷霆行動」秉…（共 5 個來源報道）",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患",
-        "政府政策及執法"
-      ],
-      "priority": "高",
-      "priority_reason": "檢控、消除蟲鼠通知、商場",
-      "districts": [
-        "油尖旺",
-        "九龍城",
-        "元朗"
-      ],
-      "first_seen": "2026-11-20T11:33:04+00:00",
-      "tier": "official",
-      "sources": [
-        {
-          "title": "​食環署持續推展「雷霆行動」和「天羅行動」打擊鼠患 （附圖）",
-          "url": "https://www.info.gov.hk/gia/general/202611/20/P2026112000723.htm",
-          "media": "政府新聞公報 RSS",
-          "published": "2026-11-20T11:33:04+00:00",
-          "tier": "official"
-        },
-        {
-          "title": "​食環署持續推展「雷霆行動」和「天羅行動」打擊鼠患",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5VVEtURmQyTWlMYlpjYVZOOVNPWWtjWE9BTTJTQ1pHR0hSbTlLRXRPcWcwdzBDeWc5YWxpa1lBSG1SVFBuODdXNHJPMGQ4V19XOEwwb0tuUzktVnBpVm5ELWNDMjk1N3g4dm5MQ2lzSjFfUQ?oc=5",
-          "media": "香港政府資訊中心",
-          "published": "2026-11-20T11:36:21+00:00",
-          "tier": "official"
-        },
-        {
-          "title": "食環署持續推展「雷霆行動」和「天羅行動」滅鼠 截至昨日檢近300隻老鼠",
-          "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxNZ2FRLU1zaUdwbkZMc3ktb1FEWjhZQ09tcnVVNk5LcVhFS0x3bzZEM19kQ2Z3cWNsbmY3R1l2YkVLUkVRUnlUaGt5V19kdHladVpzZHZ2MlMyall0MWdyTU8wUDhpSGVzVERRci1RT25VQ0E5M3ZwUnI4aU1ua2QxRVpta210T2c1SlV5MFFjb3pPRkJWSFQ0SEo3Z2RYU3dERHVjU3dTYWxwY2x2MmFfM2Z0d0lKVTZpVWptak16d2tmV25tNmo5UmxUZHIycl9zb0ZNN2ZEQ3pONnlRV0RxUmdPU3A0ZnRkNTR3UkpaTW5hb3R5QW1zRXVCblJDRDI3NDBnQVZzZW5nZExkclp2Um9WMVpsdHJOZkdVMloxV0hva0JETmVZNHM3TV85TVdSVEtnMjNvMV9sTHA2WGI1V0F4UGdZV1lZakVqVkJvdzRucUpOdktGRWFsUEhlOWxvMDY0enJVa1EtYjk5WldDRTBZSDE4TktsVjFnbHNRWWZKTmlwRzRPOHJaZ1B5MlpmN0kzbE5zZGlZMGc5cVpJ?oc=5",
-          "media": "星島頭條",
-          "published": "2026-11-20T13:25:44+00:00",
-          "tier": "media"
-        },
-        {
-          "title": "食環署持續推展「雷霆行動」和「天羅行動」滅鼠 截至昨日檢近300隻老鼠",
-          "url": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxQcWFWcEJvWWFoVjVINFZ3bEZXZkdVUTcwMU9nMEl0eXlEYU9uWWFrUEtXNDdrQkpWWFFfaEtkbFJrMmVpRHRINWhnTGFTYmhnTUtna0NyUkIyU0IwZnBGaDJkQWdVVDBWUEF3NnFnaEc0bHctalg4YTlqdVZmVXhWZXVjLWlaeU1hQzU5VFNrRFdZOFFvQ2FETEgtVklzRWcxeVNxcHEzUldVRy0wenRqc0EzdzlzaTQ3UnNZc0NleUNzdHpldmdXVUpNWDMtSmFLZk55VDVCeEJxeVlLYWFZV0I1ckR2VTVveEtzYndzdEdXTEI4WXZSZnF5M0ljUS1rS1JZTmI3RzBGX01yQzVmX3p6WXVrcTRDYnQtRTN3TklQRnQwN2J4ZDNocndSaTdnR3prZ3hXaFExN0RBSWl5U1Z6OUREZVRnanVtYmNqQ3dhdi1Oc3UycjhvRWxzazgwMUVZaDhpaG40S2QxZFNzV2FmaHpnZlRzNUEyQzF3X1czLVJ4dVNBcTV3UkhJaExPeFZiU1huSjlzVVpoc3RSTGt6M0V2Y0dHVGZjVUZUdjdCNWJmWmVhNXhQRjN6R1ZNNlhQRE1RTjhaZ0dFTmY0N0E5bUVWRDJn0gGKAUFVX3lxTE1tU0FBRnA3c1ZNd1Nab2ZCWkFxSGp5a25UaVAtMTAyNVNnUnVrWEZjWGpWRTBVcVdoc0E3LWZLZF9mcUZpTTRFMnhJWk05enBvODZlZzNiUHhqcW9UcWR5U0RkVldVSjhYZUREb25tRmZrWXU0a0Rwekg1QWdhbXhOZklpVE5KWE9QZw?oc=5",
-          "media": "Sing Tao Daily 星島日報加拿大",
-          "published": "2026-11-20T13:49:35+00:00",
-          "tier": "media"
-        },
-        {
-          "title": "​食環署持續推展「雷霆行動」和「天羅行動」打擊鼠患 （附圖）",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE55cDZKV01uaEZHVEs2S1I5M0dfSGRIdlRGSU5oNnZZWEtpTS1JeUgtdjBPSXhsZWVUUHZFVnhvQkV6S2JUeHFvRXNJVVBCTlBFWXc1OUhoWjkzZTgzRVJHdFVWdEwtcGR2eG9MeXZ4N1dIMEU?oc=5",
-          "media": "www.info.gov.hk",
-          "published": "2026-11-21T11:54:58+00:00",
-          "tier": "official"
-        }
-      ]
-    },
-    {
-      "id": "efdb46c4be10",
-      "title": "蚊患｜71歲翁內地回港後證染基孔肯雅熱 另錄兩宗登革熱個案患者均曾外遊",
-      "summary": "蚊患｜71歲翁內地回港後證染基孔肯雅熱 另錄兩宗登革熱個案患者均曾外遊",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "蚊患及病媒疾病"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [],
-      "first_seen": "2026-11-20T10:04:01+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "蚊患｜71歲翁內地回港後證染基孔肯雅熱 另錄兩宗登革熱個案患者均曾外遊",
-          "url": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxPbm9vVGJGbHhSZlEtRnczckNCeldsek5PXy00SF9BWjRzSmVXdDZlbVVpZkxCYzVYMHZYZjZERFBGRlJuQUJJdWpJenpZYXdCY1FSRURpVC1aZWVtX1VPa1ZxSG1lUjJuYkxKZWVReHl6WG12Z3RRdXlKODEtQm8xZWxvcWREMUlrVUR0RFNYVXFLZXZYWk5EQUh2UTRkaUtISjNLQm4xN0JIUW5nSEhyV0ZiSGs4VXRwZDQ0UU5wckxLaEJOd0FFd0swcHp2bjlvWjFFbEVUWGl3RWZGNHE3M1BmZ3hWQWNvdERMR21Fc01nQkpEQjQxcUljeFN1NE9DOTVhMUFmNEVhdnI1eWN1VWdzVmhDYXJHczk2QTJMOTd2eXJnRHNCWW8xc1hZYmVsa3E2OFNfTUdIUU5vck45NlNfb1lzR3hMb1d5RU1iMjhDSjlLa1ZqMWlYQWI2VGZ2YWdjRWRYZWR3b3BTVHBJNnJzNjNFUkd3WWVsYTFsQ3ZjblBXaUswdDZXZTBDS05KM09LMkczaU4yZEs2eTZ4NVRJbGxWUUdXbGNUVFI4OThqazdfLW4wNHVlQWdJWXJuRHBWWlo0WFJSYUJLNHBmbGFDdTBsOFJZTF9uQ0dHeU9zZEZTWVVDeEwtVQ?oc=5",
-          "media": "香港經濟日報HKET",
-          "published": "2026-11-20T10:04:01+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "8d99d1709ab0",
-      "title": "蚊傳疾病登革熱和基孔肯雅熱的最新情況",
-      "summary": "衞生署衞生防護中心（中心）今日（十一月二十日）公布登革熱和基孔肯雅熱的最新情況。中心提醒市民不論是身處本港或前往受蚊傳疾病影響的地區，均應採取適當防蚊措施，避免被蚊叮咬，以預防感染蚊傳疾病。 登革熱 ——— 由十一月…（共 3 個來源報道）",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "蚊患及病媒疾病",
-        "政府政策及執法"
-      ],
-      "priority": "高",
-      "priority_reason": "登革熱、基孔肯雅熱、本地個案",
-      "districts": [],
-      "first_seen": "2026-11-20T09:45:00+00:00",
-      "tier": "official",
-      "sources": [
-        {
-          "title": "蚊傳疾病登革熱和基孔肯雅熱的最新情況",
-          "url": "https://www.info.gov.hk/gia/general/202611/20/P2026112000622.htm",
-          "media": "政府新聞公報 RSS",
-          "published": "2026-11-20T09:45:00+00:00",
-          "tier": "official"
-        },
-        {
-          "title": "蚊傳疾病登革熱和基孔肯雅熱的最新情況",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GQjBWdHNhUklyUUZ5Qmk3SUdMNy0yMTY3LUg4T2FCV3lRQVZ0aHlkNTNVR2I4OExQOUsxcFhpRDNQQ2ZReUtzQTA5WV9EeERpT205RGpCQlhCSExUS0ZfX055Q2VwZkFFZnVqQnFYRmpKdw?oc=5",
-          "media": "香港政府資訊中心",
-          "published": "2026-11-20T10:11:13+00:00",
-          "tier": "official"
-        },
-        {
-          "title": "蚊傳疾病登革熱和基孔肯雅熱的最新情況",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9PWmhIZTBLTUtTRUJOQTlIMUJQUW9Wa2JhNmFTNExid3JIeTJlUHhQcU5YOEFBMkJQQW9IeVRaVzRuaFFKU2huV3JwampzZjhVSVlCbUlGZE13eUdpWFlveXg2VVFoOWctcUxCd0dhek5uN3c?oc=5",
-          "media": "www.info.gov.hk",
-          "published": "2026-11-21T07:53:44+00:00",
-          "tier": "official"
-        }
-      ]
-    },
-    {
-      "id": "9f286b4f1ee8",
-      "title": "將軍澳快餐店西多士疑現曱甴 港男拍片報食環 網民驚呼：咁生猛",
-      "summary": "將軍澳快餐店西多士疑現曱甴 港男拍片報食環 網民驚呼：咁生猛",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "蟑螂及室內害蟲"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [
-        "西貢"
-      ],
-      "first_seen": "2026-11-20T08:55:36+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "將軍澳快餐店西多士疑現曱甴 港男拍片報食環 網民驚呼：咁生猛",
-          "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxOTHF2Tl9ZcTNNZzlwUE9JVkdRM1RVbng0djlRX3Q1NTJQQzdFQU8xc0o1eTRFaFNTSHpsSTF0TjVXd0M5bFRuWkh4WDBwaEFGWVdPQW8yZEF0akFJNmUyT29JRWZkRnRFeURZWllMZnBlMW5jRmpUYllaMTNHbl9fWlZfcEJ4emMzajQ2UXpXOEpncnlMR1hQQXRET2NyY2k5Q0twNF93aUdGcS1UUERuejcwcG53WlVKWWc2ckQ2RTZCWHh4cklVbFM3US05TzFEM1NYaDR1djhXOXQyR0dMSDhud08zcFdTNEtjSUpjYUo0SHFoTXVKekhUcl9KWk1xWnNnSFl5YVFWS0JGZUVVbXEySGZXZ0gxN1FqMHRVSWlxNW1iM09UamVENEV0SUVSR0d2RTdmcE1aYkd5bENfZ2lGZWwxcjlRTlpqcmpKZ2dPSHZmZS1WY1V2cll3dDFOdUFuUUJ0Rk9KakxuTGdkendacmppREk5cE9NNHJIY29MUlQ0WEpDSHZXNXhxYTU0blBrTGtEWnJBNENtMC0za003SkhhQmZXNEVtZXAyZWNkTkxIVjlSZkVWNm80QQ?oc=5",
-          "media": "香港01",
-          "published": "2026-11-20T08:55:36+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "bab5ca6690c2",
-      "title": "港鐵尖沙咀站扶手電梯旁發現老鼠 網民關注車站衛生情況",
-      "summary": "港鐵尖沙咀站扶手電梯旁發現老鼠 網民關注車站衛生情況",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患"
-      ],
-      "priority": "高",
-      "priority_reason": "公共交通工具現鼠蹤",
-      "districts": [
-        "油尖旺"
-      ],
-      "first_seen": "2026-11-20T08:00:00+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "港鐵尖沙咀站扶手電梯旁發現老鼠 網民關注車站衛生情況",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNko5M2VwV2Q3SkZLeDZKNE9OZEdtQjlpa3I2YVZHWkR6ZzJzckVvYWVaR0VpV0htT3oyM29ZWjJiWG1zMzliUl9pS0diR0hTRGJaNWtJdHE1R0R1amdacXhmQ0p6TjlKaVdTOVpHMlJpSTZuZmUzRnZJUW5VU2pfT1BiN3hzcjNHMkhYQkg0UkVZWVpw?oc=5",
-          "media": "星島日報美國版",
-          "published": "2026-11-20T08:00:00+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "a8174b9c6e36",
-      "title": "香港仔巨鼠逛商場 網民：愈嚟愈污糟",
-      "summary": "香港仔巨鼠逛商場 網民：愈嚟愈污糟",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [
-        "南區"
-      ],
-      "first_seen": "2026-11-20T08:00:00+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "香港仔巨鼠逛商場 網民：愈嚟愈污糟",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZEZjUzNpVXVUTHdta1RHMm1kWDNZbXp3VW93RF9wQkhuMVp4TG5IUEwtZHJ2VUpOS0N1SlhHMXV3djdlc2lHWE1ILVVvM2xhbzB6d1lLQlY5Nk5LWE5nR1pRYzB4bXZKLVRvVkNDbjgtaGhsYV9GMlROeGsyZHJHLWp0akJqbV9QOHQw?oc=5",
-          "media": "on.cc東網",
-          "published": "2026-11-20T08:00:00+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "3ff1b293302a",
-      "title": "鼠患丨食環署:精準打擊文化中心鼠穴 捕逾百隻老鼠",
-      "summary": "鼠患丨食環署:精準打擊文化中心鼠穴 捕逾百隻老鼠",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患",
-        "政府政策及執法"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [],
-      "first_seen": "2026-11-20T08:00:00+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "鼠患丨食環署:精準打擊文化中心鼠穴 捕逾百隻老鼠",
-          "url": "https://news.google.com/rss/articles/CBMiowRBVV95cUxNOV9LVWxtOTVpaTB1dkhodGw5Y0xXNk1YZjlTaU1Bc0J2LVVacl9EZDJvSjhJLU1IYVFQa1NqcVdxeF93eDhFemxvbHA4VXhLckZ6SjBmbHVkbU9kREhES2hEZW94R3Z4NC1PbUtSa1pBWTNnZ2VrOE4zeGVRSmQyTmdnOThmb3dKcG9RS0xwQUxHRG9kU01UUXdGTmF5RGRXRVpwY3hTLXJhSU41aFZ0TDZfa0dNYTZjZU1HendvQXBHbTh2WHR1SHNob3BMcUJVZG9KMFpOaExlYTBDVVhDU2Z5emNjUEpaWFBZallpU1BWLTRZcmJRYUtNbXhJOXpvSGVUOUp4akN0UHNxM3F3VGxQeHlJVFlJc2dmUmREbFYxeXpldWp0c0kwRm9YMllFWXFMcGlMOXFxRkNtN3U4bXJ1QXAwRUpDbERYWVVGQTdlQnVaSGxoR0MwSzJNamdEQURidGw4REcybGJ6SDJGOXlWRHpObU9XV1hBdDNsaTJLTDEwdHpENGlncVhMbXVwem55OEQ3MFY3S3lMMTZxcnVvcGRYVUNkd3JJd3BURG55T3NfZEc0TnhqWE1fbDNHdFV0a0ZrcjVZUHVpdmlGeVUyd0FNeWxwQnlfMUdYbTNaUFgtd19yOGdkT2JjcTNXRVlLTXdseUVoR0F5UzFrR0hNd1FZbWttN2VGaURydklrdm4xU1ZHTG16LUx6SUxiSEFV?oc=5",
-          "media": "信報網站",
-          "published": "2026-11-20T08:00:00+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "0a1dc2439536",
-      "title": "食環署追擊尖沙咀文化中心一帶鼠穴 初步點算捕獲逾百隻老鼠",
-      "summary": "食環署追擊尖沙咀文化中心一帶鼠穴 初步點算捕獲逾百隻老鼠",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患",
-        "政府政策及執法"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [
-        "油尖旺"
-      ],
-      "first_seen": "2026-11-20T08:00:00+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "食環署追擊尖沙咀文化中心一帶鼠穴 初步點算捕獲逾百隻老鼠",
-          "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQYjNlVG5Qc2VsS0hFWTR1VHVVckdMQXlXTFYxOTlRVHZJYzdzVDhIM3RsQkVPUVVtV1dtbHVPMjdpSDRHeWNjcXlBOUxDVVE2T1JNWnVBZ0N1UDZnQ2hmaGlVTmUzM1BGVDFSOFV3SzBXZXlGYjRlNkVieE9yRnZZYjNPMXlNZk5pWW5QNTgyd0dUb3JoSDJGQjlsbERwUEhPWGF0TDFSd2RlLS1WUGFvazFIMllCSTNoeHllVm0zSUF2eEtLVy1mNl9RTVJyRFU1ZGVzc0Z1VE9aLU9sd25wYnlkUm02YkVFd0hISTBlWmQzRW1FU3prb0xaZHBVVDZaUU41U19uNXlnbm9aVF9zUjRpcEdNMVhyMEpfV2RtaVVnRmpYZkJWZHYxNlZVbkMyM0xWemtlc25sdkJCS2pEUWluV0Q4S1JrQWlEaFBhMjRlQWRpZmJZWDNkd2JROFBoeDA3dHp6QzluRVFRZk9SYUNxdXdsYktQUmdIOF9uY3U?oc=5",
-          "media": "i-CABLE",
-          "published": "2026-11-20T08:00:00+00:00",
           "tier": "media"
         }
       ]

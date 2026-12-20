@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T07:18:12.392927+00:00",
+  "generated": "2026-12-20T12:12:18.091916+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -72,12 +72,12 @@
   ],
   "count": 29,
   "hk_stats": {
-    "rat_items": 66,
-    "located_title": 33,
+    "rat_items": 60,
+    "located_title": 28,
     "located_body": 0,
     "body_tried": 0,
     "body_ok": 0,
-    "unlocated": 29,
+    "unlocated": 28,
     "non_hk": 4
   },
   "body_checked": [
@@ -802,7 +802,7 @@
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE55cDZKV01uaEZHVEs2S1I5M0dfSGRIdlRGSU5oNnZZWEtpTS1JeUgtdjBPSXhsZWVUUHZFVnhvQkV6S2JUeHFvRXNJVVBCTlBFWXc1OUhoWjkzZTgzRVJHdFVWdEwtcGR2eG9MeXZ4N1dIMEU?oc=5"
         }
       ],
-      "report_count": 2
+      "report_count": 1
     },
     {
       "key": "hk|bab5ca6690c2|尖沙咀",
@@ -856,7 +856,7 @@
           "url": "https://news.google.com/rss/articles/CBMiowRBVV95cUxNOV9LVWxtOTVpaTB1dkhodGw5Y0xXNk1YZjlTaU1Bc0J2LVVacl9EZDJvSjhJLU1IYVFQa1NqcVdxeF93eDhFemxvbHA4VXhLckZ6SjBmbHVkbU9kREhES2hEZW94R3Z4NC1PbUtSa1pBWTNnZ2VrOE4zeGVRSmQyTmdnOThmb3dKcG9RS0xwQUxHRG9kU01UUXdGTmF5RGRXRVpwY3hTLXJhSU41aFZ0TDZfa0dNYTZjZU1HendvQXBHbTh2WHR1SHNob3BMcUJVZG9KMFpOaExlYTBDVVhDU2Z5emNjUEpaWFBZallpU1BWLTRZcmJRYUtNbXhJOXpvSGVUOUp4akN0UHNxM3F3VGxQeHlJVFlJc2dmUmREbFYxeXpldWp0c0kwRm9YMllFWXFMcGlMOXFxRkNtN3U4bXJ1QXAwRUpDbERYWVVGQTdlQnVaSGxoR0MwSzJNamdEQURidGw4REcybGJ6SDJGOXlWRHpObU9XV1hBdDNsaTJLTDEwdHpENGlncVhMbXVwem55OEQ3MFY3S3lMMTZxcnVvcGRYVUNkd3JJd3BURG55T3NfZEc0TnhqWE1fbDNHdFV0a0ZrcjVZUHVpdmlGeVUyd0FNeWxwQnlfMUdYbTNaUFgtd19yOGdkT2JjcTNXRVlLTXdseUVoR0F5UzFrR0hNd1FZbWttN2VGaURydklrdm4xU1ZHTG16LUx6SUxiSEFV?oc=5"
         }
       ],
-      "report_count": 2
+      "report_count": 1
     },
     {
       "key": "hk|a8174b9c6e36|香港仔",
