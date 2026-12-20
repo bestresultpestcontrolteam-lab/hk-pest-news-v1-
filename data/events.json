@@ -288,7 +288,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-20T17:19:48.899916+00:00"
+    "updated": "2026-12-20T21:35:00.812398+00:00"
   },
   {
     "id": "54977ac3c392",
@@ -505,7 +505,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-20T17:19:48.899916+00:00"
+    "updated": "2026-12-20T21:35:00.812398+00:00"
   },
   {
     "id": "af36b2b372b5",
@@ -876,7 +876,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-20T17:19:48.899916+00:00"
+    "updated": "2026-12-20T21:35:00.812398+00:00"
   },
   {
     "id": "2dbceb6ceaa7",
@@ -2166,7 +2166,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-20T17:19:48.899916+00:00"
+    "updated": "2026-12-20T21:35:00.812398+00:00"
   },
   {
     "id": "00b1ce7bbeee",
@@ -2260,7 +2260,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-20T17:19:48.899916+00:00"
+    "updated": "2026-12-20T21:35:00.812398+00:00"
   },
   {
     "id": "0165a10a6a49",
@@ -2853,7 +2853,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-20T17:19:48.899916+00:00"
+    "updated": "2026-12-20T21:35:00.812398+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -4127,43 +4127,5 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-12-16T00:41:14.438359+00:00"
-  },
-  {
-    "id": "6e19239669ce",
-    "title": "食環署「雷霆」遏鼠患捕逾百隻活鼠- 香港",
-    "description": "",
-    "first_seen": "2026-11-20T20:20:19+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "食環署「雷霆」遏鼠患捕逾百隻活鼠- 香港",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zSF9OdWxZU01nVTZfR3Y0X0U2OWVURG1lUkhNbWx6emxEVzBaekE3V2Q0V3NIblEyN05qeHhRZnRjTTMtcF9WQU1Nc0YyRjJyU214Y2pyQ0VUSURIOTFTRmwzMGdZSEFaeUkwVWxsRHFGcHYtanhj?oc=5",
-        "media": "香港文匯報",
-        "published": "2026-11-20T20:20:19+00:00",
-        "tier": "media"
-      },
-      {
-        "title": "食環持續「雷霆」滅鼠直搗鼠患黑點捕161隻活鼠收集119隻死鼠- 香港",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9SRFlfM2ttQzBqak9MX1RSN0Y1S1NZQXZDSzdHOUR0OUFDVTV0TTF4MXAxS2h2ZGhncDl4V0J5bE5NbDhNYTdTSzN5LVVGS25ueWdFWDJFWS1jX1ZjT3BQREx1QUh0b2R2Q3M2SVFQdzlET2FyVzAw?oc=5",
-        "media": "香港文匯報",
-        "published": "2026-11-20T12:57:24+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 5,
-    "topic": "鼠患",
-    "categories": [
-      "鼠患",
-      "政府政策及執法"
-    ],
-    "districts": [],
-    "priority": "低",
-    "priority_reason": "一般資訊",
-    "summary": "食環署「雷霆」遏鼠患捕逾百隻活鼠- 香港（共 2 個來源報道）",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-12-17T02:16:19.251865+00:00"
   }
 ]

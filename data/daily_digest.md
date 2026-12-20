@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-21）
 
-過去24小時共 12 個事件；高關注 4 個。
+過去24小時共 11 個事件；高關注 4 個。
 
 ## 【高】九龍城廣場附近 群鼠出沒嚇煞人
 - 類別：鼠患；地區：九龍城
@@ -36,13 +36,6 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[星島頭條](https://news.google.com/rss/articles/CBMiwwJBVV95cUxNamI1bU0zWWx3NnBjU1VQVnRGa2h6R3MwR2Y0Wlc1R0pWbVN3cnA0RkVKbkxvcVZVTGEtckF6NDZHNU8yU1J6V1VZQ0RwUFcwWFJlN196ZFp2c1hCZVg3X0lxOVhiLVZmVGlPdkliLS1ESWZzS3hwaWkxcTYyeFU1Z3hCcnhrbUU3eFk1c1dtRUJvcHcxYlRjSmpHV3FQOWlBaFVoNGtVVTVxM0ZLSGNidmZfQTFncHdPQzg3RjVOZFV6ZndTZjR2SzZycE9PYVBtNE9NdmtZMjllX3FlOWpzWXNhdWppYjhiYUlYU1h3dmFTZlBOQVBPUk1yZkFaME1PUlUzcmkzdFFlSGlkNGh0YmhCUkw1RTZaUGxVMm5WVGNwcHF2ZDZPVG1yNzhpODI4R0FSZVgxUS1FUnJ5cktudnF5OA?oc=5)
-
-## 【低】【Emily】食環滅鼠隊誓師 袁旭健勉「追根究底」 - 20261219 - 港聞
-- 類別：鼠患；地區：未註明
-- 摘要：【Emily】食環滅鼠隊誓師 袁旭健勉「追根究底」 - 20261219 - 港聞（共 2 個來源報道）
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[明報新聞網](https://news.google.com/rss/articles/CBMi-wJBVV95cUxOSHJNOUZ4WTRuSnh1eFdBSk9qOEZaUnVBaG9XWEZuMXFLWVZ5YVNuSHRLdkdqZEN1UURmTVpGX0VERnhpYVBibW1pUFBoRldMa3JqdGRnQm9QOUFOZHZLMlhKT2VNLTZpb2tjX0xzMjBzWk1vNDlkSEFFRGhmT1VwR2ZmSnNVdXFZNFYybFliemVoekF6MHpZU095LVpGblF5S1RGTzRJeDRDX1lLcWRKT01mNHR6NTRhUW9lMmo5RnpNdHVCMU00SGxwSWdrZzl0NlZOcFJQeWZtTkNkdnZFX0dhTlQzME5XbjR4Yndya0R5TFBTYUJOYWlXMGdXYTk5VDJ5clFpbGRPNm9sT0pFS0gzUXkwU19Sel81bzI1RDUwTFhwRVV2d0otTV81RlFPaWtaZUZocGdIX0g1SDlIdVh3MkhRdkp1WEFUYmN1NmI4RkJMUzBmN2hwU2ctWHM4V1ZuLTM3MGQtdFVHWnBZRjJaUUhSZkJiWDNZ?oc=5)；[明報新聞網](https://news.google.com/rss/articles/CBMinwFBVV95cUxPb1o0TkhHYU9UaHI5SkF1UFdGc25yRHZhMU1XbjhSWGZXUDNob3ZmdEdDUE81WmRVTmdOWlpnM013X1VyY0ZTdDNPNHhMRmt2ZG43WWRQVzEtck9VX1JXM05qbEpxRFdqa2ZqZXYtWkQxbHlBVVZtaGdKQkFzTkxMLVBkNWRnSDVCM1NLUjZaR29pUmIxRVJuQUt5MVlMY3M?oc=5)
 
 ## 【低】議政四方｜陳學鋒倡政府統籌各部門處理鼠患
 - 類別：鼠患、政府政策及執法；地區：未註明
