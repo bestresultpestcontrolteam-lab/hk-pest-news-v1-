@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T04:57:08.702818+00:00",
+  "generated": "2026-12-20T07:18:12.392927+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -72,8 +72,8 @@
   ],
   "count": 29,
   "hk_stats": {
-    "rat_items": 62,
-    "located_title": 29,
+    "rat_items": 66,
+    "located_title": 33,
     "located_body": 0,
     "body_tried": 0,
     "body_ok": 0,
@@ -843,7 +843,7 @@
       "located_via": "title",
       "title": "食環署追擊尖沙咀文化中心一帶鼠穴 初步點算捕獲逾百隻老鼠",
       "summary": "食環署追擊尖沙咀文化中心一帶鼠穴 初步點算捕獲逾百隻老鼠",
-      "date": "2026-11-20T02:16:55+00:00",
+      "date": "2026-11-20T08:00:00+00:00",
       "media": "i-CABLE",
       "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQYjNlVG5Qc2VsS0hFWTR1VHVVckdMQXlXTFYxOTlRVHZJYzdzVDhIM3RsQkVPUVVtV1dtbHVPMjdpSDRHeWNjcXlBOUxDVVE2T1JNWnVBZ0N1UDZnQ2hmaGlVTmUzM1BGVDFSOFV3SzBXZXlGYjRlNkVieE9yRnZZYjNPMXlNZk5pWW5QNTgyd0dUb3JoSDJGQjlsbERwUEhPWGF0TDFSd2RlLS1WUGFvazFIMllCSTNoeHllVm0zSUF2eEtLVy1mNl9RTVJyRFU1ZGVzc0Z1VE9aLU9sd25wYnlkUm02YkVFd0hISTBlWmQzRW1FU3prb0xaZHBVVDZaUU41U19uNXlnbm9aVF9zUjRpcEdNMVhyMEpfV2RtaVVnRmpYZkJWZHYxNlZVbkMyM0xWemtlc25sdkJCS2pEUWluV0Q4S1JrQWlEaFBhMjRlQWRpZmJZWDNkd2JROFBoeDA3dHp6QzluRVFRZk9SYUNxdXdsYktQUmdIOF9uY3U?oc=5",
       "sources": [
@@ -853,18 +853,14 @@
         },
         {
           "media": "信報網站",
-          "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNMWN1bC1JU3pWRTRFSGxNSjlFOXVNZVBIZThBaFN6LTRlMkFKM3BjY1BoR2N2V0tmaVZtYlRGM2JhempZa2lkRlRYaDdKYUI4WWpoTHBWSVZ0ZXFuVmlLeFJGeFZzaG4tdXZsVXhGT05yem5XVUtEY3oxY0FxbVh2UHJDakUwWHVlb0NrdVE2QTVOdzB3MWUyYlJkN1BzMGdiSF9fNmd1akN1ZldzOXBxNGh3QTItYXJXWHcyWXg3OFBWeTZYcW5qWm0xTDlGSWw5X25kODhKU0FxY2gzQ3FWRy1heFBySldyUG5VZTVCMi1tU25wTFQ4a1RScFV1SDFVQlpGZ1lOWkZBczRBRThzQ0RfNnJ3eGw5Rk80dzdBM1A3ak5IcWc5dGxQbkwtbVJJVmFVOW5ZMUxfY2I3aHBzRFFzTDVHTnFRQ2ZSZFoyLWNsMngwTm9IbnFobWZ2VG9hZGlqbkpKcXBMWHB2?oc=5"
-        },
-        {
-          "media": "香港01",
-          "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxPRWlYTEM5TUJDM1dMR3hDb2J4Z2lLQU4zWURmRUJ4UFY5QVRETF95elY0QUZrRmIyQ2tDbTM3V2JXWTdrVllGQjk4TlRXQl81d0ZhMTFoQzZnUUp5SDQ2RVJqOVJ5Zm5ZaHFXS2pUdVEyMEhPSlp6RXVncEVpSk44WVpKUktMMkU1RW9UbU1INzNOcjBqZm1lODRUaEl4VU82T2s0ZkVTdFY1cTcwTFozU0Rsekg4amE3bmsxbHQwN3AxQkVaOG9NMzNYSjlZNDFfcGY5SEpydjF4MVZlQUFaaDhvR0oxZEFubzA4SmhidTVCbzJoNUpYOXQ2RGp5bjdYd3MzQUZVNkRLdzJfSmszMnRWR0JwSEZrd2RSSm9yN2V0RGtuTWFNQ3NoSXVBbWVHdnVfLWZwV2N2MllYckg0aW85R1lGNl94YnZERGx5Sk1jYlk0cFJKZ2ZMaEVkbFk1X2FZMHdDRVY3VFBzSDJCUHhRdHlKRHpOTmxfNEZsOUVtUE1nLWx2MnE2Vk5OR1RyN0NLMTkxT3lhRVpkckF5V2R6a0JiZXFBX3pRTFhYWTIyNFIt?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiowRBVV95cUxNOV9LVWxtOTVpaTB1dkhodGw5Y0xXNk1YZjlTaU1Bc0J2LVVacl9EZDJvSjhJLU1IYVFQa1NqcVdxeF93eDhFemxvbHA4VXhLckZ6SjBmbHVkbU9kREhES2hEZW94R3Z4NC1PbUtSa1pBWTNnZ2VrOE4zeGVRSmQyTmdnOThmb3dKcG9RS0xwQUxHRG9kU01UUXdGTmF5RGRXRVpwY3hTLXJhSU41aFZ0TDZfa0dNYTZjZU1HendvQXBHbTh2WHR1SHNob3BMcUJVZG9KMFpOaExlYTBDVVhDU2Z5emNjUEpaWFBZallpU1BWLTRZcmJRYUtNbXhJOXpvSGVUOUp4akN0UHNxM3F3VGxQeHlJVFlJc2dmUmREbFYxeXpldWp0c0kwRm9YMllFWXFMcGlMOXFxRkNtN3U4bXJ1QXAwRUpDbERYWVVGQTdlQnVaSGxoR0MwSzJNamdEQURidGw4REcybGJ6SDJGOXlWRHpObU9XV1hBdDNsaTJLTDEwdHpENGlncVhMbXVwem55OEQ3MFY3S3lMMTZxcnVvcGRYVUNkd3JJd3BURG55T3NfZEc0TnhqWE1fbDNHdFV0a0ZrcjVZUHVpdmlGeVUyd0FNeWxwQnlfMUdYbTNaUFgtd19yOGdkT2JjcTNXRVlLTXdseUVoR0F5UzFrR0hNd1FZbWttN2VGaURydklrdm4xU1ZHTG16LUx6SUxiSEFV?oc=5"
         }
       ],
-      "report_count": 1
+      "report_count": 2
     },
     {
-      "key": "hk|ab55e88c5244|香港仔",
-      "id": "ab55e88c5244",
+      "key": "hk|a8174b9c6e36|香港仔",
+      "id": "a8174b9c6e36",
       "type": "sighting",
       "scope": "hk",
       "mall_id": null,
@@ -874,34 +870,26 @@
       "lng": 114.155,
       "matched_keyword": "香港仔",
       "located_via": "title",
-      "title": "香港仔商場有老鼠 當眾行走零懼色 網民慨嘆：越嚟越污糟",
-      "summary": "香港仔商場有老鼠 當眾行走零懼色 網民慨嘆：越嚟越污糟",
-      "date": "2026-11-19T16:04:36+00:00",
-      "media": "香港01",
-      "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxOVEZybVpfVTZRdDBLV0VfcG0tdHpRVDN2UGhLUllhMmJhbG40SVFlLW10NmhkQnhUMDJfM0NFUTE4c2R4MzFQbTFfUlJ6VnhJTzlTUGIyMkplOExzMXByaXhuYkkxV0xuZkNuZGZQT1FRd3l1YWhMWTA2NkhjYnBIaU03OVZMcE8tZGttNzNlakVXWFVyMVFLV0hTMDRQR25uMTNtZWJ4Z2RYVVlWazd4MG1MTUR0MGZUbTRhVmRPZng2cW1HaktublR4VG1ZWGltSEx4bEwxZTFiMnZmWmZHX09lcnlRUGp5U3U4ZXJQLUROT3IzVWJXcUlwUDF3UzAyVEhNZFh6VGFoUDc2SllPVV9yWFF0ekhQMUZCeVBKMWtIZHFGMUVWZTg3X2JJQ3kzOUlGTHllU2E4ZGx6eDAzRDFZWElPZWppdERTQVhXYWlxbmQyclNRTExhWGp4azh5X1hRSkhXd0VzckFpY1ZWdEpJWkV6Y3YwbUcyaGp6azFfZw?oc=5",
+      "title": "香港仔巨鼠逛商場 網民：愈嚟愈污糟",
+      "summary": "香港仔巨鼠逛商場 網民：愈嚟愈污糟",
+      "date": "2026-11-20T08:00:00+00:00",
+      "media": "on.cc東網",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZEZjUzNpVXVUTHdta1RHMm1kWDNZbXp3VW93RF9wQkhuMVp4TG5IUEwtZHJ2VUpOS0N1SlhHMXV3djdlc2lHWE1ILVVvM2xhbzB6d1lLQlY5Nk5LWE5nR1pRYzB4bXZKLVRvVkNDbjgtaGhsYV9GMlROeGsyZHJHLWp0akJqbV9QOHQw?oc=5",
       "sources": [
         {
-          "media": "香港01",
-          "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxOVEZybVpfVTZRdDBLV0VfcG0tdHpRVDN2UGhLUllhMmJhbG40SVFlLW10NmhkQnhUMDJfM0NFUTE4c2R4MzFQbTFfUlJ6VnhJTzlTUGIyMkplOExzMXByaXhuYkkxV0xuZkNuZGZQT1FRd3l1YWhMWTA2NkhjYnBIaU03OVZMcE8tZGttNzNlakVXWFVyMVFLV0hTMDRQR25uMTNtZWJ4Z2RYVVlWazd4MG1MTUR0MGZUbTRhVmRPZng2cW1HaktublR4VG1ZWGltSEx4bEwxZTFiMnZmWmZHX09lcnlRUGp5U3U4ZXJQLUROT3IzVWJXcUlwUDF3UzAyVEhNZFh6VGFoUDc2SllPVV9yWFF0ekhQMUZCeVBKMWtIZHFGMUVWZTg3X2JJQ3kzOUlGTHllU2E4ZGx6eDAzRDFZWElPZWppdERTQVhXYWlxbmQyclNRTExhWGp4azh5X1hRSkhXd0VzckFpY1ZWdEpJWkV6Y3YwbUcyaGp6azFfZw?oc=5"
-        },
-        {
-          "media": "am730",
-          "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOQXNKNld6bWNkMURBeEdpczAxV3h2MFRjTzBrWVpJVTJ0UTJSeV9weEsyV0JRbkI0TGIzZXIwSkQ3N1lkTzVnM3BHV3BRSWpyUUYxaFM4Tm9XQ2xncXV0VkY5a0dVcHM1MmdjamFuOG5tbC1kdXdZdm81cnJzcTNmT2pZZl9zcVFrdFMwdDRJTFlZVHdVQkxhT2JOQV9tTmNvbUpFMnhYUFJRTExBT2FVR0RsaTcxZVc4YklyRGpEOGpiN1dfUzNDMUY2WFZaYzczWVZhT2lSOEx2azJvZXF0ckpqSlo4b1R1Tlplczg3c0ZTbDFXOU1rYWw3OF9wTE5UX2djWGhsNVpMMzNIQXVjd2NHNm5PWjdUYlpEdEN3eXQ3aEFrZXNzdWJiOHdORUZH?oc=5"
-        },
-        {
-          "media": "AM730",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xR25paTZKeUNpVUxtSE1faTdRNzlwQzFFcl84ZXFxc1gxa25GTnVCd3paWjZOOGdjcEFfYUduWnF1UUpyRVNkRFl3OXNXSmxQNkE?oc=5"
+          "media": "on.cc東網",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZEZjUzNpVXVUTHdta1RHMm1kWDNZbXp3VW93RF9wQkhuMVp4TG5IUEwtZHJ2VUpOS0N1SlhHMXV3djdlc2lHWE1ILVVvM2xhbzB6d1lLQlY5Nk5LWE5nR1pRYzB4bXZKLVRvVkNDbjgtaGhsYV9GMlROeGsyZHJHLWp0akJqbV9QOHQw?oc=5"
         },
         {
           "media": "東方日報",
           "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxORzFGTmdFTVN2aHhBMnZaMkVtcEp5NmxwNHBXOXpSNkMtd1hGbkV4SWNETHJEeUxtMXN4VHotOWItUHRMWGJwanZjV0dTRTNJYnV3LXpIQng4UmoxR2VXUWlITUp3M24xbjBCUFpxRXZ2UVFiamlMMXVUbWxBSWVZLTdWOGE0ZUJmaTFoMTA2ZWFzR1Nwb3JpSV93Y3FKSVplSjNrWFBTWk9Uc3dXdEcwQ2k3cFMyTmxoNjk3NmNVUWZ5S2ExU3RpS05nNUlac0Y4RzRvTFFQMTZHUVRkZlM2aS1kbHdGRm4wanVIYXpYUjhLaEpuRzlXY2o4bmd6M3Y2R1BqVEJYRVptOTJtS1pybVF6cnFwV0dZQUVfQ083OUUwcURtcV8wVXlRQXpZZWpzTkZaMnVwQ1MzZXNFZnQ1SWtmcmxSYTNWN1NvM0dR?oc=5"
         },
         {
-          "media": "on.cc東網",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZEZjUzNpVXVUTHdta1RHMm1kWDNZbXp3VW93RF9wQkhuMVp4TG5IUEwtZHJ2VUpOS0N1SlhHMXV3djdlc2lHWE1ILVVvM2xhbzB6d1lLQlY5Nk5LWE5nR1pRYzB4bXZKLVRvVkNDbjgtaGhsYV9GMlROeGsyZHJHLWp0akJqbV9QOHQw?oc=5"
+          "media": "香港01",
+          "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxOVEZybVpfVTZRdDBLV0VfcG0tdHpRVDN2UGhLUllhMmJhbG40SVFlLW10NmhkQnhUMDJfM0NFUTE4c2R4MzFQbTFfUlJ6VnhJTzlTUGIyMkplOExzMXByaXhuYkkxV0xuZkNuZGZQT1FRd3l1YWhMWTA2NkhjYnBIaU03OVZMcE8tZGttNzNlakVXWFVyMVFLV0hTMDRQR25uMTNtZWJ4Z2RYVVlWazd4MG1MTUR0MGZUbTRhVmRPZng2cW1HaktublR4VG1ZWGltSEx4bEwxZTFiMnZmWmZHX09lcnlRUGp5U3U4ZXJQLUROT3IzVWJXcUlwUDF3UzAyVEhNZFh6VGFoUDc2SllPVV9yWFF0ekhQMUZCeVBKMWtIZHFGMUVWZTg3X2JJQ3kzOUlGTHllU2E4ZGx6eDAzRDFZWElPZWppdERTQVhXYWlxbmQyclNRTExhWGp4azh5X1hRSkhXd0VzckFpY1ZWdEpJWkV6Y3YwbUcyaGp6azFfZw?oc=5"
         }
       ],
-      "report_count": 2
+      "report_count": 3
     },
     {
       "key": "e61c10efb8c6|olympian-city-1",

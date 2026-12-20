@@ -1,31 +1,7 @@
 {
-  "generated": "2026-12-20T04:57:08.702818+00:00",
-  "count": 125,
+  "generated": "2026-12-20T07:18:12.392927+00:00",
+  "count": 126,
   "items": [
-    {
-      "id": "a1abbb2dd567",
-      "title": "天氣寒冷市民應注意健康",
-      "summary": "衞生署今日（十二月十九日）表示，由於天氣寒冷，市民特別是重點人群包括長者、長期病患者、戶外工作人士、孕婦、嬰幼兒和兒童應採取適當措施，保障健康。 長者和長期病患者 ———————— 一般而言，長者皮下脂肪較少，加上體…",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "技術及藥劑",
-        "政府政策及執法"
-      ],
-      "priority": "中",
-      "priority_reason": "警告、提醒、清潔",
-      "districts": [],
-      "first_seen": "2026-12-19T03:54:16+00:00",
-      "tier": "official",
-      "sources": [
-        {
-          "title": "天氣寒冷市民應注意健康",
-          "url": "https://www.info.gov.hk/gia/general/202612/19/P2026121900289.htm",
-          "media": "政府新聞公報 RSS",
-          "published": "2026-12-19T03:54:16+00:00",
-          "tier": "official"
-        }
-      ]
-    },
     {
       "id": "98b5ec108e8d",
       "title": "【Emily】食環滅鼠隊誓師 袁旭健勉「追根究底」 - 20261219 - 港聞",
@@ -1260,30 +1236,6 @@
       ]
     },
     {
-      "id": "33616a23d0a0",
-      "title": "天氣轉冷市民應注意健康",
-      "summary": "衞生署今日（十二月九日）表示，由於本港氣溫將顯著下降，市民特別是重點人群包括長者、長期病患者、戶外工作人士、孕婦、嬰幼兒和兒童應採取適當措施，保障健康。 長者和長期病患者 ———————— 一般而言，長者皮下脂肪較少…",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "技術及藥劑",
-        "政府政策及執法"
-      ],
-      "priority": "中",
-      "priority_reason": "警告、提醒、清潔",
-      "districts": [],
-      "first_seen": "2026-12-09T04:45:00+00:00",
-      "tier": "official",
-      "sources": [
-        {
-          "title": "天氣轉冷市民應注意健康",
-          "url": "https://www.info.gov.hk/gia/general/202612/09/P2026120900360.htm",
-          "media": "政府新聞公報 RSS",
-          "published": "2026-12-09T04:45:00+00:00",
-          "tier": "official"
-        }
-      ]
-    },
-    {
       "id": "f7947964ae7e",
       "title": "旺角鬧市小老鼠出沒 爬渠蓋徘徊 兩女途人一微笑一驚訝｜有片",
       "summary": "旺角鬧市小老鼠出沒 爬渠蓋徘徊 兩女途人一微笑一驚訝｜有片",
@@ -1808,30 +1760,6 @@
           "media": "on.cc東網",
           "published": "2026-11-30T08:00:00+00:00",
           "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "b86d50157818",
-      "title": "食安中心公布十月份食物安全報告",
-      "summary": "食物環境衞生署食物安全中心（中心）今日（十一月三十日）公布上月食物安全報告，結果顯示在約六千三百個檢測的食物樣本中（包括網購食品），除較早前公布的十三個樣本外，其餘樣本全部通過檢測，整體合格率為百分之九十九點八。 中…",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "技術及藥劑",
-        "政府政策及執法"
-      ],
-      "priority": "中",
-      "priority_reason": "提醒",
-      "districts": [],
-      "first_seen": "2026-11-30T07:00:00+00:00",
-      "tier": "official",
-      "sources": [
-        {
-          "title": "食安中心公布十月份食物安全報告",
-          "url": "https://www.info.gov.hk/gia/general/202611/30/P2026112700513.htm",
-          "media": "政府新聞公報 RSS",
-          "published": "2026-11-30T07:00:00+00:00",
-          "tier": "official"
         }
       ]
     },
@@ -3010,6 +2938,31 @@
       ]
     },
     {
+      "id": "ab55e88c5244",
+      "title": "香港仔商場有老鼠 當眾行走零懼色 網民慨嘆：越嚟越污糟",
+      "summary": "香港仔商場有老鼠 當眾行走零懼色 網民慨嘆：越嚟越污糟",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "高",
+      "priority_reason": "商場",
+      "districts": [
+        "南區"
+      ],
+      "first_seen": "2026-11-23T08:00:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "香港仔商場有老鼠 當眾行走零懼色 網民慨嘆：越嚟越污糟",
+          "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxOVEZybVpfVTZRdDBLV0VfcG0tdHpRVDN2UGhLUllhMmJhbG40SVFlLW10NmhkQnhUMDJfM0NFUTE4c2R4MzFQbTFfUlJ6VnhJTzlTUGIyMkplOExzMXByaXhuYkkxV0xuZkNuZGZQT1FRd3l1YWhMWTA2NkhjYnBIaU03OVZMcE8tZGttNzNlakVXWFVyMVFLV0hTMDRQR25uMTNtZWJ4Z2RYVVlWazd4MG1MTUR0MGZUbTRhVmRPZng2cW1HaktublR4VG1ZWGltSEx4bEwxZTFiMnZmWmZHX09lcnlRUGp5U3U4ZXJQLUROT3IzVWJXcUlwUDF3UzAyVEhNZFh6VGFoUDc2SllPVV9yWFF0ekhQMUZCeVBKMWtIZHFGMUVWZTg3X2JJQ3kzOUlGTHllU2E4ZGx6eDAzRDFZWElPZWppdERTQVhXYWlxbmQyclNRTExhWGp4azh5X1hRSkhXd0VzckFpY1ZWdEpJWkV6Y3YwbUcyaGp6azFfZw?oc=5",
+          "media": "香港01",
+          "published": "2026-11-23T08:00:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
       "id": "a7bf1f4720aa",
       "title": "橘貓潛伏民居5個月無人知 偷吃貓糧用貓砂盆 屋主誤當是大老鼠",
       "summary": "橘貓潛伏民居5個月無人知 偷吃貓糧用貓砂盆 屋主誤當是大老鼠",
@@ -3510,6 +3463,81 @@
           "title": "港鐵尖沙咀站扶手電梯旁發現老鼠 網民關注車站衛生情況",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNko5M2VwV2Q3SkZLeDZKNE9OZEdtQjlpa3I2YVZHWkR6ZzJzckVvYWVaR0VpV0htT3oyM29ZWjJiWG1zMzliUl9pS0diR0hTRGJaNWtJdHE1R0R1amdacXhmQ0p6TjlKaVdTOVpHMlJpSTZuZmUzRnZJUW5VU2pfT1BiN3hzcjNHMkhYQkg0UkVZWVpw?oc=5",
           "media": "星島日報美國版",
+          "published": "2026-11-20T08:00:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "a8174b9c6e36",
+      "title": "香港仔巨鼠逛商場 網民：愈嚟愈污糟",
+      "summary": "香港仔巨鼠逛商場 網民：愈嚟愈污糟",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [
+        "南區"
+      ],
+      "first_seen": "2026-11-20T08:00:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "香港仔巨鼠逛商場 網民：愈嚟愈污糟",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZEZjUzNpVXVUTHdta1RHMm1kWDNZbXp3VW93RF9wQkhuMVp4TG5IUEwtZHJ2VUpOS0N1SlhHMXV3djdlc2lHWE1ILVVvM2xhbzB6d1lLQlY5Nk5LWE5nR1pRYzB4bXZKLVRvVkNDbjgtaGhsYV9GMlROeGsyZHJHLWp0akJqbV9QOHQw?oc=5",
+          "media": "on.cc東網",
+          "published": "2026-11-20T08:00:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "3ff1b293302a",
+      "title": "鼠患丨食環署:精準打擊文化中心鼠穴 捕逾百隻老鼠",
+      "summary": "鼠患丨食環署:精準打擊文化中心鼠穴 捕逾百隻老鼠",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患",
+        "政府政策及執法"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-11-20T08:00:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "鼠患丨食環署:精準打擊文化中心鼠穴 捕逾百隻老鼠",
+          "url": "https://news.google.com/rss/articles/CBMiowRBVV95cUxNOV9LVWxtOTVpaTB1dkhodGw5Y0xXNk1YZjlTaU1Bc0J2LVVacl9EZDJvSjhJLU1IYVFQa1NqcVdxeF93eDhFemxvbHA4VXhLckZ6SjBmbHVkbU9kREhES2hEZW94R3Z4NC1PbUtSa1pBWTNnZ2VrOE4zeGVRSmQyTmdnOThmb3dKcG9RS0xwQUxHRG9kU01UUXdGTmF5RGRXRVpwY3hTLXJhSU41aFZ0TDZfa0dNYTZjZU1HendvQXBHbTh2WHR1SHNob3BMcUJVZG9KMFpOaExlYTBDVVhDU2Z5emNjUEpaWFBZallpU1BWLTRZcmJRYUtNbXhJOXpvSGVUOUp4akN0UHNxM3F3VGxQeHlJVFlJc2dmUmREbFYxeXpldWp0c0kwRm9YMllFWXFMcGlMOXFxRkNtN3U4bXJ1QXAwRUpDbERYWVVGQTdlQnVaSGxoR0MwSzJNamdEQURidGw4REcybGJ6SDJGOXlWRHpObU9XV1hBdDNsaTJLTDEwdHpENGlncVhMbXVwem55OEQ3MFY3S3lMMTZxcnVvcGRYVUNkd3JJd3BURG55T3NfZEc0TnhqWE1fbDNHdFV0a0ZrcjVZUHVpdmlGeVUyd0FNeWxwQnlfMUdYbTNaUFgtd19yOGdkT2JjcTNXRVlLTXdseUVoR0F5UzFrR0hNd1FZbWttN2VGaURydklrdm4xU1ZHTG16LUx6SUxiSEFV?oc=5",
+          "media": "信報網站",
+          "published": "2026-11-20T08:00:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "0a1dc2439536",
+      "title": "食環署追擊尖沙咀文化中心一帶鼠穴 初步點算捕獲逾百隻老鼠",
+      "summary": "食環署追擊尖沙咀文化中心一帶鼠穴 初步點算捕獲逾百隻老鼠",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患",
+        "政府政策及執法"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [
+        "油尖旺"
+      ],
+      "first_seen": "2026-11-20T08:00:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "食環署追擊尖沙咀文化中心一帶鼠穴 初步點算捕獲逾百隻老鼠",
+          "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQYjNlVG5Qc2VsS0hFWTR1VHVVckdMQXlXTFYxOTlRVHZJYzdzVDhIM3RsQkVPUVVtV1dtbHVPMjdpSDRHeWNjcXlBOUxDVVE2T1JNWnVBZ0N1UDZnQ2hmaGlVTmUzM1BGVDFSOFV3SzBXZXlGYjRlNkVieE9yRnZZYjNPMXlNZk5pWW5QNTgyd0dUb3JoSDJGQjlsbERwUEhPWGF0TDFSd2RlLS1WUGFvazFIMllCSTNoeHllVm0zSUF2eEtLVy1mNl9RTVJyRFU1ZGVzc0Z1VE9aLU9sd25wYnlkUm02YkVFd0hISTBlWmQzRW1FU3prb0xaZHBVVDZaUU41U19uNXlnbm9aVF9zUjRpcEdNMVhyMEpfV2RtaVVnRmpYZkJWZHYxNlZVbkMyM0xWemtlc25sdkJCS2pEUWluV0Q4S1JrQWlEaFBhMjRlQWRpZmJZWDNkd2JROFBoeDA3dHp6QzluRVFRZk9SYUNxdXdsYktQUmdIOF9uY3U?oc=5",
+          "media": "i-CABLE",
           "published": "2026-11-20T08:00:00+00:00",
           "tier": "media"
         }
