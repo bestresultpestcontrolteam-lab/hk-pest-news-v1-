@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T23:00:07.693862+00:00",
+  "generated": "2026-12-20T04:57:08.702818+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -72,13 +72,13 @@
   ],
   "count": 29,
   "hk_stats": {
-    "rat_items": 65,
-    "located_title": 31,
+    "rat_items": 62,
+    "located_title": 29,
     "located_body": 0,
     "body_tried": 0,
     "body_ok": 0,
     "unlocated": 29,
-    "non_hk": 5
+    "non_hk": 4
   },
   "body_checked": [
     "0f259d8db1c5",
@@ -201,6 +201,10 @@
         {
           "media": "AM730",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IVTBRbTBHYVVqV2ZxV1BFZWI2N01tdnJkTmxKUzZoN25XTERtWGkwMkw5SWs0dmRqY3dZMS1DbmtaMkxSZmxLbV9tSXpYWFZrcVE?oc=5"
+        },
+        {
+          "media": "星島頭條",
+          "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNTUdmUHY1SVQ3SzFzVmV3SGp1WVl5SUhtZ1FEYXFaTldaQkVDTlotejJMSUhNaHFmXzJEejlXT0d3TzBiTHgyMnB4RUk0d2xRNEpRUVpfMVFyZW96bW5FZ2dlNS10WHVLZ21KMTdmZHNkLTRvSmUwODVIUEpvQ0lDbllxLURiMzF4dVFaNzh2b2FUdGxNTVY1cmlhRlRlaGNVVWN4MlpGemZzVi1kSG9NS1pxVG1kTlJ0c2tMRnJGUVd3SFJ6UDNsQU5kTjczMGN0c1BCazEwQjVlRVVjbUZNUFJURGF6ZFF5Y3d0MVBlaUdYTGJlUVpKVkZhUlZpVGkyYVpSdFpIcnVVcFRrd3AxQmFXWGotdWMzRDc4ZFpsSEdpSUxZakpQal83ZGRWWVlTQnh1Q3hUUEhjRl9uQ29QYURqeWRhTU85ZWxZZzRxVmJUMXRTcHdOMF9nSHlQT05PS2xMd281ZmZJNWNlZHUwTTdncGVJTzh2ZHN1em13UG5neTg4ODB4SnVqeXhMblVwY0s5OU9KLTFJZmF2OFVSQ3FIWW9FVVVXLXFkZkFkczRIaExfMmhndjZuUkhtdm8xUnhIU0FYVGM?oc=5"
         }
       ],
       "report_count": 5
@@ -856,7 +860,7 @@
           "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxPRWlYTEM5TUJDM1dMR3hDb2J4Z2lLQU4zWURmRUJ4UFY5QVRETF95elY0QUZrRmIyQ2tDbTM3V2JXWTdrVllGQjk4TlRXQl81d0ZhMTFoQzZnUUp5SDQ2RVJqOVJ5Zm5ZaHFXS2pUdVEyMEhPSlp6RXVncEVpSk44WVpKUktMMkU1RW9UbU1INzNOcjBqZm1lODRUaEl4VU82T2s0ZkVTdFY1cTcwTFozU0Rsekg4amE3bmsxbHQwN3AxQkVaOG9NMzNYSjlZNDFfcGY5SEpydjF4MVZlQUFaaDhvR0oxZEFubzA4SmhidTVCbzJoNUpYOXQ2RGp5bjdYd3MzQUZVNkRLdzJfSmszMnRWR0JwSEZrd2RSSm9yN2V0RGtuTWFNQ3NoSXVBbWVHdnVfLWZwV2N2MllYckg0aW85R1lGNl94YnZERGx5Sk1jYlk0cFJKZ2ZMaEVkbFk1X2FZMHdDRVY3VFBzSDJCUHhRdHlKRHpOTmxfNEZsOUVtUE1nLWx2MnE2Vk5OR1RyN0NLMTkxT3lhRVpkckF5V2R6a0JiZXFBX3pRTFhYWTIyNFIt?oc=5"
         }
       ],
-      "report_count": 2
+      "report_count": 1
     },
     {
       "key": "hk|ab55e88c5244|香港仔",
@@ -897,7 +901,7 @@
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZEZjUzNpVXVUTHdta1RHMm1kWDNZbXp3VW93RF9wQkhuMVp4TG5IUEwtZHJ2VUpOS0N1SlhHMXV3djdlc2lHWE1ILVVvM2xhbzB6d1lLQlY5Nk5LWE5nR1pRYzB4bXZKLVRvVkNDbjgtaGhsYV9GMlROeGsyZHJHLWp0akJqbV9QOHQw?oc=5"
         }
       ],
-      "report_count": 3
+      "report_count": 2
     },
     {
       "key": "e61c10efb8c6|olympian-city-1",

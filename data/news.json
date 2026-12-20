@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T23:00:07.693862+00:00",
-  "count": 129,
+  "generated": "2026-12-20T04:57:08.702818+00:00",
+  "count": 125,
   "items": [
     {
       "id": "a1abbb2dd567",
@@ -305,7 +305,7 @@
     {
       "id": "8e0ee0e058c4",
       "title": "九龍城廣場附近 群鼠出沒嚇煞人",
-      "summary": "九龍城廣場附近 群鼠出沒嚇煞人（共 6 個來源報道）",
+      "summary": "九龍城廣場附近 群鼠出沒嚇煞人（共 7 個來源報道）",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -358,6 +358,13 @@
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNU2ZpaDllU2kwMFVqQUtneHdzaUxENEdERXRTMGQxNnUxVDdpX200UzgxYmcxZEZqVjhnek9YUXZOajBMcUI2ME1wWjR6M3ZOOHlCSWpUOWFubDkzS005aDU3ajZ4eEVvaXg4MkszenpkRDJxTk51MGw3WjZUMWQyZWpwemZSMGgwYmZzTXRCNXFFTTlKOE9BU1FfcXhiX2VpVGszclgzVlNqbEpRWld6QWVuaThmOV9KVDF6YWc5RHppR1JPX0RnQlpJd0FJTDZvVEgwUXBHYUdWeGpfaHBvRG1Hbw?oc=5",
           "media": "on.cc東網",
           "published": "2026-12-16T08:00:00+00:00",
+          "tier": "media"
+        },
+        {
+          "title": "九龍城廣場附近驚現鼠群 巨鼠爬垃圾袋通風口出入 事主：旁若無人｜有片",
+          "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNTUdmUHY1SVQ3SzFzVmV3SGp1WVl5SUhtZ1FEYXFaTldaQkVDTlotejJMSUhNaHFmXzJEejlXT0d3TzBiTHgyMnB4RUk0d2xRNEpRUVpfMVFyZW96bW5FZ2dlNS10WHVLZ21KMTdmZHNkLTRvSmUwODVIUEpvQ0lDbllxLURiMzF4dVFaNzh2b2FUdGxNTVY1cmlhRlRlaGNVVWN4MlpGemZzVi1kSG9NS1pxVG1kTlJ0c2tMRnJGUVd3SFJ6UDNsQU5kTjczMGN0c1BCazEwQjVlRVVjbUZNUFJURGF6ZFF5Y3d0MVBlaUdYTGJlUVpKVkZhUlZpVGkyYVpSdFpIcnVVcFRrd3AxQmFXWGotdWMzRDc4ZFpsSEdpSUxZakpQal83ZGRWWVlTQnh1Q3hUUEhjRl9uQ29QYURqeWRhTU85ZWxZZzRxVmJUMXRTcHdOMF9nSHlQT05PS2xMd281ZmZJNWNlZHUwTTdncGVJTzh2ZHN1em13UG5neTg4ODB4SnVqeXhMblVwY0s5OU9KLTFJZmF2OFVSQ3FIWW9FVVVXLXFkZkFkczRIaExfMmhndjZuUkhtdm8xUnhIU0FYVGM?oc=5",
+          "media": "星島頭條",
+          "published": "2026-12-15T21:54:09+00:00",
           "tier": "media"
         }
       ]
@@ -3503,137 +3510,6 @@
           "title": "港鐵尖沙咀站扶手電梯旁發現老鼠 網民關注車站衛生情況",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNko5M2VwV2Q3SkZLeDZKNE9OZEdtQjlpa3I2YVZHWkR6ZzJzckVvYWVaR0VpV0htT3oyM29ZWjJiWG1zMzliUl9pS0diR0hTRGJaNWtJdHE1R0R1amdacXhmQ0p6TjlKaVdTOVpHMlJpSTZuZmUzRnZJUW5VU2pfT1BiN3hzcjNHMkhYQkg0UkVZWVpw?oc=5",
           "media": "星島日報美國版",
-          "published": "2026-11-20T08:00:00+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "a93d5703f864",
-      "title": "甘肅「死城」爆紅！全城僅5架的士連老鼠都冇 網民讚：適合躺平",
-      "summary": "甘肅「死城」爆紅！全城僅5架的士連老鼠都冇 網民讚：適合躺平",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [],
-      "first_seen": "2026-11-20T03:18:39+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "甘肅「死城」爆紅！全城僅5架的士連老鼠都冇 網民讚：適合躺平",
-          "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxOOTFJWVAxVHlzT2JyNTFnekRsZklJY0hzVUxtb0NrU2M0bU9pWmZRalJTdzZBYVgwek52cXhqMGtUVDVSV0VJYm9RWllDWWRMa19aSGEzeDlOYVBqUHcza3JrQUFsSXhLN3RfWkZnNmtwT3lZWkV3OWxBSFloeGxXM2U5QzlBa09CS3U0ZXpnSHBOOTAxUDB4MkZYeFNVT3dRMERsM19aMXkxYWRLYzdscHYwT1d2M0ZFTGxIWlNsRXF5TGNzV3FFUGtqbl9XeXFjRGM1Q01uX1d4Y3RLU1pfMWd6VmtSVWxNZ09jYk9rOWJsZmNrTHo5TWl6ZjZ0X2h6eDBxQWstRjlOTkNGV0pJT3Q5aE1lb0lNZjNwYUZxMF9yaFcwVVZUSE8yeXZWV0NqR3RGbl9weFRzOXdCR09hV0l6WTdKWTBGTl92TTlBdmJUSENjY2w3OW93eU41SGxXMkxBVWxNejVGN2JjS0tqeUJJQnByNUdNLWJZSktEWFVPWGdRVUdpajk4cDNjNVg0NVVObXk1SElMNUJsZnc?oc=5",
-          "media": "香港01",
-          "published": "2026-11-20T03:18:39+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "a1abbb2dd567",
-      "title": "天氣寒冷市民應注意健康",
-      "summary": "衞生署衞生防護中心（中心）今日（十一月二十日）表示，由於天氣寒冷，市民特別是重點人群包括長者、長期病患者、戶外工作人士、孕婦、嬰幼兒和兒童應採取適當措施，保障健康。 長者和長期病患者 ———————— 中心發言人表示…",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "技術及藥劑",
-        "政府政策及執法"
-      ],
-      "priority": "中",
-      "priority_reason": "警告、提醒、清潔",
-      "districts": [],
-      "first_seen": "2026-11-20T03:18:06+00:00",
-      "tier": "official",
-      "sources": [
-        {
-          "title": "天氣寒冷市民應注意健康",
-          "url": "https://www.info.gov.hk/gia/general/202611/20/P2026112000316.htm",
-          "media": "政府新聞公報 RSS",
-          "published": "2026-11-20T03:18:06+00:00",
-          "tier": "official"
-        }
-      ]
-    },
-    {
-      "id": "3ff1b293302a",
-      "title": "鼠患丨食環署:精準打擊文化中心鼠穴 捕逾百隻老鼠",
-      "summary": "鼠患丨食環署:精準打擊文化中心鼠穴 捕逾百隻老鼠（共 3 個來源報道）",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患",
-        "政府政策及執法"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [],
-      "first_seen": "2026-11-20T03:17:55+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "鼠患丨食環署:精準打擊文化中心鼠穴 捕逾百隻老鼠",
-          "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNMWN1bC1JU3pWRTRFSGxNSjlFOXVNZVBIZThBaFN6LTRlMkFKM3BjY1BoR2N2V0tmaVZtYlRGM2JhempZa2lkRlRYaDdKYUI4WWpoTHBWSVZ0ZXFuVmlLeFJGeFZzaG4tdXZsVXhGT05yem5XVUtEY3oxY0FxbVh2UHJDakUwWHVlb0NrdVE2QTVOdzB3MWUyYlJkN1BzMGdiSF9fNmd1akN1ZldzOXBxNGh3QTItYXJXWHcyWXg3OFBWeTZYcW5qWm0xTDlGSWw5X25kODhKU0FxY2gzQ3FWRy1heFBySldyUG5VZTVCMi1tU25wTFQ4a1RScFV1SDFVQlpGZ1lOWkZBczRBRThzQ0RfNnJ3eGw5Rk80dzdBM1A3ak5IcWc5dGxQbkwtbVJJVmFVOW5ZMUxfY2I3aHBzRFFzTDVHTnFRQ2ZSZFoyLWNsMngwTm9IbnFobWZ2VG9hZGlqbkpKcXBMWHB2?oc=5",
-          "media": "信報網站",
-          "published": "2026-11-20T03:17:55+00:00",
-          "tier": "media"
-        },
-        {
-          "title": "食環署精準打擊鼠患 全港揭282個鼠洞 文化中心檢獲逾百隻老鼠",
-          "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxPRWlYTEM5TUJDM1dMR3hDb2J4Z2lLQU4zWURmRUJ4UFY5QVRETF95elY0QUZrRmIyQ2tDbTM3V2JXWTdrVllGQjk4TlRXQl81d0ZhMTFoQzZnUUp5SDQ2RVJqOVJ5Zm5ZaHFXS2pUdVEyMEhPSlp6RXVncEVpSk44WVpKUktMMkU1RW9UbU1INzNOcjBqZm1lODRUaEl4VU82T2s0ZkVTdFY1cTcwTFozU0Rsekg4amE3bmsxbHQwN3AxQkVaOG9NMzNYSjlZNDFfcGY5SEpydjF4MVZlQUFaaDhvR0oxZEFubzA4SmhidTVCbzJoNUpYOXQ2RGp5bjdYd3MzQUZVNkRLdzJfSmszMnRWR0JwSEZrd2RSSm9yN2V0RGtuTWFNQ3NoSXVBbWVHdnVfLWZwV2N2MllYckg0aW85R1lGNl94YnZERGx5Sk1jYlk0cFJKZ2ZMaEVkbFk1X2FZMHdDRVY3VFBzSDJCUHhRdHlKRHpOTmxfNEZsOUVtUE1nLWx2MnE2Vk5OR1RyN0NLMTkxT3lhRVpkckF5V2R6a0JiZXFBX3pRTFhYWTIyNFIt?oc=5",
-          "media": "香港01",
-          "published": "2026-11-20T15:44:58+00:00",
-          "tier": "media"
-        },
-        {
-          "title": "食環署追擊尖沙咀文化中心一帶鼠穴 初步點算捕獲逾百隻老鼠",
-          "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQYjNlVG5Qc2VsS0hFWTR1VHVVckdMQXlXTFYxOTlRVHZJYzdzVDhIM3RsQkVPUVVtV1dtbHVPMjdpSDRHeWNjcXlBOUxDVVE2T1JNWnVBZ0N1UDZnQ2hmaGlVTmUzM1BGVDFSOFV3SzBXZXlGYjRlNkVieE9yRnZZYjNPMXlNZk5pWW5QNTgyd0dUb3JoSDJGQjlsbERwUEhPWGF0TDFSd2RlLS1WUGFvazFIMllCSTNoeHllVm0zSUF2eEtLVy1mNl9RTVJyRFU1ZGVzc0Z1VE9aLU9sd25wYnlkUm02YkVFd0hISTBlWmQzRW1FU3prb0xaZHBVVDZaUU41U19uNXlnbm9aVF9zUjRpcEdNMVhyMEpfV2RtaVVnRmpYZkJWZHYxNlZVbkMyM0xWemtlc25sdkJCS2pEUWluV0Q4S1JrQWlEaFBhMjRlQWRpZmJZWDNkd2JROFBoeDA3dHp6QzluRVFRZk9SYUNxdXdsYktQUmdIOF9uY3U?oc=5",
-          "media": "i-CABLE",
-          "published": "2026-11-20T02:16:55+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "f0307d1e0e98",
-      "title": "香港仔老鼠逛商場 網民慨嘆：愈嚟愈污糟",
-      "summary": "香港仔老鼠逛商場 網民慨嘆：愈嚟愈污糟（共 4 個來源報道）",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患"
-      ],
-      "priority": "高",
-      "priority_reason": "商場",
-      "districts": [
-        "南區"
-      ],
-      "first_seen": "2026-11-19T23:58:00+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "香港仔老鼠逛商場 網民慨嘆：愈嚟愈污糟",
-          "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOQXNKNld6bWNkMURBeEdpczAxV3h2MFRjTzBrWVpJVTJ0UTJSeV9weEsyV0JRbkI0TGIzZXIwSkQ3N1lkTzVnM3BHV3BRSWpyUUYxaFM4Tm9XQ2xncXV0VkY5a0dVcHM1MmdjamFuOG5tbC1kdXdZdm81cnJzcTNmT2pZZl9zcVFrdFMwdDRJTFlZVHdVQkxhT2JOQV9tTmNvbUpFMnhYUFJRTExBT2FVR0RsaTcxZVc4YklyRGpEOGpiN1dfUzNDMUY2WFZaYzczWVZhT2lSOEx2azJvZXF0ckpqSlo4b1R1Tlplczg3c0ZTbDFXOU1rYWw3OF9wTE5UX2djWGhsNVpMMzNIQXVjd2NHNm5PWjdUYlpEdEN3eXQ3aEFrZXNzdWJiOHdORUZH?oc=5",
-          "media": "am730",
-          "published": "2026-11-19T23:58:00+00:00",
-          "tier": "media"
-        },
-        {
-          "title": "香港仔老鼠逛商場 網民慨嘆：愈嚟愈污糟",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xR25paTZKeUNpVUxtSE1faTdRNzlwQzFFcl84ZXFxc1gxa25GTnVCd3paWjZOOGdjcEFfYUduWnF1UUpyRVNkRFl3OXNXSmxQNkE?oc=5",
-          "media": "AM730",
-          "published": "2026-11-19T23:58:00+00:00",
-          "tier": "media"
-        },
-        {
-          "title": "香港仔商場有老鼠 當眾行走零懼色 網民慨嘆：越嚟越污糟",
-          "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxOVEZybVpfVTZRdDBLV0VfcG0tdHpRVDN2UGhLUllhMmJhbG40SVFlLW10NmhkQnhUMDJfM0NFUTE4c2R4MzFQbTFfUlJ6VnhJTzlTUGIyMkplOExzMXByaXhuYkkxV0xuZkNuZGZQT1FRd3l1YWhMWTA2NkhjYnBIaU03OVZMcE8tZGttNzNlakVXWFVyMVFLV0hTMDRQR25uMTNtZWJ4Z2RYVVlWazd4MG1MTUR0MGZUbTRhVmRPZng2cW1HaktublR4VG1ZWGltSEx4bEwxZTFiMnZmWmZHX09lcnlRUGp5U3U4ZXJQLUROT3IzVWJXcUlwUDF3UzAyVEhNZFh6VGFoUDc2SllPVV9yWFF0ekhQMUZCeVBKMWtIZHFGMUVWZTg3X2JJQ3kzOUlGTHllU2E4ZGx6eDAzRDFZWElPZWppdERTQVhXYWlxbmQyclNRTExhWGp4azh5X1hRSkhXd0VzckFpY1ZWdEpJWkV6Y3YwbUcyaGp6azFfZw?oc=5",
-          "media": "香港01",
-          "published": "2026-11-19T16:04:36+00:00",
-          "tier": "media"
-        },
-        {
-          "title": "香港仔巨鼠逛商場 網民：愈嚟愈污糟",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZEZjUzNpVXVUTHdta1RHMm1kWDNZbXp3VW93RF9wQkhuMVp4TG5IUEwtZHJ2VUpOS0N1SlhHMXV3djdlc2lHWE1ILVVvM2xhbzB6d1lLQlY5Nk5LWE5nR1pRYzB4bXZKLVRvVkNDbjgtaGhsYV9GMlROeGsyZHJHLWp0akJqbV9QOHQw?oc=5",
-          "media": "on.cc東網",
           "published": "2026-11-20T08:00:00+00:00",
           "tier": "media"
         }
