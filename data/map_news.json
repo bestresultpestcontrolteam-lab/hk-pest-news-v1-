@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T01:15:50.066965+00:00",
+  "generated": "2026-12-21T08:51:22.351406+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -70,13 +70,13 @@
       "lng": 114.25161
     }
   ],
-  "count": 32,
+  "count": 33,
   "hk_stats": {
     "rat_items": 60,
-    "located_title": 30,
-    "located_body": 0,
-    "body_tried": 0,
-    "body_ok": 0,
+    "located_title": 29,
+    "located_body": 1,
+    "body_tried": 1,
+    "body_ok": 1,
     "unlocated": 26,
     "non_hk": 4
   },
@@ -126,6 +126,7 @@
     "d694b01ab80d",
     "d7ae3bcceeb4",
     "dc269afa9db6",
+    "e06cf63e9ae9",
     "e3d9f6de0d3e",
     "e920152911a9",
     "ec2906ae737d",
@@ -133,6 +134,31 @@
     "f8274a29e3af"
   ],
   "items": [
+    {
+      "key": "hk|e06cf63e9ae9|元朗區",
+      "id": "e06cf63e9ae9",
+      "type": "sighting",
+      "scope": "hk",
+      "mall_id": null,
+      "mall_name": "元朗區",
+      "location_name": "元朗區",
+      "lat": 22.445,
+      "lng": 114.022,
+      "matched_keyword": "元朗",
+      "located_via": "body",
+      "title": "東張西望｜神秘男深夜餵鴿惹鼠患 街坊每晚窗邊蒐證與餵鴿男對峙",
+      "summary": "東張西望｜神秘男深夜餵鴿惹鼠患 街坊每晚窗邊蒐證與餵鴿男對峙",
+      "date": "2026-12-21T03:30:20+00:00",
+      "media": "香港01",
+      "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNcWRFZEdyYlZ5WnJ4alVIQ0s2MHlFMHJTaGFyYmxsN0NEck1ZYUhUcENBR3pZM1dtb1otUG50TEd2eFdGSlRBQjBBRnEwcEdObmwtOHVab2hjN3BKcVV2R2hCbUhGYnNOWEpVWHV5X3I4NU5XcEk0QjVJNlVjRzhubkU1QXVtcG1GY3VPTmQ3dTFBNHhZYlZRYzNEaFQ3aVJfWHJ4MGNEUzVWd0hsRTJoUTBiYVRjeFh6Vkl3TjRNT1NqRnpVTElRZGM4NGpIOFQ1cUU5bl9sLS1HRll6RzhOVmZYaDAwYUNMR0R0MkxWZFlLQ2t5TmFxR2RjaEl0dnkzUEJhYzRVM08xbWxlZlpHellzU1FsQjhoSFY2a3VMNlo0YjNyX2FLU05Uck1MT0gyd1YzODBrY3ZFdllST0tkTW9jcnpGLS05cXR2ZW90S3BOQXdiNjVsVmhUeXBiZ3R2YUc5RHhtbGJMLUlVLWJpU2JDYTMwbVFtUUpzeUFQc3RtMUpTdXRuY2Q4Yk1rZnpvWlc4MjVndXEteDhuOWJlTmFfZGRCeXQtdTlrdGlXcGV1aTBoV1o3Q3RPSHlQcUtMczJyZVJobnU?oc=5",
+      "sources": [
+        {
+          "media": "香港01",
+          "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNcWRFZEdyYlZ5WnJ4alVIQ0s2MHlFMHJTaGFyYmxsN0NEck1ZYUhUcENBR3pZM1dtb1otUG50TEd2eFdGSlRBQjBBRnEwcEdObmwtOHVab2hjN3BKcVV2R2hCbUhGYnNOWEpVWHV5X3I4NU5XcEk0QjVJNlVjRzhubkU1QXVtcG1GY3VPTmQ3dTFBNHhZYlZRYzNEaFQ3aVJfWHJ4MGNEUzVWd0hsRTJoUTBiYVRjeFh6Vkl3TjRNT1NqRnpVTElRZGM4NGpIOFQ1cUU5bl9sLS1HRll6RzhOVmZYaDAwYUNMR0R0MkxWZFlLQ2t5TmFxR2RjaEl0dnkzUEJhYzRVM08xbWxlZlpHellzU1FsQjhoSFY2a3VMNlo0YjNyX2FLU05Uck1MT0gyd1YzODBrY3ZFdllST0tkTW9jcnpGLS05cXR2ZW90S3BOQXdiNjVsVmhUeXBiZ3R2YUc5RHhtbGJMLUlVLWJpU2JDYTMwbVFtUUpzeUFQc3RtMUpTdXRuY2Q4Yk1rZnpvWlc4MjVndXEteDhuOWJlTmFfZGRCeXQtdTlrdGlXcGV1aTBoV1o3Q3RPSHlQcUtMczJyZVJobnU?oc=5"
+        }
+      ],
+      "report_count": 1
+    },
     {
       "key": "hk|894180a8fa05|大圍",
       "id": "894180a8fa05",
@@ -965,7 +991,7 @@
           "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxOVEZybVpfVTZRdDBLV0VfcG0tdHpRVDN2UGhLUllhMmJhbG40SVFlLW10NmhkQnhUMDJfM0NFUTE4c2R4MzFQbTFfUlJ6VnhJTzlTUGIyMkplOExzMXByaXhuYkkxV0xuZkNuZGZQT1FRd3l1YWhMWTA2NkhjYnBIaU03OVZMcE8tZGttNzNlakVXWFVyMVFLV0hTMDRQR25uMTNtZWJ4Z2RYVVlWazd4MG1MTUR0MGZUbTRhVmRPZng2cW1HaktublR4VG1ZWGltSEx4bEwxZTFiMnZmWmZHX09lcnlRUGp5U3U4ZXJQLUROT3IzVWJXcUlwUDF3UzAyVEhNZFh6VGFoUDc2SllPVV9yWFF0ekhQMUZCeVBKMWtIZHFGMUVWZTg3X2JJQ3kzOUlGTHllU2E4ZGx6eDAzRDFZWElPZWppdERTQVhXYWlxbmQyclNRTExhWGp4azh5X1hRSkhXd0VzckFpY1ZWdEpJWkV6Y3YwbUcyaGp6azFfZw?oc=5"
         }
       ],
-      "report_count": 3
+      "report_count": 2
     },
     {
       "key": "e61c10efb8c6|olympian-city-1",

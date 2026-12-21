@@ -1,5 +1,35 @@
 [
   {
+    "id": "e06cf63e9ae9",
+    "title": "東張西望｜神秘男深夜餵鴿惹鼠患 街坊每晚窗邊蒐證與餵鴿男對峙",
+    "description": "",
+    "first_seen": "2026-12-21T03:30:20+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "東張西望｜神秘男深夜餵鴿惹鼠患 街坊每晚窗邊蒐證與餵鴿男對峙",
+        "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNcWRFZEdyYlZ5WnJ4alVIQ0s2MHlFMHJTaGFyYmxsN0NEck1ZYUhUcENBR3pZM1dtb1otUG50TEd2eFdGSlRBQjBBRnEwcEdObmwtOHVab2hjN3BKcVV2R2hCbUhGYnNOWEpVWHV5X3I4NU5XcEk0QjVJNlVjRzhubkU1QXVtcG1GY3VPTmQ3dTFBNHhZYlZRYzNEaFQ3aVJfWHJ4MGNEUzVWd0hsRTJoUTBiYVRjeFh6Vkl3TjRNT1NqRnpVTElRZGM4NGpIOFQ1cUU5bl9sLS1HRll6RzhOVmZYaDAwYUNMR0R0MkxWZFlLQ2t5TmFxR2RjaEl0dnkzUEJhYzRVM08xbWxlZlpHellzU1FsQjhoSFY2a3VMNlo0YjNyX2FLU05Uck1MT0gyd1YzODBrY3ZFdllST0tkTW9jcnpGLS05cXR2ZW90S3BOQXdiNjVsVmhUeXBiZ3R2YUc5RHhtbGJMLUlVLWJpU2JDYTMwbVFtUUpzeUFQc3RtMUpTdXRuY2Q4Yk1rZnpvWlc4MjVndXEteDhuOWJlTmFfZGRCeXQtdTlrdGlXcGV1aTBoV1o3Q3RPSHlQcUtMczJyZVJobnU?oc=5",
+        "media": "香港01",
+        "published": "2026-12-21T03:30:20+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": null,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "東張西望｜神秘男深夜餵鴿惹鼠患 街坊每晚窗邊蒐證與餵鴿男對峙",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-21T08:51:22.351406+00:00"
+  },
+  {
     "id": "0a4215fa284d",
     "title": "高雄爆「登革熱群聚」！去過苓雅國民市場 案例又增加",
     "description": "",
@@ -328,7 +358,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-21T01:15:50.066965+00:00"
+    "updated": "2026-12-21T08:51:22.351406+00:00"
   },
   {
     "id": "54977ac3c392",
@@ -545,7 +575,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-21T01:15:50.066965+00:00"
+    "updated": "2026-12-21T08:51:22.351406+00:00"
   },
   {
     "id": "af36b2b372b5",
@@ -916,7 +946,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-21T01:15:50.066965+00:00"
+    "updated": "2026-12-21T08:51:22.351406+00:00"
   },
   {
     "id": "2dbceb6ceaa7",
@@ -2293,7 +2323,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-21T01:15:50.066965+00:00"
+    "updated": "2026-12-21T08:51:22.351406+00:00"
   },
   {
     "id": "00b1ce7bbeee",
@@ -2387,7 +2417,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-21T01:15:50.066965+00:00"
+    "updated": "2026-12-21T08:51:22.351406+00:00"
   },
   {
     "id": "0165a10a6a49",
@@ -2980,7 +3010,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-21T01:15:50.066965+00:00"
+    "updated": "2026-12-21T08:51:22.351406+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -3176,7 +3206,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-19T14:08:24.610818+00:00"
+    "updated": "2026-12-21T08:51:22.351406+00:00"
   },
   {
     "id": "2f7460178350",
@@ -4260,37 +4290,5 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-12-17T02:16:19.251865+00:00"
-  },
-  {
-    "id": "32e835001d95",
-    "title": "被指愈滅愈髒 巨鼠逛香港仔商場",
-    "description": "",
-    "first_seen": "2026-11-21T08:00:00+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "被指愈滅愈髒 巨鼠逛香港仔商場",
-        "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxORzFGTmdFTVN2aHhBMnZaMkVtcEp5NmxwNHBXOXpSNkMtd1hGbkV4SWNETHJEeUxtMXN4VHotOWItUHRMWGJwanZjV0dTRTNJYnV3LXpIQng4UmoxR2VXUWlITUp3M24xbjBCUFpxRXZ2UVFiamlMMXVUbWxBSWVZLTdWOGE0ZUJmaTFoMTA2ZWFzR1Nwb3JpSV93Y3FKSVplSjNrWFBTWk9Uc3dXdEcwQ2k3cFMyTmxoNjk3NmNVUWZ5S2ExU3RpS05nNUlac0Y4RzRvTFFQMTZHUVRkZlM2aS1kbHdGRm4wanVIYXpYUjhLaEpuRzlXY2o4bmd6M3Y2R1BqVEJYRVptOTJtS1pybVF6cnFwV0dZQUVfQ083OUUwcURtcV8wVXlRQXpZZWpzTkZaMnVwQ1MzZXNFZnQ1SWtmcmxSYTNWN1NvM0dR?oc=5",
-        "media": "東方日報",
-        "published": "2026-11-21T08:00:00+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 5,
-    "topic": "鼠患",
-    "categories": [
-      "鼠患"
-    ],
-    "districts": [
-      "南區"
-    ],
-    "priority": "低",
-    "priority_reason": "一般資訊",
-    "summary": "被指愈滅愈髒 巨鼠逛香港仔商場",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-12-16T00:41:14.438359+00:00"
   }
 ]

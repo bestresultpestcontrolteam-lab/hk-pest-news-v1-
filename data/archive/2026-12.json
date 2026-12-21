@@ -4136,5 +4136,37 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-12-17T02:16:19.251865+00:00"
+  },
+  {
+    "id": "32e835001d95",
+    "title": "被指愈滅愈髒 巨鼠逛香港仔商場",
+    "description": "",
+    "first_seen": "2026-11-21T08:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "被指愈滅愈髒 巨鼠逛香港仔商場",
+        "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxORzFGTmdFTVN2aHhBMnZaMkVtcEp5NmxwNHBXOXpSNkMtd1hGbkV4SWNETHJEeUxtMXN4VHotOWItUHRMWGJwanZjV0dTRTNJYnV3LXpIQng4UmoxR2VXUWlITUp3M24xbjBCUFpxRXZ2UVFiamlMMXVUbWxBSWVZLTdWOGE0ZUJmaTFoMTA2ZWFzR1Nwb3JpSV93Y3FKSVplSjNrWFBTWk9Uc3dXdEcwQ2k3cFMyTmxoNjk3NmNVUWZ5S2ExU3RpS05nNUlac0Y4RzRvTFFQMTZHUVRkZlM2aS1kbHdGRm4wanVIYXpYUjhLaEpuRzlXY2o4bmd6M3Y2R1BqVEJYRVptOTJtS1pybVF6cnFwV0dZQUVfQ083OUUwcURtcV8wVXlRQXpZZWpzTkZaMnVwQ1MzZXNFZnQ1SWtmcmxSYTNWN1NvM0dR?oc=5",
+        "media": "東方日報",
+        "published": "2026-11-21T08:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 5,
+    "topic": "鼠患",
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [
+      "南區"
+    ],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "被指愈滅愈髒 巨鼠逛香港仔商場",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-16T00:41:14.438359+00:00"
   }
 ]
