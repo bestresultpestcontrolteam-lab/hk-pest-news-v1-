@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-20T21:35:00.812398+00:00",
-  "count": 116,
+  "generated": "2026-12-21T00:51:30.433453+00:00",
+  "count": 119,
   "items": [
     {
       "id": "0a4215fa284d",
@@ -49,6 +49,32 @@
       ]
     },
     {
+      "id": "894180a8fa05",
+      "title": "食環署聯同五部門整治大圍後巷鼠患",
+      "summary": "食環署聯同五部門整治大圍後巷鼠患",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患",
+        "政府政策及執法"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [
+        "沙田"
+      ],
+      "first_seen": "2026-12-20T01:40:05+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "食環署聯同五部門整治大圍後巷鼠患",
+          "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQekFuem52QmJBNUhyWTM4TW5rNTJUdlJVS19MR3NLWHNTS0tQbGZNVXQxb0c1ZzlqN1R0UFc4U1RoZ2ItQnpLSnJyd2x2SmFZZVVBT1FxNWZ0TFNTQ29kMGREV3FDSjdCRXlDZ3FMeEdSWVoyNTJzWXVqOWNTVDB2UFJxai0xdUtoYkxnREpxWHhtWE1SZjI1ODVMdU5jdnAwQUdjV3VwQlFsVmJRVk9FRHU0ZzNIa28xNklaMTdkX1NoN0h3eXk0TDg5SzNIelF5VG40R2JrZUhweEk5YWNqUjlyWDN3aThrdjV6V2d4dVpKYm5VcHlQRGkyYnJ6VTN6YWgxZUhNLVd6UEJ4dzVmVlYyUlhxWjF4YXh3ZmluVkRMUkVwc1E?oc=5",
+          "media": "巴士的報",
+          "published": "2026-12-20T01:40:05+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
       "id": "98b5ec108e8d",
       "title": "【Emily】食環滅鼠隊誓師 袁旭健勉「追根究底」 - 20261219 - 港聞",
       "summary": "【Emily】食環滅鼠隊誓師 袁旭健勉「追根究底」 - 20261219 - 港聞（共 2 個來源報道）",
@@ -81,7 +107,7 @@
     {
       "id": "0e7c90949492",
       "title": "新增一宗外地傳入登革熱個案 病人潛伏期曾到越南",
-      "summary": "新增一宗外地傳入登革熱個案 病人潛伏期曾到越南",
+      "summary": "新增一宗外地傳入登革熱個案 病人潛伏期曾到越南（共 2 個來源報道）",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "蚊患及病媒疾病"
@@ -97,6 +123,13 @@
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jZ0NGUTgwTjdsaU9Oa3l3TnlpeWs1d0RlSEE2M2hTTnA2dGltZThzbHQ2OURPS3BjSGt0TnY0dmdHUlRNbTJEWXMwNzBiTnZBWjJZYmhYTU0wNTRCT2czelNDdDVkRVlxdXBEeTl5VQ?oc=5",
           "media": "香港電台新聞網",
           "published": "2026-12-18T09:46:00+00:00",
+          "tier": "media"
+        },
+        {
+          "title": "新增一宗輸入登革熱 患者潛伏期曾到越南",
+          "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPVGg3X2YzMmVOQlZqSEQxdUhNUWQ4ZWFtclY2VFExN0tOUkdlQy1maGliLVJyUTJnNWI3RmNwRXVFZGRSVzV4VVRrV0ZKUFBFajl2M09GczJ6bVh4UG0yZ1Y0cEppNEE0NHBpMmRGMHNDM0xRWkZPTWMyMGNHY1NFRDhYOEVQaU5IUDdxZUZKOG1pbXJFMEF3V0RwWkgzZzVVZlFTYkVENHJuTW5PNHhYUkVOVUdWWnh2eVBfeXJxUWhuOWFaYWJXVllCN0xLcXpLSVlEQ3NXc3JLWko0Q1Q5MFFfNi13NlFBSy00UjVETENXWnhibThsQlJYSEQ1Sm5kZDhWRzlzYVMxMU5mREZJWXExdzBLbEl5ZHNnd0tHUjFuUTNmTERKRFJXRG1BT3VJaUFaSHhHNFBFS19uT1Rr?oc=5",
+          "media": "巴士的報",
+          "published": "2026-12-18T09:51:51+00:00",
           "tier": "media"
         }
       ]
@@ -1151,6 +1184,30 @@
       ]
     },
     {
+      "id": "22bef33f6531",
+      "title": "衞生署一周接獲兩宗登革熱輸入個案 患者潛伏期曾訪越南",
+      "summary": "衞生署一周接獲兩宗登革熱輸入個案 患者潛伏期曾訪越南",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病",
+        "政府政策及執法"
+      ],
+      "priority": "高",
+      "priority_reason": "登革熱",
+      "districts": [],
+      "first_seen": "2026-12-11T08:00:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "衞生署一周接獲兩宗登革熱輸入個案 患者潛伏期曾訪越南",
+          "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxQR2wzVnU2SU5nUE9BX3ZXWGc3OWdJOGVLbk1saXExQVNSWlVSMXVTb3BRWlhYWUxJM2ROQV9IQVJpYmQ0MUc0MjkzVjRLM3F3eXhjZ3RVNHFYajZYUkRCM2luN0ZtTTd3S3p6X0Z6cjFRbVl3ODdCYzRVellIelh1N2dISWtia082TTRuSDJMeThNQXF1VXpidlZfZ3hhZUF5bTUwUG5qUVZNV3RwOTF5SVlFbmhoenpWa2VPNmkzYzVPZXV3Z00tUHRZcEhOYTM5NXc0SG1qTHRnelVhMFVhNThqQW1uXzlfM0NTa2lCMUlQc3RpN3M4ZGJ5c2NqUXV5WURDdm9WX1pxUkJXSnNVY01UOUFMckhNMjlEVm5YLUg3VVRCQkE4d0F1NkpkNlB5ZGZURU5iU25COUVyVTBkVHBWNk0yWnF4OVdrc1k3TkVoU2o2NVVHZXc4clJ1V2M1cC00STBuZHRWcUcxNThJ?oc=5",
+          "media": "巴士的報",
+          "published": "2026-12-11T08:00:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
       "id": "744ae9b94a38",
       "title": "東莞老鼠「擰開瓶蓋」偷吃零食影片瘋傳 網友笑瘋：該送牠去上學",
       "summary": "東莞老鼠「擰開瓶蓋」偷吃零食影片瘋傳 網友笑瘋：該送牠去上學",
@@ -1376,36 +1433,6 @@
       ]
     },
     {
-      "id": "c806d417a601",
-      "title": "網上熱話｜30歲中三學歷男友慘遭裁員欲轉行做殮房服務員月薪$29K 女友質疑：曱甴都驚點搬屍體？",
-      "summary": "網上熱話｜30歲中三學歷男友慘遭裁員欲轉行做殮房服務員月薪$29K 女友質疑：曱甴都驚點搬屍體？（共 2 個來源報道）",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "蟑螂及室內害蟲"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [],
-      "first_seen": "2026-12-07T07:00:00+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "網上熱話｜30歲中三學歷男友慘遭裁員欲轉行做殮房服務員月薪$29K 女友質疑：曱甴都驚點搬屍體？",
-          "url": "https://news.google.com/rss/articles/CBMiuARBVV95cUxPU0dteXVfb25TWk5uSWVTVnRjelBsM2tSREVWWnRIRHFrNzZBTTVoVnYycTFla0lreUxoVXNhdGtDTThidUFicXl2SUljcC1IaFpfR0FHM2o5eUxnRW9JSlgyMGJ0akJON25sRnk2T2F6MGMxdHYzQnlZa21JNEdiUkliUmxHT2pPSm1oVWw2T1g2UUVGeFAzalNYRFNnZ2NuelhsbmQycXhTUUt0aTJsc3gwTzBqbjZBZWdxT3RzYVlsU1JSZkprR0hwX3huX3A5d2hmeS1MSlN1bXp3c2xCUFpNb1hHMkRxWEZSeHRDeVpYWHVqRjdkdTBHRVFJWjFKWXNSNk4yT0V2MjFndVpFQWx5VGFEWWtnNUU2S1RkYl9pbHMtdi14by1ZS2F6SDNXdUZjb295YTRyTjA3cFZTTmR2YVVtaWlYVjRGUlh6SFNIWjdXS1VRZ0NacUpFMnFGcnRHd3hPV3dFNmtvSnQ2WG8ybGluT3pKY2prb0pybWVlOHZsRy00UnFNWEFsVW9nRW1HWUsxcnQ0eGtFYW9EUTQ0Mml2LXU5TU5Sa2laN0thcDM5MmJNQVR1OWNJbFNFNU9uUjh5QkprNU9YdmpIZEdBQ1RWNmFnVEJndGZLQWFIeDZzcFh1UGV6TzltdEdKUEJwVk5HYTBBZmVoYllXWU5ETnRUUTY2aUE4S2hleFBDTkRiZkpBY1N0cl9HX2VpRHpsSnVkR1dRNWtmZlZnTmtWeFZpNnFN?oc=5",
-          "media": "am730",
-          "published": "2026-12-07T07:00:00+00:00",
-          "tier": "media"
-        },
-        {
-          "title": "網上熱話｜30歲中三學歷男友慘遭裁員欲轉行做殮房服務員月薪$29K 女友質疑：曱甴都驚點搬屍體？",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVZjZmQmVfOEJBaGR2R2hkajVaa2lWc0c1eWhoZzZpUGN2YVdNYXNGbGV1blpGVlVnc1UwY1NCZWJQcmpubThFeTBDSmY1dmFYU1E?oc=5",
-          "media": "AM730",
-          "published": "2026-12-07T07:00:00+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
       "id": "42fa74ee5032",
       "title": "美狠母獨留6童在家被捕 雪櫃遭上鎖不給吃喝 屋內曱甴遍地亂爬",
       "summary": "美狠母獨留6童在家被捕 雪櫃遭上鎖不給吃喝 屋內曱甴遍地亂爬",
@@ -1486,6 +1513,29 @@
           "media": "www.info.gov.hk",
           "published": "2026-12-04T12:08:06+00:00",
           "tier": "official"
+        }
+      ]
+    },
+    {
+      "id": "11eefd9f0671",
+      "title": "CHP Reports Dengue and Chikungunya Cases; Public Urged to Prevent Mosquito Bites",
+      "summary": "CHP Reports Dengue and Chikungunya Cases; Public Urged to Prevent Mosquito Bites",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-04T08:00:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "CHP Reports Dengue and Chikungunya Cases; Public Urged to Prevent Mosquito Bites",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTXNsOEVyUVV5NkV1ejlqRXdveDZXNHFUVFNXNGRJLWg3dXZCMFhpRDRoRzZKOHdUZE1BMFRZSTRBeVRmMklUZmcxLXdIamMySUNMbFBGUUZqTzNDOUpMRGRjNUJieUpvV2QxWlBseWZEQlpVQWVvWEJiMlF6VW1KazVuRUtNTjVhcTBHQ1lwRGlwVDJhb1A2TlBCLUxlNTZ4NjB5Sm5lMkFyNWZ5dTVBTzdUNVZfSWJyaXlWeEc5ejBWOXlmZjlNS3p0MA?oc=5",
+          "media": "巴士的報",
+          "published": "2026-12-04T08:00:00+00:00",
+          "tier": "media"
         }
       ]
     },
@@ -2586,6 +2636,60 @@
       ]
     },
     {
+      "id": "6f172bea17e2",
+      "title": "文化中心廣場現鼠患 康文署同聯同食環署巡查增設鼠籠加強滅鼠",
+      "summary": "文化中心廣場現鼠患 康文署同聯同食環署巡查增設鼠籠加強滅鼠",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患",
+        "政府政策及執法"
+      ],
+      "priority": "高",
+      "priority_reason": "廣場",
+      "districts": [],
+      "first_seen": "2026-11-25T08:00:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "文化中心廣場現鼠患 康文署同聯同食環署巡查增設鼠籠加強滅鼠",
+          "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPZm5qY2VOVEpLdExXZkpoRkFYSnJ0UEcySFdMekhHY204czE2aENIdlIwNXpkOEU2ZDZnSl9MTjh1NTdnVDBNakRHd2RMczZQSUtyNTBJUjE0bmhOWjc3VmJtZmRPcWxyYlR6QXRKRTBFMDV1ek1yY3hPTFpuOFZyUFJZbms0RG5tNlZUc09USXJ3SU9YWkNSMnJJam9vLU1fdkd5WUZmQjJweHBvZUFyUmFpUG9Sa2FhRXJlaThpb2FSWTdCcXJqMGpnRTQ3aGNfV2lfeDlOVXBkYkRHOEVoZ0hWSHA5QTBYeXk4bUVkMU5uNHRNUTBmWUwtcWpsakZ0X1pMNEU4a29Yc2VyNi1uMmx0Y0Y3eGxlWm5kQzFmZElDTEVlOS1tZ3NsVUhORl9ackFmWTRLUGRXWmlwdzNnSHBUdDJpYm9zMnpVZk1sZlVSekhGLUtzdzljTkl3T1cxTExZaVY0cUY3UEVjWEVr?oc=5",
+          "media": "巴士的報",
+          "published": "2026-11-25T08:00:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "a374a7a0cc2d",
+      "title": "謝展寰： 採取策略性滅鼠措施目標年底前鼠患黑點減六成",
+      "summary": "謝展寰： 採取策略性滅鼠措施目標年底前鼠患黑點減六成（共 2 個來源報道）",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-11-25T08:00:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "謝展寰： 採取策略性滅鼠措施目標年底前鼠患黑點減六成",
+          "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNanZGRVNiczdGN2ZhOWhfWlJONnJEWERpb2NjWDIwM2xTTFJKTGFRYVJPekJvV2FxVGg5bGlINU5oS0kyd0RKX3BRd0hzRWtrYktnUVd5Z3poNzdPUklYVVVjcXk5MmZ1a2pSU3lKOUcyVFRRMnY0QjhVaGw3UnJicUMyeXF5SWNWMGZRTjVSRWpmcFhtTnd1MDg0Nmg4V2tKQ1JBaXBUdndqMGVKQy1jYTVISmJqWjZ3MUNvdURLc00zX2NscDRHcUZGam55bm1YZm9PN1FsRTRvNEhNVHl6akJIS0JNN2lXZlpuN2FfcFB2YnZJZFBsNTh4ai1oYmotQS1DTnRBNGE1QlhXM1JORjRCQ0R3dmVISXE4cU9mVG50N2tqcGFNNE5wOEFkREN1dlFJWjFiQ1JoMFBuUnZ2dk5LS29zcDZ1cjgtR0ZGdjN4S3VtMU9XR3Vfcklfck5qNlRZcTFqZ0pDLXVEakFz?oc=5",
+          "media": "巴士的報",
+          "published": "2026-11-25T08:00:00+00:00",
+          "tier": "media"
+        },
+        {
+          "title": "謝展寰稱採取具針對性防治鼠患策略 目標年底前黑點數目減六成",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1RbHdSd1h3dk1TS1pqU01yNXVXdTFtSUw2VGJ3SkRRRTRlcEFVbG9IX2ZUUEhXLW9DdEhsZ0R0OThiMnp2X0NFX1JXazRVR3U2cDNMMk5YN2xGR3hDdVI5R3daamE1MmJhRXBwRHVhUQ?oc=5",
+          "media": "RTHK News",
+          "published": "2026-11-25T05:00:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
       "id": "29b02f49241f",
       "title": "DJ浜崎真緒日本返港疑遇「機艙老鼠」 手錶珠寶等逾15萬元財物不翼而飛- 香港",
       "summary": "DJ浜崎真緒日本返港疑遇「機艙老鼠」 手錶珠寶等逾15萬元財物不翼而飛- 香港",
@@ -2642,29 +2746,6 @@
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5uUFB3aVRKVXZIMktpUVpXMW1jZUdjOTZpck5rZ2ZtNUdkMlVSd0hjb0ZuSVNLQ1d2eThidDVVUzZYdDZpY2JxcmJ2WXpuMEpmbEE?oc=5",
           "media": "AM730",
           "published": "2026-11-25T05:29:27+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "33f4cfd8934b",
-      "title": "謝展寰稱採取具針對性防治鼠患策略 目標年底前黑點數目減六成",
-      "summary": "謝展寰稱採取具針對性防治鼠患策略 目標年底前黑點數目減六成",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患"
-      ],
-      "priority": "中",
-      "priority_reason": "防治",
-      "districts": [],
-      "first_seen": "2026-11-25T05:00:00+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "謝展寰稱採取具針對性防治鼠患策略 目標年底前黑點數目減六成",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1RbHdSd1h3dk1TS1pqU01yNXVXdTFtSUw2VGJ3SkRRRTRlcEFVbG9IX2ZUUEhXLW9DdEhsZ0R0OThiMnp2X0NFX1JXazRVR3U2cDNMMk5YN2xGR3hDdVI5R3daamE1MmJhRXBwRHVhUQ?oc=5",
-          "media": "RTHK News",
-          "published": "2026-11-25T05:00:00+00:00",
           "tier": "media"
         }
       ]
