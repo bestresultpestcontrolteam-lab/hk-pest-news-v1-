@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T08:51:22.351406+00:00",
+  "generated": "2026-12-21T19:48:51.725292+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -72,12 +72,12 @@
   ],
   "count": 33,
   "hk_stats": {
-    "rat_items": 60,
-    "located_title": 29,
-    "located_body": 1,
-    "body_tried": 1,
-    "body_ok": 1,
-    "unlocated": 26,
+    "rat_items": 61,
+    "located_title": 30,
+    "located_body": 0,
+    "body_tried": 0,
+    "body_ok": 0,
+    "unlocated": 27,
     "non_hk": 4
   },
   "body_checked": [
@@ -956,9 +956,13 @@
         {
           "media": "信報網站",
           "url": "https://news.google.com/rss/articles/CBMiowRBVV95cUxNOV9LVWxtOTVpaTB1dkhodGw5Y0xXNk1YZjlTaU1Bc0J2LVVacl9EZDJvSjhJLU1IYVFQa1NqcVdxeF93eDhFemxvbHA4VXhLckZ6SjBmbHVkbU9kREhES2hEZW94R3Z4NC1PbUtSa1pBWTNnZ2VrOE4zeGVRSmQyTmdnOThmb3dKcG9RS0xwQUxHRG9kU01UUXdGTmF5RGRXRVpwY3hTLXJhSU41aFZ0TDZfa0dNYTZjZU1HendvQXBHbTh2WHR1SHNob3BMcUJVZG9KMFpOaExlYTBDVVhDU2Z5emNjUEpaWFBZallpU1BWLTRZcmJRYUtNbXhJOXpvSGVUOUp4akN0UHNxM3F3VGxQeHlJVFlJc2dmUmREbFYxeXpldWp0c0kwRm9YMllFWXFMcGlMOXFxRkNtN3U4bXJ1QXAwRUpDbERYWVVGQTdlQnVaSGxoR0MwSzJNamdEQURidGw4REcybGJ6SDJGOXlWRHpObU9XV1hBdDNsaTJLTDEwdHpENGlncVhMbXVwem55OEQ3MFY3S3lMMTZxcnVvcGRYVUNkd3JJd3BURG55T3NfZEc0TnhqWE1fbDNHdFV0a0ZrcjVZUHVpdmlGeVUyd0FNeWxwQnlfMUdYbTNaUFgtd19yOGdkT2JjcTNXRVlLTXdseUVoR0F5UzFrR0hNd1FZbWttN2VGaURydklrdm4xU1ZHTG16LUx6SUxiSEFV?oc=5"
+        },
+        {
+          "media": "巴士的報",
+          "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOMmxBNnA5LXJ2eTlHTVhOa0gwNHdKV3BIQzBCM0NWUjZQMGowOHV3azc2OGhONTNlb0hSYzVpWVdaUmdvbURjaTFQaDNsM1UxSHBsczdvSVJ2MndGb3FaNThKLVNZTmRXeEI0ZmJBdDBmcXZZSlBHcFdTaUxPc3YzaUl4UzY3VVMtOFBqY0JQTkN3cExmWlBKMnBCd3lpUDFwSWlneW4ta1Qwa1M3TmJuM1l2M29PWlBEZ1BLSGpkTUpmc3hZSm9iNExXVk91VXBEOVdfVEtIWGVpbXpMOXg4bkhrQ3lDSGdDQnJVLU9oX2pnUXJSSVUyVnM5REtTQng4d1hCZVdhSnJPSjdWVlZfcVJRbTFwWHhWbVctcW5JNWZnQ0ZvOExrc3NPRGhKTVFLazQwMzFlRmZOdHJqaDhRRlZOTkR5MlVtN0M4OXlpemEtakk4R0pUQ0pYT1BkNFp2X3c?oc=5"
         }
       ],
-      "report_count": 1
+      "report_count": 2
     },
     {
       "key": "hk|a8174b9c6e36|香港仔",

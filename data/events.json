@@ -358,7 +358,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-21T08:51:22.351406+00:00"
+    "updated": "2026-12-21T19:48:51.725292+00:00"
   },
   {
     "id": "54977ac3c392",
@@ -575,7 +575,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-21T08:51:22.351406+00:00"
+    "updated": "2026-12-21T19:48:51.725292+00:00"
   },
   {
     "id": "af36b2b372b5",
@@ -946,7 +946,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-21T08:51:22.351406+00:00"
+    "updated": "2026-12-21T19:48:51.725292+00:00"
   },
   {
     "id": "2dbceb6ceaa7",
@@ -2323,7 +2323,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-21T08:51:22.351406+00:00"
+    "updated": "2026-12-21T19:48:51.725292+00:00"
   },
   {
     "id": "00b1ce7bbeee",
@@ -2417,7 +2417,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-21T08:51:22.351406+00:00"
+    "updated": "2026-12-21T19:48:51.725292+00:00"
   },
   {
     "id": "0165a10a6a49",
@@ -3010,7 +3010,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-21T08:51:22.351406+00:00"
+    "updated": "2026-12-21T19:48:51.725292+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -3177,6 +3177,38 @@
     "updated": "2026-12-16T00:41:14.438359+00:00"
   },
   {
+    "id": "94a86a105a6c",
+    "title": "康文署食環署再巡文化中心 增捕鼠籠填地磚罅隙",
+    "description": "",
+    "first_seen": "2026-11-26T08:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "康文署食環署再巡文化中心 增捕鼠籠填地磚罅隙",
+        "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOMmxBNnA5LXJ2eTlHTVhOa0gwNHdKV3BIQzBCM0NWUjZQMGowOHV3azc2OGhONTNlb0hSYzVpWVdaUmdvbURjaTFQaDNsM1UxSHBsczdvSVJ2MndGb3FaNThKLVNZTmRXeEI0ZmJBdDBmcXZZSlBHcFdTaUxPc3YzaUl4UzY3VVMtOFBqY0JQTkN3cExmWlBKMnBCd3lpUDFwSWlneW4ta1Qwa1M3TmJuM1l2M29PWlBEZ1BLSGpkTUpmc3hZSm9iNExXVk91VXBEOVdfVEtIWGVpbXpMOXg4bkhrQ3lDSGdDQnJVLU9oX2pnUXJSSVUyVnM5REtTQng4d1hCZVdhSnJPSjdWVlZfcVJRbTFwWHhWbVctcW5JNWZnQ0ZvOExrc3NPRGhKTVFLazQwMzFlRmZOdHJqaDhRRlZOTkR5MlVtN0M4OXlpemEtakk4R0pUQ0pYT1BkNFp2X3c?oc=5",
+        "media": "巴士的報",
+        "published": "2026-11-26T08:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": null,
+    "categories": [
+      "鼠患",
+      "技術及藥劑",
+      "政府政策及執法"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "康文署食環署再巡文化中心 增捕鼠籠填地磚罅隙",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-21T19:48:51.725292+00:00"
+  },
+  {
     "id": "d389c89ea846",
     "title": "屯門快餐店現大鼠爬行 食客受驚大叫 網民指附近鼠患嚴重",
     "description": "",
@@ -3206,7 +3238,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-21T08:51:22.351406+00:00"
+    "updated": "2026-12-21T19:48:51.725292+00:00"
   },
   {
     "id": "2f7460178350",
@@ -4239,56 +4271,5 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-12-12T05:41:11.126622+00:00"
-  },
-  {
-    "id": "3930f2298d71",
-    "title": "增2宗登革熱1宗基孔熱 均屬輸入",
-    "description": "",
-    "first_seen": "2026-11-21T19:40:21+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "增2宗登革熱1宗基孔熱 均屬輸入",
-        "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOZFp6akw2Ni1mdG5NTDF3a0ZjVWRFNjdVSV9CYkk4SmhkRXQzYV9LWmlubXA4VFRrTHdOSU1COVRwMm5kWDBaTXVvVmprRE41SUZ2cUVQRHoyYlpnSVJLSy1qNEE0blZVU2duYzlJSFc4ZDdIcXlJTExrRWFNVEROdFdJd2lOaGhEbFdOMDZjd244cFZfbndNNEM2Rm1rQ3NtV0I4OFZsam5kRDdqa0hpVm1oWl90b3QteHdyUFJNaV92ZnpXNjJqY2tSMklYNHVYeUFEaUxzZXJwVDV5MlFVYUR6dFVzdHRSSjVNanRTaVhoWXJUUTB1TnRUVTZQaExPbE9wY1pHLW95cDFsbzZYWmJFb1lZYjQ2aU5IaGpYSVJfMFdWU0xrazZqQmVHZldhbFZPNEFVeHdLUFJsRFZwdHZBLVA?oc=5",
-        "media": "東方日報",
-        "published": "2026-11-21T19:40:21+00:00",
-        "tier": "media"
-      },
-      {
-        "title": "本港增兩宗登革熱及一宗基孔肯雅熱 均為外地輸入個案",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObF9oTkpJUUNWbTdpY2c3WUgxY1g4WE9fa1I0ZGYzdGJGSVBxZHJiX01MN2h5cnpYNkNZTGJFYUVPYVctRHhLazFpWmVIalJCOWdvR0N5NHJTclJqRUpMLVQzTmdzVzBPRVg3YjVneDBIZVlXTWJnZmpvOWxQNVFJZnJxV0dtLXp5TUo0?oc=5",
-        "media": "on.cc東網",
-        "published": "2026-11-20T09:57:24+00:00",
-        "tier": "media"
-      },
-      {
-        "title": "本港錄得兩宗登革熱及一宗基孔肯雅熱個案 均為外地傳入",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80eEstVm1BR1VvaFdGZjBvVmM0cXowNy1YU1FZNmNodEkwbmZqUTJ0T2pWUlFQWXJQWDFxN0N0X3ptQlZRMXRTMkR1SFIzQWZWZ3dwdy1aLXRoeWFlbUNqMkowWnlwN0xKMXg2UVZmQQ?oc=5",
-        "media": "RTHK News",
-        "published": "2026-11-20T12:17:00+00:00",
-        "tier": "media"
-      },
-      {
-        "title": "新增一宗基孔肯雅熱及兩宗登革熱個案 全由外地傳入",
-        "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPUzBreFlJM1B3YUdwU1NLaGoxRlN5dDVCRWs0YWNudVNCSkZiS2l1UEhCYTNUVVdSeVhMZG5objF4a0pxc0lzZ3c4c3VCUk5IbkpWUXNqS01KUXdqQllwUEJjbXVfcjU2T0tYME9lZm41RTE0UjdjUjNKYVpsT1lNMWExdHBxckppdXljb1F3WDJKREloZFFRMkxOS2l2NGNlVDhtRmtveXpLbThpa1BCZWhBLXNhdVU3TExJZHY4djdlT2htOWdlUG1seFQ1UEVQeG1SRXlod09aQXdEOHVxOTFaU1FFMzZDa1VRTkM3SlI3ZDY5YUhXRHVPSHQ3V0VfMGFZYVhjWXVwQzVyNEJBY2RhOEU2M01sRlZfS19PMTdjR2RWTGJpMWdqUDN5MVNoeFdndDVvYlpfUzRtUU12Unk0YjZRNnlWMGhCTFlsalBnSEpMc1FoMTVRSQ?oc=5",
-        "media": "TVB",
-        "published": "2026-11-20T15:26:00+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 3,
-    "topic": null,
-    "categories": [
-      "蚊患及病媒疾病"
-    ],
-    "districts": [],
-    "priority": "高",
-    "priority_reason": "登革熱",
-    "summary": "增2宗登革熱1宗基孔熱 均屬輸入（共 4 個來源報道）",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-12-17T02:16:19.251865+00:00"
   }
 ]
