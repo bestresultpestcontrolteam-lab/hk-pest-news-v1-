@@ -152,8 +152,8 @@ def main():
 
 def write_digest(events, now):
     since = now - timedelta(hours=24)
-    today = [e for e in events if e.get("status") != "excluded" and e.get("updated")
-             and datetime.fromisoformat(e["updated"]) >= since]
+    today = [e for e in events if e.get("status") != "excluded" and e.get("first_seen")
+             and datetime.fromisoformat(e["first_seen"]) >= since]
     order = {"高": 0, "中": 1, "低": 2}
     today.sort(key=lambda e: (order.get(e.get("priority"), 3), -len(e["sources"])))
     lines = [f"# 香港蟲害管理新聞每日摘要（{now.astimezone(HKT):%Y-%m-%d}）", "",

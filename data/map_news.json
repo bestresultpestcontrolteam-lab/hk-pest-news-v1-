@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T19:48:51.725292+00:00",
+  "generated": "2026-12-22T01:09:29.280750+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -70,28 +70,33 @@
       "lng": 114.25161
     }
   ],
-  "count": 33,
+  "count": 37,
   "hk_stats": {
-    "rat_items": 61,
-    "located_title": 30,
+    "rat_items": 72,
+    "located_title": 35,
     "located_body": 0,
     "body_tried": 0,
     "body_ok": 0,
-    "unlocated": 27,
+    "unlocated": 33,
     "non_hk": 4
   },
   "body_checked": [
     "0f259d8db1c5",
     "1c60b1aa461a",
     "23a36fe86c23",
+    "24dcfd0f4597",
     "25a64cdbb0bd",
     "2bb2466e4655",
     "2dcadbaa897a",
     "2e73400f697e",
     "2f7460178350",
+    "30e1a6790a6b",
     "334bb104f7fe",
+    "33ed03cfb279",
     "33f4cfd8934b",
+    "36cd4f43d7ab",
     "38e702a3065d",
+    "3f4db167cf35",
     "42f67783577c",
     "458d2c3f98ed",
     "48b443ed6710",
@@ -100,12 +105,16 @@
     "56f34f612aa5",
     "5a8f981ab74d",
     "63374c2a4a73",
+    "6989afe4870a",
     "6b5234e38b72",
     "6df6551e2de8",
     "6e19239669ce",
     "6f1a150bdad0",
     "728000505d59",
     "7aedb924d25e",
+    "7cea33f7f9fd",
+    "85652efdefed",
+    "85b05c3fe501",
     "86e2020f27ee",
     "89c33e7e8e92",
     "8e0ee0e058c4",
@@ -119,6 +128,7 @@
     "a374a7a0cc2d",
     "a7bf1f4720aa",
     "a9de2ead58fa",
+    "bbce91dee81f",
     "beb69d8b3423",
     "c78509534dcb",
     "ca9edf4b76bc",
@@ -155,6 +165,31 @@
         {
           "media": "香港01",
           "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNcWRFZEdyYlZ5WnJ4alVIQ0s2MHlFMHJTaGFyYmxsN0NEck1ZYUhUcENBR3pZM1dtb1otUG50TEd2eFdGSlRBQjBBRnEwcEdObmwtOHVab2hjN3BKcVV2R2hCbUhGYnNOWEpVWHV5X3I4NU5XcEk0QjVJNlVjRzhubkU1QXVtcG1GY3VPTmQ3dTFBNHhZYlZRYzNEaFQ3aVJfWHJ4MGNEUzVWd0hsRTJoUTBiYVRjeFh6Vkl3TjRNT1NqRnpVTElRZGM4NGpIOFQ1cUU5bl9sLS1HRll6RzhOVmZYaDAwYUNMR0R0MkxWZFlLQ2t5TmFxR2RjaEl0dnkzUEJhYzRVM08xbWxlZlpHellzU1FsQjhoSFY2a3VMNlo0YjNyX2FLU05Uck1MT0gyd1YzODBrY3ZFdllST0tkTW9jcnpGLS05cXR2ZW90S3BOQXdiNjVsVmhUeXBiZ3R2YUc5RHhtbGJMLUlVLWJpU2JDYTMwbVFtUUpzeUFQc3RtMUpTdXRuY2Q4Yk1rZnpvWlc4MjVndXEteDhuOWJlTmFfZGRCeXQtdTlrdGlXcGV1aTBoV1o3Q3RPSHlQcUtMczJyZVJobnU?oc=5"
+        }
+      ],
+      "report_count": 1
+    },
+    {
+      "key": "hk|45b6495c5b5a|東涌",
+      "id": "45b6495c5b5a",
+      "type": "sighting",
+      "scope": "hk",
+      "mall_id": null,
+      "mall_name": "東涌",
+      "location_name": "東涌",
+      "lat": 22.289,
+      "lng": 113.944,
+      "matched_keyword": "東涌",
+      "located_via": "title",
+      "title": "東張西望報料｜東涌冰室米奇陪食飯 老鼠直闖座位旁嚇窒食客惹熱議 - 東張+",
+      "summary": "東張西望報料｜東涌冰室米奇陪食飯 老鼠直闖座位旁嚇窒食客惹熱議 - 東張+",
+      "date": "2026-12-20T09:40:38+00:00",
+      "media": "myTV SUPER",
+      "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxOcVppczZzOU5TZl9xdnExemZGVV82UlhsMHBiakVHT3c4aEJYS3cyUDRpSTU3NVlUZUZPRXd2MVZ1RDFhUVRWX2I2NHBpMGwtdGNSNlhYRnRiQm04VTE1WjRLb29LVEQ2c3ZOeTk5TGdpQkE4bWRubkNtY3piTGlIbWpnNEdKbVhqQ1lqbktiYmNEUThENzR1dXRaUHBMYk1LbkFPdWNZVlBHNVZRYnlZbURUVmlTNUIzNlFSN0xoQlFPX3JsckFJMnM4ZEwwTW9pdGpFZVpoTjFua3c2WGw3RnlZT1dhOGY1c3hIMEM0X3hmNW9VRjlyU3dSOGJnNDZ0VGFkRXRfQVFBazBVSjEtbnZ3RHNpb3ZTQWRlMGJfWm8tSjRUZlY3dnFVWjljblp0SGQteFNZNGl2QTJ6TGVFY1hUeDUzWl91Y1NFLWlOWXhudE1lVTFscHBQTmt0ZXptblU4bW5Dbm10OVFOU0x4LUlqZFRMNkVMdXotOUhtVzIxeEZwTkVvTGRscHVwYmlibmtvR25xSC1CQ090ajRMNTRSM3JTczhQQjU2TUhjNGp3MkR2UW5tTmtDcGlKemlwMzdRbkFxNVlNU19KTm9wbWFZX1JNVUpMeWNKNHg2VHdkVzc3TmJNelVwa3E3eXhBcDB6Qm80bGxSQ0tWR1l3eUlONF9lN1E?oc=5",
+      "sources": [
+        {
+          "media": "myTV SUPER",
+          "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxOcVppczZzOU5TZl9xdnExemZGVV82UlhsMHBiakVHT3c4aEJYS3cyUDRpSTU3NVlUZUZPRXd2MVZ1RDFhUVRWX2I2NHBpMGwtdGNSNlhYRnRiQm04VTE1WjRLb29LVEQ2c3ZOeTk5TGdpQkE4bWRubkNtY3piTGlIbWpnNEdKbVhqQ1lqbktiYmNEUThENzR1dXRaUHBMYk1LbkFPdWNZVlBHNVZRYnlZbURUVmlTNUIzNlFSN0xoQlFPX3JsckFJMnM4ZEwwTW9pdGpFZVpoTjFua3c2WGw3RnlZT1dhOGY1c3hIMEM0X3hmNW9VRjlyU3dSOGJnNDZ0VGFkRXRfQVFBazBVSjEtbnZ3RHNpb3ZTQWRlMGJfWm8tSjRUZlY3dnFVWjljblp0SGQteFNZNGl2QTJ6TGVFY1hUeDUzWl91Y1NFLWlOWXhudE1lVTFscHBQTmt0ZXptblU4bW5Dbm10OVFOU0x4LUlqZFRMNkVMdXotOUhtVzIxeEZwTkVvTGRscHVwYmlibmtvR25xSC1CQ090ajRMNTRSM3JTczhQQjU2TUhjNGp3MkR2UW5tTmtDcGlKemlwMzdRbkFxNVlNU19KTm9wbWFZX1JNVUpMeWNKNHg2VHdkVzc3TmJNelVwa3E3eXhBcDB6Qm80bGxSQ0tWR1l3eUlONF9lN1E?oc=5"
         }
       ],
       "report_count": 1
@@ -257,9 +292,21 @@
         {
           "media": "星島頭條",
           "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNTUdmUHY1SVQ3SzFzVmV3SGp1WVl5SUhtZ1FEYXFaTldaQkVDTlotejJMSUhNaHFmXzJEejlXT0d3TzBiTHgyMnB4RUk0d2xRNEpRUVpfMVFyZW96bW5FZ2dlNS10WHVLZ21KMTdmZHNkLTRvSmUwODVIUEpvQ0lDbllxLURiMzF4dVFaNzh2b2FUdGxNTVY1cmlhRlRlaGNVVWN4MlpGemZzVi1kSG9NS1pxVG1kTlJ0c2tMRnJGUVd3SFJ6UDNsQU5kTjczMGN0c1BCazEwQjVlRVVjbUZNUFJURGF6ZFF5Y3d0MVBlaUdYTGJlUVpKVkZhUlZpVGkyYVpSdFpIcnVVcFRrd3AxQmFXWGotdWMzRDc4ZFpsSEdpSUxZakpQal83ZGRWWVlTQnh1Q3hUUEhjRl9uQ29QYURqeWRhTU85ZWxZZzRxVmJUMXRTcHdOMF9nSHlQT05PS2xMd281ZmZJNWNlZHUwTTdncGVJTzh2ZHN1em13UG5neTg4ODB4SnVqeXhMblVwY0s5OU9KLTFJZmF2OFVSQ3FIWW9FVVVXLXFkZkFkczRIaExfMmhndjZuUkhtdm8xUnhIU0FYVGM?oc=5"
+        },
+        {
+          "media": "myTV SUPER",
+          "url": "https://news.google.com/rss/articles/CBMilARBVV95cUxQMVFHWklBSkR0SFlnemVSQmlvbGJOZWV0SlRRSF8yNUV5VE5DbkEwM0Y2QlBWLVNIbkkyLVpzS3ZKQmhHM2NVR1k1X2ZlQTB1LXlMV0xWRzRabEpLRlE5eU5IcXhKZDhRdDgwbHlRQmNIalNmLXd0cnFPRGpzRVFrNUx3QmlHRHJVeFhhZXl4Tk8tbFEzaTd3NW9JSnF3Xy1FVW5LUzlfQWgxWGQtR1oxN0RjNG9qT2YtLUNiaEo3VTU2c3RhbGhrMkF1M19uU1JPbjQ4MXB4NTZ1T0lLMW8zZWtrUXBid1lLeTFoM3FzNF96UTBIS2Y1dldON0tiVmRuamd5c2dpVzREdmVLOUhkejNORVREbDFocWFXM240eVpDY0tCeHNwRTBmN1FsM296dDBaY3ZYMnhtZEhYbUhtaHI1VnQ5czh2aTkxa3paZmNMdDdRem1rdHNOUVhwdVpMLTdBZXJnNlBoQV9aRUJ3aThjaEU0VjR1aDhxXzB5OC1qTlJMMTBzc29McUVTMnZnRUV6Z0dmT2hpd092b2MzNlJfTEI4TEJrRmxuLUFLQkZzeGRkNUlXSG9KSTVtWE5EdVV6TDFhdG5sQnI1N2JWSkJRY2hsZW9QUVAxVGZBaEE0ZkV4QVJ4OG50UkNBVVJqMEpiWmUzYmFvTk5jVk1CLWczYURQOHZVUFZxYzZ6TTBTd2FW?oc=5"
+        },
+        {
+          "media": "myTV SUPER",
+          "url": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxPTzlSUzh0ZTVBQUx2ZG5IcDktV3NMVkt0dmk1eVhoWHhUeEc2S0xzek5UMmc2WEdvaENyQ3ZLX0Y1UTI4emg4WjBZeVFpc1lUVWxvS3NJWXNYSGRPSC1SN19KcGRkempaWndKQ2dKRnZBYTJkYjBoNE9rNG1URWEtTnNxUFRNTFZQY2ZpWXRWdkxaT092RXZ4RG15QTFuNUZlLVN2clJ5eW1KQTdwOE1zNlV3YXRVR080SVk2WXhwZnptT1ROdmF2czRfMk04VlRUTWYzRXhvdVBDanpDSFlHeS1GeGM0MWlTc2ZaWGdMVnhWNDdxM3JCeUUtbjVpdklrWjVOREo4SE1FN1JTWkJVWmxvYkxaZF9oNUxXS2FYeEZmU2ctZ1E5RC1DWVBQckUwd2xsUDg5a1ljNnBwMnJSYWpDZHM3Q3R3cnhBY0dVLWY0ZVBVWmhkQWFXN1JXYlFKODRRMlJHTGxhb2ZJeVdPTFR1S1c2R2RKNU1NT2lQN2JHQnhCaGVJUDJ6NURSM3FRX0pTM2pIMzBIOGw3RU94c3Fpc2FPTS0ya3NiNFRyT3J1N0t0SHRzczl4RnJIMElHVGZqZncwNUxqRUdSSlFLQ05raHpWTVJ1dUE?oc=5"
+        },
+        {
+          "media": "myTV SUPER",
+          "url": "https://news.google.com/rss/articles/CBMiuARBVV95cUxPd1A2NWhBSHpVdnE0dnk1RUg5QzJZS2Vpem1DUGFEZUlabERVbDhzQ0Q0aGlDcHE2ZGQ1QXBUcExGVmNtSGFLaTNOc29LZWIzRzBRYTFMTXJQM1dCb09nQWZZWWJvYjZoSHpzcktHeHFON2ZzU2EwRnQ2YTZXOFZjM3kydUROcVJCM05qeEpma3ZzcEs4cGNGbDRnR19hc1RoZy05QjFpc2I3VVFSUFdmRmNOWWcxclBkeUdNQ01nTWZUS01ZWlBySUN0aTNyMHZaUmd0WEllWUhMclZWb3U4RnpoS01MbzFvd3ZhMDBWYlZtZ0pGZkRDTnBIRmpPVWx1djdJS1ZISzNwNDJXZkt6VWg4NHBtQlotTHM0Si1YLXFIMmtSRzY5cGxhNVpNU2VtVEY5S1psZzcxXzlqX0o5Smw5UmNhSGt4M0FEZ3hMdUZ6cEdEZ0xfSGRCNlBmWWdxR253Ym5oRTYtZnlzamhpTHFlblNRcE5LbGRLRnJ1eXNtaEdwS1pSWVdfVE5VVlg1MUhyMm8xNFR1ZGp3OE0zN0VWS3o5SkZpdnJLM3RvcnBwbHhTOThPSS0xeHh0Mm5RMWlqQUhTNFJxVlIzLUxUWFdMamxETkowdUdfRnBxQWFVVFNyWDM4WmQxVG9XVWdObVFLc0tqeExZcVBUR1VTYXRydmxnd1hMUjRwY05LMmk0MFVNTXZmZzJUdFpJRmRhWGt0YVo2TUd4U0EwVTA5NmVmZW1oOGJu?oc=5"
         }
       ],
-      "report_count": 5
+      "report_count": 17
     },
     {
       "key": "hk|42f67783577c|香港仔",
@@ -437,7 +484,7 @@
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01OVZXb2hONG1HdTRGZ21qOHRkZmlmang4cTl2NkcxZE4yZl83dFQtTjRNWmJOT0NuV2d6VlBJWEVVOXR0aVAtM2hlVGhXcl9XbkVFcVpiRVBEUTc0UDVFalBVMklIOVpXaVUtTFNndw?oc=5"
         }
       ],
-      "report_count": 4
+      "report_count": 3
     },
     {
       "key": "hk|99cc484dca2b|東區",
@@ -502,7 +549,7 @@
           "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOdHhWLXkzT2JGeGw0aV9UZkhyUWFKeGRDcmVxeU1rM1BmRmF2bmV1V2FUYkUzbmo0Q2xLWExyQlZiYjNkMmlLeDJDaHprZjBhSlVKdDkzYVB4SmxTVDdwWWsza0syLTNUQUVPbi1TeldXLTVtajFkZGtVYklGSFM2ZllGMUZRVmxCdl8tQkk1YTF2VzVobmRVR09UZE5EY3VhYk9ERFduTmV6VFc3SDZIbWVTMUc0em9TWVp4X2w3QnNVY1Ixd1N3cFBIcWJGbVlDQXlzMkxUOVdQVG5zVzNOMnE4RVJRTENReGdyT1BVVXNpNWFrRE5BTWNuMWpUVXYwek5Cc25ON3ZjUVZqUzJuazZ4Tmt5MVlOaUdYSWROZjFjdnl6R2lUWDlhT0VjR0hOYXprc21fLTFPdVpUVF9wY2M2TjJiREFpeUNPY1dHSUJzOEktT3M3WlJjRXU3eDhTSG50YnBNdlBrWm9G?oc=5"
         }
       ],
-      "report_count": 3
+      "report_count": 11
     },
     {
       "key": "hk|e76eeefb0241|美景樓",
@@ -555,6 +602,56 @@
       "report_count": 1
     },
     {
+      "key": "hk|be60265fa995|小西灣",
+      "id": "be60265fa995",
+      "type": "inspection",
+      "scope": "hk",
+      "mall_id": null,
+      "mall_name": "小西灣",
+      "location_name": "小西灣",
+      "lat": 22.263,
+      "lng": 114.25,
+      "matched_keyword": "小西灣",
+      "located_via": "title",
+      "title": "東張西望跟進｜小西灣廣場疑出現鼠蹤 食環署：向一間涉違規食物業處所提檢控 - 東張+",
+      "summary": "東張西望跟進｜小西灣廣場疑出現鼠蹤 食環署：向一間涉違規食物業處所提檢控 - 東張+",
+      "date": "2026-12-06T04:00:13+00:00",
+      "media": "myTV SUPER",
+      "url": "https://news.google.com/rss/articles/CBMiuARBVV95cUxOSnhucUdrUXdrZjhTRncyVHBRMmZuekMtTFAxNjA0dFlaNklpZTAtZXVaOEtBYkg2N0ozal9Ua3FjbWg3azI2WXpUeFFTNThGOWFSVGRDcy04NE1CS25GdTVIMHh2UTRJTjRUVFdLd3lldzBCX1pLTTMzeXM1S2lzSjFSRGR0ZzZtWVQ5Mm5zdXUwRjZKaTZzQ1dhVVZ2bjQwbEZUQTJmMVRid3hVWjNCVll4Q2RzS3FySm94Mzc5X2ZDX1ZoQlYzWTAxckxoUGpBTHRjRk9Sdm9aelFEYWNWUkQ1eWdVRjlsUU9vWmRKSDFiaFFIMnNrcndFSExuRFZraFBVUGxHeTQ4Y2pqT0VPaE41TXBzLUM3NDA2c0p4Q3d0dUhTMGZiRUhlQzRjaTlCYkVQa2V4a0I2cHREWkFNbDlFa1M3T1RMejctVDlTTjRIdXN3TVlUOHFfRzBZcDlqOFlZTE5ZbzE2Q2JfcmlyZFJLMmRWb3hMbTNXWDE4dXU2VlAtRVVCcURPVTF5b3N0WXlfSGp6Sl9VdG82YzRZdjJieHVnamExMWFabFNtVzVpMzEtSGlnMlluYnZFQWZLeFV3WkN6aVRtVnNtb0pVS1VGSHJtZk1VYzQ5aVdrODdoeTUxbjE1OU1oYlh4LUl3NkpueUQ4XzFBdFZzMWNYWDVNYl9ncFcyN1NLUm5Ebi13RjBRMGNiWDdWUHpVbjVtWkZEVDdmVVNNa2UtUXpqeE1qSHB4RTR2?oc=5",
+      "sources": [
+        {
+          "media": "myTV SUPER",
+          "url": "https://news.google.com/rss/articles/CBMiuARBVV95cUxOSnhucUdrUXdrZjhTRncyVHBRMmZuekMtTFAxNjA0dFlaNklpZTAtZXVaOEtBYkg2N0ozal9Ua3FjbWg3azI2WXpUeFFTNThGOWFSVGRDcy04NE1CS25GdTVIMHh2UTRJTjRUVFdLd3lldzBCX1pLTTMzeXM1S2lzSjFSRGR0ZzZtWVQ5Mm5zdXUwRjZKaTZzQ1dhVVZ2bjQwbEZUQTJmMVRid3hVWjNCVll4Q2RzS3FySm94Mzc5X2ZDX1ZoQlYzWTAxckxoUGpBTHRjRk9Sdm9aelFEYWNWUkQ1eWdVRjlsUU9vWmRKSDFiaFFIMnNrcndFSExuRFZraFBVUGxHeTQ4Y2pqT0VPaE41TXBzLUM3NDA2c0p4Q3d0dUhTMGZiRUhlQzRjaTlCYkVQa2V4a0I2cHREWkFNbDlFa1M3T1RMejctVDlTTjRIdXN3TVlUOHFfRzBZcDlqOFlZTE5ZbzE2Q2JfcmlyZFJLMmRWb3hMbTNXWDE4dXU2VlAtRVVCcURPVTF5b3N0WXlfSGp6Sl9VdG82YzRZdjJieHVnamExMWFabFNtVzVpMzEtSGlnMlluYnZFQWZLeFV3WkN6aVRtVnNtb0pVS1VGSHJtZk1VYzQ5aVdrODdoeTUxbjE1OU1oYlh4LUl3NkpueUQ4XzFBdFZzMWNYWDVNYl9ncFcyN1NLUm5Ebi13RjBRMGNiWDdWUHpVbjVtWkZEVDdmVVNNa2UtUXpqeE1qSHB4RTR2?oc=5"
+        }
+      ],
+      "report_count": 1
+    },
+    {
+      "key": "hk|3f4db167cf35|黃大仙",
+      "id": "3f4db167cf35",
+      "type": "sighting",
+      "scope": "hk",
+      "mall_id": null,
+      "mall_name": "黃大仙",
+      "location_name": "黃大仙",
+      "lat": 22.342,
+      "lng": 114.193,
+      "matched_keyword": "黃大仙",
+      "located_via": "body",
+      "title": "米奇老鼠踩入七欖 香港迪士尼與欖球總會首度聯手",
+      "summary": "米奇老鼠踩入七欖 香港迪士尼與欖球總會首度聯手",
+      "date": "2026-12-03T08:00:00+00:00",
+      "media": "巴士的報",
+      "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxOQlk1Vjc5d2g1TGU2dVc1LU84VkNtRGpTSWphUWRhTURxaDJUbUg5REc4MUNoclV0ZWdGRUp5XzhIZGdoMXV6TnpjbmhzMERvQmtnVjMxdWowdlozRml2bGo2MHN0bDAwZU5jQVIzYXRWTTNqZHQ4VjBEcF9oSndvMWFxMUh1S2xJazByUXpNMnBrWkJrby1fOTBGeDQ0R0Q0aldnaEF0RXVqUHhodUlzRUU5aEVYdWwyd1dUbFFEMHhBZ0s2RE85UFJGYVNmaHYzYzVBNEZlQkU4NGhZRzJYeUJIczJmdWRvTF9JTzA4Rk92cDdjb01mTjdoaWlUWl9rczJKTWtxa2NaNDdOU2hTN3pIUndtbzd5b1N1TGF2bzQ2RE9hSk9xR3kwZk5WeTJzZ0w0RnZQUEZpQWprTWpiNjg1S25tLWFsY3BDa0tJYXE3ODdqZE1YQ0ZQUXdoSEl0emItQXhPWHRiQWdmSXdv?oc=5",
+      "sources": [
+        {
+          "media": "巴士的報",
+          "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxOQlk1Vjc5d2g1TGU2dVc1LU84VkNtRGpTSWphUWRhTURxaDJUbUg5REc4MUNoclV0ZWdGRUp5XzhIZGdoMXV6TnpjbmhzMERvQmtnVjMxdWowdlozRml2bGo2MHN0bDAwZU5jQVIzYXRWTTNqZHQ4VjBEcF9oSndvMWFxMUh1S2xJazByUXpNMnBrWkJrby1fOTBGeDQ0R0Q0aldnaEF0RXVqUHhodUlzRUU5aEVYdWwyd1dUbFFEMHhBZ0s2RE85UFJGYVNmaHYzYzVBNEZlQkU4NGhZRzJYeUJIczJmdWRvTF9JTzA4Rk92cDdjb01mTjdoaWlUWl9rczJKTWtxa2NaNDdOU2hTN3pIUndtbzd5b1N1TGF2bzQ2RE9hSk9xR3kwZk5WeTJzZ0w0RnZQUEZpQWprTWpiNjg1S25tLWFsY3BDa0tJYXE3ODdqZE1YQ0ZQUXdoSEl0emItQXhPWHRiQWdmSXdv?oc=5"
+        }
+      ],
+      "report_count": 1
+    },
+    {
       "key": "hk|d715adde1ad9|黃大仙下邨",
       "id": "d715adde1ad9",
       "type": "sighting",
@@ -587,9 +684,13 @@
         {
           "media": "東方日報",
           "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNOHFONDBTRGJJREhxaGw3LV92TUl2R1lxTW9KOGNDdTZQSGpYeE5OUkJ1MFJya09ybERJbUVPdmhEMHRFQVNNVG9vNHNJUXQ2dThzY0p1b04wS1FiU2l2X0JqUDlQYk9GckxIYXZESTE5XzExU2ZaZ0dhUGJISjdZaldnbVUzS1lucGlZNldmd19NRVQ1RjJWbldUMlhGbXVkZVJtcHctQk9jdkFGMGVGbGwyVzNFLXdMblJfRG51OU5EVjZZOXJ4b3RBaVVISEttTjJpS3pFdjd4SEtIWkd5Q05NVXN6WHNwamlUeTB6d2Z1Y0sxckFhOGUybDJMS05xcU5MbEhFdUNueHNSUzJRcXl1MTJsMV9mbXlkX0xRdXZRMW9BODJjNzNZRzIyM0VxY2YyV2NxTHpLYjgwTTNPQ3hBX1VCREs0LUd3SlR2bkRTRFVZWGM2WFdzZ0x3NjhYR1MxSEtpTm43dVpTYmtPMQ?oc=5"
+        },
+        {
+          "media": "myTV SUPER",
+          "url": "https://news.google.com/rss/articles/CBMioARBVV95cUxQZGpKY0UtRUxxZ21PMWdPU1JxM1QxN2JEQjB2dlNsUGlyWHQ0Q2VBekNPMEd4MFE2NE5KUjQ1WjRLcTgtRjNBRVZ5aklrQnA0Y3hmX1AzSjhHbFVpUlVEU3Y2aXRVTnkydGx1NWlPbW1kYk1XMUxlYkpwcjd5ZW9FUndqYTdnbHlkTmY0UzJoeVJMQ1pjNFpwanU1TVdBVDFOVGdVdFpJUGRhNDFXOGVvTnFmWG0tTzdoUnJFTEdfUkZRN01CVVprcXhJVEw5Q3hELWF5aXBhd09jd2N4bzFNQ21GTWdxVVdnY1BZVkZIYXRUQ3JBeWktZ3E0LVV4WXNDSFVCdG9PRVVHMjJiWmFzTGpoQVd2b1ZyOUgtNnBCQm1zbXdTczEwUmNFd1hvLTBkbWdJWWRnQ3ZwV2xfaUI3NDlfejRrU3Y1Wk9GemdDc0E5MnczUmlZNlRybnNCSXZHaTJjQWdkY0xveE50bFB5aEFJQ0lBVmdVOS1xZkFiRkF5Si1rQ0V1SE5pMlk0eWJ6VlBVR1BHQWUyYVZUY2pmVUpNVWFsQ0F1dFZ4WmJUS0xNNTJfTEh4clBYMldSdHdPckhSMEFiOThraFFRZFk2cUpHeks1T3RZbFlZaTlfLThkVFQ3R1VDc1l2aVZUbDJYT0VxUWFOMEI3Q3hScTJGTWl4bmtKR2lOeEVtcGFaREhhdkRDM2JucW91SW1zcTRM?oc=5"
         }
       ],
-      "report_count": 4
+      "report_count": 5
     },
     {
       "key": "9b7da73eb170|tmtplaza-1",
@@ -686,7 +787,32 @@
           "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxOdDRoclFubWx3YzM4UnFMcE53T3lZV0wxVzBxaFJ4M093cmJ0LUVWRFJFalBvaUJ3OG93YTd5Um50ck1yQzVtcEx4Mld6N3NNbk9majFXWUh6bVBiNzVmU2xIdko4cGJZV2F1dWlqaS1zNjRPTVhNdlF1QkFMRGJIMElOV1M1ZFlWMy12WUJETjAxRmdmWlR5MFA5aUdoaGJERzBkVWJHc19nbjF0bzlvZFU5NVY1NmtJeVdtWEtxTVR1LW1uRkdQYkRYTzZ1Sk5PSUlfY2xQUnIwQ3RtQnp1VWprRFQ3OGVXYjdaZ0VwdmVSV2JLQktrMkQ1eUJjdGNZNlkySVFXNHZld0ZlV2dwaVoweTI5aGtCMGl4Umo1ZVo5Y2JiekpjRTFqZHhpb3NXWFhiSnloeUxoUEFGNFdjanctRUN5dFlqNXo5cGM4RUhxVk5ZaEtYYzNkcEZ5Ym84WE9XREhTeHRMc2d1T1FjVWxVb1NhaEVqYnpsZEhTSl9adzNYcXpXamFlX01FNVJYb1RsRkFlS1dPZXZvX0pLazVzWnRzcUp6Rk1GRm1CRWhWWnBoQWhyaldIU1Q?oc=5"
         }
       ],
-      "report_count": 2
+      "report_count": 3
+    },
+    {
+      "key": "hk|27203360bed7|理大",
+      "id": "27203360bed7",
+      "type": "sighting",
+      "scope": "hk",
+      "mall_id": null,
+      "mall_name": "理大",
+      "location_name": "理大",
+      "lat": 22.304,
+      "lng": 114.18,
+      "matched_keyword": "理大",
+      "located_via": "title",
+      "title": "東張西望跟進｜理大飯堂再有「米奇」陪食飯 學生食到尾先知有老鼠 - 東張+",
+      "summary": "東張西望跟進｜理大飯堂再有「米奇」陪食飯 學生食到尾先知有老鼠 - 東張+",
+      "date": "2026-11-28T08:00:00+00:00",
+      "media": "myTV SUPER",
+      "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxOVFFCdFlpc21jSjExai1BTGg4Qm54eVN1Yjd2TjhxOGx4Ny0tbGdyNTZBQ2VzTy1QNHJsRl9uOGp3VDRWR2NpUzY4ZGR6UW9IVFNwd1NBellSbnkyMXJ0Zkt2RHdubEtoZUJHM2s4ektxQklmZ3VHYkdxdGRkekxVeTQ2VGZRNGVjVktpZFVoTFlqYVN2VFlVWW5pOVBfN3l2RHdxVkNkRFlSbVVkMnhHdXYtNG1wQ2RFSHFCOF9zZUhhWjhlSkNOTm8wbzhjdEZNdmhWNTh6OXNTNnJlM3NFTjBtYU11SlQ5UEhTTmJrMnVEV1Bob0Z4QmZ1MWxIVlQzZlV2Z2ZTUGxqbmhOc2tQU2l3aXMwSzZ4cEozQjNYV1NOaEN4dTNWNE1ORkJ0N3FkeW1pQUhJVzUxLW9lU1BaQVExWFUwMWxXYk1VUm9YVURlZ1BldVdDc0Q1T0IyeE1PTmZGYzVSSm1xU3Q3SkJfMjNWZjd6OUtRWHJfbkVldU1oYzk3dkpiQVJ1U1lJY1JCVkVrOEhpOGRRS1lDMms4eGEtcEwzS0k0RFgzcGdsdk9ydGRFdjRiTnpFQ0lnamF3dlNsd29BR0NjOXpFeGRRSDd3Wm1ZWE1LVnFGX21pNzd1dmtDV2l1MW9wclNlQXJHM3c?oc=5",
+      "sources": [
+        {
+          "media": "myTV SUPER",
+          "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxOVFFCdFlpc21jSjExai1BTGg4Qm54eVN1Yjd2TjhxOGx4Ny0tbGdyNTZBQ2VzTy1QNHJsRl9uOGp3VDRWR2NpUzY4ZGR6UW9IVFNwd1NBellSbnkyMXJ0Zkt2RHdubEtoZUJHM2s4ektxQklmZ3VHYkdxdGRkekxVeTQ2VGZRNGVjVktpZFVoTFlqYVN2VFlVWW5pOVBfN3l2RHdxVkNkRFlSbVVkMnhHdXYtNG1wQ2RFSHFCOF9zZUhhWjhlSkNOTm8wbzhjdEZNdmhWNTh6OXNTNnJlM3NFTjBtYU11SlQ5UEhTTmJrMnVEV1Bob0Z4QmZ1MWxIVlQzZlV2Z2ZTUGxqbmhOc2tQU2l3aXMwSzZ4cEozQjNYV1NOaEN4dTNWNE1ORkJ0N3FkeW1pQUhJVzUxLW9lU1BaQVExWFUwMWxXYk1VUm9YVURlZ1BldVdDc0Q1T0IyeE1PTmZGYzVSSm1xU3Q3SkJfMjNWZjd6OUtRWHJfbkVldU1oYzk3dkpiQVJ1U1lJY1JCVkVrOEhpOGRRS1lDMms4eGEtcEwzS0k0RFgzcGdsdk9ydGRFdjRiTnpFQ0lnamF3dlNsd29BR0NjOXpFeGRRSDd3Wm1ZWE1LVnFGX21pNzd1dmtDV2l1MW9wclNlQXJHM3c?oc=5"
+        }
+      ],
+      "report_count": 1
     },
     {
       "key": "hk|e9f455f58f22|屯門",
@@ -731,7 +857,7 @@
           "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPcFB2d3d0ZkdFQmdtbGxycDFjRzRHd3VveGtkQmdIazVGSUV2YjFDMGdwX05yOWJxTGpWQjE3cTVBREU5amRzOWNfQlJGSnZoMDVxaElLZ0JUaUFVWUg4VG5tb29GZ3lKX003NU0tcjQzakdtSnRPYzZPa21PRFRQV0FaUEdTa2UtV0NSLUhFTjMxQkhTN0NkaElsaXN1Tk5NNmx4YlZySG5Vb2ptZUFPNTdycU9SY00tVGc1c255VXlDSHQ4d2NRMUJPZ0ZCYnpjQlh1d1d1bG1veXVhaEFPazlyU05LSGY3djFycVkxeWpRdW9Eam1QSENDLUo1UjFfWDNJWTR3RmFpcFBjMnFQZkJVZWNNZGJRa2NYeWdTTWlPbHJoN25ZdVFPbDlWTzVULWhOZzZueDNnbGNnWFAzUU9fajhqeFVObWo3aEpTYnA3MHhoQTE4TnFQRHgtOW82bTAySFMyOXlacV9yNlVDaWR4N2ozZjhjV05ZNDRlLTk2N3ExMHFqLVhUQlR1UHM?oc=5"
         }
       ],
-      "report_count": 5
+      "report_count": 4
     },
     {
       "key": "hk|6f172bea17e2|文化中心",
@@ -861,9 +987,13 @@
         {
           "media": "香港文匯報",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1WZktIQ19RV3lMeFFhSUNVV2lOcW9UOHdFR19Icm1QSy1keE5FVDY4Y29HZWdpdlpMOVJ2anlQTkw1c3J5eGoxMHViU1gxQzhZQS0tZGdxMENSTFhfbFhwRldxaUJMTVpiak13Z3V0NDBEclVvXzcw?oc=5"
+        },
+        {
+          "media": "myTV SUPER",
+          "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxNZE5tMEtYRW1vSmtHRWRpQU1qWnAxb3IxUkdVRGNJYWhUTnNCX29WcXVzUXdFUm0yanB1MG5jZ3E3X0RlNmgtVTBKaWs5ajVLXzJsV1JGTEJITERlRDIwekwyVy1lbVhQQ0xHdlk4b29rU3YxcVF0Tjd5Rjg1TVgwejJBNUI4OHhhTk9nTXZvUGl1aDJEUkN6cEpnR0NNUlNidFA1N01xMU00dy1NUkZDZm9kUWk4a1dTdk8zM2FXYnJQYW9Ucl9tUUpFSFcxOUV6NXhTQnp6dzdfb1hVU0xBRHk5UWlOaHFVYzJFdk4xOUFJaVh0bURrZVpOUFlqb0prOFpWdlhNOW5LSVhkUHVDbnJlVUY5RFJpVGloX2dVcm5pVXhOLW8wX1N5S1h3V3hVNmlUYUR5dXVqSGEySDhMcmpYVE1yQXFkUjkxT0VQek5Va0kwUVdWLW1UMlBKLWpNUXk1b3gwcTZMZS11NTJTSC1oX05lRjl5dmtYVHlhQUc2cS0ycm11XzhhSjYxcWc3Y3M0d1Q2MlNkS19DZVM4azA5dTRHbXA0Vkg0TUNVSEx6bE05aDN3OXhnVUg0S1hnQ0FpNFFhaDRzX1NnVHNqZUxJX3NtUnM0WGR6R2l2YXk1V1o5N1lPeGRGektvSkJfdUViT3plMHFaLVE2Yjh3cUk0V0I3TDRwSVMyZVdsNWV0dUN3NjVtQW81Q1dIUWFsd0xFVDhn?oc=5"
         }
       ],
-      "report_count": 2
+      "report_count": 10
     },
     {
       "key": "hk|6f1a150bdad0|九龍城區",
@@ -960,9 +1090,13 @@
         {
           "media": "巴士的報",
           "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOMmxBNnA5LXJ2eTlHTVhOa0gwNHdKV3BIQzBCM0NWUjZQMGowOHV3azc2OGhONTNlb0hSYzVpWVdaUmdvbURjaTFQaDNsM1UxSHBsczdvSVJ2MndGb3FaNThKLVNZTmRXeEI0ZmJBdDBmcXZZSlBHcFdTaUxPc3YzaUl4UzY3VVMtOFBqY0JQTkN3cExmWlBKMnBCd3lpUDFwSWlneW4ta1Qwa1M3TmJuM1l2M29PWlBEZ1BLSGpkTUpmc3hZSm9iNExXVk91VXBEOVdfVEtIWGVpbXpMOXg4bkhrQ3lDSGdDQnJVLU9oX2pnUXJSSVUyVnM5REtTQng4d1hCZVdhSnJPSjdWVlZfcVJRbTFwWHhWbVctcW5JNWZnQ0ZvOExrc3NPRGhKTVFLazQwMzFlRmZOdHJqaDhRRlZOTkR5MlVtN0M4OXlpemEtakk4R0pUQ0pYT1BkNFp2X3c?oc=5"
+        },
+        {
+          "media": "巴士的報",
+          "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPZm5qY2VOVEpLdExXZkpoRkFYSnJ0UEcySFdMekhHY204czE2aENIdlIwNXpkOEU2ZDZnSl9MTjh1NTdnVDBNakRHd2RMczZQSUtyNTBJUjE0bmhOWjc3VmJtZmRPcWxyYlR6QXRKRTBFMDV1ek1yY3hPTFpuOFZyUFJZbms0RG5tNlZUc09USXJ3SU9YWkNSMnJJam9vLU1fdkd5WUZmQjJweHBvZUFyUmFpUG9Sa2FhRXJlaThpb2FSWTdCcXJqMGpnRTQ3aGNfV2lfeDlOVXBkYkRHOEVoZ0hWSHA5QTBYeXk4bUVkMU5uNHRNUTBmWUwtcWpsakZ0X1pMNEU4a29Yc2VyNi1uMmx0Y0Y3eGxlWm5kQzFmZElDTEVlOS1tZ3NsVUhORl9ackFmWTRLUGRXWmlwdzNnSHBUdDJpYm9zMnpVZk1sZlVSekhGLUtzdzljTkl3T1cxTExZaVY0cUY3UEVjWEVr?oc=5"
         }
       ],
-      "report_count": 2
+      "report_count": 4
     },
     {
       "key": "hk|a8174b9c6e36|香港仔",
@@ -995,7 +1129,7 @@
           "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxOVEZybVpfVTZRdDBLV0VfcG0tdHpRVDN2UGhLUllhMmJhbG40SVFlLW10NmhkQnhUMDJfM0NFUTE4c2R4MzFQbTFfUlJ6VnhJTzlTUGIyMkplOExzMXByaXhuYkkxV0xuZkNuZGZQT1FRd3l1YWhMWTA2NkhjYnBIaU03OVZMcE8tZGttNzNlakVXWFVyMVFLV0hTMDRQR25uMTNtZWJ4Z2RYVVlWazd4MG1MTUR0MGZUbTRhVmRPZng2cW1HaktublR4VG1ZWGltSEx4bEwxZTFiMnZmWmZHX09lcnlRUGp5U3U4ZXJQLUROT3IzVWJXcUlwUDF3UzAyVEhNZFh6VGFoUDc2SllPVV9yWFF0ekhQMUZCeVBKMWtIZHFGMUVWZTg3X2JJQ3kzOUlGTHllU2E4ZGx6eDAzRDFZWElPZWppdERTQVhXYWlxbmQyclNRTExhWGp4azh5X1hRSkhXd0VzckFpY1ZWdEpJWkV6Y3YwbUcyaGp6azFfZw?oc=5"
         }
       ],
-      "report_count": 2
+      "report_count": 3
     },
     {
       "key": "e61c10efb8c6|olympian-city-1",
@@ -1317,7 +1451,7 @@
           "url": "https://news.google.com/rss/articles/CBMikwVBVV95cUxPTW4tUGRzQmFpaVlzV1pDQXUwMUkyT3VwMWsydGlJRzVzZVN3WGVsTXFMMElFT2dFRG5NNGQ2d0hNRjB1N0o2Ykkzc1RIN3JmQ2xlMFJZR21ObE9jMU4tZlhOR0Q1MEQxazV6UVB1TEFSV3dmS1EwVEQtNEF2UDh2RWRCd3h0dnhLbDhpSjFqckExdkh3YVlyTTBQYTVjajhhSjVXbFMtcUU1YWtJcGt5Sll3Q3F1QnRQY29pMjlEUGhOMEtjVGxJWVlyeE9sRDVkcktHeEFMMi1FX0VDNkRITjMxV0gwOUVNSklFc3pYV19MY2dpV2VtWlJZSkRjdzZwdjF0Y2NHMVphNWpUQzJtM3YweThvc245UXRabWRYNjlud2h4OXlPcXZabnBPU3FwWnQzSF9tVzNMdXlLc09nRkJLMVlqaUhRcHoyaUhBUnRlaTZwZGxGNFVleXBmM3p4WXI4NEdXZzFLZFl5OVFmeTIyZ0cwRWd5WWxvYlI0eGJWOUg1dXRPdjZ4T19YY1h2bm1iZ1RNNl9uNEQ0TmZUdGdWOFNnaHVWQm5uWno3dXhETFUweFJlNFNlOE1iTjQ4RkZGNFp1RmRxMVZXUklDOFl3ZHZkRS1FM2dSQ0s3X0NsSm4waERhcFVfbWltU0doLUpVcjdXMW03dVJZZE5Ta2MyT3RYa1RQalhpYk1QZWJtbjF3UUpMckpKYUhtMmlqdmNxV2d2dXlrTTBzcVFSUVp6dnVsNktmXzhhUkNYNzBPRXZHenltTkRnLUlFWlNicS1YNWtPVDdpdERwbHZuX1RHTG1qempndkJLaThHdHdiaDdWQXFZb2I1ZVgwVzRUYnZQbEM0M2dHLVlUal81UWtFRQ?oc=5"
         }
       ],
-      "report_count": 3,
+      "report_count": 7,
       "scope": "mall",
       "location_name": "屯門市廣場一期"
     },
@@ -1365,7 +1499,7 @@
           "url": "https://news.google.com/rss/articles/CBMikwVBVV95cUxPTW4tUGRzQmFpaVlzV1pDQXUwMUkyT3VwMWsydGlJRzVzZVN3WGVsTXFMMElFT2dFRG5NNGQ2d0hNRjB1N0o2Ykkzc1RIN3JmQ2xlMFJZR21ObE9jMU4tZlhOR0Q1MEQxazV6UVB1TEFSV3dmS1EwVEQtNEF2UDh2RWRCd3h0dnhLbDhpSjFqckExdkh3YVlyTTBQYTVjajhhSjVXbFMtcUU1YWtJcGt5Sll3Q3F1QnRQY29pMjlEUGhOMEtjVGxJWVlyeE9sRDVkcktHeEFMMi1FX0VDNkRITjMxV0gwOUVNSklFc3pYV19MY2dpV2VtWlJZSkRjdzZwdjF0Y2NHMVphNWpUQzJtM3YweThvc245UXRabWRYNjlud2h4OXlPcXZabnBPU3FwWnQzSF9tVzNMdXlLc09nRkJLMVlqaUhRcHoyaUhBUnRlaTZwZGxGNFVleXBmM3p4WXI4NEdXZzFLZFl5OVFmeTIyZ0cwRWd5WWxvYlI0eGJWOUg1dXRPdjZ4T19YY1h2bm1iZ1RNNl9uNEQ0TmZUdGdWOFNnaHVWQm5uWno3dXhETFUweFJlNFNlOE1iTjQ4RkZGNFp1RmRxMVZXUklDOFl3ZHZkRS1FM2dSQ0s3X0NsSm4waERhcFVfbWltU0doLUpVcjdXMW03dVJZZE5Ta2MyT3RYa1RQalhpYk1QZWJtbjF3UUpMckpKYUhtMmlqdmNxV2d2dXlrTTBzcVFSUVp6dnVsNktmXzhhUkNYNzBPRXZHenltTkRnLUlFWlNicS1YNWtPVDdpdERwbHZuX1RHTG1qempndkJLaThHdHdiaDdWQXFZb2I1ZVgwVzRUYnZQbEM0M2dHLVlUal81UWtFRQ?oc=5"
         }
       ],
-      "report_count": 3,
+      "report_count": 7,
       "scope": "mall",
       "location_name": "屯門市廣場二期"
     }

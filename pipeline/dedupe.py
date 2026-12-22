@@ -33,7 +33,7 @@ def _swarm_same_event(a, b):
     na, nb = norm(a), norm(b)
     return any(na[i:i+4] in nb for i in range(len(na)-3))
 
-SCENE_PATTERNS = [[r"屯馬[綫線]", r"車廂", r"鼠"], [r"土瓜灣", r"兩.*老鼠"]]
+SCENE_PATTERNS = [[r"屯馬[綫線]", r"車廂", r"鼠"], [r"土瓜灣", r"兩.*老鼠"], [r"文化中心", r"巡", r"鼠"]]
 def _scene_same_event(a, b):
     return any(all(re.search(pat, a) and re.search(pat, b) for pat in pats) for pats in SCENE_PATTERNS)
 
@@ -49,6 +49,9 @@ def merge(new_items, existing_events, threshold=0.45, window_hours=72):
             for src in e["sources"]:
                 if not any(s["url"] == src["url"] for s in target["sources"]):
                     target["sources"].append(src)
+            _ord = {"高": 0, "中": 1, "低": 2}
+            if _ord.get(e.get("priority"), 3) < _ord.get(target.get("priority"), 3):
+                target["title"] = e["title"]; target["priority"] = e["priority"]
             target["needs_resummary"] = True
         else:
             collapsed.append(e)

@@ -14,10 +14,18 @@ def tech_hits(text, rules):
     return _hits(text, rules.get("pest_tech_keywords", []))
 
 
+def _excluded(text, rules):
+    hits = _hits(text, rules["exclude_keywords"])
+    # 「米奇」作老鼠俗稱時（標題同時有老鼠／鼠患／鼠蹤）不排除
+    if hits == ["米奇"] and _hits(text, ["老鼠", "鼠患", "鼠蹤"]):
+        return False
+    return bool(hits)
+
+
 def relevance(item, rules):
     title, desc = item["title"], item.get("description", "")
     text = title + " " + desc
-    if _hits(text, rules["exclude_keywords"]):
+    if _excluded(text, rules):
         return 0
     if not (pest_hits(text, rules) or tech_hits(text, rules)):
         return 0
@@ -31,7 +39,7 @@ def relevance(item, rules):
 
 def classify(item, rules):
     text = item["title"] + " " + item.get("description", "")
-    excluded = bool(_hits(text, rules["exclude_keywords"]))
+    excluded = _excluded(text, rules)
     pests = {} if excluded else pest_hits(text, rules)
     cats = [c for c, _ in sorted(pests.items(), key=lambda x: -x[1])]
     if not cats and not excluded and tech_hits(text, rules):

@@ -111,7 +111,7 @@ def merge_duplicates(entries, window_days=7, threshold=0.25):
             e["report_count"] = 1
             out.append(e)
         else:
-            target["report_count"] = target.get("report_count", 1) + 1
+            target["report_count"] = len(target.get("sources", [])) or target.get("report_count", 1) + 1
             if e["type"] == "inspection":
                 target["type"] = "inspection"
             seen = {(x["media"], x["url"]) for x in target["sources"]}

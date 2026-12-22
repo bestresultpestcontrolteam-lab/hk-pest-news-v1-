@@ -206,6 +206,14 @@
       "tier": "official",
       "url": "https://www.chp.gov.hk/tc/rss/pressreleases.xml",
       "enabled": false
+    },
+    {
+      "id": "gn_site_mytvsuper",
+      "name": "東張+/myTV SUPER（site 搜尋）",
+      "type": "google_news",
+      "tier": "media",
+      "query": "site:mytvsuper.com (老鼠 OR 鼠患 OR 米奇 OR 曱甴 OR 蟑螂 OR 登革熱) when:30d",
+      "enabled": true
     }
   ]
 }

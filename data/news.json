@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T19:48:51.725292+00:00",
-  "count": 119,
+  "generated": "2026-12-22T01:09:29.280750+00:00",
+  "count": 132,
   "items": [
     {
       "id": "e06cf63e9ae9",
@@ -44,6 +44,31 @@
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9GZlpua3VUMkl2UnJKNHI2NEpQa2N3R2VSaE5Wd2V4NVFEUmRhSGdMSnE2WElFT0NuWURaMXN1MTlxX0V3QjhqVFNLeWplQQ?oc=5",
           "media": "TVBS新聞",
           "published": "2026-12-20T13:23:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "45b6495c5b5a",
+      "title": "東張西望報料｜東涌冰室米奇陪食飯 老鼠直闖座位旁嚇窒食客惹熱議 - 東張+",
+      "summary": "東張西望報料｜東涌冰室米奇陪食飯 老鼠直闖座位旁嚇窒食客惹熱議 - 東張+",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [
+        "離島"
+      ],
+      "first_seen": "2026-12-20T09:40:38+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "東張西望報料｜東涌冰室米奇陪食飯 老鼠直闖座位旁嚇窒食客惹熱議 - 東張+",
+          "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxOcVppczZzOU5TZl9xdnExemZGVV82UlhsMHBiakVHT3c4aEJYS3cyUDRpSTU3NVlUZUZPRXd2MVZ1RDFhUVRWX2I2NHBpMGwtdGNSNlhYRnRiQm04VTE1WjRLb29LVEQ2c3ZOeTk5TGdpQkE4bWRubkNtY3piTGlIbWpnNEdKbVhqQ1lqbktiYmNEUThENzR1dXRaUHBMYk1LbkFPdWNZVlBHNVZRYnlZbURUVmlTNUIzNlFSN0xoQlFPX3JsckFJMnM4ZEwwTW9pdGpFZVpoTjFua3c2WGw3RnlZT1dhOGY1c3hIMEM0X3hmNW9VRjlyU3dSOGJnNDZ0VGFkRXRfQVFBazBVSjEtbnZ3RHNpb3ZTQWRlMGJfWm8tSjRUZlY3dnFVWjljblp0SGQteFNZNGl2QTJ6TGVFY1hUeDUzWl91Y1NFLWlOWXhudE1lVTFscHBQTmt0ZXptblU4bW5Dbm10OVFOU0x4LUlqZFRMNkVMdXotOUhtVzIxeEZwTkVvTGRscHVwYmlibmtvR25xSC1CQ090ajRMNTRSM3JTczhQQjU2TUhjNGp3MkR2UW5tTmtDcGlKemlwMzdRbkFxNVlNU19KTm9wbWFZX1JNVUpMeWNKNHg2VHdkVzc3TmJNelVwa3E3eXhBcDB6Qm80bGxSQ0tWR1l3eUlONF9lN1E?oc=5",
+          "media": "myTV SUPER",
+          "published": "2026-12-20T09:40:38+00:00",
           "tier": "media"
         }
       ]
@@ -381,6 +406,31 @@
       ]
     },
     {
+      "id": "85652efdefed",
+      "title": "東張西望跟進｜九龍城老鼠橫生霸垃圾堆食環火速派員巡查：將持續跟進及覆檢- 東張+",
+      "summary": "東張西望跟進｜九龍城老鼠橫生霸垃圾堆食環火速派員巡查：將持續跟進及覆檢- 東張+",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "中",
+      "priority_reason": "巡查",
+      "districts": [
+        "九龍城"
+      ],
+      "first_seen": "2026-12-17T03:43:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "東張西望跟進｜九龍城老鼠橫生霸垃圾堆食環火速派員巡查：將持續跟進及覆檢- 東張+",
+          "url": "https://news.google.com/rss/articles/CBMiuARBVV95cUxPd1A2NWhBSHpVdnE0dnk1RUg5QzJZS2Vpem1DUGFEZUlabERVbDhzQ0Q0aGlDcHE2ZGQ1QXBUcExGVmNtSGFLaTNOc29LZWIzRzBRYTFMTXJQM1dCb09nQWZZWWJvYjZoSHpzcktHeHFON2ZzU2EwRnQ2YTZXOFZjM3kydUROcVJCM05qeEpma3ZzcEs4cGNGbDRnR19hc1RoZy05QjFpc2I3VVFSUFdmRmNOWWcxclBkeUdNQ01nTWZUS01ZWlBySUN0aTNyMHZaUmd0WEllWUhMclZWb3U4RnpoS01MbzFvd3ZhMDBWYlZtZ0pGZkRDTnBIRmpPVWx1djdJS1ZISzNwNDJXZkt6VWg4NHBtQlotTHM0Si1YLXFIMmtSRzY5cGxhNVpNU2VtVEY5S1psZzcxXzlqX0o5Smw5UmNhSGt4M0FEZ3hMdUZ6cEdEZ0xfSGRCNlBmWWdxR253Ym5oRTYtZnlzamhpTHFlblNRcE5LbGRLRnJ1eXNtaEdwS1pSWVdfVE5VVlg1MUhyMm8xNFR1ZGp3OE0zN0VWS3o5SkZpdnJLM3RvcnBwbHhTOThPSS0xeHh0Mm5RMWlqQUhTNFJxVlIzLUxUWFdMamxETkowdUdfRnBxQWFVVFNyWDM4WmQxVG9XVWdObVFLc0tqeExZcVBUR1VTYXRydmxnd1hMUjRwY05LMmk0MFVNTXZmZzJUdFpJRmRhWGt0YVo2TUd4U0EwVTA5NmVmZW1oOGJu?oc=5",
+          "media": "myTV SUPER",
+          "published": "2026-12-17T03:43:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
       "id": "8e0ee0e058c4",
       "title": "九龍城廣場附近 群鼠出沒嚇煞人",
       "summary": "九龍城廣場附近 群鼠出沒嚇煞人（共 7 個來源報道）",
@@ -443,6 +493,38 @@
           "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNTUdmUHY1SVQ3SzFzVmV3SGp1WVl5SUhtZ1FEYXFaTldaQkVDTlotejJMSUhNaHFmXzJEejlXT0d3TzBiTHgyMnB4RUk0d2xRNEpRUVpfMVFyZW96bW5FZ2dlNS10WHVLZ21KMTdmZHNkLTRvSmUwODVIUEpvQ0lDbllxLURiMzF4dVFaNzh2b2FUdGxNTVY1cmlhRlRlaGNVVWN4MlpGemZzVi1kSG9NS1pxVG1kTlJ0c2tMRnJGUVd3SFJ6UDNsQU5kTjczMGN0c1BCazEwQjVlRVVjbUZNUFJURGF6ZFF5Y3d0MVBlaUdYTGJlUVpKVkZhUlZpVGkyYVpSdFpIcnVVcFRrd3AxQmFXWGotdWMzRDc4ZFpsSEdpSUxZakpQal83ZGRWWVlTQnh1Q3hUUEhjRl9uQ29QYURqeWRhTU85ZWxZZzRxVmJUMXRTcHdOMF9nSHlQT05PS2xMd281ZmZJNWNlZHUwTTdncGVJTzh2ZHN1em13UG5neTg4ODB4SnVqeXhMblVwY0s5OU9KLTFJZmF2OFVSQ3FIWW9FVVVXLXFkZkFkczRIaExfMmhndjZuUkhtdm8xUnhIU0FYVGM?oc=5",
           "media": "星島頭條",
           "published": "2026-12-15T21:54:09+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "30e1a6790a6b",
+      "title": "東張西望報料｜鼠患禁之不絕九龍城老鼠橫生霸垃圾堆街坊斥旁若無人- 東張+",
+      "summary": "東張西望報料｜鼠患禁之不絕九龍城老鼠橫生霸垃圾堆街坊斥旁若無人- 東張+（共 2 個來源報道）",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [
+        "九龍城"
+      ],
+      "first_seen": "2026-12-16T09:30:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "東張西望報料｜鼠患禁之不絕九龍城老鼠橫生霸垃圾堆街坊斥旁若無人- 東張+",
+          "url": "https://news.google.com/rss/articles/CBMilARBVV95cUxQMVFHWklBSkR0SFlnemVSQmlvbGJOZWV0SlRRSF8yNUV5VE5DbkEwM0Y2QlBWLVNIbkkyLVpzS3ZKQmhHM2NVR1k1X2ZlQTB1LXlMV0xWRzRabEpLRlE5eU5IcXhKZDhRdDgwbHlRQmNIalNmLXd0cnFPRGpzRVFrNUx3QmlHRHJVeFhhZXl4Tk8tbFEzaTd3NW9JSnF3Xy1FVW5LUzlfQWgxWGQtR1oxN0RjNG9qT2YtLUNiaEo3VTU2c3RhbGhrMkF1M19uU1JPbjQ4MXB4NTZ1T0lLMW8zZWtrUXBid1lLeTFoM3FzNF96UTBIS2Y1dldON0tiVmRuamd5c2dpVzREdmVLOUhkejNORVREbDFocWFXM240eVpDY0tCeHNwRTBmN1FsM296dDBaY3ZYMnhtZEhYbUhtaHI1VnQ5czh2aTkxa3paZmNMdDdRem1rdHNOUVhwdVpMLTdBZXJnNlBoQV9aRUJ3aThjaEU0VjR1aDhxXzB5OC1qTlJMMTBzc29McUVTMnZnRUV6Z0dmT2hpd092b2MzNlJfTEI4TEJrRmxuLUFLQkZzeGRkNUlXSG9KSTVtWE5EdVV6TDFhdG5sQnI1N2JWSkJRY2hsZW9QUVAxVGZBaEE0ZkV4QVJ4OG50UkNBVVJqMEpiWmUzYmFvTk5jVk1CLWczYURQOHZVUFZxYzZ6TTBTd2FW?oc=5",
+          "media": "myTV SUPER",
+          "published": "2026-12-16T09:30:00+00:00",
+          "tier": "media"
+        },
+        {
+          "title": "東張西望報料｜鼠患禁之不絕 九龍城老鼠橫生霸垃圾堆 街坊斥旁若無人 - 東張+",
+          "url": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxPTzlSUzh0ZTVBQUx2ZG5IcDktV3NMVkt0dmk1eVhoWHhUeEc2S0xzek5UMmc2WEdvaENyQ3ZLX0Y1UTI4emg4WjBZeVFpc1lUVWxvS3NJWXNYSGRPSC1SN19KcGRkempaWndKQ2dKRnZBYTJkYjBoNE9rNG1URWEtTnNxUFRNTFZQY2ZpWXRWdkxaT092RXZ4RG15QTFuNUZlLVN2clJ5eW1KQTdwOE1zNlV3YXRVR080SVk2WXhwZnptT1ROdmF2czRfMk04VlRUTWYzRXhvdVBDanpDSFlHeS1GeGM0MWlTc2ZaWGdMVnhWNDdxM3JCeUUtbjVpdklrWjVOREo4SE1FN1JTWkJVWmxvYkxaZF9oNUxXS2FYeEZmU2ctZ1E5RC1DWVBQckUwd2xsUDg5a1ljNnBwMnJSYWpDZHM3Q3R3cnhBY0dVLWY0ZVBVWmhkQWFXN1JXYlFKODRRMlJHTGxhb2ZJeVdPTFR1S1c2R2RKNU1NT2lQN2JHQnhCaGVJUDJ6NURSM3FRX0pTM2pIMzBIOGw3RU94c3Fpc2FPTS0ya3NiNFRyT3J1N0t0SHRzczl4RnJIMElHVGZqZncwNUxqRUdSSlFLQ05raHpWTVJ1dUE?oc=5",
+          "media": "myTV SUPER",
+          "published": "2026-12-16T09:30:00+00:00",
           "tier": "media"
         }
       ]
@@ -1362,6 +1444,75 @@
       ]
     },
     {
+      "id": "24dcfd0f4597",
+      "title": "東張西望跟進｜炮台山姨姨徒手擒鼠 夾住老鼠全過程一覽 街坊睇到拍爛手掌 - 東張+",
+      "summary": "東張西望跟進｜炮台山姨姨徒手擒鼠 夾住老鼠全過程一覽 街坊睇到拍爛手掌 - 東張+",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-09T08:00:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "東張西望跟進｜炮台山姨姨徒手擒鼠 夾住老鼠全過程一覽 街坊睇到拍爛手掌 - 東張+",
+          "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxONmYzeHk4cllyWlNvVDk2QTVENW9pZHZndXhtUWRxWDNtTVV0VTJWb3RzcjdpOTRNY01Fc0pocWJNcDNDZmk1Z0JnVHc5cHFnaVZqYXAtM2d2aFBYbUY1ekVjRTVqT3lPT19zTnN4UmZiYUNFSDUwRXpSTEdhZXlQMUx0N0U5T1lIMGRBaEJWY2E1Y2VWUzd0OHZGbTc0VXFDU2lkUXVsbXc2ZExDdWZ3THNscE1LSXlqZDBLVHhXbUZ5WWR3M05ueUgwYjFzcHdsM1hybDAtckdBYmw2YW50dy00RFlvOVg2Yjg0bUo4bllJSmVwMWJfczZzVFl5MDJjMEE1SVNTRTZRclhkOVVLelF6bm1JYmEzMXhTQTNJZWF4Zy00YnJjMWpRX0twMHZKWUF5cGN3WU8zaWdzSVZQX2p1bThpNFlIZ0dQQWV1WVZkbENiaHZUM1cyejRoTVF1ZU5XNUQ3RjRyazhKZkFLNWdReklycVlGOF81UHE4M3M0MFlBbFBPRzc5ZHYxcXF6RGVXNzY5RmZySElHTW1sSi03OXdWWGx1OFJJdW50QTdHUGxsakZSaTBZSU9mSXlDQ0Zyb2MxWDlGcDIxY0ZldlJxd3Fsb2FTZFkxV1BoTlZHYXhWNTBUMkFCWVZtNDEtNUE?oc=5",
+          "media": "myTV SUPER",
+          "published": "2026-12-09T08:00:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "616c97f253a0",
+      "title": "港女搭飛機驚見枕頭藏床蝨！手背慘被叮咬多名網民曾中招惹回家：無再去過旅行附外遊防蝨+處理方法- 東張+",
+      "summary": "港女搭飛機驚見枕頭藏床蝨！手背慘被叮咬多名網民曾中招惹回家：無再去過旅行附外遊防蝨+處理方法- 東張+",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蟑螂及室內害蟲"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-09T08:00:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "港女搭飛機驚見枕頭藏床蝨！手背慘被叮咬多名網民曾中招惹回家：無再去過旅行附外遊防蝨+處理方法- 東張+",
+          "url": "https://news.google.com/rss/articles/CBMiuAVBVV95cUxNVTRjaTJmcUZ5TUZqTmtsYTBIWlEtamZscHVzNE9Tb2tOM3Bzbmw1MmphNW1xMzJxUWlnVk0yR0pKbm1sZUhtb0RkT19yQlNSNTZycGUwemVlSVZnV2ppaERveFVlaEY2SXRVSlpMWlVDUHNuWm9xNVNaV01xdkxObE9oTjN0WEt1NXFhRWhHSXZOV05KQWxKVU1uR3FQeHlmbXNweXY5NFZkNWxYR20tbGd1NFRuQ3pBckNtaEJlZ09KbWphMmtnejQyMFhFblJHb3U2Q2V3VVI4cWU0ZW1jWTE2bEcxeUdESDA1Qjg0U05VMWxmNFRPTl95Mm02UndlM2xELWxEUFdMc0E2dFZ6NWR4Q09JVEZ2UkJRWEN6ZTRXYnhJb3E4amtldnFkbDdpSmYteXdPMzBJc3Q0WFJENEJZbFZPbl9mU2xjMW56aTg3UlctOGlacTZRSGh3M2luXzkwcGdtS0w3a1psMjlGNnB1dldTUVBaNkt5TEduMFFrS0t5T3ViclNQRkt5NnVOT0tFS1hFNXJDcldNYThfTkgzaUFJeDhnbGx0Q0g3NWtPcV84dUtTNlI0ajZiYlY4azk5VlUtbEtVWUc4RE9seC1JbzBhX0tfbVE4dm5JVjM2VjFjb09MTTJoS082WUppaG1yMXBoMko1SUtHT3lCc29uc2ZvbFhWT3pnMkFCSFQtREFENmpGdDVsSFhsNlBnd0k3YWlBWmU1a3hVYmZvWTFzLUJmaUc3WDN4RTd4Tlg2WUJDM09FT29INTZVdzRXNXk1ZVdYTDBiTkZlZ3pfWVZPaC0zQ2pwQUg4VFpxTnU5R3dJRVM1YjJVQlE0Z0dIVExmSzRwUXZvMmdSaEI3Um1ZRC1pQmE5YVBEYzFYQ1VnVkZYZXVrM1o5MFNYX3ZudURzZ3NmZDA?oc=5",
+          "media": "myTV SUPER",
+          "published": "2026-12-09T08:00:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "85b05c3fe501",
+      "title": "東張西望報料｜金魚街驚現「老鼠BB」周圍走 街坊：細細隻仲令人心寒 - 東張+",
+      "summary": "東張西望報料｜金魚街驚現「老鼠BB」周圍走 街坊：細細隻仲令人心寒 - 東張+",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-09T08:00:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "東張西望報料｜金魚街驚現「老鼠BB」周圍走 街坊：細細隻仲令人心寒 - 東張+",
+          "url": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxQNjRTeXo5N3BlQ0lyY3pSazRlcjlRVy1zbkl1bTRmTG1WRTBja2RyaGJYMUNudkZPeDBLbEZtTWVoa09nSE52R2lYYlM0aDI3LWNIQlNXUWdCUk1BUC1DMk10d19jeVhDT2xCWEswdGtuZ1ZhekpnOG5RMjNtYnFJVllvRVoxVGozdnRHN2VjbHFKSUtyeWVGalJYX2VhMDJESnZremdlSTUxbHJOY2hqeTNkaHVzY19sT05KVUo4c1IyZXk3WHV4S2lzSkFFcEpCbVFCZEthTkUxdTJCZTI2MnhJZ2U1ZlJhVTRnNEw5cGpqRDEybUtkYWU2WnFHSzZJRUlwVm5aUEdGbkZVeVdzWTl6MVJ5TV9qYmFHQUlMSmJrODJGVWZucWhsdllUU095MjBHeG81aVVsQkl6NFpwUE9TTi1YTUpWRXVXMk1fQ3BEWnlucFE2eGpySFU2eU51UGF6SjlhSy1jMjMwYWVsSTh5R20ydkhWTGk3V1I0X05ZeElLR0ZzOWV1QVphYUh5NlN5NEdobVdZaDRIOHZqWXE0WHppWGItWDI4S1U3SVYzSVFXdTFINk85cmhDZVd5dUVKZUt2anVPVnNrbFZtV3NnRjFYNTdkbFJVVlJqUHJmbE1CT1JoU3V3?oc=5",
+          "media": "myTV SUPER",
+          "published": "2026-12-09T08:00:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
       "id": "f7947964ae7e",
       "title": "旺角鬧市小老鼠出沒 爬渠蓋徘徊 兩女途人一微笑一驚訝｜有片",
       "summary": "旺角鬧市小老鼠出沒 爬渠蓋徘徊 兩女途人一微笑一驚訝｜有片",
@@ -1433,6 +1584,29 @@
       ]
     },
     {
+      "id": "33fe793ee942",
+      "title": "東張西望報料｜九巴曱甴防不勝防290A小強陪坐車乘客：嚇到全程唔敢瞓- 東張+",
+      "summary": "東張西望報料｜九巴曱甴防不勝防290A小強陪坐車乘客：嚇到全程唔敢瞓- 東張+",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蟑螂及室內害蟲"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-08T01:00:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "東張西望報料｜九巴曱甴防不勝防290A小強陪坐車乘客：嚇到全程唔敢瞓- 東張+",
+          "url": "https://news.google.com/rss/articles/CBMigwRBVV95cUxPYWlRNzJqUl9uSjQwZURwYmxPc0FsdFh5dUxmaUlQSXdaUHJYeUdiRnBOTEotbE9jQzAxenh2WVBGTjdvSHg3c0dLamF3ZmtmdVkxdTdLakRQVlJWU3R2RHBFTDdsWVFxUXM3Zi1seHlhYld6VElTLU1XMkpRanNGLVdXcTd1cXY3Qk9OSGdybWI3WnVyUjdwUTByS0FZeW9fNW9pbkdPcUVVekhmcEtLcm5GMDlKMF85YVlzWlltZ1pLQmoyV2w5X1h1anAzYUxhcDFBeWVyYzlkMmxRVDVJQm1Cc3ZNZnBQS0ZDOFp3cXB3VHZMLTBHTXEyRXhWRFduS3hGdmdmQTV5NXpKQ0cyaE9feHNlM1oyaG40NGlzTmR6WG1WR1ItQ1pSWmVadUVYZllUMVVGU0V1UU0yZk5ETk5ObHg2QXlYLTA4VlZoSVhrcHZMLXZiTk9kcGtrdlNuVURtN0FzVHlEdURNcHI4bW1tajBjQ2xfNjQzcTBYU25tRG9ZYmFFU1dsX0hLaVpsUUIxTFBRdVhGdG1zRl8yeExkRjNzWDB2YXlqSERPQXZWWnZuNEVCRzdibnNrZmg0YUgzZ1JsdnhNNGpNZEN4QTQzcDlmN2N6VWRDZ1QyX3NiNmFyV0JmLWF3em5yQjRCVDZwOVhxRV9FbkY5WFBWR0lNcw?oc=5",
+          "media": "myTV SUPER",
+          "published": "2026-12-08T01:00:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
       "id": "0e98c7d4e851",
       "title": "Groups urge bee relocation over insecticide as urban sightings surge.",
       "summary": "Groups urge bee relocation over insecticide as urban sightings surge.",
@@ -1474,6 +1648,32 @@
           "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxPTy1IS05UdGNkSGNjMVFIRlUzTnhXOG5Kd1lNZlhqa1V6NVBmd2RacmxUVDlyY2VldGRwOFNnVXh0MjRxODJPNlVWSjJSUnYtQzBnb19VbWVxZ3diVlhtcTRpd3pVakFKM1hjZzdpczNydjVTQW1tTDU4djRmZ0NPNDJzeklXdllGNU1mVGR1NWUxSmhQNVRSeDFlN01zYWctNndKN2VDZ3o1OXdMUUMyeGhtRHhUaVExMEM1UWhITzliZW9aLWJtbEJsNEszaVUxczlqVUlKMl9kbG5yaUN3QzhPaUN2ek13aTZRSXd0TW9HcXJQX1l4bnFHOEdtMk16STVuQXZaOWU1NmJDUzloXzI2NzRSN2pvV0lCSXpvNVIyUUFhdkhldEhuaktQQ3dxejBnWUN5OHQ1MDlHV3dUU2ZzQ0RlLTFQTTc1c1JEbEdVM3RXQjBfLTR4cWRaUGtrWlJSVEFlUlV6eFM5RkJ4M0V6X0xMeVZ4eWd6cmRFWkJKYzV6TG9xbUJvc09UeFFGdnI2Z3RqNW5vQXZfUENRQmtORGZ5Qjl3dXh2cmJrLW1pbDh1Z3VNc2hGUnRYZw?oc=5",
           "media": "香港01",
           "published": "2026-12-07T03:00:26+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "be60265fa995",
+      "title": "東張西望跟進｜小西灣廣場疑出現鼠蹤 食環署：向一間涉違規食物業處所提檢控 - 東張+",
+      "summary": "東張西望跟進｜小西灣廣場疑出現鼠蹤 食環署：向一間涉違規食物業處所提檢控 - 東張+",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患",
+        "政府政策及執法"
+      ],
+      "priority": "高",
+      "priority_reason": "檢控、廣場",
+      "districts": [
+        "東區"
+      ],
+      "first_seen": "2026-12-06T04:00:13+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "東張西望跟進｜小西灣廣場疑出現鼠蹤 食環署：向一間涉違規食物業處所提檢控 - 東張+",
+          "url": "https://news.google.com/rss/articles/CBMiuARBVV95cUxOSnhucUdrUXdrZjhTRncyVHBRMmZuekMtTFAxNjA0dFlaNklpZTAtZXVaOEtBYkg2N0ozal9Ua3FjbWg3azI2WXpUeFFTNThGOWFSVGRDcy04NE1CS25GdTVIMHh2UTRJTjRUVFdLd3lldzBCX1pLTTMzeXM1S2lzSjFSRGR0ZzZtWVQ5Mm5zdXUwRjZKaTZzQ1dhVVZ2bjQwbEZUQTJmMVRid3hVWjNCVll4Q2RzS3FySm94Mzc5X2ZDX1ZoQlYzWTAxckxoUGpBTHRjRk9Sdm9aelFEYWNWUkQ1eWdVRjlsUU9vWmRKSDFiaFFIMnNrcndFSExuRFZraFBVUGxHeTQ4Y2pqT0VPaE41TXBzLUM3NDA2c0p4Q3d0dUhTMGZiRUhlQzRjaTlCYkVQa2V4a0I2cHREWkFNbDlFa1M3T1RMejctVDlTTjRIdXN3TVlUOHFfRzBZcDlqOFlZTE5ZbzE2Q2JfcmlyZFJLMmRWb3hMbTNXWDE4dXU2VlAtRVVCcURPVTF5b3N0WXlfSGp6Sl9VdG82YzRZdjJieHVnamExMWFabFNtVzVpMzEtSGlnMlluYnZFQWZLeFV3WkN6aVRtVnNtb0pVS1VGSHJtZk1VYzQ5aVdrODdoeTUxbjE1OU1oYlh4LUl3NkpueUQ4XzFBdFZzMWNYWDVNYl9ncFcyN1NLUm5Ebi13RjBRMGNiWDdWUHpVbjVtWkZEVDdmVVNNa2UtUXpqeE1qSHB4RTR2?oc=5",
+          "media": "myTV SUPER",
+          "published": "2026-12-06T04:00:13+00:00",
           "tier": "media"
         }
       ]
@@ -1606,6 +1806,29 @@
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BVVVJY25iUmtqSENOWURZT05ZTTNOWl9tS2lTaUhjN2ZYNVoyYTROdUtpRHNhVXo4WEhWbVZ4ZkhPdjd6X1hGbmVFUnItTWdvU1djV1BGM1J5N21zM1VvMEtBUWxfTmFOYnZUeko2RkQ?oc=5",
           "media": "am730",
           "published": "2026-12-03T23:00:22+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "3f4db167cf35",
+      "title": "米奇老鼠踩入七欖 香港迪士尼與欖球總會首度聯手",
+      "summary": "米奇老鼠踩入七欖 香港迪士尼與欖球總會首度聯手",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-03T08:00:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "米奇老鼠踩入七欖 香港迪士尼與欖球總會首度聯手",
+          "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxOQlk1Vjc5d2g1TGU2dVc1LU84VkNtRGpTSWphUWRhTURxaDJUbUg5REc4MUNoclV0ZWdGRUp5XzhIZGdoMXV6TnpjbmhzMERvQmtnVjMxdWowdlozRml2bGo2MHN0bDAwZU5jQVIzYXRWTTNqZHQ4VjBEcF9oSndvMWFxMUh1S2xJazByUXpNMnBrWkJrby1fOTBGeDQ0R0Q0aldnaEF0RXVqUHhodUlzRUU5aEVYdWwyd1dUbFFEMHhBZ0s2RE85UFJGYVNmaHYzYzVBNEZlQkU4NGhZRzJYeUJIczJmdWRvTF9JTzA4Rk92cDdjb01mTjdoaWlUWl9rczJKTWtxa2NaNDdOU2hTN3pIUndtbzd5b1N1TGF2bzQ2RE9hSk9xR3kwZk5WeTJzZ0w0RnZQUEZpQWprTWpiNjg1S25tLWFsY3BDa0tJYXE3ODdqZE1YQ0ZQUXdoSEl0emItQXhPWHRiQWdmSXdv?oc=5",
+          "media": "巴士的報",
+          "published": "2026-12-03T08:00:00+00:00",
           "tier": "media"
         }
       ]
@@ -1780,6 +2003,31 @@
       ]
     },
     {
+      "id": "aa5775bf4383",
+      "title": "東張西望跟進｜黃大仙下邨米奇飛簷走壁 街坊警告小心老鼠：瞓覺記得關窗 - 東張+",
+      "summary": "東張西望跟進｜黃大仙下邨米奇飛簷走壁 街坊警告小心老鼠：瞓覺記得關窗 - 東張+",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "中",
+      "priority_reason": "警告",
+      "districts": [
+        "黃大仙"
+      ],
+      "first_seen": "2026-12-01T08:00:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "東張西望跟進｜黃大仙下邨米奇飛簷走壁 街坊警告小心老鼠：瞓覺記得關窗 - 東張+",
+          "url": "https://news.google.com/rss/articles/CBMioARBVV95cUxQZGpKY0UtRUxxZ21PMWdPU1JxM1QxN2JEQjB2dlNsUGlyWHQ0Q2VBekNPMEd4MFE2NE5KUjQ1WjRLcTgtRjNBRVZ5aklrQnA0Y3hmX1AzSjhHbFVpUlVEU3Y2aXRVTnkydGx1NWlPbW1kYk1XMUxlYkpwcjd5ZW9FUndqYTdnbHlkTmY0UzJoeVJMQ1pjNFpwanU1TVdBVDFOVGdVdFpJUGRhNDFXOGVvTnFmWG0tTzdoUnJFTEdfUkZRN01CVVprcXhJVEw5Q3hELWF5aXBhd09jd2N4bzFNQ21GTWdxVVdnY1BZVkZIYXRUQ3JBeWktZ3E0LVV4WXNDSFVCdG9PRVVHMjJiWmFzTGpoQVd2b1ZyOUgtNnBCQm1zbXdTczEwUmNFd1hvLTBkbWdJWWRnQ3ZwV2xfaUI3NDlfejRrU3Y1Wk9GemdDc0E5MnczUmlZNlRybnNCSXZHaTJjQWdkY0xveE50bFB5aEFJQ0lBVmdVOS1xZkFiRkF5Si1rQ0V1SE5pMlk0eWJ6VlBVR1BHQWUyYVZUY2pmVUpNVWFsQ0F1dFZ4WmJUS0xNNTJfTEh4clBYMldSdHdPckhSMEFiOThraFFRZFk2cUpHeks1T3RZbFlZaTlfLThkVFQ3R1VDc1l2aVZUbDJYT0VxUWFOMEI3Q3hScTJGTWl4bmtKR2lOeEVtcGFaREhhdkRDM2JucW91SW1zcTRM?oc=5",
+          "media": "myTV SUPER",
+          "published": "2026-12-01T08:00:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
       "id": "eb555d36b123",
       "title": "姪女房間床底驚現大量蟑螂 舅舅崩潰求救 附6招家居滅蟲方法",
       "summary": "姪女房間床底驚現大量蟑螂 舅舅崩潰求救 附6招家居滅蟲方法",
@@ -1883,6 +2131,30 @@
       ]
     },
     {
+      "id": "7cea33f7f9fd",
+      "title": "東張西望報料｜科大食堂連環爆衛生風波繼老鼠曱甴螺絲後再有膠紙加料- 東張+",
+      "summary": "東張西望報料｜科大食堂連環爆衛生風波繼老鼠曱甴螺絲後再有膠紙加料- 東張+",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患",
+        "蟑螂及室內害蟲"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-11-30T08:00:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "東張西望報料｜科大食堂連環爆衛生風波繼老鼠曱甴螺絲後再有膠紙加料- 東張+",
+          "url": "https://news.google.com/rss/articles/CBMinwRBVV95cUxOUFhmOFFNZGY4Yjh5RGJQN2o1eFJMbGkyYzV3Wm9yeEZQeXlfVHJhWXF2TnNSX20wVjh3SW1vWnhHbVgwbFcwQmZmcG04cjdvSHNuZkJPY1BwN2tLam05bGgteHFfbUdWbVBjaGd3LVVhcUw0d21XR0xnTjVVaHlnc0VWNnVyaHBvTjlQYUgxSThHMGtkc2lMX1ZZeHVuOHo2ZXh6eTI5ei1NY2toRm10OHNZZUhORkhpcm56ZEx0VnpKTUNySDQ2ZEF4Uk5CSkd5T1ZhVXJKRzBvWFYwdFBZN21WNlNWY1JwSF9Ua1AxVzhZanJuZUdFZXd1aEZkT2UtNnpnS1BKbV81d0l1ZmxKUGxEYWFHU2x2ZFJ1ZWJWZm1aZC1PSXowcndGaHZuZEJlcGVwN3JvcFpkdXV1UnlOMGVmclJfQmhndUc3Z2JKMlRHbG9Qa0NQUDZRZ0ZZenN2ZGZUOFBROEF6el9YSktMVTBSdXFPUkFtS0Z3U0JPU0JVd2dtdDhGdThabTZPeHFNbk5kMi1fUkxhZ1JMN0FGVUo4WU5ZV29oLXdJR0NYUnl3cVdhLXctVEhvMk9UVFhOXzg1bW5qNy1ZQWlDVmZGT3ZJTlFBVzkxRnd6bkJicXBUekZOcjB3NFdNM096QXlmX1JlaGRyVWlvWHRlS3psZEpqZE9KbzRyZGdPOHZ1Y0tlWEQ2UlBWVl82cXlibjQ?oc=5",
+          "media": "myTV SUPER",
+          "published": "2026-11-30T08:00:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
       "id": "f3a7afc3bf2c",
       "title": "正論：老鼠為患已失控清潔香港淪笑柄｜評論｜港澳｜on.cc東網",
       "summary": "正論：老鼠為患已失控清潔香港淪笑柄｜評論｜港澳｜on.cc東網（共 2 個來源報道）",
@@ -1932,6 +2204,30 @@
           "title": "屯門百佳肉檔現碩鼠搵食 爬上砧板播菌 片主：鼠不勝數",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOc043aERib0F1MGpxeEtjakRWSEIxTi0xaEw4YTJCNFpRSGJYWGxkVWozUmRBNTR3VXFraUM3cjc4VWpsaGhrN29QdHdHRFljYWxCeV9seldaTi14NEVQRUk3M295cHZXNk90U0hfUWNlcnA3OGVxR0lueUk3bWdyY2ZPS0R1emRyTUZJ?oc=5",
           "media": "on.cc東網",
+          "published": "2026-11-29T08:00:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "6989afe4870a",
+      "title": "東張西望跟進｜科大飯堂「第三寶」現身 繼老鼠螺絲後 餐廳現死曱甴蹤影 - 東張+",
+      "summary": "東張西望跟進｜科大飯堂「第三寶」現身 繼老鼠螺絲後 餐廳現死曱甴蹤影 - 東張+",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患",
+        "蟑螂及室內害蟲"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-11-29T08:00:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "東張西望跟進｜科大飯堂「第三寶」現身 繼老鼠螺絲後 餐廳現死曱甴蹤影 - 東張+",
+          "url": "https://news.google.com/rss/articles/CBMiiwRBVV95cUxPcl85TnZOdTJsZE1RN2ppa3RyU1JvdC1NblFVS2M3Y0ZBRUtQN1hJRWk5RUR2QWYxMl9pdkZYRXMyclpoVktncTZ2bDM0cWRvZnBkVEtHbk9WMDYtS0UxOXpEWjU0RjdLbXR3QXQydFVJNHRSanBPSnNLQXhZeUZlUUpSRVBfRXFkSldzMkg1UW5OSlpqaFpudjVoVlhzNGcydnpsaGk5NWVCNkt4MWxkN25lWjRJZ1lzR1htS0U5VGN0aGdJUTE5bHVEdGNHQThOMDJYYXJhNU1Nb001UVo1VmVwQXp4UW9pWlpYOEFLUE5MVXZzZnNEUkxoSzduU0x2N0tMb3dNQlhNbXlGdW92TS1HM3lEM0E2YWdhQjVMZW5Qb2hqQ3NLMFprQlhZN1gteHRWUUhwYi1FYlF2czNGdm0wdkRCaGF2cmxjZ2lwWlZPdV9QbHQxZTYxRUQyV0gxNVRkN2RibW9tQTY3WTRzaFpmeUZVX0d6WUprX04zWVJqd3lCckY1YVc5akQ2NnZ2STUzem9wOVB6VG5RSzFIRVFNVWI3eTJzYXRLQl8xaFhqLUFCZGdDX3ZJZExrb01QR1E4T216bUhEUHJuZDFkWDRMTnRySHhoNXp3dXktNzhxc1RUNkM4a0R4WHdpOUxyVHJlLXRGWW14Vl90R01ZcU9SSHQ2LUZQbzJj?oc=5",
+          "media": "myTV SUPER",
           "published": "2026-11-29T08:00:00+00:00",
           "tier": "media"
         }
@@ -2032,6 +2328,29 @@
           "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPcFB2d3d0ZkdFQmdtbGxycDFjRzRHd3VveGtkQmdIazVGSUV2YjFDMGdwX05yOWJxTGpWQjE3cTVBREU5amRzOWNfQlJGSnZoMDVxaElLZ0JUaUFVWUg4VG5tb29GZ3lKX003NU0tcjQzakdtSnRPYzZPa21PRFRQV0FaUEdTa2UtV0NSLUhFTjMxQkhTN0NkaElsaXN1Tk5NNmx4YlZySG5Vb2ptZUFPNTdycU9SY00tVGc1c255VXlDSHQ4d2NRMUJPZ0ZCYnpjQlh1d1d1bG1veXVhaEFPazlyU05LSGY3djFycVkxeWpRdW9Eam1QSENDLUo1UjFfWDNJWTR3RmFpcFBjMnFQZkJVZWNNZGJRa2NYeWdTTWlPbHJoN25ZdVFPbDlWTzVULWhOZzZueDNnbGNnWFAzUU9fajhqeFVObWo3aEpTYnA3MHhoQTE4TnFQRHgtOW82bTAySFMyOXlacV9yNlVDaWR4N2ozZjhjV05ZNDRlLTk2N3ExMHFqLVhUQlR1UHM?oc=5",
           "media": "香港01",
           "published": "2026-11-28T18:34:48+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "27203360bed7",
+      "title": "東張西望跟進｜理大飯堂再有「米奇」陪食飯 學生食到尾先知有老鼠 - 東張+",
+      "summary": "東張西望跟進｜理大飯堂再有「米奇」陪食飯 學生食到尾先知有老鼠 - 東張+",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-11-28T08:00:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "東張西望跟進｜理大飯堂再有「米奇」陪食飯 學生食到尾先知有老鼠 - 東張+",
+          "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxOVFFCdFlpc21jSjExai1BTGg4Qm54eVN1Yjd2TjhxOGx4Ny0tbGdyNTZBQ2VzTy1QNHJsRl9uOGp3VDRWR2NpUzY4ZGR6UW9IVFNwd1NBellSbnkyMXJ0Zkt2RHdubEtoZUJHM2s4ektxQklmZ3VHYkdxdGRkekxVeTQ2VGZRNGVjVktpZFVoTFlqYVN2VFlVWW5pOVBfN3l2RHdxVkNkRFlSbVVkMnhHdXYtNG1wQ2RFSHFCOF9zZUhhWjhlSkNOTm8wbzhjdEZNdmhWNTh6OXNTNnJlM3NFTjBtYU11SlQ5UEhTTmJrMnVEV1Bob0Z4QmZ1MWxIVlQzZlV2Z2ZTUGxqbmhOc2tQU2l3aXMwSzZ4cEozQjNYV1NOaEN4dTNWNE1ORkJ0N3FkeW1pQUhJVzUxLW9lU1BaQVExWFUwMWxXYk1VUm9YVURlZ1BldVdDc0Q1T0IyeE1PTmZGYzVSSm1xU3Q3SkJfMjNWZjd6OUtRWHJfbkVldU1oYzk3dkpiQVJ1U1lJY1JCVkVrOEhpOGRRS1lDMms4eGEtcEwzS0k0RFgzcGdsdk9ydGRFdjRiTnpFQ0lnamF3dlNsd29BR0NjOXpFeGRRSDd3Wm1ZWE1LVnFGX21pNzd1dmtDV2l1MW9wclNlQXJHM3c?oc=5",
+          "media": "myTV SUPER",
+          "published": "2026-11-28T08:00:00+00:00",
           "tier": "media"
         }
       ]
@@ -2176,7 +2495,7 @@
     {
       "id": "728000505d59",
       "title": "網上熱話｜女子街頭坑渠蓋放火龍果 掀餵老鼠疑雲(有片)",
-      "summary": "網上熱話｜女子街頭坑渠蓋放火龍果 掀餵老鼠疑雲(有片)（共 2 個來源報道）",
+      "summary": "網上熱話｜女子街頭坑渠蓋放火龍果 掀餵老鼠疑雲(有片)（共 3 個來源報道）",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -2199,6 +2518,13 @@
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Cako2bEpLSWNkbGw3UVVtYUcySm4ycFJQMXFBRXFLU3o3UzF6WVdMZzVYRXFncHR0NjVQVTBPWGdKbWd0cnIydjdfa3pQRDlDWEE?oc=5",
           "media": "AM730",
           "published": "2026-11-27T09:12:21+00:00",
+          "tier": "media"
+        },
+        {
+          "title": "東張西望跟進｜街頭女子坑渠蓋放火龍果 網民熱議「餵老鼠」疑雲",
+          "url": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxQVUtrYUpScmFXQTdPRjBmSjhBckFKLU1jV0RhS0Q1ZlQ2Q3kwMDdPVWlCaDVnZ0dMLV9SUnlnTHFlckxJWE5aTnFMMldoR0dPYlVTU3lyQVQ3ZUJxUVg2LWRLTWs1VFpVQXltNW0yTkotelJ6ZkpqSFA4VFB4YXQxM2NlZUxUNk0tUm9jUmNzUjNxLUFJZjR2cWNCcmh6SzF0cEhYcWV2RmZDa0czRXNEUzhrbzJtanNFSzk5aGt5V0FrZTZNMktQbld1UWV4aFoxMTZQbUJtdXVsUi1jdTVBdGNiOHpfeFhqYVAwd0lFV1JHSUdTazU3WTJUYUFFZUhSaXp0VVlieVRCMl80OGhYTkxSeElFUGp3bGZGbnUzWjREeDF4VkotRFhUUVBQSkNiaEtwdGJSaUZSYWVhVVNCUGRMTWVQSE5IWDh2UU9xVWhxOFFVUXZIM2E4SzUzRk5MbnZmeWRydHBsMFg2al9NS09EME4yVjVWZDJjZkZNaXczb3lVNVNEQkNYamRTYmVIa0tkdDFmenE5WFFjVHRGbkRSU0tNbDg1VXBEQlk4V3NSeHhYM3Uta2xjeGlEek8zdm84andYRkN2VFVyNE12cWxmWTRRU3FCU3hhMHJvMmJqVDRTcXc?oc=5",
+          "media": "myTV SUPER",
+          "published": "2026-11-26T08:00:00+00:00",
           "tier": "media"
         }
       ]
@@ -2412,7 +2738,7 @@
     {
       "id": "94a86a105a6c",
       "title": "康文署食環署再巡文化中心 增捕鼠籠填地磚罅隙",
-      "summary": "康文署食環署再巡文化中心 增捕鼠籠填地磚罅隙",
+      "summary": "康文署食環署再巡文化中心 增捕鼠籠填地磚罅隙（共 2 個來源報道）",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患",
@@ -2429,6 +2755,36 @@
           "title": "康文署食環署再巡文化中心 增捕鼠籠填地磚罅隙",
           "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOMmxBNnA5LXJ2eTlHTVhOa0gwNHdKV3BIQzBCM0NWUjZQMGowOHV3azc2OGhONTNlb0hSYzVpWVdaUmdvbURjaTFQaDNsM1UxSHBsczdvSVJ2MndGb3FaNThKLVNZTmRXeEI0ZmJBdDBmcXZZSlBHcFdTaUxPc3YzaUl4UzY3VVMtOFBqY0JQTkN3cExmWlBKMnBCd3lpUDFwSWlneW4ta1Qwa1M3TmJuM1l2M29PWlBEZ1BLSGpkTUpmc3hZSm9iNExXVk91VXBEOVdfVEtIWGVpbXpMOXg4bkhrQ3lDSGdDQnJVLU9oX2pnUXJSSVUyVnM5REtTQng4d1hCZVdhSnJPSjdWVlZfcVJRbTFwWHhWbVctcW5JNWZnQ0ZvOExrc3NPRGhKTVFLazQwMzFlRmZOdHJqaDhRRlZOTkR5MlVtN0M4OXlpemEtakk4R0pUQ0pYT1BkNFp2X3c?oc=5",
           "media": "巴士的報",
+          "published": "2026-11-26T08:00:00+00:00",
+          "tier": "media"
+        },
+        {
+          "title": "文化中心廣場現鼠患 康文署同聯同食環署巡查增設鼠籠加強滅鼠",
+          "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPZm5qY2VOVEpLdExXZkpoRkFYSnJ0UEcySFdMekhHY204czE2aENIdlIwNXpkOEU2ZDZnSl9MTjh1NTdnVDBNakRHd2RMczZQSUtyNTBJUjE0bmhOWjc3VmJtZmRPcWxyYlR6QXRKRTBFMDV1ek1yY3hPTFpuOFZyUFJZbms0RG5tNlZUc09USXJ3SU9YWkNSMnJJam9vLU1fdkd5WUZmQjJweHBvZUFyUmFpUG9Sa2FhRXJlaThpb2FSWTdCcXJqMGpnRTQ3aGNfV2lfeDlOVXBkYkRHOEVoZ0hWSHA5QTBYeXk4bUVkMU5uNHRNUTBmWUwtcWpsakZ0X1pMNEU4a29Yc2VyNi1uMmx0Y0Y3eGxlWm5kQzFmZElDTEVlOS1tZ3NsVUhORl9ackFmWTRLUGRXWmlwdzNnSHBUdDJpYm9zMnpVZk1sZlVSekhGLUtzdzljTkl3T1cxTExZaVY0cUY3UEVjWEVr?oc=5",
+          "media": "巴士的報",
+          "published": "2026-11-25T08:00:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "17395e7f412d",
+      "title": "東張西望｜珀麗灣滅鼠變「殺雀」？住戶控訴街頭亂放老鼠板沙灘石罅驚現老鼠藥多部門被指跟進無果- 東張+",
+      "summary": "東張西望｜珀麗灣滅鼠變「殺雀」？住戶控訴街頭亂放老鼠板沙灘石罅驚現老鼠藥多部門被指跟進無果- 東張+",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-11-26T08:00:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "東張西望｜珀麗灣滅鼠變「殺雀」？住戶控訴街頭亂放老鼠板沙灘石罅驚現老鼠藥多部門被指跟進無果- 東張+",
+          "url": "https://news.google.com/rss/articles/CBMingVBVV95cUxOaUxSeG5zc0NWX3E1NmZkU0xlMTlQdzRINDVvX2F1djFUZlVNeFo3Tjc3dWpWbUFHVUJ5Y21oZkVkWVpmbG8wbTUyWmlvZDNZWWljdEx4Z3Fsa3dMRm9BdzNDUDZwNC04VDVxVC1JazlLeVRlT00tSmFHTjdtU0tXZkJzUTZBemlqMlN6MlNuMGJvWkdPNHQwNndNdDMtNU5wMjZxMGl0Zjl0N3VSNHRJN1k0ZkN1dlVNNnk4dWxCa05aazRvaFgyeUh0NUphdlg0dXgzZzhVQ0kyanphc1Z0X1ZhS0dESDF0MFRwcmlpeXFSNndnVXlWam04ZjlGcW51NXgzTmVTSGNHSVlHSzlDdk81d2sxMnVEY2Z2S0ZlRFMtbWxMc1FtYm8wRkwyeVR2UkxveXJXNHdocVRvRHV1X1JaalJiblc1RWZ0d1A4eG00ZFVmSDE2SzA4M0RUc01zMDg0Z0FhMHhlaDc1MXNBZElhU3RxcEdLTzZQTzd6UTFaUHd1dmNzbjZKR1lucU43T3RWZWc2RzhVQ1lzQmRrS1ZiWW9uYW13U1VhNlJqeVZaTjJVZllGVGQxb2M5TGNyTXFvQnFONkRUcWRoOXlmWW80d09MU3prZFpIRzNtQm8zcHlhTXBOYlo2REMtSHFwRmZwaXBJc0FLejFSOU5UQ0RIREZnTFpqTzAxTnFaN0E1NWJOVzlMZ2xKYk5wcTI4RGFFQUpiamVOUGE2UXN3eWY2R01UVFNacGlTR2VlVnpjNi10R3lkU1JUakJOS1dFRFhWXzF1RDV6bFRFeFhHMDNCZ01yOXlzdGxJWEdyd19uZE9nT0R0cW9zT2xTQUNWblI3Qi1ucGJybHlQbGxFb0kzNFdTY084cEVKTWRR?oc=5",
+          "media": "myTV SUPER",
           "published": "2026-11-26T08:00:00+00:00",
           "tier": "media"
         }
@@ -2684,30 +3040,6 @@
       ]
     },
     {
-      "id": "6f172bea17e2",
-      "title": "文化中心廣場現鼠患 康文署同聯同食環署巡查增設鼠籠加強滅鼠",
-      "summary": "文化中心廣場現鼠患 康文署同聯同食環署巡查增設鼠籠加強滅鼠",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患",
-        "政府政策及執法"
-      ],
-      "priority": "高",
-      "priority_reason": "廣場",
-      "districts": [],
-      "first_seen": "2026-11-25T08:00:00+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "文化中心廣場現鼠患 康文署同聯同食環署巡查增設鼠籠加強滅鼠",
-          "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPZm5qY2VOVEpLdExXZkpoRkFYSnJ0UEcySFdMekhHY204czE2aENIdlIwNXpkOEU2ZDZnSl9MTjh1NTdnVDBNakRHd2RMczZQSUtyNTBJUjE0bmhOWjc3VmJtZmRPcWxyYlR6QXRKRTBFMDV1ek1yY3hPTFpuOFZyUFJZbms0RG5tNlZUc09USXJ3SU9YWkNSMnJJam9vLU1fdkd5WUZmQjJweHBvZUFyUmFpUG9Sa2FhRXJlaThpb2FSWTdCcXJqMGpnRTQ3aGNfV2lfeDlOVXBkYkRHOEVoZ0hWSHA5QTBYeXk4bUVkMU5uNHRNUTBmWUwtcWpsakZ0X1pMNEU4a29Yc2VyNi1uMmx0Y0Y3eGxlWm5kQzFmZElDTEVlOS1tZ3NsVUhORl9ackFmWTRLUGRXWmlwdzNnSHBUdDJpYm9zMnpVZk1sZlVSekhGLUtzdzljTkl3T1cxTExZaVY0cUY3UEVjWEVr?oc=5",
-          "media": "巴士的報",
-          "published": "2026-11-25T08:00:00+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
       "id": "a374a7a0cc2d",
       "title": "謝展寰： 採取策略性滅鼠措施目標年底前鼠患黑點減六成",
       "summary": "謝展寰： 採取策略性滅鼠措施目標年底前鼠患黑點減六成（共 2 個來源報道）",
@@ -2733,6 +3065,29 @@
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1RbHdSd1h3dk1TS1pqU01yNXVXdTFtSUw2VGJ3SkRRRTRlcEFVbG9IX2ZUUEhXLW9DdEhsZ0R0OThiMnp2X0NFX1JXazRVR3U2cDNMMk5YN2xGR3hDdVI5R3daamE1MmJhRXBwRHVhUQ?oc=5",
           "media": "RTHK News",
           "published": "2026-11-25T05:00:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "36cd4f43d7ab",
+      "title": "女老師上課時遭老鼠鑽入褲腳竄上腰 怕嚇到學生捏住老鼠如常上課 回家路上才崩潰大哭 - 東張+",
+      "summary": "女老師上課時遭老鼠鑽入褲腳竄上腰 怕嚇到學生捏住老鼠如常上課 回家路上才崩潰大哭 - 東張+",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-11-25T07:13:23+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "女老師上課時遭老鼠鑽入褲腳竄上腰 怕嚇到學生捏住老鼠如常上課 回家路上才崩潰大哭 - 東張+",
+          "url": "https://news.google.com/rss/articles/CBMi9ARBVV95cUxQeFBDZUVUY1JFS3NzdERGMngzb2d4VVl6OHlyN3U2LTc3X0VsRnFTTlNYYjZURXBqRnZGVzRnNEQ0Q05CWTVXM2RuLUxuUkZ5Ymg0eHkzRlFGR0UzZk92UnBqcUYwZXNBdl81RW4ycWg2S3JnNkV3MEx0YTd0OGZFRlI5QU5TN2NqaXNibUxPMzRUV1NBaGk0dnBTeEFtSnRKbjBkbHVFdlVSbkVwRFlEMHROUGFzajd3XzMycGpZbzJLdzNlclQ5dDRkNDRaeHU2UHBhUmhsMHRmZ1FrV05DcklwZEFUVFpaNjFQcHozc0VCY09NM3UxcG9nUjJiUmp0V2ZmSldTejBaX3FIVDV0S3E0SHEzYl9iWjZMbXpBZ19mYUJ6ODNkQmcwMnZzS2xEc3N2V2FIX3RabmwtSjJvZmlNZVVjY08tYlhMLWhtR3U1ZllKN0FUUVhNTHFmMUFyNUs2ei1sNG1SOWlLZmJxYTRLc3Y3eXBWWnB3UmJocGZubXYwQldXUnpiYXNCV1RhLTBsTGVNd08yeTZRUmd2UWZ4Y1dCdkxhV0w1aFFhVWE3dEtEXzVyZHBzMC13U1lIdnBXNWtuQUV0UFkzc0twUUJCY0RFTEFka1VRc1VaWXVHUDZOZHZDd3c2Wjg5T2pfdHdHMndmd0hfSExOT2ZjX1EycW5BYjlXcGRlWkZ2anFnSEtJNGNmbDA1MllNTXlmMUdLNmlOLW9mMmpUX1g1MXdUYWFqeWFuemF4SDBGQ2xpbjFDcExPNDBUY200dVNSM2VnMzV3VGd5YjhhR3hKeUhPakJzMXpSb3NfMFdEOVltMzc2?oc=5",
+          "media": "myTV SUPER",
+          "published": "2026-11-25T07:13:23+00:00",
           "tier": "media"
         }
       ]
@@ -2987,36 +3342,6 @@
       ]
     },
     {
-      "id": "520aafce1b9a",
-      "title": "黃穎君從政後轉戰教育界任城大講師培育年輕人 曾主持《東張西望》勇闖曱甴屋成名",
-      "summary": "黃穎君從政後轉戰教育界任城大講師培育年輕人 曾主持《東張西望》勇闖曱甴屋成名（共 2 個來源報道）",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "蟑螂及室內害蟲"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [],
-      "first_seen": "2026-11-24T13:00:43+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "黃穎君從政後轉戰教育界任城大講師培育年輕人 曾主持《東張西望》勇闖曱甴屋成名",
-          "url": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxNZVVmQkdaSlZnTVJDQTRLSHEwcV80ajVRU1RKZmhSNmRNcmN5WlRoTDc0SEtMa2JubnVsRlNwbVJCQ3N3cTlLQ3lsdXpxQ0s2T0x0Rzg2LTk4SnVjWDBrbjZQWW9Gc1VIdTZqRjNQeVhoZXRmUzBWcnNFYktEb1NsbWh1NkNFR3puNGJGczA3VWo2TVpDY2JHZkotd3VEWjlXeEFGV1JzTFpfbmNrX0tvdnBCOUllSXo0azlITjM0bmxKOGk2NmNaV2s1ZnJRaXRkR2c5eGM1RUFxcFFVR3E1MDM0NGwxZmswVE1lbEl5dW1mTjc5emRfbUR4Y2ZCdVYwNHpYV1FVQndKSzFaTDBUR3B4eDZsMGZKTFlualFYRW9hQkVtSHFIYW9rWVdXcV9Xb1RrTExTekVnTl9naEc2dGZXZG5Sdjg1eUVhVWhmNUQzMHRCUXVjeS1SVi1oWF9PTll1Y2NwUS0yVGFEQjVHNUlhZmxqblRCYXh5bWNDRjlJSkh4LXdtSExqejczbXdpdURiNWp3ZXcxSFROUlJTMnVhQW1HTmtyRHRtVzJrbmYwd3FZdC1TUzBIa2VBdWJnOHp1czRpcnVtUUMzTXZWWmw5QU5qRUMzR1FGVjlNVDE5UnpYMWNwelo5UXlGa0Q5bUlzaUJtUG15MFFxM3Uw?oc=5",
-          "media": "星島頭條",
-          "published": "2026-11-24T13:00:43+00:00",
-          "tier": "media"
-        },
-        {
-          "title": "黃穎君從政後轉戰教育界任城大講師培育年輕人 曾主持《東張西望》勇闖曱甴屋成名",
-          "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNb3JjWlFfT1hudnc1aWNtMDVnN3FaTEJRZ2xZY3dOVGh3SEJkajJEelBqb1BCc000aXdCeUNJdWVBMGpWZmMzN3ptVkxCSC00RmNzVFprSDFBUXY1ZUtQWlo5LTF2X1dvUXhSZmpOeXM3VU45RUJzRFFJRVF2bUd6Q3JpRU9pb3lXLTFQWlJsVXkxN09OX3ZGYzI2MDhueFNlSkF5OUlwSll0enBfWXU5MDUwSG5uRnJqOElFWGxiczlIRmlLckZxWXVORzUweE5IeVgyZFVJbGpwZldyOXhMeHFHXy1rYjhCdnlkSHNEeDhWT1pacjlXaHA4aG1hWG1sOUYzMXFTTWdmTWsxcy1oeVg2TDVaR29lWnBTOHZjY0RRSm9keUpiUTZ6ZlRxNEVTLXp1TFJlVEZ0QmcxN1o4OVNfa1pfcGpPeDNXSGlKWk40cGNlU1ZMRmJvLUVwbFU?oc=5",
-          "media": "加拿大星島日報",
-          "published": "2026-11-24T13:00:43+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
       "id": "7b7740f73978",
       "title": "粵港澳防治傳染病聯席會議 推動深度對接「健康灣區」建設（附圖）",
       "summary": "第二十三次粵港澳防治傳染病聯席會議今日（十一月二十四日）於澳門舉行，廣東、香港特別行政區（特區）及澳門特區衞生部門的代表圍繞三地傳染病疫情概況、蚊傳疾病的防控、結核病醫防融合與健康促進，以及疫苗可預防疾病的防控等議題…",
@@ -3170,7 +3495,7 @@
     {
       "id": "21dc60e88bcf",
       "title": "土瓜灣快餐店現兩老鼠｜食環：食物室衛生欠佳 已向負責人提檢控",
-      "summary": "土瓜灣快餐店現兩老鼠｜食環：食物室衛生欠佳 已向負責人提檢控（共 9 個來源報道）",
+      "summary": "土瓜灣快餐店現兩老鼠｜食環：食物室衛生欠佳 已向負責人提檢控（共 10 個來源報道）",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患",
@@ -3245,6 +3570,13 @@
           "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxNek1SekNzUFIzQVMzaEdpTjRGaXR5d25oOG44YmNMM21QRlF2NDFKeGRIMS1HYkFfUzJWQ2JyV1NwSWdORi10ZllrX055V2RpNkxQMHRUcVM3U3FJeXRqcFk1ODVZM1JYM2RjckgzZTVOSEEyeWNVU0F0THhXZURHNFBoRnJtSjhNQzNxY2lrTzlFTlo1X2tXc19jZGtRV1lSUWxWdUlLZmdhYVdROWh5WHRBcUhid2s4QThlV0ZHYnY5dUxKdXJGc3dmSEtFa2pjMXc0VkJBZFk3WVpvbUdrY3BDT3lpRFh5bG5pS3BvaWpNQURPdUVMU1NtRkxQYlQ0NlgtWE1SM0ZXd2ZGNXRuMUNkZ1g2dnVpMTdxMU5POUlfUmVBRVJSUjlMUVUxQVU0UUNUNE1ueThMR2lTZE5TbWVPMWY4OUhqWmM0eXRLd1VzU2c0R1VYQWpDVTk2aFBqQ21ubDd2ZGZrNEFRaDdHd0tvMTJxa2phR3o4MHdNaGpuTUsxN2owc0FHRHlWNmMtWTNBSlNyelltN3pZSWRqYWZYQVRFUQ?oc=5",
           "media": "香港01",
           "published": "2026-11-21T18:53:05+00:00",
+          "tier": "media"
+        },
+        {
+          "title": "東張西望跟進｜土瓜灣連鎖快餐店關門後驚現兩隻大老鼠「共舞」 網民驚呼「好大隻好恐怖」 - 東張+",
+          "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxNZE5tMEtYRW1vSmtHRWRpQU1qWnAxb3IxUkdVRGNJYWhUTnNCX29WcXVzUXdFUm0yanB1MG5jZ3E3X0RlNmgtVTBKaWs5ajVLXzJsV1JGTEJITERlRDIwekwyVy1lbVhQQ0xHdlk4b29rU3YxcVF0Tjd5Rjg1TVgwejJBNUI4OHhhTk9nTXZvUGl1aDJEUkN6cEpnR0NNUlNidFA1N01xMU00dy1NUkZDZm9kUWk4a1dTdk8zM2FXYnJQYW9Ucl9tUUpFSFcxOUV6NXhTQnp6dzdfb1hVU0xBRHk5UWlOaHFVYzJFdk4xOUFJaVh0bURrZVpOUFlqb0prOFpWdlhNOW5LSVhkUHVDbnJlVUY5RFJpVGloX2dVcm5pVXhOLW8wX1N5S1h3V3hVNmlUYUR5dXVqSGEySDhMcmpYVE1yQXFkUjkxT0VQek5Va0kwUVdWLW1UMlBKLWpNUXk1b3gwcTZMZS11NTJTSC1oX05lRjl5dmtYVHlhQUc2cS0ycm11XzhhSjYxcWc3Y3M0d1Q2MlNkS19DZVM4azA5dTRHbXA0Vkg0TUNVSEx6bE05aDN3OXhnVUg0S1hnQ0FpNFFhaDRzX1NnVHNqZUxJX3NtUnM0WGR6R2l2YXk1V1o5N1lPeGRGektvSkJfdUViT3plMHFaLVE2Yjh3cUk0V0I3TDRwSVMyZVdsNWV0dUN3NjVtQW81Q1dIUWFsd0xFVDhn?oc=5",
+          "media": "myTV SUPER",
+          "published": "2026-11-22T08:00:00+00:00",
           "tier": "media"
         }
       ]
