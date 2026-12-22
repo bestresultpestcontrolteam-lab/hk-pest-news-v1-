@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T08:51:48.191461+00:00",
+  "generated": "2026-12-22T17:32:59.830786+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -72,11 +72,11 @@
   ],
   "count": 39,
   "hk_stats": {
-    "rat_items": 75,
-    "located_title": 38,
-    "located_body": 0,
-    "body_tried": 0,
-    "body_ok": 0,
+    "rat_items": 74,
+    "located_title": 36,
+    "located_body": 1,
+    "body_tried": 1,
+    "body_ok": 1,
     "unlocated": 33,
     "non_hk": 4
   },
@@ -141,6 +141,7 @@
     "e920152911a9",
     "ec2906ae737d",
     "f3a7afc3bf2c",
+    "f6e6c222e180",
     "f8274a29e3af"
   ],
   "items": [
@@ -744,7 +745,7 @@
           "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNOHFONDBTRGJJREhxaGw3LV92TUl2R1lxTW9KOGNDdTZQSGpYeE5OUkJ1MFJya09ybERJbUVPdmhEMHRFQVNNVG9vNHNJUXQ2dThzY0p1b04wS1FiU2l2X0JqUDlQYk9GckxIYXZESTE5XzExU2ZaZ0dhUGJISjdZaldnbVUzS1lucGlZNldmd19NRVQ1RjJWbldUMlhGbXVkZVJtcHctQk9jdkFGMGVGbGwyVzNFLXdMblJfRG51OU5EVjZZOXJ4b3RBaVVISEttTjJpS3pFdjd4SEtIWkd5Q05NVXN6WHNwamlUeTB6d2Z1Y0sxckFhOGUybDJMS05xcU5MbEhFdUNueHNSUzJRcXl1MTJsMV9mbXlkX0xRdXZRMW9BODJjNzNZRzIyM0VxY2YyV2NxTHpLYjgwTTNPQ3hBX1VCREs0LUd3SlR2bkRTRFVZWGM2WFdzZ0x3NjhYR1MxSEtpTm43dVpTYmtPMQ?oc=5"
         }
       ],
-      "report_count": 5
+      "report_count": 6
     },
     {
       "key": "9b7da73eb170|tmtplaza-1",
@@ -914,31 +915,6 @@
       "report_count": 4
     },
     {
-      "key": "hk|6f172bea17e2|文化中心",
-      "id": "6f172bea17e2",
-      "type": "inspection",
-      "scope": "hk",
-      "mall_id": null,
-      "mall_name": "文化中心",
-      "location_name": "文化中心",
-      "lat": 22.294,
-      "lng": 114.17,
-      "matched_keyword": "文化中心",
-      "located_via": "title",
-      "title": "文化中心廣場現鼠患 康文署同聯同食環署巡查增設鼠籠加強滅鼠",
-      "summary": "文化中心廣場現鼠患 康文署同聯同食環署巡查增設鼠籠加強滅鼠",
-      "date": "2026-11-25T08:00:00+00:00",
-      "media": "巴士的報",
-      "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPZm5qY2VOVEpLdExXZkpoRkFYSnJ0UEcySFdMekhHY204czE2aENIdlIwNXpkOEU2ZDZnSl9MTjh1NTdnVDBNakRHd2RMczZQSUtyNTBJUjE0bmhOWjc3VmJtZmRPcWxyYlR6QXRKRTBFMDV1ek1yY3hPTFpuOFZyUFJZbms0RG5tNlZUc09USXJ3SU9YWkNSMnJJam9vLU1fdkd5WUZmQjJweHBvZUFyUmFpUG9Sa2FhRXJlaThpb2FSWTdCcXJqMGpnRTQ3aGNfV2lfeDlOVXBkYkRHOEVoZ0hWSHA5QTBYeXk4bUVkMU5uNHRNUTBmWUwtcWpsakZ0X1pMNEU4a29Yc2VyNi1uMmx0Y0Y3eGxlWm5kQzFmZElDTEVlOS1tZ3NsVUhORl9ackFmWTRLUGRXWmlwdzNnSHBUdDJpYm9zMnpVZk1sZlVSekhGLUtzdzljTkl3T1cxTExZaVY0cUY3UEVjWEVr?oc=5",
-      "sources": [
-        {
-          "media": "巴士的報",
-          "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPZm5qY2VOVEpLdExXZkpoRkFYSnJ0UEcySFdMekhHY204czE2aENIdlIwNXpkOEU2ZDZnSl9MTjh1NTdnVDBNakRHd2RMczZQSUtyNTBJUjE0bmhOWjc3VmJtZmRPcWxyYlR6QXRKRTBFMDV1ek1yY3hPTFpuOFZyUFJZbms0RG5tNlZUc09USXJ3SU9YWkNSMnJJam9vLU1fdkd5WUZmQjJweHBvZUFyUmFpUG9Sa2FhRXJlaThpb2FSWTdCcXJqMGpnRTQ3aGNfV2lfeDlOVXBkYkRHOEVoZ0hWSHA5QTBYeXk4bUVkMU5uNHRNUTBmWUwtcWpsakZ0X1pMNEU4a29Yc2VyNi1uMmx0Y0Y3eGxlWm5kQzFmZElDTEVlOS1tZ3NsVUhORl9ackFmWTRLUGRXWmlwdzNnSHBUdDJpYm9zMnpVZk1sZlVSekhGLUtzdzljTkl3T1cxTExZaVY0cUY3UEVjWEVr?oc=5"
-        }
-      ],
-      "report_count": 1
-    },
-    {
       "key": "hk|a374a7a0cc2d|大埔區",
       "id": "a374a7a0cc2d",
       "type": "sighting",
@@ -959,6 +935,35 @@
         {
           "media": "巴士的報",
           "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNanZGRVNiczdGN2ZhOWhfWlJONnJEWERpb2NjWDIwM2xTTFJKTGFRYVJPekJvV2FxVGg5bGlINU5oS0kyd0RKX3BRd0hzRWtrYktnUVd5Z3poNzdPUklYVVVjcXk5MmZ1a2pSU3lKOUcyVFRRMnY0QjhVaGw3UnJicUMyeXF5SWNWMGZRTjVSRWpmcFhtTnd1MDg0Nmg4V2tKQ1JBaXBUdndqMGVKQy1jYTVISmJqWjZ3MUNvdURLc00zX2NscDRHcUZGam55bm1YZm9PN1FsRTRvNEhNVHl6akJIS0JNN2lXZlpuN2FfcFB2YnZJZFBsNTh4ai1oYmotQS1DTnRBNGE1QlhXM1JORjRCQ0R3dmVISXE4cU9mVG50N2tqcGFNNE5wOEFkREN1dlFJWjFiQ1JoMFBuUnZ2dk5LS29zcDZ1cjgtR0ZGdjN4S3VtMU9XR3Vfcklfck5qNlRZcTFqZ0pDLXVEakFz?oc=5"
+        }
+      ],
+      "report_count": 1
+    },
+    {
+      "key": "hk|f6e6c222e180|機場",
+      "id": "f6e6c222e180",
+      "type": "inspection",
+      "scope": "hk",
+      "mall_id": null,
+      "mall_name": "機場",
+      "location_name": "機場",
+      "lat": 22.308,
+      "lng": 113.918,
+      "matched_keyword": "香港國際機場",
+      "located_via": "body",
+      "title": "康文署維園展開綜合防治鼠患 邀食環署聯合視察",
+      "summary": "康文署維園展開綜合防治鼠患 邀食環署聯合視察",
+      "date": "2026-11-24T08:00:00+00:00",
+      "media": "巴士的報",
+      "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQbzRpZFZFMGhFR3loY1dVOUkyZU1KYmhhRWtqTTFqNVFhQnJfY1FVdDduLThCX2ZsVFFYRHdzLTdJdHpjLXZCOVFYbHRFTW9WYWx0U1FkNk8wdU9TSzUtM2xNRzJwel84anllZE9hSUlSZEE4b05ZNndMUlZJRlhxVFdNb0dhMHZCMmVYeVcwekJtakRQZ1hkVDhQbkJSS0M5amwzSUtKRWZQXzFCYkdNZVNVTFFCNnkwUlZqWHpzS2VHcXpRNFJLb1d4OV91b3BwajBDdnZ1ajRDZVF2N0cwVVlGUmdrdWMyaEhPaDhSOFdGeUhQVVJmeER3QjZ5S0x6dnlQNUVadWcwUEVhWHBhNlRTNjNHSFJLdm8tdHV4UTN0UGlNcS1ZaWE3TE85UnNRMlZ1SU1yMlNYMEJuLU5sbVdHZzJPb2x0aEswOHpyRm16cXgzWGtQNXBwN3Z2RHQ4TGxj?oc=5",
+      "sources": [
+        {
+          "media": "巴士的報",
+          "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQbzRpZFZFMGhFR3loY1dVOUkyZU1KYmhhRWtqTTFqNVFhQnJfY1FVdDduLThCX2ZsVFFYRHdzLTdJdHpjLXZCOVFYbHRFTW9WYWx0U1FkNk8wdU9TSzUtM2xNRzJwel84anllZE9hSUlSZEE4b05ZNndMUlZJRlhxVFdNb0dhMHZCMmVYeVcwekJtakRQZ1hkVDhQbkJSS0M5amwzSUtKRWZQXzFCYkdNZVNVTFFCNnkwUlZqWHpzS2VHcXpRNFJLb1d4OV91b3BwajBDdnZ1ajRDZVF2N0cwVVlGUmdrdWMyaEhPaDhSOFdGeUhQVVJmeER3QjZ5S0x6dnlQNUVadWcwUEVhWHBhNlRTNjNHSFJLdm8tdHV4UTN0UGlNcS1ZaWE3TE85UnNRMlZ1SU1yMlNYMEJuLU5sbVdHZzJPb2x0aEswOHpyRm16cXgzWGtQNXBwN3Z2RHQ4TGxj?oc=5"
+        },
+        {
+          "media": "巴士的報",
+          "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPZm5qY2VOVEpLdExXZkpoRkFYSnJ0UEcySFdMekhHY204czE2aENIdlIwNXpkOEU2ZDZnSl9MTjh1NTdnVDBNakRHd2RMczZQSUtyNTBJUjE0bmhOWjc3VmJtZmRPcWxyYlR6QXRKRTBFMDV1ek1yY3hPTFpuOFZyUFJZbms0RG5tNlZUc09USXJ3SU9YWkNSMnJJam9vLU1fdkd5WUZmQjJweHBvZUFyUmFpUG9Sa2FhRXJlaThpb2FSWTdCcXJqMGpnRTQ3aGNfV2lfeDlOVXBkYkRHOEVoZ0hWSHA5QTBYeXk4bUVkMU5uNHRNUTBmWUwtcWpsakZ0X1pMNEU4a29Yc2VyNi1uMmx0Y0Y3eGxlWm5kQzFmZElDTEVlOS1tZ3NsVUhORl9ackFmWTRLUGRXWmlwdzNnSHBUdDJpYm9zMnpVZk1sZlVSekhGLUtzdzljTkl3T1cxTExZaVY0cUY3UEVjWEVr?oc=5"
         }
       ],
       "report_count": 1
@@ -1047,7 +1052,7 @@
           "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxNZE5tMEtYRW1vSmtHRWRpQU1qWnAxb3IxUkdVRGNJYWhUTnNCX29WcXVzUXdFUm0yanB1MG5jZ3E3X0RlNmgtVTBKaWs5ajVLXzJsV1JGTEJITERlRDIwekwyVy1lbVhQQ0xHdlk4b29rU3YxcVF0Tjd5Rjg1TVgwejJBNUI4OHhhTk9nTXZvUGl1aDJEUkN6cEpnR0NNUlNidFA1N01xMU00dy1NUkZDZm9kUWk4a1dTdk8zM2FXYnJQYW9Ucl9tUUpFSFcxOUV6NXhTQnp6dzdfb1hVU0xBRHk5UWlOaHFVYzJFdk4xOUFJaVh0bURrZVpOUFlqb0prOFpWdlhNOW5LSVhkUHVDbnJlVUY5RFJpVGloX2dVcm5pVXhOLW8wX1N5S1h3V3hVNmlUYUR5dXVqSGEySDhMcmpYVE1yQXFkUjkxT0VQek5Va0kwUVdWLW1UMlBKLWpNUXk1b3gwcTZMZS11NTJTSC1oX05lRjl5dmtYVHlhQUc2cS0ycm11XzhhSjYxcWc3Y3M0d1Q2MlNkS19DZVM4azA5dTRHbXA0Vkg0TUNVSEx6bE05aDN3OXhnVUg0S1hnQ0FpNFFhaDRzX1NnVHNqZUxJX3NtUnM0WGR6R2l2YXk1V1o5N1lPeGRGektvSkJfdUViT3plMHFaLVE2Yjh3cUk0V0I3TDRwSVMyZVdsNWV0dUN3NjVtQW81Q1dIUWFsd0xFVDhn?oc=5"
         }
       ],
-      "report_count": 10
+      "report_count": 1
     },
     {
       "key": "hk|6f1a150bdad0|九龍城區",

@@ -1,6 +1,20 @@
-# 香港蟲害管理新聞每日摘要（2026-12-22）
+# 香港蟲害管理新聞每日摘要（2026-12-23）
 
-過去24小時共 2 個事件；高關注 0 個。
+過去24小時共 4 個事件；高關注 0 個。
+
+## 【低】美心科大飯堂湯內含蟑螂 判罰5千元及須繳交化驗費
+- 類別：蟑螂及室內害蟲；地區：未註明
+- 摘要：美心科大飯堂湯內含蟑螂 判罰5千元及須繳交化驗費
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUUxGNVZyeGhiX3NXZEZncDc1ck5rWExzXzZXdl94OHhEblc5SjN2TlEzTC04VURZN3NhS3Y3M3YzcHl4SW5fclZKS3lHVUpKenNBRGFvdXMyazU4RU9PbGlBREROaFBVSC1Zd3MtRDBZMkFaQURBUXY5ZjJxcGVOQTMySFZabE9Vck9r?oc=5)
+
+## 【低】科大美心飯堂中湯內發現蟑螂殘肢 美心食品遭票控 認罪判罰3000元兼賠化驗費
+- 類別：蟑螂及室內害蟲；地區：未註明
+- 摘要：科大美心飯堂中湯內發現蟑螂殘肢 美心食品遭票控 認罪判罰3000元兼賠化驗費
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[星島頭條](https://news.google.com/rss/articles/CBMi3gNBVV95cUxPamUyNjJjbV9nM2MxNk1hazFsZFM2RDB3ZHBrQWd0ZnZFRldaZlBTMk00ZWNvU2hvLVRYVlQ1OFBhUzNrVkxhUEhNX2xXZjduWktnUWNydVk5V3BZVlBYTWZSeWxmMDlzUFpJdWQwalNPbkNUZTlXM3pWb0NMcHJiWUcybk5HTHJldjVYZWtjb3VsTS1CSVlnZkJaWkFMMlhPZDVKOWwyWWtoLXp4Slc3SGgxb3RyeU53b3VHRGVnTGZ1cFF4djEzaWFmWjRkMDdIYW5ncFdUUkV1VFZ3eXlCcVFMUjU3YmxNdUJSRHY5ZHRRd3ctYUttc2RObFBIMmlzNUpOb0ZmTnY0aXFOTU5jTDhRTndpdFRQT29xWVg3RHJFdVJRR1RBUEtvUEdTenNYR0VqQlZZalRSUFVIczdwd203RkxONDUtendUd0RFcFNpN1hnb2JrNDllZG0zdXI3cmFuLWdfTDRVaGFiZHpVS3FxeWFocjR5NTNOOXZCX2R5X1BSbmdxTlpfSktOZHlaLUtkN3RYcW5CMDdsTjJ3Ny1RdGYtU2IwQ3VSRkJBZmE0RzNOdkZzNzhLRUZvVDRpR0cwOGp0OUFGa1FGM2FQU2VhWUY2OXluMURKWDBn?oc=5)
 
 ## 【低】科大飯堂湯內現蟑螂殘肢 美心食品須罰3000元 (16:43) - 20261222 - 港聞
 - 類別：蟑螂及室內害蟲；地區：未註明

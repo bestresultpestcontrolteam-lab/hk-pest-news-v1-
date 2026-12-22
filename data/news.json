@@ -1,7 +1,53 @@
 {
-  "generated": "2026-12-22T08:51:48.191461+00:00",
+  "generated": "2026-12-22T17:32:59.830786+00:00",
   "count": 135,
   "items": [
+    {
+      "id": "33c202b1aaa7",
+      "title": "美心科大飯堂湯內含蟑螂 判罰5千元及須繳交化驗費",
+      "summary": "美心科大飯堂湯內含蟑螂 判罰5千元及須繳交化驗費",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蟑螂及室內害蟲"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-22T10:10:22+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "美心科大飯堂湯內含蟑螂 判罰5千元及須繳交化驗費",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUUxGNVZyeGhiX3NXZEZncDc1ck5rWExzXzZXdl94OHhEblc5SjN2TlEzTC04VURZN3NhS3Y3M3YzcHl4SW5fclZKS3lHVUpKenNBRGFvdXMyazU4RU9PbGlBREROaFBVSC1Zd3MtRDBZMkFaQURBUXY5ZjJxcGVOQTMySFZabE9Vck9r?oc=5",
+          "media": "on.cc東網",
+          "published": "2026-12-22T10:10:22+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "1e98b2c393c2",
+      "title": "科大美心飯堂中湯內發現蟑螂殘肢 美心食品遭票控 認罪判罰3000元兼賠化驗費",
+      "summary": "科大美心飯堂中湯內發現蟑螂殘肢 美心食品遭票控 認罪判罰3000元兼賠化驗費",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蟑螂及室內害蟲"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-22T09:21:24+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "科大美心飯堂中湯內發現蟑螂殘肢 美心食品遭票控 認罪判罰3000元兼賠化驗費",
+          "url": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxPamUyNjJjbV9nM2MxNk1hazFsZFM2RDB3ZHBrQWd0ZnZFRldaZlBTMk00ZWNvU2hvLVRYVlQ1OFBhUzNrVkxhUEhNX2xXZjduWktnUWNydVk5V3BZVlBYTWZSeWxmMDlzUFpJdWQwalNPbkNUZTlXM3pWb0NMcHJiWUcybk5HTHJldjVYZWtjb3VsTS1CSVlnZkJaWkFMMlhPZDVKOWwyWWtoLXp4Slc3SGgxb3RyeU53b3VHRGVnTGZ1cFF4djEzaWFmWjRkMDdIYW5ncFdUUkV1VFZ3eXlCcVFMUjU3YmxNdUJSRHY5ZHRRd3ctYUttc2RObFBIMmlzNUpOb0ZmTnY0aXFOTU5jTDhRTndpdFRQT29xWVg3RHJFdVJRR1RBUEtvUEdTenNYR0VqQlZZalRSUFVIczdwd203RkxONDUtendUd0RFcFNpN1hnb2JrNDllZG0zdXI3cmFuLWdfTDRVaGFiZHpVS3FxeWFocjR5NTNOOXZCX2R5X1BSbmdxTlpfSktOZHlaLUtkN3RYcW5CMDdsTjJ3Ny1RdGYtU2IwQ3VSRkJBZmE0RzNOdkZzNzhLRUZvVDRpR0cwOGp0OUFGa1FGM2FQU2VhWUY2OXluMURKWDBn?oc=5",
+          "media": "星島頭條",
+          "published": "2026-12-22T09:21:24+00:00",
+          "tier": "media"
+        }
+      ]
+    },
     {
       "id": "c53a68d4c594",
       "title": "科大飯堂湯內現蟑螂殘肢 美心食品須罰3000元 (16:43) - 20261222 - 港聞",
@@ -2103,7 +2149,7 @@
     {
       "id": "d715adde1ad9",
       "title": "黃大仙下邨老鼠爬水管入屋 街坊「咩窗都唔敢開」",
-      "summary": "黃大仙下邨老鼠爬水管入屋 街坊「咩窗都唔敢開」",
+      "summary": "黃大仙下邨老鼠爬水管入屋 街坊「咩窗都唔敢開」（共 3 個來源報道）",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -2121,6 +2167,20 @@
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWXRZaW9ZdHRIaGNBVXdtOFdZcF9OcUxQSWFWRjRCcFRrV0VXTEU0c2ItQnk0QjQyZW1GVVZkV0dJWWhfUFc5aC1FY3pQTFlNRXVDc0lXVUwyWERNOXU5LTVIRlRvVUtiYm91WFdxQnZ0VHdtN1FtSkV3V3VtUnpmYTZZNlI4d0FVaU01VU1LbEJ6bHFMYlZybWQzSlhkTm10WFg3aTZIOUpSRXZ2RUF2VG5pd2NSLW1xazFkZWdGM2VCLXVjQnlXR3RWdFl3WjlkM2Q1QzMzT0h2VXBwSVhHVDY4WQ?oc=5",
           "media": "on.cc東網",
           "published": "2026-12-01T08:00:00+00:00",
+          "tier": "media"
+        },
+        {
+          "title": "黃大仙下邨老鼠爬水渠跳窗入屋 網民驚呼：嚇死人！",
+          "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPc05wVG9aSkwycWZZaHNRQlN4eXlrcVRvYS1OeVM1ZlpXZktnYnQ1ODc4eVFjRVUybVBxWXV5bVA3a1p6cXJ3NkMySFJYZXhvVEdad3VSZ1VFRC1fVlczWnZRNmV6bXNCaXJUbHVjU3FGLXdUWGZvbW9Odm10MnpMQTBKTXZHcEloQTlnSzkya3BiWEVJYzFwNFowZWdabW0wSUNwRmRSUHU1cW9OZmJ1SjhKbk5sVWhhdm5wVjRJaHVwTTNkRGRUeFZJOUlFcmcydC1BRkR0cUFUNjVEaFJFSXRKa21BZEF6UmJ0bnd0NW95ZTJOSzJVdlhwSWlQcjVOal9BV3QzMFpONUUwN2R6cjNVakJDMVRkTV8zbHVSSVNyU0RzOThRZVRCbDk3VjUyQzI4cm1falpWVXJ4dVdmQVN0amhlQXNOaWc1OGhheFI?oc=5",
+          "media": "TVB",
+          "published": "2026-12-01T01:31:21+00:00",
+          "tier": "media"
+        },
+        {
+          "title": "黃大仙下邨老鼠爬水管入屋 街坊「咩窗都唔敢開」",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSmx6b0g0Z2lpQVNJRnlLYnVpS3c4OHZaZnA2ZDRrTnJtazkzVVpDMGViWXNsNlBNcHRiTFlyWVlNRGpUOExvckM4b3dhdHpDWFNkN1dEV1pKMUJaV1JPZ1ZNb1dKUjNyRW5kYi02VzZLLWlEVjA2cWl4N01UWjRhODB6Y29aYnhpVER3?oc=5",
+          "media": "on.cc東網",
+          "published": "2026-12-01T00:45:13+00:00",
           "tier": "media"
         }
       ]
@@ -2169,38 +2229,6 @@
           "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxNelYtMUhJenlfLV82c3NZbEY3Nmp4S29IaG8waDN0Qlo0bnhWQkVjdUZGRUJ0X19QYnEyVWQxbHppcExXT2JTM2RRTEkzdDlfTk0ySGlvZ092N1F3YTRGcUFfeklQdkVZZFlETE00MTNmNG9MdWNza1RXRmFkUEtqcnFteVdCNTJzRzR6WWJlVHVsRWNwTkNGXzh6SXlNejJSUkpPdVFTWFM4aXIxWXJxeEpyV2NObFMyN3NpRnFwX3MtZkZZTG5SZVpOS0wyOWY2OGpoS2paNk5HWUFGTEZuOTBhclNQbjRKQTdaTTZBMWZmU2dzQWdybXlUSjdRWjZuaVlQNTRSa1Z2ZDZVV1IxWEp2TndYWmU4cUR0X2FfQUFkYmhFVFRqSGVXbHg3YXFyekZYM29OcmlkQ3dFbFRmV1UwMFBtTzlUaXhPTTJRX0ZjaFJGaFpxWkp2bXpJTGV5VHJndENiMHhpdUU1TXd4TnVlNEdaZTVyaldadTFxc2RIclRqYUNzeW5OYzVaQ00wN0tBR19MdkJMWEowME92d0ttbUNNRS1qbGxmQVF5d0oxa21KZmlNY3RMRQ?oc=5",
           "media": "TVB",
           "published": "2026-12-01T01:45:00+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "0165a10a6a49",
-      "title": "黃大仙下邨老鼠爬水渠跳窗入屋 網民驚呼：嚇死人！",
-      "summary": "黃大仙下邨老鼠爬水渠跳窗入屋 網民驚呼：嚇死人！（共 2 個來源報道）",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [
-        "黃大仙"
-      ],
-      "first_seen": "2026-12-01T01:31:21+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "黃大仙下邨老鼠爬水渠跳窗入屋 網民驚呼：嚇死人！",
-          "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPc05wVG9aSkwycWZZaHNRQlN4eXlrcVRvYS1OeVM1ZlpXZktnYnQ1ODc4eVFjRVUybVBxWXV5bVA3a1p6cXJ3NkMySFJYZXhvVEdad3VSZ1VFRC1fVlczWnZRNmV6bXNCaXJUbHVjU3FGLXdUWGZvbW9Odm10MnpMQTBKTXZHcEloQTlnSzkya3BiWEVJYzFwNFowZWdabW0wSUNwRmRSUHU1cW9OZmJ1SjhKbk5sVWhhdm5wVjRJaHVwTTNkRGRUeFZJOUlFcmcydC1BRkR0cUFUNjVEaFJFSXRKa21BZEF6UmJ0bnd0NW95ZTJOSzJVdlhwSWlQcjVOal9BV3QzMFpONUUwN2R6cjNVakJDMVRkTV8zbHVSSVNyU0RzOThRZVRCbDk3VjUyQzI4cm1falpWVXJ4dVdmQVN0amhlQXNOaWc1OGhheFI?oc=5",
-          "media": "TVB",
-          "published": "2026-12-01T01:31:21+00:00",
-          "tier": "media"
-        },
-        {
-          "title": "黃大仙下邨老鼠爬水管入屋 街坊「咩窗都唔敢開」",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSmx6b0g0Z2lpQVNJRnlLYnVpS3c4OHZaZnA2ZDRrTnJtazkzVVpDMGViWXNsNlBNcHRiTFlyWVlNRGpUOExvckM4b3dhdHpDWFNkN1dEV1pKMUJaV1JPZ1ZNb1dKUjNyRW5kYi02VzZLLWlEVjA2cWl4N01UWjRhODB6Y29aYnhpVER3?oc=5",
-          "media": "on.cc東網",
-          "published": "2026-12-01T00:45:13+00:00",
           "tier": "media"
         }
       ]
@@ -3464,6 +3492,30 @@
       ]
     },
     {
+      "id": "f6e6c222e180",
+      "title": "康文署維園展開綜合防治鼠患 邀食環署聯合視察",
+      "summary": "康文署維園展開綜合防治鼠患 邀食環署聯合視察",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患",
+        "政府政策及執法"
+      ],
+      "priority": "中",
+      "priority_reason": "防治",
+      "districts": [],
+      "first_seen": "2026-11-24T08:00:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "康文署維園展開綜合防治鼠患 邀食環署聯合視察",
+          "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQbzRpZFZFMGhFR3loY1dVOUkyZU1KYmhhRWtqTTFqNVFhQnJfY1FVdDduLThCX2ZsVFFYRHdzLTdJdHpjLXZCOVFYbHRFTW9WYWx0U1FkNk8wdU9TSzUtM2xNRzJwel84anllZE9hSUlSZEE4b05ZNndMUlZJRlhxVFdNb0dhMHZCMmVYeVcwekJtakRQZ1hkVDhQbkJSS0M5amwzSUtKRWZQXzFCYkdNZVNVTFFCNnkwUlZqWHpzS2VHcXpRNFJLb1d4OV91b3BwajBDdnZ1ajRDZVF2N0cwVVlGUmdrdWMyaEhPaDhSOFdGeUhQVVJmeER3QjZ5S0x6dnlQNUVadWcwUEVhWHBhNlRTNjNHSFJLdm8tdHV4UTN0UGlNcS1ZaWE3TE85UnNRMlZ1SU1yMlNYMEJuLU5sbVdHZzJPb2x0aEswOHpyRm16cXgzWGtQNXBwN3Z2RHQ4TGxj?oc=5",
+          "media": "巴士的報",
+          "published": "2026-11-24T08:00:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
       "id": "a9de2ead58fa",
       "title": "筆下風雲：這就是精準滅鼠？｜評論｜港澳",
       "summary": "筆下風雲：這就是精準滅鼠？｜評論｜港澳（共 2 個來源報道）",
@@ -3586,118 +3638,6 @@
           "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxPS0xveFJPS2llVVpLaHNpaFdBMGR0ZUYzNFhFdTRrNzBpTkdNckhUVkxoQWhXT1c4Y0tJd1J3d2Zvem9fZC1lcFJsX0JBQ1BxSFFueFJad0JOcm02UnlxbTNwdTZSWEUtV2Flb3BRUndIQWpJWHBSeDRXbzVIWEdkZ2hkekxkeGMwU1Yzd2REQzB0LXhpaV9UUlJmVmFhanFOd2F3c2hZR0U4bGxDbHJGcjltSjU3OXM0VnJNS3FsdmdaV0RpWFpBVm9CLWVQQ1pRekhDa2haN3pwaThSanpvRE9MV0E3cXppcDZHTnVhYVFfZWlxNURzbnlBUHA1RlN0RllENGJfdFU3Sk1FanpWeGVJOERscG4zSmxUV2R4UXY0bFh0aE5tTGdQbXh3dVlLTld1anVuQ1Y3UFc3eUFOSmRFdVgxd3VEbVI5YzZXZHZyWk5PcEVoMVo4SkFOT05iNm1TalVLTTB4bU9Qa0M1U0tIdGI0ejJ3azB1d29BUkRxWjc2a0E4SjFnRDR6RWZJZjhORjRHZ1RBalFyY3pXWm80dG1OUQ?oc=5",
           "media": "香港01",
           "published": "2026-11-23T00:00:29+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "21dc60e88bcf",
-      "title": "土瓜灣快餐店現兩老鼠｜食環：食物室衛生欠佳 已向負責人提檢控",
-      "summary": "土瓜灣快餐店現兩老鼠｜食環：食物室衛生欠佳 已向負責人提檢控（共 10 個來源報道）",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患",
-        "政府政策及執法"
-      ],
-      "priority": "高",
-      "priority_reason": "檢控",
-      "districts": [
-        "九龍城"
-      ],
-      "first_seen": "2026-11-22T13:30:50+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "土瓜灣快餐店現兩老鼠｜食環：食物室衛生欠佳 已向負責人提檢控",
-          "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxQNVJUd2lKb0xNTENjTkFQQTh2QlZ1SFIyVlJjWDhESmdSUzRLZncwMGJHQzNRa29ZLUQyNVRTUFUyblpJNm9oaUN2SGM4ZlpBT2JTTG1GNEdOZUVldDI5RXh5NV9XUDVhVUhRbnJaNW9LT2RybkJhbnB0RUtXT25RV01nRWN6TnNJRXcxbVJBZ09zY2pTU05vUjlPUExzM3pXOTBVUTE4SEprVHJpaWwxdkJsTlZHanhCRUloWWIxbmVDcXE4cmNSdVlPMk1sMlFjUndRYXdlUl80NUotSzZmYmF2ZldLYURQT1hkYW9PQVJzemtBOW5CN0xDNm4xbFRoVEl1QThabTgxQVNZU0JXYzk5OXotOExYNDNuR3pVNjlKUGNadHlvTU4yenlVUFluUnVGb3dOdlBzeVNtSGNqaGppaDF5QldLdDNNZmVOYzJRMTNWbU4zcE9raUZkSVRnQ1hiZFdlZ1NXWUtORVlubWRySGcwTWNsLTUxZTJlUDFMbW5ld012ZHFhLTZZZ29BUjlhb0JZeEVNS1RSWlU4SzF1UFRDZw?oc=5",
-          "media": "香港01",
-          "published": "2026-11-22T13:30:50+00:00",
-          "tier": "media"
-        },
-        {
-          "title": "土瓜灣連鎖快餐店現兩老鼠「共舞」 食環：已向負責人提檢控(有片)",
-          "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxPbTVrbUdLMENHdDNPYjhhMjdlSmtaSVNPNTNEaWNHUXVISUttazNGQ0pCVTlNLWluLXB1bHJBOGdhS1Q4QU45MFBpd0pvbWRub0s5U2JibE5PQ2x1bkE3VmJrU3FVaEZkX0FxQUEtYnFreFNVcGJQMkhpdkFLeHMzM0lmNG5SNmtxbW0zNFVWX3BZNGd0Mzc3aUxRd0hqN19oUWJlRmJ0bHFIZlRSZTlXd0NJYjNFMGZCVzJERjRyY1ZEVVMxdm5aQ3VSNktnTnBUbVF4N2dpYTV3a3ZaTk5vOEMwTnZnNGN5eF8tUWlYZGFBZmd1QWppemZIVktHTEJzU2FwdVpzT2pYY1Jzd0t2XzVnQURfR2tKU0VTbEY5Y19EQXk2dEdvNVBTOVV4QnVsUG5ja29WZlRlT3F4UkstbE1OQVBWWXZ3TmJabkthQk44dVg5d3N5ZEl0OGh2TW9SMTBzeGl1VDdaQmplUl9zOThnMnFzekFEYTA3MURhZmZnNlJQVXN0RnltVnAxaXlaTjJMWlVKb3h0TXdvX3dzMw?oc=5",
-          "media": "AM730",
-          "published": "2026-11-22T14:20:30+00:00",
-          "tier": "media"
-        },
-        {
-          "title": "土瓜灣連鎖快餐店現兩老鼠「共舞」 食環：已向負責人提檢控",
-          "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxPOG5qWGpQMWwxSThucnFJYjVvb1M4RzJPaDZldzlZR0h0RnhuVlZHVFNhcko2OURxanRWSVROWl9NZTk1bUpIRGxsTWoxV1VpTUU4dUlRSFpxeEtHdDJwZ1RfTVhCczNOSHpTMERVczZDTkprVGs5UWkzTW0xbkdmV0xKamdRSktuOWh1V04xaE53dGRySGV1RFBjVEFZUlhfYWYtN2F1VGpEcHZPS0lmRDF6SS14djFXT3l0RHJOV0tiZGVaRXc4SHFuM3E5bmtrMFNVSjlUWXRkdjE1d2ZRckhVV0RxLTB3QWswRjhvZzc3aGlmQ1JTSGJQTksxQklsR1dtTXNlN3JGQVBZd01zUUk1WlhENHdtTG9XYzRtUjFJTkZ5bjl0bWtpVV9HWVk3eGdBa0RqMzdDZTJiUjdsbVFuMXZFRWkybWliRHVBcldiM3JPNWZFbXFTNm1uaGZodlBEZjI4TDRCekxxbWltWHZIN3dCTFhMRS05c29jN1ZnR0JHSGc?oc=5",
-          "media": "AM730",
-          "published": "2026-11-22T14:20:30+00:00",
-          "tier": "media"
-        },
-        {
-          "title": "土瓜灣連鎖快餐店現兩老鼠「共舞」 食環：已向負責人提檢控",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Oa2RqZkwwOHNHeEJvUmVjemtRRTgwdkVWejcxWGtPWlp5M1UyaWRZbDhONVZERkZiN1ZENXRsMW5tTEQ4OGcxNlgxeXlsb2hLOFE?oc=5",
-          "media": "am730",
-          "published": "2026-11-22T14:20:30+00:00",
-          "tier": "media"
-        },
-        {
-          "title": "土瓜灣快餐店現鼠蹤食環署：食物室衞生欠佳已提檢控- 香港",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1WZktIQ19RV3lMeFFhSUNVV2lOcW9UOHdFR19Icm1QSy1keE5FVDY4Y29HZWdpdlpMOVJ2anlQTkw1c3J5eGoxMHViU1gxQzhZQS0tZGdxMENSTFhfbFhwRldxaUJMTVpiak13Z3V0NDBEclVvXzcw?oc=5",
-          "media": "香港文匯報",
-          "published": "2026-11-22T08:00:00+00:00",
-          "tier": "media"
-        },
-        {
-          "title": "有片｜土瓜灣快餐店驚現兩大老鼠爬圍板互相依偎 網民：好多老鼠",
-          "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxPQXp3SEYwSDByd2Q2aWhRSV9QUkJicEppVFdGSUNfTk9BLVc1U3U2OXFMTFc2NV9SVG5UZy1mdzU5M2pCekFnRFZfMmtBVVlIWHhvdHNFZDZ1NDd6UDd1bU1SXzdaVXlMeWllYTZENHd1cThjMUFIU3VCZjFnc3pGR2RqQnBnNS14N3lmdjRaMk1kbGl0RjZIY0R3QTdjeVUtTkxYWnhqS3hhWGgzc2RtZ1VUdVlFeHR0bmhaVEdaYWtobDkyZkstSGd6VVVXaEMxU1NLN215Wlc5SkRKZV9XbkhFQXpTMHV6cnk0UG53VTFvT01MRjJuS0s0NmZfb09iWnRnaUptYWx3YlZ5ZlE5VmxuRG1xbG1fWnFkclg1YkxNbFNnUTJTWEVlOG1GdWhyTkQ1OE0yT09XN3J4QmFBWHE3RnB0ZjNHd3FPb1FMX19WVGNZSVo5MXM2RV9MNkd0VmVXYVF4ZkFkMTEwRWl6OTNEYk5rTFFHTzZEdU94WEFYYVFpVlBJcC10UmhLLUUzcmU0Y0xCSjJ3S3RvMFBXaThlSQ?oc=5",
-          "media": "星島頭條",
-          "published": "2026-11-21T19:56:06+00:00",
-          "tier": "media"
-        },
-        {
-          "title": "有片｜土瓜灣快餐店驚現兩大老鼠爬圍板互相依偎 網民：好多老鼠",
-          "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxPV25oNEFZeDhya1RTVU1lcW5hMThZNjlCZUJtbWIwdmlGcVRZVmJES3pnUE9OQ0VYbVJNemJsRkxYUUdWMGpMV3J2dWp1R3FNYmt6RUhmZi14ZHFiOEdVN2I1NmhmUmhXTmdNTEUyWUpFcjdFZTBkN0JCdzUybUlSUnlBVHBraC03VVFuLXVIaVdxa2lfMWUyMXF1SjdEanEtamFfQjBSX3lCbTQxMGRiS0ktQlBzYWxkeDQwWlpHdUJjTkEzdFl1WVB0cEYtZzExeXEzOEdMeHVsdDVKS05WdmxmNXNRZnc4OF9JRjhRR3hGdTVfQjAtNHQ4Z0Fnbm9LMWdFNTVCTmZLdkdRTzR3YVNqYXNUZnZITjNXRktXTjhwTUpaUF9xcWR2U2VYci1rZXRRcDZ3RGVnSFZaYmlodG9iNnNMY3JGejZFYlUwQl9kaEtPTk84cXZZYXVuTU1sUFg1Vkk5dEp1NFBMODQ0bnAwZE1RRFRzdjdNVWhLaERpUlRPb19XVXJyNmpLUXVNM1Bfa2I5UldtSjVjNWJySzZTMkhUcWxNY1hBVlk4c1FlRDR4UTk0TEJB0gGMAUFVX3lxTE5LeW52YlluV1pPTmd4dHV1eTdhbmlrdTdJdHlpRndDT1oxQlFQcF9FNU0wOWNtQ2l3a1RxTHk0T1gxa3hneXc2ZmlLd0pFcG80cnhMMmg2NG90THVhMXR0WWFxUjFlV2RKNkxKM3RibXVsb0xxb2lCNDlvZGxVSk5LOFk0LV94WUs3U25u?oc=5",
-          "media": "Sing Tao Daily 星島日報加拿大",
-          "published": "2026-11-21T21:56:15+00:00",
-          "tier": "media"
-        },
-        {
-          "title": "土瓜灣食肆兩老鼠爬圍板依偎 目擊者：啱啱去完迪士尼樂園｜有片",
-          "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxQc1lkN0xWcEpMYjIxRVdNQ3A5cEN1TXNic2ZpWkJCRFhlU202ZmNLWE1CRXBoMGtTTG41SEpMOWlGLU03dmxSZWZTaVVQNy0xbmVLV2gzS3NoZjFrTmNJOHpGX3prUF81QWJjYkVIS2xZWjBXenVGRE1RMzgzLXBfVzZKTHcwSUFQbnFrOFplTGJyUi1BMS12RlVkR1paVEFSdk5BcjZLYVlHQXd1YzdsSG9uVmdWZ3Z6aWpmQTZEenVuQTdxMnpnZVpvWmZGbVNIc3d0TFRDOTJSOFJJQzB3b2xHTm5lM1lHSlJIcjJQbWRGS2F1QnhyQVRUTDBOMHZWYng2S3BIUF8yaTdrY2g3bWFmSWlVeHNuS3dCajdLenpkYkNtSzVYUWJqSm40c0ZEX3pOS290a2p3WmFrdHhjQkxQWTc0YWhQNElpTUJ4cFJmMHNNb2l4NmxhcGZIRXY0RTB6ZXZrblczakdnVk1tWkc2b0I2NHI2QkJvYlQtczQzNmRiYTFUeGx2aHFPWThQdUpLU2txVm9NcmZkcUNGc3NUalB2dw?oc=5",
-          "media": "香港01",
-          "published": "2026-11-21T18:53:05+00:00",
-          "tier": "media"
-        },
-        {
-          "title": "土瓜灣快餐店兩老鼠爬圍板依偎 目擊者：啱啱先去完迪士尼｜有片",
-          "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxNek1SekNzUFIzQVMzaEdpTjRGaXR5d25oOG44YmNMM21QRlF2NDFKeGRIMS1HYkFfUzJWQ2JyV1NwSWdORi10ZllrX055V2RpNkxQMHRUcVM3U3FJeXRqcFk1ODVZM1JYM2RjckgzZTVOSEEyeWNVU0F0THhXZURHNFBoRnJtSjhNQzNxY2lrTzlFTlo1X2tXc19jZGtRV1lSUWxWdUlLZmdhYVdROWh5WHRBcUhid2s4QThlV0ZHYnY5dUxKdXJGc3dmSEtFa2pjMXc0VkJBZFk3WVpvbUdrY3BDT3lpRFh5bG5pS3BvaWpNQURPdUVMU1NtRkxQYlQ0NlgtWE1SM0ZXd2ZGNXRuMUNkZ1g2dnVpMTdxMU5POUlfUmVBRVJSUjlMUVUxQVU0UUNUNE1ueThMR2lTZE5TbWVPMWY4OUhqWmM0eXRLd1VzU2c0R1VYQWpDVTk2aFBqQ21ubDd2ZGZrNEFRaDdHd0tvMTJxa2phR3o4MHdNaGpuTUsxN2owc0FHRHlWNmMtWTNBSlNyelltN3pZSWRqYWZYQVRFUQ?oc=5",
-          "media": "香港01",
-          "published": "2026-11-21T18:53:05+00:00",
-          "tier": "media"
-        },
-        {
-          "title": "東張西望跟進｜土瓜灣連鎖快餐店關門後驚現兩隻大老鼠「共舞」 網民驚呼「好大隻好恐怖」 - 東張+",
-          "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxNZE5tMEtYRW1vSmtHRWRpQU1qWnAxb3IxUkdVRGNJYWhUTnNCX29WcXVzUXdFUm0yanB1MG5jZ3E3X0RlNmgtVTBKaWs5ajVLXzJsV1JGTEJITERlRDIwekwyVy1lbVhQQ0xHdlk4b29rU3YxcVF0Tjd5Rjg1TVgwejJBNUI4OHhhTk9nTXZvUGl1aDJEUkN6cEpnR0NNUlNidFA1N01xMU00dy1NUkZDZm9kUWk4a1dTdk8zM2FXYnJQYW9Ucl9tUUpFSFcxOUV6NXhTQnp6dzdfb1hVU0xBRHk5UWlOaHFVYzJFdk4xOUFJaVh0bURrZVpOUFlqb0prOFpWdlhNOW5LSVhkUHVDbnJlVUY5RFJpVGloX2dVcm5pVXhOLW8wX1N5S1h3V3hVNmlUYUR5dXVqSGEySDhMcmpYVE1yQXFkUjkxT0VQek5Va0kwUVdWLW1UMlBKLWpNUXk1b3gwcTZMZS11NTJTSC1oX05lRjl5dmtYVHlhQUc2cS0ycm11XzhhSjYxcWc3Y3M0d1Q2MlNkS19DZVM4azA5dTRHbXA0Vkg0TUNVSEx6bE05aDN3OXhnVUg0S1hnQ0FpNFFhaDRzX1NnVHNqZUxJX3NtUnM0WGR6R2l2YXk1V1o5N1lPeGRGektvSkJfdUViT3plMHFaLVE2Yjh3cUk0V0I3TDRwSVMyZVdsNWV0dUN3NjVtQW81Q1dIUWFsd0xFVDhn?oc=5",
-          "media": "myTV SUPER",
-          "published": "2026-11-22T08:00:00+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "679bc249f0b9",
-      "title": "天氣轉冷曱甴躲入屋？小雪防蟲3大原則「防螂水」封鎖入屋路- 健康快活誌",
-      "summary": "天氣轉冷曱甴躲入屋？小雪防蟲3大原則「防螂水」封鎖入屋路- 健康快活誌",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "蟑螂及室內害蟲"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [],
-      "first_seen": "2026-11-22T09:30:00+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "天氣轉冷曱甴躲入屋？小雪防蟲3大原則「防螂水」封鎖入屋路- 健康快活誌",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JUTVfODByeUVpamdUQ3JVMF9uakk4dVRHTzAwWlNxWGdaRHE2d3IwMDhhRC1xNVVvSDJXdzFXLWU5VHJibFF0UklsSFlRUUdXbjNvMkg2RXNDb2dZb3gtOS1jeTRvQzF4UTQ5Tl9wSjhMeVFqbjcw?oc=5",
-          "media": "香港文匯報",
-          "published": "2026-11-22T09:30:00+00:00",
           "tier": "media"
         }
       ]
