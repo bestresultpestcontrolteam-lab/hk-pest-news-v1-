@@ -1,5 +1,67 @@
 [
   {
+    "id": "c53a68d4c594",
+    "title": "科大飯堂湯內現蟑螂殘肢 美心食品須罰3000元 (16:43) - 20261222 - 港聞",
+    "description": "",
+    "first_seen": "2026-12-22T08:43:39+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "科大飯堂湯內現蟑螂殘肢 美心食品須罰3000元 (16:43) - 20261222 - 港聞",
+        "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxPRVNEeXl5MjRSeExoM2ZwY0QwY05xU3Fsc0EyMUZIQlRaQUJUMDNjOHJZNFF5WDVUbURiUUVhMnNMX2VReUczb29xMkRqM0JDT01PT0RCVEpoOHRLTGJ6Y2ZsSGVKQkczeDZmTC03a3NWczByTTZZa1l6dWpTQ3ZDeE5pazVTTWgyRDlEbl9iNDVRN3MtZ1hiN0Z4amc2VUFoM0NEd05CcS1HalBHMlVZaHRDaXBNOVRMUUhOMFJrN2ZRaDlZLUpueFBKSk1Cb3NXYjdTUlRZOFpZaGJiNS1qZ2RCN3NETDR6b2Jab1R4LTByR2REeTdWN25aZ1dTbnhiZDlDc2k0TWthTnp3RlA2Y285aDNWakxoR3Bpdi1EbGJNUjFnSURjWG1qMk1JVWYwaVRJSEFPbUREa1pfVGJfM2JET0F6eE9wLUtXajlMY3ZXbnoyYUZ0cDdSbmxqbU11a3l5b2VBM0ExR3NtQnc?oc=5",
+        "media": "明報新聞網",
+        "published": "2026-12-22T08:43:39+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": null,
+    "categories": [
+      "蟑螂及室內害蟲"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "科大飯堂湯內現蟑螂殘肢 美心食品須罰3000元 (16:43) - 20261222 - 港聞",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-22T08:51:48.191461+00:00"
+  },
+  {
+    "id": "667551d507c9",
+    "title": "屯門輕鐵現鼠蹤 老鼠沿水渠石隙四竄 街坊嘆：呢個位成日都好多",
+    "description": "",
+    "first_seen": "2026-12-22T04:56:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "屯門輕鐵現鼠蹤 老鼠沿水渠石隙四竄 街坊嘆：呢個位成日都好多",
+        "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPUmUwN0N5aVQ5NFd6WUV1ZmpVSFVhdDU2RjRiXzAtYldMbWltZTFBazJfUmpmYW8zTk5UUjAwckVSX1gzUGFzbFp1WDB2YzdlVy03cWNmQUxWZUdHM2xFTWcxUVY0Z2FPZWxLOUpTZWI5Q1dCUEQtYlJzWjZ2MXRUaG11em04QzRWYVM0b2EwSzNZSUNpLUozVmstaWFwQzl3NUFiVmwwMHhvMUNkbWRhaFkxMzgxNnROaEJLUTVSeG1GMmF3LVR4cVJuSXdpbXJJZDcwa2dNbnRER3IxV0NUVWhvbzlXczVUWXdGc0JXRElDRnJsUWYtY2JMZHlvZVJObF9lZi0yOHA4TlVXdlByTkRWblQyelhhSkdXZlFhVXpwSmF2cHBhQ19fNWlWb1A2SlB1WUx0T01HeWxGRnlGNHhaaWcxUWFXNk1kTHN1U3p5T0FPZEg4MkFCUnJLcnQyVTVqQ2ItUU1wTTFSVUhGeEhhdjl1Mm5oZTh1eW82YVY0MzFBcHFBTzE0UQ?oc=5",
+        "media": "TVB",
+        "published": "2026-12-22T04:56:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 8,
+    "topic": null,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [
+      "屯門"
+    ],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "屯門輕鐵現鼠蹤 老鼠沿水渠石隙四竄 街坊嘆：呢個位成日都好多",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-22T08:51:48.191461+00:00"
+  },
+  {
     "id": "e06cf63e9ae9",
     "title": "東張西望｜神秘男深夜餵鴿惹鼠患 街坊每晚窗邊蒐證與餵鴿男對峙",
     "description": "",
@@ -390,7 +452,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-22T02:08:12.881209+00:00"
+    "updated": "2026-12-22T08:51:48.191461+00:00"
   },
   {
     "id": "54977ac3c392",
@@ -639,7 +701,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-22T02:08:12.881209+00:00"
+    "updated": "2026-12-22T08:51:48.191461+00:00"
   },
   {
     "id": "30e1a6790a6b",
@@ -832,7 +894,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-20T12:12:18.091916+00:00"
+    "updated": "2026-12-22T08:51:48.191461+00:00"
   },
   {
     "id": "23a36fe86c23",
@@ -1077,7 +1139,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-22T02:08:12.881209+00:00"
+    "updated": "2026-12-22T08:51:48.191461+00:00"
   },
   {
     "id": "2dbceb6ceaa7",
@@ -2610,6 +2672,38 @@
     "updated": "2026-12-12T13:29:33.971079+00:00"
   },
   {
+    "id": "b3a40203b5ad",
+    "title": "東張西望報料｜小西灣廣場淪米奇樂園 老鼠商場橫行無忌 街坊：好猖狂 - 東張+",
+    "description": "",
+    "first_seen": "2026-12-02T08:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "東張西望報料｜小西灣廣場淪米奇樂園 老鼠商場橫行無忌 街坊：好猖狂 - 東張+",
+        "url": "https://news.google.com/rss/articles/CBMiigRBVV95cUxPQ0tBd09UQnRYUV9lTk1rMy16enN4cDRWRkJHdjNZUjR1ZWdFX0FWWE93TTAwMjN6VGFEREZrazZUcl85S0pRVU9TaHhLdTBLU0ZMTlpFeVdqUmhoTFlZTTZfWjFaTGFOa2dUTTl4SGRYZjRpQlhGYW1uZllQVkZyZDJ1NnkyN0pJRUg4aTU1XzQ3WWJTaWZCdVVuMFBCZzg2bDRqaXpwSFZrUUtScXBGdGw4UzNaSG1xVUNTaUljT2ZIY2dMcGlmdGRWTTI5eDBuR21TeG9OVDA4RlB1LXVqeTZRQmRXazZaT0UwYlp0b0ppU3hOUWRVVVpKNTNZOGZCb1lPMFM4RVJGd0l6XzhkSmh1anBKSkEyUGh2R250TFViWnFfbjNiWDZGaWhlT2wzcm4wdDduMDBVQ1JvTFAzTkVMLVU4TzNHMl9YU0sxaVYxSnVab092NWcxNUVlRmtkNFppb2xWYkdFdzFtSXlWSGh2UExpVy01d0VESngwWXZfcW5uN3BGQXVCNGZnQ3psY2FOaHBJLWV6QVhGMEkwMkh1bmVsX29Pbm0tOWRYc1dHRHU0MVJvSHlWYmtRc2laamxvTkFGLTdsMkt4Q0x3bUNZZkJYODd1OE1xTGlqQUVpazlpYXRuRlcxYURTb2lkU1ZjeXhURHBoX09LOW5YQnNkeE5yLTlqbnc?oc=5",
+        "media": "myTV SUPER",
+        "published": "2026-12-02T08:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 5,
+    "topic": null,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [
+      "東區"
+    ],
+    "priority": "高",
+    "priority_reason": "商場、廣場",
+    "summary": "東張西望報料｜小西灣廣場淪米奇樂園 老鼠商場橫行無忌 街坊：好猖狂 - 東張+",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-22T08:51:48.191461+00:00"
+  },
+  {
     "id": "b574ba2bab55",
     "title": "國家藥監局將驅蚊酯納入化妝品禁用原料目錄 新增三項准用染髮劑",
     "description": "",
@@ -2637,7 +2731,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-22T02:08:12.881209+00:00"
+    "updated": "2026-12-22T08:51:48.191461+00:00"
   },
   {
     "id": "00b1ce7bbeee",
@@ -2704,6 +2798,38 @@
     "updated": "2026-12-22T01:06:44.499741+00:00"
   },
   {
+    "id": "d715adde1ad9",
+    "title": "黃大仙下邨老鼠爬水管入屋 街坊「咩窗都唔敢開」",
+    "description": "",
+    "first_seen": "2026-12-01T08:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "黃大仙下邨老鼠爬水管入屋 街坊「咩窗都唔敢開」",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWXRZaW9ZdHRIaGNBVXdtOFdZcF9OcUxQSWFWRjRCcFRrV0VXTEU0c2ItQnk0QjQyZW1GVVZkV0dJWWhfUFc5aC1FY3pQTFlNRXVDc0lXVUwyWERNOXU5LTVIRlRvVUtiYm91WFdxQnZ0VHdtN1FtSkV3V3VtUnpmYTZZNlI4d0FVaU01VU1LbEJ6bHFMYlZybWQzSlhkTm10WFg3aTZIOUpSRXZ2RUF2VG5pd2NSLW1xazFkZWdGM2VCLXVjQnlXR3RWdFl3WjlkM2Q1QzMzT0h2VXBwSVhHVDY4WQ?oc=5",
+        "media": "on.cc東網",
+        "published": "2026-12-01T08:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 5,
+    "topic": null,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [
+      "黃大仙"
+    ],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "黃大仙下邨老鼠爬水管入屋 街坊「咩窗都唔敢開」",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-22T08:51:48.191461+00:00"
+  },
+  {
     "id": "eb555d36b123",
     "title": "姪女房間床底驚現大量蟑螂 舅舅崩潰求救 附6招家居滅蟲方法",
     "description": "",
@@ -2763,7 +2889,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-22T02:08:12.881209+00:00"
+    "updated": "2026-12-22T08:51:48.191461+00:00"
   },
   {
     "id": "0165a10a6a49",
@@ -3455,7 +3581,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-22T02:08:12.881209+00:00"
+    "updated": "2026-12-22T08:51:48.191461+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -3720,7 +3846,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-22T02:08:12.881209+00:00"
+    "updated": "2026-12-22T08:51:48.191461+00:00"
   },
   {
     "id": "2f7460178350",
@@ -4727,35 +4853,5 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-11-22T10:54:15.666449+00:00"
-  },
-  {
-    "id": "6d838e55ec45",
-    "title": "高雄新增登革熱本土群聚事件 鼓山3人發燒、起紅疹就醫確診",
-    "description": "",
-    "first_seen": "2026-11-22T08:00:00+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "高雄新增登革熱本土群聚事件 鼓山3人發燒、起紅疹就醫確診",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBkcGJxNDNUMVdTTFozenh4UWNHRlUxUUVZdl9wTnkxU2w1SmQ3Ylo0eVlKTUJOcjVrenZzSGl1eEZiemFnQkxKYjJnQzNZZw?oc=5",
-        "media": "TVBS新聞",
-        "published": "2026-11-22T08:00:00+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 3,
-    "topic": "蚊患及病媒疾病",
-    "categories": [
-      "蚊患及病媒疾病"
-    ],
-    "districts": [],
-    "priority": "低",
-    "priority_reason": "一般資訊",
-    "summary": "高雄新增登革熱本土群聚事件 鼓山3人發燒、起紅疹就醫確診",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-12-12T05:41:11.126622+00:00"
   }
 ]

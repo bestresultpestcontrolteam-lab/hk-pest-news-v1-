@@ -4219,5 +4219,35 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-12-17T02:16:19.251865+00:00"
+  },
+  {
+    "id": "6d838e55ec45",
+    "title": "高雄新增登革熱本土群聚事件 鼓山3人發燒、起紅疹就醫確診",
+    "description": "",
+    "first_seen": "2026-11-22T08:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "高雄新增登革熱本土群聚事件 鼓山3人發燒、起紅疹就醫確診",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBkcGJxNDNUMVdTTFozenh4UWNHRlUxUUVZdl9wTnkxU2w1SmQ3Ylo0eVlKTUJOcjVrenZzSGl1eEZiemFnQkxKYjJnQzNZZw?oc=5",
+        "media": "TVBS新聞",
+        "published": "2026-11-22T08:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": "蚊患及病媒疾病",
+    "categories": [
+      "蚊患及病媒疾病"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "高雄新增登革熱本土群聚事件 鼓山3人發燒、起紅疹就醫確診",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-12T05:41:11.126622+00:00"
   }
 ]
