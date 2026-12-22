@@ -1,5 +1,35 @@
 [
   {
+    "id": "a6f04a45e94d",
+    "title": "科大美心飯堂賣蟑螂湯 罰3千元",
+    "description": "",
+    "first_seen": "2026-12-22T19:36:15+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "科大美心飯堂賣蟑螂湯 罰3千元",
+        "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPVlBYMTFMLWVNcDlQejlXeVA4MU1sMHFxUko2RVhYR09MTkJPNVZMcXRuNDFjX0ZxMWtET0tjdWhfc202QmZCeVpZdVU0SmpNWUlBLTI5YzZIYm1relJPWGJaVGNSXzNucmdyb2VKd1NhaTRxczdmZ21hbGtpQUVrNGhJck15S2VGSHE4Zm1PZkp6NHBTZ0Rhb1ZES3d1bkVOX05wY0VPdmhOTDNqMEc4TmJOVmNHU2d6T0pTcG1OMnV4bGZoY3VYZExwd2stb3dkVEZ2UTRHbXBUSXBiU2FDbmNCa0R4bnA2WjY2b0tSdkltRklBZHJZM2NWVmU0N0I2U2VoUTdMLXY2d0ZKek40T1dzbXY5UXlZVEJnZzJpTTRMbXRhMHo2TWdTUzBqaUFST2xWWmFQZE13SGk1UGpXeTRVNA?oc=5",
+        "media": "東方日報",
+        "published": "2026-12-22T19:36:15+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": "蟑螂及室內害蟲",
+    "categories": [
+      "蟑螂及室內害蟲"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "科大美心飯堂賣蟑螂湯 罰3千元",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-22T23:04:22.641225+00:00"
+  },
+  {
     "id": "33c202b1aaa7",
     "title": "美心科大飯堂湯內含蟑螂 判罰5千元及須繳交化驗費",
     "description": "",
@@ -42,6 +72,13 @@
         "media": "星島頭條",
         "published": "2026-12-22T09:21:24+00:00",
         "tier": "media"
+      },
+      {
+        "title": "科大飯堂湯內現蟑螂殘肢 美心食品須罰3000元 (16:43) - 20261222 - 港聞",
+        "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxPRVNEeXl5MjRSeExoM2ZwY0QwY05xU3Fsc0EyMUZIQlRaQUJUMDNjOHJZNFF5WDVUbURiUUVhMnNMX2VReUczb29xMkRqM0JDT01PT0RCVEpoOHRLTGJ6Y2ZsSGVKQkczeDZmTC03a3NWczByTTZZa1l6dWpTQ3ZDeE5pazVTTWgyRDlEbl9iNDVRN3MtZ1hiN0Z4amc2VUFoM0NEd05CcS1HalBHMlVZaHRDaXBNOVRMUUhOMFJrN2ZRaDlZLUpueFBKSk1Cb3NXYjdTUlRZOFpZaGJiNS1qZ2RCN3NETDR6b2Jab1R4LTByR2REeTdWN25aZ1dTbnhiZDlDc2k0TWthTnp3RlA2Y285aDNWakxoR3Bpdi1EbGJNUjFnSURjWG1qMk1JVWYwaVRJSEFPbUREa1pfVGJfM2JET0F6eE9wLUtXajlMY3ZXbnoyYUZ0cDdSbmxqbU11a3l5b2VBM0ExR3NtQnc?oc=5",
+        "media": "明報新聞網",
+        "published": "2026-12-22T08:43:39+00:00",
+        "tier": "media"
       }
     ],
     "needs_resummary": false,
@@ -53,41 +90,11 @@
     "districts": [],
     "priority": "低",
     "priority_reason": "一般資訊",
-    "summary": "科大美心飯堂中湯內發現蟑螂殘肢 美心食品遭票控 認罪判罰3000元兼賠化驗費",
+    "summary": "科大美心飯堂中湯內發現蟑螂殘肢 美心食品遭票控 認罪判罰3000元兼賠化驗費（共 2 個來源報道）",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-22T17:32:59.830786+00:00"
-  },
-  {
-    "id": "c53a68d4c594",
-    "title": "科大飯堂湯內現蟑螂殘肢 美心食品須罰3000元 (16:43) - 20261222 - 港聞",
-    "description": "",
-    "first_seen": "2026-12-22T08:43:39+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "科大飯堂湯內現蟑螂殘肢 美心食品須罰3000元 (16:43) - 20261222 - 港聞",
-        "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxPRVNEeXl5MjRSeExoM2ZwY0QwY05xU3Fsc0EyMUZIQlRaQUJUMDNjOHJZNFF5WDVUbURiUUVhMnNMX2VReUczb29xMkRqM0JDT01PT0RCVEpoOHRLTGJ6Y2ZsSGVKQkczeDZmTC03a3NWczByTTZZa1l6dWpTQ3ZDeE5pazVTTWgyRDlEbl9iNDVRN3MtZ1hiN0Z4amc2VUFoM0NEd05CcS1HalBHMlVZaHRDaXBNOVRMUUhOMFJrN2ZRaDlZLUpueFBKSk1Cb3NXYjdTUlRZOFpZaGJiNS1qZ2RCN3NETDR6b2Jab1R4LTByR2REeTdWN25aZ1dTbnhiZDlDc2k0TWthTnp3RlA2Y285aDNWakxoR3Bpdi1EbGJNUjFnSURjWG1qMk1JVWYwaVRJSEFPbUREa1pfVGJfM2JET0F6eE9wLUtXajlMY3ZXbnoyYUZ0cDdSbmxqbU11a3l5b2VBM0ExR3NtQnc?oc=5",
-        "media": "明報新聞網",
-        "published": "2026-12-22T08:43:39+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 3,
-    "topic": null,
-    "categories": [
-      "蟑螂及室內害蟲"
-    ],
-    "districts": [],
-    "priority": "低",
-    "priority_reason": "一般資訊",
-    "summary": "科大飯堂湯內現蟑螂殘肢 美心食品須罰3000元 (16:43) - 20261222 - 港聞",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-12-22T08:51:48.191461+00:00"
+    "updated": "2026-12-22T23:04:22.641225+00:00"
   },
   {
     "id": "667551d507c9",
@@ -512,7 +519,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-22T17:32:59.830786+00:00"
+    "updated": "2026-12-22T23:04:22.641225+00:00"
   },
   {
     "id": "54977ac3c392",
@@ -761,7 +768,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-22T17:32:59.830786+00:00"
+    "updated": "2026-12-22T23:04:22.641225+00:00"
   },
   {
     "id": "30e1a6790a6b",
@@ -1199,7 +1206,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-22T17:32:59.830786+00:00"
+    "updated": "2026-12-22T23:04:22.641225+00:00"
   },
   {
     "id": "2dbceb6ceaa7",
@@ -2038,7 +2045,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-22T17:32:59.830786+00:00"
+    "updated": "2026-12-22T23:04:22.641225+00:00"
   },
   {
     "id": "616c97f253a0",
@@ -2791,7 +2798,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-22T17:32:59.830786+00:00"
+    "updated": "2026-12-22T23:04:22.641225+00:00"
   },
   {
     "id": "00b1ce7bbeee",
@@ -2963,7 +2970,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-22T17:32:59.830786+00:00"
+    "updated": "2026-12-22T23:04:22.641225+00:00"
   },
   {
     "id": "2bb2466e4655",
@@ -3616,7 +3623,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-22T17:32:59.830786+00:00"
+    "updated": "2026-12-22T23:04:22.641225+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -3881,7 +3888,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-22T17:32:59.830786+00:00"
+    "updated": "2026-12-22T23:04:22.641225+00:00"
   },
   {
     "id": "2f7460178350",
@@ -4435,6 +4442,13 @@
         "media": "on.cc東網",
         "published": "2026-11-25T02:04:47+00:00",
         "tier": "media"
+      },
+      {
+        "title": "前日本AV女優濱崎真緒網上發文指搭飛機回港遇「機艙老鼠」 稱失鑽戒等首飾約值15萬元已報警- 東張+",
+        "url": "https://news.google.com/rss/articles/CBMi-wRBVV95cUxPbjJLZVhkT1RwLXF4VHoySE4welBFcDRaWldLVzlpVk9mWl9mMDdVeWNORmJReWJPVkV3akFrTFlpTk16NkloQ3Rsd3V6OFM2ZXdGVlh1WmdnLS1rWGxZWFBfaDVodWhsWTBjeEhVdEo1WEtlRFdZU3lWY3QxRnFlR1Y4SFdFVGJlN1ZrYjhmWm8zeHRQTjFJQXh0Z3hmN1BFU1p0ejlKdEEtaE5oS2lWLWRDeGJFWUtJVEtwTGdFbVZDalNSTERCRHYzMUZiXzU0NUM4Q05tWnl6RkE0Nll2WFktT3ZTTGtKby0yYzZ5QkU4QW5TdWtKUkdjUzRtVnM1Nk9kaWlreWxCazctcUxCeFMyWmVVUWRkcUJvVDdicmhZTmFic1JLMEotSE1qdF9pVjlYN2VBeFk4YTl6dmNvZzRVSmlmSzc5cmNjZ25tLWRnNzQzZTFkSm5LY3NQdnhZejJScU1fVEZ3U0x3UDZLRUVzV2pNY1VERkNGbDN3QkxXV2JGYVdObjc3ZFQ0dUJITGlROXVmNkJUZmZMa0VpSnlLR1d4eHpZSGVkUnNSOVg1VkUwX3ZncHZxSmF6czlKR3pUWVB6NzRBT1lBN1V3Z3FmaUlOdGNuc2FMVFZzSkZlWUdFRUJJbFBfV3hQLV80N3F4ZzZkVzVfdFNkSHV0dmNvZzhDNVppdE9EWDJNaHd4WHd5SHV4OEVJaVdJUmtaN09wSWQ5SE9fRmk5aUZocDR0TmZ4Y2dFb084XzB6ODhiQVdocW9hNS1LamRGVThLTkd5YTNvUHIzbzJodzV1MW1PZFNxTHZRUHBXNkR6UE1TWkJYTFdNaFhqOA?oc=5",
+        "media": "myTV SUPER",
+        "published": "2026-11-24T08:00:00+00:00",
+        "tier": "media"
       }
     ],
     "needs_resummary": false,
@@ -4446,11 +4460,11 @@
     "districts": [],
     "priority": "低",
     "priority_reason": "一般資訊",
-    "summary": "濱崎真緒搭飛機回港遇「機艙老鼠」 發文稱失手錶及首飾盒約值15萬元（共 4 個來源報道）",
+    "summary": "濱崎真緒搭飛機回港遇「機艙老鼠」 發文稱失手錶及首飾盒約值15萬元（共 5 個來源報道）",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-17T02:16:19.251865+00:00"
+    "updated": "2026-12-22T23:04:22.641225+00:00"
   },
   {
     "id": "000ca1173f95",
