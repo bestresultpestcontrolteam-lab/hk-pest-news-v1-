@@ -4405,5 +4405,67 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-11-23T01:24:25.429754+00:00"
+  },
+  {
+    "id": "48fef14052ce",
+    "title": "以蚊治蚊｜巴西「特殊帶菌蚊」化身抗疫奇兵 登革熱感染率大跌近7成",
+    "description": "",
+    "first_seen": "2026-11-23T11:35:33+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "以蚊治蚊｜巴西「特殊帶菌蚊」化身抗疫奇兵 登革熱感染率大跌近7成",
+        "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxPc1hub19sMlBpZldIQ1VfVjZCakZnd0ZyQ2JLbWxVTzZieUdjdGpZMkJoRHJFVC14eW1SaXdDcFBVdzV6cF9IOHdGR3o3OEtkc01mXzFpRG5fbng2T2JZdXN2VXNJcHR4ZmxRdzZFemhpMXYwMi05cnllNy1WR1VKbEtfRlFVQTlRSEwxUnZmOFdPTkRiYS0wUlVzMVUtTVdiRjNORzg4NF9lcHZzX21icFZUYnVNLVZKclJFWThSTzZlYTJzWGJ5aTNDMldVekRsMENVLVotb1hXcHQtTXg4cEJWY04wQWNhTDAtdUVEMXBERTR6Q3Eyc3BuYkh1aERGZ0RUN0Z0TDJMbS03c1dzRzlmdDg2UFJUeVh2T2tJWjYyQ0xTVThaWmU3Nmhtb3F2QXNLbnEwdmJlNVVMcmtxSV95NnBHUkVTS1RsQjRydTlBLTdRRVk1MGl4QlZOaWEtY1RMaUo3VXRJS1V3cUt3Zkx1aVdoWTBvRUdZblhiOFRRLUlYb0hnNGlHX3JyTmFCX0ZrWnlHVkIxYXRXSnpTWFRJUTNVZw?oc=5",
+        "media": "星島頭條",
+        "published": "2026-11-23T11:35:33+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": null,
+    "categories": [
+      "蚊患及病媒疾病"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "以蚊治蚊｜巴西「特殊帶菌蚊」化身抗疫奇兵 登革熱感染率大跌近7成",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-01T10:44:27.886705+00:00"
+  },
+  {
+    "id": "ab55e88c5244",
+    "title": "香港仔商場有老鼠 當眾行走零懼色 網民慨嘆：越嚟越污糟",
+    "description": "",
+    "first_seen": "2026-11-23T08:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "香港仔商場有老鼠 當眾行走零懼色 網民慨嘆：越嚟越污糟",
+        "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxOVEZybVpfVTZRdDBLV0VfcG0tdHpRVDN2UGhLUllhMmJhbG40SVFlLW10NmhkQnhUMDJfM0NFUTE4c2R4MzFQbTFfUlJ6VnhJTzlTUGIyMkplOExzMXByaXhuYkkxV0xuZkNuZGZQT1FRd3l1YWhMWTA2NkhjYnBIaU03OVZMcE8tZGttNzNlakVXWFVyMVFLV0hTMDRQR25uMTNtZWJ4Z2RYVVlWazd4MG1MTUR0MGZUbTRhVmRPZng2cW1HaktublR4VG1ZWGltSEx4bEwxZTFiMnZmWmZHX09lcnlRUGp5U3U4ZXJQLUROT3IzVWJXcUlwUDF3UzAyVEhNZFh6VGFoUDc2SllPVV9yWFF0ekhQMUZCeVBKMWtIZHFGMUVWZTg3X2JJQ3kzOUlGTHllU2E4ZGx6eDAzRDFZWElPZWppdERTQVhXYWlxbmQyclNRTExhWGp4azh5X1hRSkhXd0VzckFpY1ZWdEpJWkV6Y3YwbUcyaGp6azFfZw?oc=5",
+        "media": "香港01",
+        "published": "2026-11-23T08:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 5,
+    "topic": "鼠患",
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [
+      "南區"
+    ],
+    "priority": "高",
+    "priority_reason": "商場",
+    "summary": "香港仔商場有老鼠 當眾行走零懼色 網民慨嘆：越嚟越污糟",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-20T07:18:12.392927+00:00"
   }
 ]
