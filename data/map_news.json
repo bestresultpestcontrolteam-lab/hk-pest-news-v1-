@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T13:45:29.970194+00:00",
+  "generated": "2026-12-23T19:57:36.105690+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -70,14 +70,14 @@
       "lng": 114.25161
     }
   ],
-  "count": 39,
+  "count": 40,
   "hk_stats": {
-    "rat_items": 73,
+    "rat_items": 72,
     "located_title": 36,
     "located_body": 0,
     "body_tried": 0,
     "body_ok": 0,
-    "unlocated": 33,
+    "unlocated": 32,
     "non_hk": 4
   },
   "body_checked": [
@@ -145,6 +145,31 @@
     "f8274a29e3af"
   ],
   "items": [
+    {
+      "key": "hk|5a8144e85728|尖沙咀",
+      "id": "5a8144e85728",
+      "type": "sighting",
+      "scope": "hk",
+      "mall_id": null,
+      "mall_name": "尖沙咀",
+      "location_name": "尖沙咀",
+      "lat": 22.298,
+      "lng": 114.172,
+      "matched_keyword": "尖沙咀",
+      "located_via": "title",
+      "title": "(有片) 直擊食環署「夜鼠隊」尖沙咀金巴利道後巷布籠滅鼠- 香港",
+      "summary": "(有片) 直擊食環署「夜鼠隊」尖沙咀金巴利道後巷布籠滅鼠- 香港",
+      "date": "2026-12-23T16:00:00+00:00",
+      "media": "香港文匯報",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uMFA0cUNEbDNiUWV2N0I0UjRSaXE0Um1FSkwwcktiTXFmTVZ2ZWVYbVEzbTRhNzZ5R2JrempnSXcyNW9DU2VoNllNMmlpTUQ0RFVMSDM5ckVDbU5CQ3hBNXhZeWZFTVY4Tm5lYUFiMnE5bHZjb1ZJ?oc=5",
+      "sources": [
+        {
+          "media": "香港文匯報",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uMFA0cUNEbDNiUWV2N0I0UjRSaXE0Um1FSkwwcktiTXFmTVZ2ZWVYbVEzbTRhNzZ5R2JrempnSXcyNW9DU2VoNllNMmlpTUQ0RFVMSDM5ckVDbU5CQ3hBNXhZeWZFTVY4Tm5lYUFiMnE5bHZjb1ZJ?oc=5"
+        }
+      ],
+      "report_count": 1
+    },
     {
       "key": "hk|667551d507c9|屯門",
       "id": "667551d507c9",
@@ -1520,9 +1545,13 @@
         {
           "media": "堅料網",
           "url": "https://news.google.com/rss/articles/CBMi3gRBVV95cUxQZ3dlcUUyTW9oZUZQMGJtc1J5emZHRTN4NUcyd050OS1haVF5dnhYdUR0dDlmUy1VX2lmMldwU3ZaUnhjY1VfOEpVdEhLbm5VLUM1MmN0N0VDcEVrX0FsX2daSHVvYkF3V0ozRDVjQUJCY1EyUHRRd3NEUlJqem9ac0xSRFRsSGsyeFBlT19YbjVIaGtaaVM4NS1yQ0tTNmdJTS13ZWhlSFpZSzZ0STQxdG92cl80Y2tsZjlWa2VteF9YMnpOaWZDVmprYVhqUG1Sd3B4VTNtd0Q0cFFuS2wxQ0xKcEJ4Q2syaEdHNWJ3cllBSW5wY3pablN2Z2RpWUxsOUh1TG1mYjVia1dZcWNUQ200T3J3dE5oWlVRekpmdkZQN1hWNG81SzBWM0JnTkxVdDFoRUFUSWx5Y3F3UmJwVzFJYlZZaWJaVHhBNTNib1JqUFZfTXFPbWI5R2YxMGVKaFo3YmJjcXc1OXNEa0tuMFIzUEZ6WVVPQkJFSHBULUVOWHpUdkhZT1c2cXlCS1BaT0wyakFVRVRCRDJZZWVMT3drTkNKOVZUT01BV1Zib0pieXo1STZaeXc2VS1FS2czaURYZVFYZ19SWWtFZ2p2THpUa2IwMFJFMGs3SVlNTmhISGppaENqVWRQUndiVFhULWozRkhzeFFqeG1BY3VRM1VHMVA2eTREWEVxN2ZsallvYkRDSE1OdXVFNjFCd1c5TzdMYTMxYTVoUTVUUldoYWRfQXFXSkVibDZxQTUyNHVDUGFZZXJkTEdSUkJBVmVEV2k5dm1jTHFsNW1ZS1E?oc=5"
+        },
+        {
+          "media": "堅料網",
+          "url": "https://news.google.com/rss/articles/CBMikwVBVV95cUxQV0VhbjdFeHhwZ0NUZWNhV3R6cWp4cGNTZm1rNDJPNjJ6UWZRZXdRTWFuWFdpZTdMOWZ0TkJqclF4NHMtRWRDcU5wMnJtbnZLVUtsamZ1d19ocTlmRWk3cEZmWnFnNGJCUlA4elk2UHBKbVUzbXdLWGdDSjlmT3o0N1hhUF9abjlPQmFadnl4LTNNbWMyeXhBZ1F6bUVGbWtJSVdEMmRTMnZkV0s2RXk1dS1VSDg0eWgzV19GMmdiNGhxVjZlWl9hYUNwcUlfNG5Ub0hNV2JqeS1UYl9Cd2JfcTVReWlxSTBPTzRGQUctaEprd1hYenRQekFYSGlmS0VqbVg5SGg0NEFLeHBlS0FEbC1fY2lXd3VpeE1iNVhEcWdfNHFqZVBBbXVib2hYbWQwQTNBcEY4cTROSXpiRzVIM0tGUFZwYjB1NzZhRndMeUpuQjJVWjA1cjRoYU1EYWFua2xOUS1DbE5DWG9QSlg5dnZ5ZHBROHNhb2xTckpvMHpkR0RrWEdRRldCVnVWUWlxcklOYWdoS3puNXE1M3VvQXU0ZEZBQW8zMk9iSHY1UHpBRG5WOEh2OWhVTTN0THh6bUN0eXB5bEdscVFmU1JPaW1LVXg5ZGY1Q01nbmtEek52cGVjZzZvcWN4by1UZTJwOWY4NDdvUzk4QzZobzFaMHVKRWZ3QlVsZnhHdWVFMndCZmVidmJLeWpLZEF6N1ZaVEdSTmE4OUJoM0JrWUVTLURsRndfcWhGdTVSZFFHX3M5Y2dOdW03RTF0SzFrNmEwQmVGTDlpdUpvaG9ZbHRzbHk5UzFfZldZN1JkZ2syOThaTFdIb1M5eFJNT0xWZGhZNE82elk2QVJSUG1CaVd6dDhKbw?oc=5"
         }
       ],
-      "report_count": 7,
+      "report_count": 8,
       "scope": "mall",
       "location_name": "屯門市廣場一期"
     },
@@ -1572,9 +1601,13 @@
         {
           "media": "堅料網",
           "url": "https://news.google.com/rss/articles/CBMi3gRBVV95cUxQZ3dlcUUyTW9oZUZQMGJtc1J5emZHRTN4NUcyd050OS1haVF5dnhYdUR0dDlmUy1VX2lmMldwU3ZaUnhjY1VfOEpVdEhLbm5VLUM1MmN0N0VDcEVrX0FsX2daSHVvYkF3V0ozRDVjQUJCY1EyUHRRd3NEUlJqem9ac0xSRFRsSGsyeFBlT19YbjVIaGtaaVM4NS1yQ0tTNmdJTS13ZWhlSFpZSzZ0STQxdG92cl80Y2tsZjlWa2VteF9YMnpOaWZDVmprYVhqUG1Sd3B4VTNtd0Q0cFFuS2wxQ0xKcEJ4Q2syaEdHNWJ3cllBSW5wY3pablN2Z2RpWUxsOUh1TG1mYjVia1dZcWNUQ200T3J3dE5oWlVRekpmdkZQN1hWNG81SzBWM0JnTkxVdDFoRUFUSWx5Y3F3UmJwVzFJYlZZaWJaVHhBNTNib1JqUFZfTXFPbWI5R2YxMGVKaFo3YmJjcXc1OXNEa0tuMFIzUEZ6WVVPQkJFSHBULUVOWHpUdkhZT1c2cXlCS1BaT0wyakFVRVRCRDJZZWVMT3drTkNKOVZUT01BV1Zib0pieXo1STZaeXc2VS1FS2czaURYZVFYZ19SWWtFZ2p2THpUa2IwMFJFMGs3SVlNTmhISGppaENqVWRQUndiVFhULWozRkhzeFFqeG1BY3VRM1VHMVA2eTREWEVxN2ZsallvYkRDSE1OdXVFNjFCd1c5TzdMYTMxYTVoUTVUUldoYWRfQXFXSkVibDZxQTUyNHVDUGFZZXJkTEdSUkJBVmVEV2k5dm1jTHFsNW1ZS1E?oc=5"
+        },
+        {
+          "media": "堅料網",
+          "url": "https://news.google.com/rss/articles/CBMikwVBVV95cUxQV0VhbjdFeHhwZ0NUZWNhV3R6cWp4cGNTZm1rNDJPNjJ6UWZRZXdRTWFuWFdpZTdMOWZ0TkJqclF4NHMtRWRDcU5wMnJtbnZLVUtsamZ1d19ocTlmRWk3cEZmWnFnNGJCUlA4elk2UHBKbVUzbXdLWGdDSjlmT3o0N1hhUF9abjlPQmFadnl4LTNNbWMyeXhBZ1F6bUVGbWtJSVdEMmRTMnZkV0s2RXk1dS1VSDg0eWgzV19GMmdiNGhxVjZlWl9hYUNwcUlfNG5Ub0hNV2JqeS1UYl9Cd2JfcTVReWlxSTBPTzRGQUctaEprd1hYenRQekFYSGlmS0VqbVg5SGg0NEFLeHBlS0FEbC1fY2lXd3VpeE1iNVhEcWdfNHFqZVBBbXVib2hYbWQwQTNBcEY4cTROSXpiRzVIM0tGUFZwYjB1NzZhRndMeUpuQjJVWjA1cjRoYU1EYWFua2xOUS1DbE5DWG9QSlg5dnZ5ZHBROHNhb2xTckpvMHpkR0RrWEdRRldCVnVWUWlxcklOYWdoS3puNXE1M3VvQXU0ZEZBQW8zMk9iSHY1UHpBRG5WOEh2OWhVTTN0THh6bUN0eXB5bEdscVFmU1JPaW1LVXg5ZGY1Q01nbmtEek52cGVjZzZvcWN4by1UZTJwOWY4NDdvUzk4QzZobzFaMHVKRWZ3QlVsZnhHdWVFMndCZmVidmJLeWpLZEF6N1ZaVEdSTmE4OUJoM0JrWUVTLURsRndfcWhGdTVSZFFHX3M5Y2dOdW03RTF0SzFrNmEwQmVGTDlpdUpvaG9ZbHRzbHk5UzFfZldZN1JkZ2syOThaTFdIb1M5eFJNT0xWZGhZNE82elk2QVJSUG1CaVd6dDhKbw?oc=5"
         }
       ],
-      "report_count": 7,
+      "report_count": 8,
       "scope": "mall",
       "location_name": "屯門市廣場二期"
     }

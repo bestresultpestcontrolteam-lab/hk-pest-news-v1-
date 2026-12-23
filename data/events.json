@@ -1,5 +1,38 @@
 [
   {
+    "id": "5a8144e85728",
+    "title": "(有片) 直擊食環署「夜鼠隊」尖沙咀金巴利道後巷布籠滅鼠- 香港",
+    "description": "",
+    "first_seen": "2026-12-23T16:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "(有片) 直擊食環署「夜鼠隊」尖沙咀金巴利道後巷布籠滅鼠- 香港",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uMFA0cUNEbDNiUWV2N0I0UjRSaXE0Um1FSkwwcktiTXFmTVZ2ZWVYbVEzbTRhNzZ5R2JrempnSXcyNW9DU2VoNllNMmlpTUQ0RFVMSDM5ckVDbU5CQ3hBNXhZeWZFTVY4Tm5lYUFiMnE5bHZjb1ZJ?oc=5",
+        "media": "香港文匯報",
+        "published": "2026-12-23T16:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 5,
+    "topic": "鼠患",
+    "categories": [
+      "鼠患",
+      "政府政策及執法"
+    ],
+    "districts": [
+      "油尖旺"
+    ],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "(有片) 直擊食環署「夜鼠隊」尖沙咀金巴利道後巷布籠滅鼠- 香港",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-23T19:57:36.105690+00:00"
+  },
+  {
     "id": "cff1420282a9",
     "title": "東張西望跟進｜科大美心飯堂4月售賣中湯含曱甴殘肢 認罪遭判罰3000元",
     "description": "",
@@ -110,7 +143,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-22T08:51:48.191461+00:00"
+    "updated": "2026-12-23T19:57:36.105690+00:00"
   },
   {
     "id": "e06cf63e9ae9",
@@ -503,7 +536,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-23T13:45:29.970194+00:00"
+    "updated": "2026-12-23T19:57:36.105690+00:00"
   },
   {
     "id": "54977ac3c392",
@@ -759,7 +792,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-23T13:45:29.970194+00:00"
+    "updated": "2026-12-23T19:57:36.105690+00:00"
   },
   {
     "id": "30e1a6790a6b",
@@ -952,7 +985,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-22T08:51:48.191461+00:00"
+    "updated": "2026-12-23T19:57:36.105690+00:00"
   },
   {
     "id": "23a36fe86c23",
@@ -2789,7 +2822,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-23T13:45:29.970194+00:00"
+    "updated": "2026-12-23T19:57:36.105690+00:00"
   },
   {
     "id": "00b1ce7bbeee",
@@ -2961,7 +2994,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-23T13:45:29.970194+00:00"
+    "updated": "2026-12-23T19:57:36.105690+00:00"
   },
   {
     "id": "2bb2466e4655",
@@ -3614,7 +3647,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-23T13:45:29.970194+00:00"
+    "updated": "2026-12-23T19:57:36.105690+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -3911,7 +3944,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-23T13:45:29.970194+00:00"
+    "updated": "2026-12-23T19:57:36.105690+00:00"
   },
   {
     "id": "2f7460178350",
@@ -4668,75 +4701,5 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-12-22T17:32:59.830786+00:00"
-  },
-  {
-    "id": "a9de2ead58fa",
-    "title": "筆下風雲：這就是精準滅鼠？｜評論｜港澳",
-    "description": "",
-    "first_seen": "2026-11-23T19:00:52+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "筆下風雲：這就是精準滅鼠？｜評論｜港澳",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPam92djdKQVoxdV9RaUZyWHZ5R2JKTkJRY2pfWHE1cUhTN3dxanEzQTE4SlhEWENacmFzYkwxUnlKLXV4bGl1dXJmTVZFUEhzUWlmZFVEbkxHZm14eDVwU2diNWZkajZwbUxyQ3ExRWhMcUdXUG5NVHdXZHY3TlpqV1JKb0JhRW45RndPdnhTWmx0RUE?oc=5",
-        "media": "on.cc東網",
-        "published": "2026-11-23T19:00:52+00:00",
-        "tier": "media"
-      },
-      {
-        "title": "筆下風雲：這就是精準滅鼠？",
-        "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNeTctV1lLaFRubE91Q0hBQWhNXzdUN2pJbm9nWHl6TkFvSW5RMy1SdFM1UnVndWE2UE9HdDJtRTc0cE8tNlBQdVB0bGxGLUpYRzlTYV9NRkdNOFpVS19WajZVcTR1Q2tKV1BsYmxPTDhjSmxEdEJic1ZuQVNlZjZPdVpteUVYXzVVOUtiYmgxNEZzZHJZU3Z2ckVRLW1mMk1pU0lSa1U1RDBIQnlYdTlaQl9yS0lkRVd5T3FOblRnU0FaYkhBUFB0RkF1RENnZ3NSaGxONXdiNkY1SUlWWjNuczNLbVJTSkdFeU14amhzNWN4eTNzbjR4N1pVV2tvOThvMm01cTZBdXVrOVZQeXlDOFowdHNsZUNKS0FjVkNaUlJvV1p1a1JQTllMN05BMGN0MXo3akIwUEhOS2V5cVM4?oc=5",
-        "media": "東方日報",
-        "published": "2026-11-23T20:22:26+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 3,
-    "topic": null,
-    "categories": [
-      "鼠患"
-    ],
-    "districts": [],
-    "priority": "低",
-    "priority_reason": "一般資訊",
-    "summary": "筆下風雲：這就是精準滅鼠？｜評論｜港澳（共 2 個來源報道）",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-11-23T20:59:46.882205+00:00"
-  },
-  {
-    "id": "8309182d6107",
-    "title": "香港仔商場現鼠蹤｜食環：發消除蟲鼠通知 已向涉事處所提檢控",
-    "description": "",
-    "first_seen": "2026-11-23T14:06:38+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "香港仔商場現鼠蹤｜食環：發消除蟲鼠通知 已向涉事處所提檢控",
-        "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNdW1QQTBtc3pQWTlKT19KMU1BNUZJTEtvQV8xSHZuYy1waXptRHUxVk1CYlYwUFhNU3g0Y3prTGtzQU9sUkR6Y0Q5VmVPUXY1NHlPSGFZZjY1eS0xSVB0RUdyOWxRSTF0dTNLcmlYdFcyZEI0YmRXczZnbVpaYlE5YVZ4MGdCVERSaVUwUnhNQlFKd0c0MGxqLTF4czYzb1pfV3I5cGNDd1dkMlNBM1NRZWt6Um9vQWtHU0k3UXNQaDkzanNXMVluUzRKQkJsXy1OR1Z0MHZnMl9RUk01UVpndzhUZG0zQWw3OV81Nk9Oa0E5OUJlWWpDUHpaUjZWSUtKbEN5MVpvYm9kdWw5Z01pLTM2Y0hxd21XbkV0X2oxMHBSTnZmVUVDaFdNcVNieWNrOG9iaERKVVJEQXFBSnRRb2xlX3I4dmFLQXpPcUhybTNGNTVhZ0dETExNa21BZVFqekxkQnJsZEtBLS1id19HREYtZ1B2TzRHdDNKeTZ2MlJIdDZUY1lXTjUtdm9hS05tSTg5TmZQX0diQQ?oc=5",
-        "media": "香港01",
-        "published": "2026-11-23T14:06:38+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 5,
-    "topic": "鼠患",
-    "categories": [
-      "鼠患",
-      "政府政策及執法"
-    ],
-    "districts": [
-      "南區"
-    ],
-    "priority": "高",
-    "priority_reason": "檢控、消除蟲鼠通知、商場",
-    "summary": "香港仔商場現鼠蹤｜食環：發消除蟲鼠通知 已向涉事處所提檢控",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-11-27T23:05:49.484973+00:00"
   }
 ]
