@@ -4375,5 +4375,35 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-11-22T10:54:15.666449+00:00"
+  },
+  {
+    "id": "a7bf1f4720aa",
+    "title": "橘貓潛伏民居5個月無人知 偷吃貓糧用貓砂盆 屋主誤當是大老鼠",
+    "description": "",
+    "first_seen": "2026-11-23T00:00:29+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "橘貓潛伏民居5個月無人知 偷吃貓糧用貓砂盆 屋主誤當是大老鼠",
+        "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxPS0xveFJPS2llVVpLaHNpaFdBMGR0ZUYzNFhFdTRrNzBpTkdNckhUVkxoQWhXT1c4Y0tJd1J3d2Zvem9fZC1lcFJsX0JBQ1BxSFFueFJad0JOcm02UnlxbTNwdTZSWEUtV2Flb3BRUndIQWpJWHBSeDRXbzVIWEdkZ2hkekxkeGMwU1Yzd2REQzB0LXhpaV9UUlJmVmFhanFOd2F3c2hZR0U4bGxDbHJGcjltSjU3OXM0VnJNS3FsdmdaV0RpWFpBVm9CLWVQQ1pRekhDa2haN3pwaThSanpvRE9MV0E3cXppcDZHTnVhYVFfZWlxNURzbnlBUHA1RlN0RllENGJfdFU3Sk1FanpWeGVJOERscG4zSmxUV2R4UXY0bFh0aE5tTGdQbXh3dVlLTld1anVuQ1Y3UFc3eUFOSmRFdVgxd3VEbVI5YzZXZHZyWk5PcEVoMVo4SkFOT05iNm1TalVLTTB4bU9Qa0M1U0tIdGI0ejJ3azB1d29BUkRxWjc2a0E4SjFnRDR6RWZJZjhORjRHZ1RBalFyY3pXWm80dG1OUQ?oc=5",
+        "media": "香港01",
+        "published": "2026-11-23T00:00:29+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": null,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "橘貓潛伏民居5個月無人知 偷吃貓糧用貓砂盆 屋主誤當是大老鼠",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-11-23T01:24:25.429754+00:00"
   }
 ]
