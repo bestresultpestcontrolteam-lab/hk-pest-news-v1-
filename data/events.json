@@ -1,5 +1,36 @@
 [
   {
+    "id": "5dc8ad6548d6",
+    "title": "【直擊食環滅鼠】夥科企精準治理 早期預警防鼠患 食環署：全港逾二千點抽樣製「無鼠百分比」 由「番薯測試」升級至大數據滅鼠",
+    "description": "",
+    "first_seen": "2026-12-24T20:30:41+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "【直擊食環滅鼠】夥科企精準治理 早期預警防鼠患 食環署：全港逾二千點抽樣製「無鼠百分比」 由「番薯測試」升級至大數據滅鼠",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5nbWxRcWFhWWF0b3F1SllIQ2l0a3JXcy0yZHlreE92a3J1d1NhaDloWjQ5a2lPc3c3b0k1ZDJlMDNoYUFNUkVhOS0yRlpHYU9TUjZjRm1qN3c1ckZVRkwtdko1M0JYc2tUalhUT082Q3BZUS04Z3RF?oc=5",
+        "media": "香港文匯報",
+        "published": "2026-12-24T20:30:41+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 6,
+    "topic": "鼠患",
+    "categories": [
+      "鼠患",
+      "政府政策及執法"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "【直擊食環滅鼠】夥科企精準治理 早期預警防鼠患 食環署：全港逾二千點抽樣製「無鼠百分比」 由「番薯測試」升級至大數據滅鼠",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-24T22:51:41.278359+00:00"
+  },
+  {
     "id": "1a07a101a675",
     "title": "今日新聞8分鐘｜飛越南遇機艙老鼠｜外賣煲仔飯突自焚",
     "description": "",
@@ -117,7 +148,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-24T17:15:31.077461+00:00"
+    "updated": "2026-12-24T22:51:41.278359+00:00"
   },
   {
     "id": "fac8c51358b9",
@@ -340,7 +371,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-24T17:15:31.077461+00:00"
+    "updated": "2026-12-24T22:51:41.278359+00:00"
   },
   {
     "id": "cff1420282a9",
@@ -846,7 +877,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-24T17:15:31.077461+00:00"
+    "updated": "2026-12-24T22:51:41.278359+00:00"
   },
   {
     "id": "54977ac3c392",
@@ -1102,7 +1133,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-24T17:15:31.077461+00:00"
+    "updated": "2026-12-24T22:51:41.278359+00:00"
   },
   {
     "id": "30e1a6790a6b",
@@ -1355,7 +1386,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-24T17:15:31.077461+00:00"
+    "updated": "2026-12-24T22:51:41.278359+00:00"
   },
   {
     "id": "b81806d52107",
@@ -1486,7 +1517,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-24T17:15:31.077461+00:00"
+    "updated": "2026-12-24T22:51:41.278359+00:00"
   },
   {
     "id": "97b3b66a16cb",
@@ -1540,7 +1571,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-24T17:15:31.077461+00:00"
+    "updated": "2026-12-24T22:51:41.278359+00:00"
   },
   {
     "id": "2dbceb6ceaa7",
@@ -2684,7 +2715,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-24T17:15:31.077461+00:00"
+    "updated": "2026-12-24T22:51:41.278359+00:00"
   },
   {
     "id": "be60265fa995",
@@ -3139,7 +3170,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-24T17:15:31.077461+00:00"
+    "updated": "2026-12-24T22:51:41.278359+00:00"
   },
   {
     "id": "00b1ce7bbeee",
@@ -3311,7 +3342,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-24T17:15:31.077461+00:00"
+    "updated": "2026-12-24T22:51:41.278359+00:00"
   },
   {
     "id": "2bb2466e4655",
@@ -4037,7 +4068,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-24T17:15:31.077461+00:00"
+    "updated": "2026-12-24T22:51:41.278359+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -4279,6 +4310,36 @@
     "updated": "2026-12-23T13:45:29.970194+00:00"
   },
   {
+    "id": "50ab43fd174f",
+    "title": "東張西望跟進｜街頭女子坑渠蓋放火龍果 網民熱議「餵老鼠」疑雲 - 東張+",
+    "description": "",
+    "first_seen": "2026-11-26T08:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "東張西望跟進｜街頭女子坑渠蓋放火龍果 網民熱議「餵老鼠」疑雲 - 東張+",
+        "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxQN0tkSXlta0hIVDAzLWY4akd4QnAxbkJNclNBT2tLbzZjUFJRcnVFZWw5REY2Y2h3VGtrMWxWNXlXSk11S21uYjNTa19GRW93MW1LRTgtcDNIOENmcGVkQmE2d1czSTI0dDlqZnhaaGhHOEVsTkdoeFZoYVVDTUtEaUNCWmJJbWxXMWRKMjBmWlV5ZS1jekNpODJSNnVIOTRoc2NMUk1lRVlKMW9uOEhiZUVjS1Zwa29DakNtQmZyanFzY2RpaVF6Si1EVVVVRjFmUU5nOG9uU0hEX1BPYk5HZ3plSVQtOGg3c1pUQ1ZXTE5tYS1DTE44LTAzTUVsZEVKZl90MWhNbExnNnEzSUZ3d2dfaEluTGNKa01RSE1KX2ZlZkt2ZE5YbzZnWVpUQVRRMVNVUUJLR2pWSjZoVUw1dEU3Tzc1M0Z1bVpHZFB0V21tWkhWSGRoazI2QmJMcUNVS3UtampTaFVwVmEyZ1JqRVFWbkRGa243R1Fmc0Z3R3VISjd5UnFYcmM3VUp1WjJUQklXLVFWWU5SSzNjLWlDbkhQbkhIaVBKdWp3?oc=5",
+        "media": "myTV SUPER",
+        "published": "2026-11-26T08:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": null,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "東張西望跟進｜街頭女子坑渠蓋放火龍果 網民熱議「餵老鼠」疑雲 - 東張+",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-24T22:51:41.278359+00:00"
+  },
+  {
     "id": "d389c89ea846",
     "title": "屯門快餐店現大鼠爬行 食客受驚大叫 網民指附近鼠患嚴重",
     "description": "",
@@ -4308,7 +4369,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-24T17:15:31.077461+00:00"
+    "updated": "2026-12-24T22:51:41.278359+00:00"
   },
   {
     "id": "2f7460178350",
@@ -4884,89 +4945,6 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-24T17:15:31.077461+00:00"
-  },
-  {
-    "id": "000ca1173f95",
-    "title": "獨家報道：中環活化項目 月租2.3萬淪曱甴屋",
-    "description": "",
-    "first_seen": "2026-11-24T19:41:42+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "獨家報道：中環活化項目 月租2.3萬淪曱甴屋",
-        "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxQYWtnT3hOOFU4LXV2UFFwRHRtZUg5T3UxUTd0LWF5c3JpNGJ1WWdyU2o2LUs0ZXp0S0NjWkI3UFhMbXVEcVg3Vjk0SzRGUHo5V0xrZDFPSUZrb19ubGZnMlhwZkRrOTZsNFBtR0E1bWZXVG1SMWV1U3ZKWFVMWlVyMng2MWhxMFhNVDZJU0ZCN1duQ1dDaE95UjhUSU9IXzYwVkE3RjM5NEtzU3RIZmRVOTNXdEhoZE4zVXg0TEZOdmJvYi1TZlU3T3RCdEF6T1JaZnNvVnBMVXRaS0I4a29xTllZTlZrU3FBT21tVTkxcl9iMnpybFk0UjJTZzRTMktVVFNVX1VjVm41VEJHZHBSejI1NURNMEZ0RFNFZkpnOVJsN0FrRi1LSnoxTXplbFNzOFZTbkF3NHpaRGxIdlNPeVhLSHBXNG9RaVRnbE9jdnJoNV90Ym1HQ1NlV3ZZalQ2c0RvYmZvU1h2REtqaEIwSU5raHRtUGc0RGtjVm1vaXpJUQ?oc=5",
-        "media": "東方日報",
-        "published": "2026-11-24T19:41:42+00:00",
-        "tier": "media"
-      },
-      {
-        "title": "東方日報A1：中環活化項目 月租2.3萬淪曱甴屋",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZVowaFdOLUI5ZEpsZ0NLMGdYZXAzNEtSR3k4c1d1RGdIYXJRZDdUSGdISFhDQ29sMjRsdnJ3UEgwNFJLWElmQ0N2WXRCMDZrUGJwZmZKT3pNUEhycEh3aF9nM1BRMkk2NVdqVERMSU5tT1l5S0M5Nlc5bXZxYXR3Ymx6SGNWaXJPd2k0?oc=5",
-        "media": "on.cc東網",
-        "published": "2026-11-24T19:39:45+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 5,
-    "topic": "蟑螂及室內害蟲",
-    "categories": [
-      "蟑螂及室內害蟲"
-    ],
-    "districts": [
-      "中西區"
-    ],
-    "priority": "低",
-    "priority_reason": "一般資訊",
-    "summary": "獨家報道：中環活化項目 月租2.3萬淪曱甴屋（共 2 個來源報道）",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-11-29T08:59:38.419612+00:00"
-  },
-  {
-    "id": "3aa74d8d93e3",
-    "title": "濱崎真緒坐香港快運遇「機艙老鼠」 手錶首飾盒被偷去心知難尋回",
-    "description": "",
-    "first_seen": "2026-11-24T19:09:10+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "濱崎真緒坐香港快運遇「機艙老鼠」 手錶首飾盒被偷去心知難尋回",
-        "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxPejFFbFRKR2JDNmtuYzd2SWV2WEpjeHAwaVZMSWVQcE1MaWV3RFRPaDFQQmdTT29WdGkwTGxMQmxQZm1iSlU1aXhuSjBBUElWdk1tVjVkZ2w2WFhkWXZ3R2RjUlFzWWFMeFlFS09nX2NkN1lyVGJUdnRTY2FpX2JSM2s4M3AxaWVDSy15Qm9vamtZRXFKVlJBOU91dk5mdEdkVEFHSDUxU0V5am1SYTcwLVZQa2tXUXUyN2pUSXd3d2d2Y2h6QkZJSGd1NFNZd1I4MDkxaWFTVGt1N2JjZXowSVF5NVlDd1hxWXRJakl5ZHZCWlVabWo0OUNXYlZSU1A0OFFVcHRzWUkySmlVQ0NsTmh1OTdmcnNUTy1mZUdTMVI1UlFhRjFqbVFoOVpYNEZOZHdWNUpRd2p2V0NTTElyM2ljMVFjOEtMQ0hKdG5lUDdMcGhDWTFad1MxTG5Hc3h6MDNNc0p1ZnhkOEQxVDN3eVljV0RzM1hMc2lMWG9BME9xcUZiVFkwX3Q5SnB6TFRlemJIUzVCWWtzU3ZsbDZDalNQdHRNaTZPV2tPLTBZbFB3eVpaSDVBbElmM0g?oc=5",
-        "media": "香港01",
-        "published": "2026-11-24T19:09:10+00:00",
-        "tier": "media"
-      },
-      {
-        "title": "濱崎真緒回港遇「機艙老鼠」 手錶首飾盒同被偷",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU21pSXNLOFhDM2kyZmZXTEhqRHJFSWN0S0lRR3RVT0pCOTZTUHJ4R05mRS1ZY3hHLUNNaGxtdVpXdHUxUUlhMTQ2aWluMFVINkVQdm9pOXZqRXE3eFpwa0pEOWFXMkN4MnUyc2o0bUFnRGRyZ3pGUUhVdVpHa0dVYWRlb2J6QnF6azNSODhnUkZhNE02MThv?oc=5",
-        "media": "on.cc東網",
-        "published": "2026-11-25T02:18:08+00:00",
-        "tier": "media"
-      },
-      {
-        "title": "濱崎真緒坐香港快運遇「機艙老鼠」 手錶首飾盒被偷去心知難尋回",
-        "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxOTndhbG4tZ1VMa3RaeXJzTDRYRF9naFJXUDhJaTc2c3JzTlRqQjVpN053bWNwLV9lTGhZUFFXNUZqOE9jZkZrajFhSDFmYTA4aVRhM0JGN1JTc1ZMT2UtVmNMejBnNlFsbXRWMDVoNjEtWUd2UTd5dVFQa0R4ODdVNmJJMjdyT09zX0VnWE4xSGRXN2tCMDkzd3dWRUhVRWtoOGE4bkdLOEduT3RnZHNaUUVfdnVPcHNxUmdfWGR1SVctQkxtbHg3RkJHdERpQk10ay1RdE0xQV9sOTY0T2l4Zk93dUhoOGVXZTZvbDRESDgtR1hnXzBYZ3pTNnlzeTBkem5mUmt5VjY5OTh1MGRCWldSSFlSMGpXOVRmekhmb1h5ZDJTNXQxVktQU2NVYTVUX3dNZzZuWTk0MzJWYlJSSGNCZXVPUnRVTmdaZXN5RFpSNnNxb2xabDlUOS1qTGd6MzJSMWVHSjZGRGF2Q2xRNXdfSVdqd0FRSV9pYTNXSHVkZnFSeXI3b3IzUXZlUzExSm9lNlZjcy1WcDJia1FsZy1IZnBUWTFzZWQzN1poOEFncEM1Q0VGLXBnc1I?oc=5",
-        "media": "HK01",
-        "published": "2026-11-25T08:00:00+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 5,
-    "topic": "鼠患",
-    "categories": [
-      "鼠患"
-    ],
-    "districts": [],
-    "priority": "低",
-    "priority_reason": "一般資訊",
-    "summary": "濱崎真緒坐香港快運遇「機艙老鼠」 手錶首飾盒被偷去心知難尋回（共 3 個來源報道）",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-12-05T11:04:05.577482+00:00"
+    "updated": "2026-12-24T22:51:41.278359+00:00"
   }
 ]

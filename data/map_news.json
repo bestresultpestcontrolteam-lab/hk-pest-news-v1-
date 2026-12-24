@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T17:15:31.077461+00:00",
+  "generated": "2026-12-24T22:51:41.278359+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -70,14 +70,14 @@
       "lng": 114.25161
     }
   ],
-  "count": 42,
+  "count": 43,
   "hk_stats": {
-    "rat_items": 76,
+    "rat_items": 78,
     "located_title": 38,
-    "located_body": 0,
-    "body_tried": 0,
-    "body_ok": 0,
-    "unlocated": 34,
+    "located_body": 1,
+    "body_tried": 2,
+    "body_ok": 1,
+    "unlocated": 35,
     "non_hk": 4
   },
   "body_checked": [
@@ -101,9 +101,11 @@
     "458d2c3f98ed",
     "48b443ed6710",
     "4e77db494b4c",
+    "50ab43fd174f",
     "54977ac3c392",
     "56f34f612aa5",
     "5a8f981ab74d",
+    "5dc8ad6548d6",
     "63374c2a4a73",
     "6989afe4870a",
     "69b2049ed0eb",
@@ -148,6 +150,31 @@
     "f8274a29e3af"
   ],
   "items": [
+    {
+      "key": "hk|5dc8ad6548d6|文化中心",
+      "id": "5dc8ad6548d6",
+      "type": "sighting",
+      "scope": "hk",
+      "mall_id": null,
+      "mall_name": "文化中心",
+      "location_name": "文化中心",
+      "lat": 22.294,
+      "lng": 114.17,
+      "matched_keyword": "文化中心",
+      "located_via": "body",
+      "title": "【直擊食環滅鼠】夥科企精準治理 早期預警防鼠患 食環署：全港逾二千點抽樣製「無鼠百分比」 由「番薯測試」升級至大數據滅鼠",
+      "summary": "【直擊食環滅鼠】夥科企精準治理 早期預警防鼠患 食環署：全港逾二千點抽樣製「無鼠百分比」 由「番薯測試」升級至大數據滅鼠",
+      "date": "2026-12-24T20:30:41+00:00",
+      "media": "香港文匯報",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5nbWxRcWFhWWF0b3F1SllIQ2l0a3JXcy0yZHlreE92a3J1d1NhaDloWjQ5a2lPc3c3b0k1ZDJlMDNoYUFNUkVhOS0yRlpHYU9TUjZjRm1qN3c1ckZVRkwtdko1M0JYc2tUalhUT082Q3BZUS04Z3RF?oc=5",
+      "sources": [
+        {
+          "media": "香港文匯報",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5nbWxRcWFhWWF0b3F1SllIQ2l0a3JXcy0yZHlreE92a3J1d1NhaDloWjQ5a2lPc3c3b0k1ZDJlMDNoYUFNUkVhOS0yRlpHYU9TUjZjRm1qN3c1ckZVRkwtdko1M0JYc2tUalhUT082Q3BZUS04Z3RF?oc=5"
+        }
+      ],
+      "report_count": 1
+    },
     {
       "key": "hk|fac8c51358b9|柴灣",
       "id": "fac8c51358b9",
