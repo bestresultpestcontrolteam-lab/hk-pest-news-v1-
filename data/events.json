@@ -1,5 +1,65 @@
 [
   {
+    "id": "121a03898da9",
+    "title": "飛越南遇機艙老鼠 港女乘客直擊鄰座男摷袋盜竊 失主報案｜有片",
+    "description": "",
+    "first_seen": "2026-12-23T21:12:59+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "飛越南遇機艙老鼠 港女乘客直擊鄰座男摷袋盜竊 失主報案｜有片",
+        "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxNQ2kxTmVhd0xiRmVhU3hHbEl1b1o0LXVGWkJnSW13U19kUVpGeEV5dDhZX1lCOWlSVndiOENCXzU0bHVEaE9zM015V01LckJIVEFRNEdXVWZYaU1WN3hQaWZ2Q0pCZkJmRVZBalRpR2Vsdl9HTU5leF9jNEk1QkVsLUtrMjBPaXdIaWx2ZXM2WU9JQjQyTUdkX0M4U1ZxYUk1dDRyeXRPY2wwRjFSOF9TZXJnY0FQLTEzQ3BaVWZqdjNSZ3BhLUpWNTE3enUwbHNOUnVjZUxGRmtCTUJ6MXdDVGtrYWRHaUxoLWtRNEJMNTNvdnlJS0dYSzhpWTZZbVZvSnFCZkY0NG5lT28zXzdwd1RJSWVLc3liMEFCQzF4ZmxnMzdmZ01yYThTMEhVdkZOaW83dHpFOG9xbHM0b3c4US0tcVZjWGUtVXBpV19NUE5VZDgyMHB0TmlpNmlLWjd1QXZRZklYZmxqQTVlWGtlc1BZY05FVk9QMmJyZUJza0tmSF9rdFUxTUpnSGhCeTUzM2pNZEMyRXd3WTdjRmRtOF9EdkFUUQ?oc=5",
+        "media": "香港01",
+        "published": "2026-12-23T21:12:59+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": "鼠患",
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "飛越南遇機艙老鼠 港女乘客直擊鄰座男摷袋盜竊 失主報案｜有片",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-24T00:20:05.500148+00:00"
+  },
+  {
+    "id": "ab8a5b920d6e",
+    "title": "【直擊食環滅鼠】「獵鼠隊」油尖出動 11個月捉逾2萬隻 香港文匯報記者直擊 多處黑點撒餌「引鼠入甕」",
+    "description": "",
+    "first_seen": "2026-12-23T20:26:27+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "【直擊食環滅鼠】「獵鼠隊」油尖出動 11個月捉逾2萬隻 香港文匯報記者直擊 多處黑點撒餌「引鼠入甕」",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZSnZYc3NDbkJTb1VQYjk0V1M2Z3phSDFMbWEtejBLM3lVbU83MFNDTHAxRmxReXo5Z1FVc013V1RTTU1BT2dlQ2RBbWM2MHNlRE0td283UUd3akROcUNma2NPTV9obk9WVjdKYzhEMU1ZMlR0MlN3?oc=5",
+        "media": "香港文匯報",
+        "published": "2026-12-23T20:26:27+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 5,
+    "topic": "鼠患",
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "【直擊食環滅鼠】「獵鼠隊」油尖出動 11個月捉逾2萬隻 香港文匯報記者直擊 多處黑點撒餌「引鼠入甕」",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-24T00:20:05.500148+00:00"
+  },
+  {
     "id": "5a8144e85728",
     "title": "(有片) 直擊食環署「夜鼠隊」尖沙咀金巴利道後巷布籠滅鼠- 香港",
     "description": "",
@@ -30,7 +90,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-23T19:57:36.105690+00:00"
+    "updated": "2026-12-24T00:20:05.500148+00:00"
   },
   {
     "id": "cff1420282a9",
@@ -143,7 +203,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-23T19:57:36.105690+00:00"
+    "updated": "2026-12-24T00:20:05.500148+00:00"
   },
   {
     "id": "e06cf63e9ae9",
@@ -536,7 +596,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-23T19:57:36.105690+00:00"
+    "updated": "2026-12-24T00:20:05.500148+00:00"
   },
   {
     "id": "54977ac3c392",
@@ -792,7 +852,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-23T19:57:36.105690+00:00"
+    "updated": "2026-12-24T00:20:05.500148+00:00"
   },
   {
     "id": "30e1a6790a6b",
@@ -1230,7 +1290,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-23T13:45:29.970194+00:00"
+    "updated": "2026-12-24T00:20:05.500148+00:00"
   },
   {
     "id": "2dbceb6ceaa7",
@@ -2822,7 +2882,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-23T19:57:36.105690+00:00"
+    "updated": "2026-12-24T00:20:05.500148+00:00"
   },
   {
     "id": "00b1ce7bbeee",
@@ -2994,7 +3054,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-23T19:57:36.105690+00:00"
+    "updated": "2026-12-24T00:20:05.500148+00:00"
   },
   {
     "id": "2bb2466e4655",
@@ -3552,6 +3612,72 @@
     "updated": "2026-12-22T01:09:29.280750+00:00"
   },
   {
+    "id": "8309182d6107",
+    "title": "香港仔商場現鼠蹤｜食環：發消除蟲鼠通知 已向涉事處所提檢控",
+    "description": "",
+    "first_seen": "2026-11-27T08:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "香港仔商場現鼠蹤｜食環：發消除蟲鼠通知 已向涉事處所提檢控",
+        "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNdW1QQTBtc3pQWTlKT19KMU1BNUZJTEtvQV8xSHZuYy1waXptRHUxVk1CYlYwUFhNU3g0Y3prTGtzQU9sUkR6Y0Q5VmVPUXY1NHlPSGFZZjY1eS0xSVB0RUdyOWxRSTF0dTNLcmlYdFcyZEI0YmRXczZnbVpaYlE5YVZ4MGdCVERSaVUwUnhNQlFKd0c0MGxqLTF4czYzb1pfV3I5cGNDd1dkMlNBM1NRZWt6Um9vQWtHU0k3UXNQaDkzanNXMVluUzRKQkJsXy1OR1Z0MHZnMl9RUk01UVpndzhUZG0zQWw3OV81Nk9Oa0E5OUJlWWpDUHpaUjZWSUtKbEN5MVpvYm9kdWw5Z01pLTM2Y0hxd21XbkV0X2oxMHBSTnZmVUVDaFdNcVNieWNrOG9iaERKVVJEQXFBSnRRb2xlX3I4dmFLQXpPcUhybTNGNTVhZ0dETExNa21BZVFqekxkQnJsZEtBLS1id19HREYtZ1B2TzRHdDNKeTZ2MlJIdDZUY1lXTjUtdm9hS05tSTg5TmZQX0diQQ?oc=5",
+        "media": "香港01",
+        "published": "2026-11-27T08:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 8,
+    "topic": "鼠患",
+    "categories": [
+      "鼠患",
+      "政府政策及執法"
+    ],
+    "districts": [
+      "南區"
+    ],
+    "priority": "高",
+    "priority_reason": "檢控、消除蟲鼠通知、商場",
+    "summary": "香港仔商場現鼠蹤｜食環：發消除蟲鼠通知 已向涉事處所提檢控",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-24T00:20:05.500148+00:00"
+  },
+  {
+    "id": "4a4e6fba181c",
+    "title": "屯門快餐店現巨鼠 食環署巡查發兩改善通知並檢控兩食肆",
+    "description": "",
+    "first_seen": "2026-11-27T08:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "屯門快餐店現巨鼠 食環署巡查發兩改善通知並檢控兩食肆",
+        "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxNYlE0SDFOVEpoTFZlZXFkZ3pIV2QyUXlnVjV0OTZKdjRRMUZFMnltbktDYzJxc29oNjhVSmtxRF9LYzN4SXVVWWtnZl9TM0pObVc3ZWtacHl1d1ZxazRBa0otdUM1OXRDUTZqa1dBVHo4VTBpMXJNOVRtWXFfRVBIcmlfV2NYZFhuRFdfOEJjOFl2TnZ5VThUejF4WmxhZUNMT3duLURZaE00WDhRamtvS3VQQ0dKZHJZa3Uxc3N5RHpyZmdBU25IYVJuUmJEOGpXMlJDaGR0SXNtQUVwNzR6R0poTTBxdFJwdU00S055WkxvODBhY193SVVMNnVDcV94d0h2WURFSEc0RVo3LVRwb3lxM2pVVmhTMHhMNXNFbTdGbzBiWU1JNndDYlpXRUg4SFhJSzhYeUx3YWlnSzdGVFctZmVkSTlkZWlFd2Q2SVJMd1hleWJ1cDk5U3JEb2RXR29ld0dlcFRWNTB2eENIcFpRekNMRHFVeVBWSzNmUm5YY3NkdHdxbnZHNA?oc=5",
+        "media": "星島頭條",
+        "published": "2026-11-27T08:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 5,
+    "topic": null,
+    "categories": [
+      "鼠患",
+      "政府政策及執法"
+    ],
+    "districts": [
+      "屯門"
+    ],
+    "priority": "高",
+    "priority_reason": "檢控、食肆",
+    "summary": "屯門快餐店現巨鼠 食環署巡查發兩改善通知並檢控兩食肆",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-24T00:20:05.500148+00:00"
+  },
+  {
     "id": "beb69d8b3423",
     "title": "老鼠鑽褲強裝鎮定 「敬業老師」帳號突轉私密被疑擺拍",
     "description": "",
@@ -3647,7 +3773,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-23T19:57:36.105690+00:00"
+    "updated": "2026-12-24T00:20:05.500148+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -3944,7 +4070,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-23T19:57:36.105690+00:00"
+    "updated": "2026-12-24T00:20:05.500148+00:00"
   },
   {
     "id": "2f7460178350",

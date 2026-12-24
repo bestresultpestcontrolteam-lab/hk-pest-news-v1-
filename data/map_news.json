@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T19:57:36.105690+00:00",
+  "generated": "2026-12-24T00:20:05.500148+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -72,12 +72,12 @@
   ],
   "count": 40,
   "hk_stats": {
-    "rat_items": 72,
-    "located_title": 36,
+    "rat_items": 75,
+    "located_title": 38,
     "located_body": 0,
-    "body_tried": 0,
+    "body_tried": 1,
     "body_ok": 0,
-    "unlocated": 32,
+    "unlocated": 33,
     "non_hk": 4
   },
   "body_checked": [
@@ -128,6 +128,7 @@
     "a374a7a0cc2d",
     "a7bf1f4720aa",
     "a9de2ead58fa",
+    "ab8a5b920d6e",
     "bbce91dee81f",
     "beb69d8b3423",
     "c78509534dcb",
@@ -899,6 +900,31 @@
       "report_count": 1
     },
     {
+      "key": "hk|8309182d6107|香港仔",
+      "id": "8309182d6107",
+      "type": "inspection",
+      "scope": "hk",
+      "mall_id": null,
+      "mall_name": "香港仔",
+      "location_name": "香港仔",
+      "lat": 22.249,
+      "lng": 114.155,
+      "matched_keyword": "香港仔",
+      "located_via": "title",
+      "title": "香港仔商場現鼠蹤｜食環：發消除蟲鼠通知 已向涉事處所提檢控",
+      "summary": "香港仔商場現鼠蹤｜食環：發消除蟲鼠通知 已向涉事處所提檢控",
+      "date": "2026-11-27T08:00:00+00:00",
+      "media": "香港01",
+      "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNdW1QQTBtc3pQWTlKT19KMU1BNUZJTEtvQV8xSHZuYy1waXptRHUxVk1CYlYwUFhNU3g0Y3prTGtzQU9sUkR6Y0Q5VmVPUXY1NHlPSGFZZjY1eS0xSVB0RUdyOWxRSTF0dTNLcmlYdFcyZEI0YmRXczZnbVpaYlE5YVZ4MGdCVERSaVUwUnhNQlFKd0c0MGxqLTF4czYzb1pfV3I5cGNDd1dkMlNBM1NRZWt6Um9vQWtHU0k3UXNQaDkzanNXMVluUzRKQkJsXy1OR1Z0MHZnMl9RUk01UVpndzhUZG0zQWw3OV81Nk9Oa0E5OUJlWWpDUHpaUjZWSUtKbEN5MVpvYm9kdWw5Z01pLTM2Y0hxd21XbkV0X2oxMHBSTnZmVUVDaFdNcVNieWNrOG9iaERKVVJEQXFBSnRRb2xlX3I4dmFLQXpPcUhybTNGNTVhZ0dETExNa21BZVFqekxkQnJsZEtBLS1id19HREYtZ1B2TzRHdDNKeTZ2MlJIdDZUY1lXTjUtdm9hS05tSTg5TmZQX0diQQ?oc=5",
+      "sources": [
+        {
+          "media": "香港01",
+          "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNdW1QQTBtc3pQWTlKT19KMU1BNUZJTEtvQV8xSHZuYy1waXptRHUxVk1CYlYwUFhNU3g0Y3prTGtzQU9sUkR6Y0Q5VmVPUXY1NHlPSGFZZjY1eS0xSVB0RUdyOWxRSTF0dTNLcmlYdFcyZEI0YmRXczZnbVpaYlE5YVZ4MGdCVERSaVUwUnhNQlFKd0c0MGxqLTF4czYzb1pfV3I5cGNDd1dkMlNBM1NRZWt6Um9vQWtHU0k3UXNQaDkzanNXMVluUzRKQkJsXy1OR1Z0MHZnMl9RUk01UVpndzhUZG0zQWw3OV81Nk9Oa0E5OUJlWWpDUHpaUjZWSUtKbEN5MVpvYm9kdWw5Z01pLTM2Y0hxd21XbkV0X2oxMHBSTnZmVUVDaFdNcVNieWNrOG9iaERKVVJEQXFBSnRRb2xlX3I4dmFLQXpPcUhybTNGNTVhZ0dETExNa21BZVFqekxkQnJsZEtBLS1id19HREYtZ1B2TzRHdDNKeTZ2MlJIdDZUY1lXTjUtdm9hS05tSTg5TmZQX0diQQ?oc=5"
+        }
+      ],
+      "report_count": 1
+    },
+    {
       "key": "hk|e9f455f58f22|屯門",
       "id": "e9f455f58f22",
       "type": "inspection",
@@ -938,6 +964,10 @@
         },
         {
           "media": "星島頭條",
+          "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxNYlE0SDFOVEpoTFZlZXFkZ3pIV2QyUXlnVjV0OTZKdjRRMUZFMnltbktDYzJxc29oNjhVSmtxRF9LYzN4SXVVWWtnZl9TM0pObVc3ZWtacHl1d1ZxazRBa0otdUM1OXRDUTZqa1dBVHo4VTBpMXJNOVRtWXFfRVBIcmlfV2NYZFhuRFdfOEJjOFl2TnZ5VThUejF4WmxhZUNMT3duLURZaE00WDhRamtvS3VQQ0dKZHJZa3Uxc3N5RHpyZmdBU25IYVJuUmJEOGpXMlJDaGR0SXNtQUVwNzR6R0poTTBxdFJwdU00S055WkxvODBhY193SVVMNnVDcV94d0h2WURFSEc0RVo3LVRwb3lxM2pVVmhTMHhMNXNFbTdGbzBiWU1JNndDYlpXRUg4SFhJSzhYeUx3YWlnSzdGVFctZmVkSTlkZWlFd2Q2SVJMd1hleWJ1cDk5U3JEb2RXR29ld0dlcFRWNTB2eENIcFpRekNMRHFVeVBWSzNmUm5YY3NkdHdxbnZHNA?oc=5"
+        },
+        {
+          "media": "星島頭條",
           "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxPLVNYeUlVbTA4NkM5MmNraDBsejdPMk52aG1iS2J1ckE3ZnBjYUNyV1NydVhfOWRSUmU1OEZzbXZtVE45Ymk5SXpQZDRFQm9MUW1xTXF3YTVZeGhBU2d4YTVXT0lyejNhYnBVZUpUNGlwWUNNWFVLdmZCWktQYjM3dV9IcnF3Q1pmMGRmQ2xwS3B5WU9uRVJHQjFWdXprdFhaWk4wMExSWS1EbFRiNzJCcW5rNHlxVnVuY3lLb0tPajhWSU15ZWVfaUpWdGphY3ptSGFfV2UxTEpYWTI5dzVLM0NmT0RCeXJ0MUV0YmJBYWl3S1dDT0lybDlqQ1JaQjN6UzlUWWRsYzN2RHdiRkVhZnhQemhCT1FjakhUZGY0OHFvMVR3RXVFNlUtUDVvUGVuMm1UV3BER3VfQU55MjV1NEhfSzBiNkk0RG56Tk54UVN4ckpaN0VlS2VNY1FKb1A1NTNwakQ4T2lnMGVuTFhzUTV6TU5haDRlUjZ6dkdPbW8zU19yd2lQdDJjZHRpQW16dnZ5b1RwTXF2b2pvUWhZLVdaMjI?oc=5"
         },
         {
@@ -945,7 +975,7 @@
           "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPcFB2d3d0ZkdFQmdtbGxycDFjRzRHd3VveGtkQmdIazVGSUV2YjFDMGdwX05yOWJxTGpWQjE3cTVBREU5amRzOWNfQlJGSnZoMDVxaElLZ0JUaUFVWUg4VG5tb29GZ3lKX003NU0tcjQzakdtSnRPYzZPa21PRFRQV0FaUEdTa2UtV0NSLUhFTjMxQkhTN0NkaElsaXN1Tk5NNmx4YlZySG5Vb2ptZUFPNTdycU9SY00tVGc1c255VXlDSHQ4d2NRMUJPZ0ZCYnpjQlh1d1d1bG1veXVhaEFPazlyU05LSGY3djFycVkxeWpRdW9Eam1QSENDLUo1UjFfWDNJWTR3RmFpcFBjMnFQZkJVZWNNZGJRa2NYeWdTTWlPbHJoN25ZdVFPbDlWTzVULWhOZzZueDNnbGNnWFAzUU9fajhqeFVObWo3aEpTYnA3MHhoQTE4TnFQRHgtOW82bTAySFMyOXlacV9yNlVDaWR4N2ozZjhjV05ZNDRlLTk2N3ExMHFqLVhUQlR1UHM?oc=5"
         }
       ],
-      "report_count": 5
+      "report_count": 6
     },
     {
       "key": "hk|a374a7a0cc2d|大埔區",
@@ -997,31 +1027,6 @@
         {
           "media": "巴士的報",
           "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPZm5qY2VOVEpLdExXZkpoRkFYSnJ0UEcySFdMekhHY204czE2aENIdlIwNXpkOEU2ZDZnSl9MTjh1NTdnVDBNakRHd2RMczZQSUtyNTBJUjE0bmhOWjc3VmJtZmRPcWxyYlR6QXRKRTBFMDV1ek1yY3hPTFpuOFZyUFJZbms0RG5tNlZUc09USXJ3SU9YWkNSMnJJam9vLU1fdkd5WUZmQjJweHBvZUFyUmFpUG9Sa2FhRXJlaThpb2FSWTdCcXJqMGpnRTQ3aGNfV2lfeDlOVXBkYkRHOEVoZ0hWSHA5QTBYeXk4bUVkMU5uNHRNUTBmWUwtcWpsakZ0X1pMNEU4a29Yc2VyNi1uMmx0Y0Y3eGxlWm5kQzFmZElDTEVlOS1tZ3NsVUhORl9ackFmWTRLUGRXWmlwdzNnSHBUdDJpYm9zMnpVZk1sZlVSekhGLUtzdzljTkl3T1cxTExZaVY0cUY3UEVjWEVr?oc=5"
-        }
-      ],
-      "report_count": 1
-    },
-    {
-      "key": "hk|8309182d6107|香港仔",
-      "id": "8309182d6107",
-      "type": "inspection",
-      "scope": "hk",
-      "mall_id": null,
-      "mall_name": "香港仔",
-      "location_name": "香港仔",
-      "lat": 22.249,
-      "lng": 114.155,
-      "matched_keyword": "香港仔",
-      "located_via": "title",
-      "title": "香港仔商場現鼠蹤｜食環：發消除蟲鼠通知 已向涉事處所提檢控",
-      "summary": "香港仔商場現鼠蹤｜食環：發消除蟲鼠通知 已向涉事處所提檢控",
-      "date": "2026-11-23T14:06:38+00:00",
-      "media": "香港01",
-      "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNdW1QQTBtc3pQWTlKT19KMU1BNUZJTEtvQV8xSHZuYy1waXptRHUxVk1CYlYwUFhNU3g0Y3prTGtzQU9sUkR6Y0Q5VmVPUXY1NHlPSGFZZjY1eS0xSVB0RUdyOWxRSTF0dTNLcmlYdFcyZEI0YmRXczZnbVpaYlE5YVZ4MGdCVERSaVUwUnhNQlFKd0c0MGxqLTF4czYzb1pfV3I5cGNDd1dkMlNBM1NRZWt6Um9vQWtHU0k3UXNQaDkzanNXMVluUzRKQkJsXy1OR1Z0MHZnMl9RUk01UVpndzhUZG0zQWw3OV81Nk9Oa0E5OUJlWWpDUHpaUjZWSUtKbEN5MVpvYm9kdWw5Z01pLTM2Y0hxd21XbkV0X2oxMHBSTnZmVUVDaFdNcVNieWNrOG9iaERKVVJEQXFBSnRRb2xlX3I4dmFLQXpPcUhybTNGNTVhZ0dETExNa21BZVFqekxkQnJsZEtBLS1id19HREYtZ1B2TzRHdDNKeTZ2MlJIdDZUY1lXTjUtdm9hS05tSTg5TmZQX0diQQ?oc=5",
-      "sources": [
-        {
-          "media": "香港01",
-          "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNdW1QQTBtc3pQWTlKT19KMU1BNUZJTEtvQV8xSHZuYy1waXptRHUxVk1CYlYwUFhNU3g0Y3prTGtzQU9sUkR6Y0Q5VmVPUXY1NHlPSGFZZjY1eS0xSVB0RUdyOWxRSTF0dTNLcmlYdFcyZEI0YmRXczZnbVpaYlE5YVZ4MGdCVERSaVUwUnhNQlFKd0c0MGxqLTF4czYzb1pfV3I5cGNDd1dkMlNBM1NRZWt6Um9vQWtHU0k3UXNQaDkzanNXMVluUzRKQkJsXy1OR1Z0MHZnMl9RUk01UVpndzhUZG0zQWw3OV81Nk9Oa0E5OUJlWWpDUHpaUjZWSUtKbEN5MVpvYm9kdWw5Z01pLTM2Y0hxd21XbkV0X2oxMHBSTnZmVUVDaFdNcVNieWNrOG9iaERKVVJEQXFBSnRRb2xlX3I4dmFLQXpPcUhybTNGNTVhZ0dETExNa21BZVFqekxkQnJsZEtBLS1id19HREYtZ1B2TzRHdDNKeTZ2MlJIdDZUY1lXTjUtdm9hS05tSTg5TmZQX0diQQ?oc=5"
         }
       ],
       "report_count": 1
@@ -1551,7 +1556,7 @@
           "url": "https://news.google.com/rss/articles/CBMikwVBVV95cUxQV0VhbjdFeHhwZ0NUZWNhV3R6cWp4cGNTZm1rNDJPNjJ6UWZRZXdRTWFuWFdpZTdMOWZ0TkJqclF4NHMtRWRDcU5wMnJtbnZLVUtsamZ1d19ocTlmRWk3cEZmWnFnNGJCUlA4elk2UHBKbVUzbXdLWGdDSjlmT3o0N1hhUF9abjlPQmFadnl4LTNNbWMyeXhBZ1F6bUVGbWtJSVdEMmRTMnZkV0s2RXk1dS1VSDg0eWgzV19GMmdiNGhxVjZlWl9hYUNwcUlfNG5Ub0hNV2JqeS1UYl9Cd2JfcTVReWlxSTBPTzRGQUctaEprd1hYenRQekFYSGlmS0VqbVg5SGg0NEFLeHBlS0FEbC1fY2lXd3VpeE1iNVhEcWdfNHFqZVBBbXVib2hYbWQwQTNBcEY4cTROSXpiRzVIM0tGUFZwYjB1NzZhRndMeUpuQjJVWjA1cjRoYU1EYWFua2xOUS1DbE5DWG9QSlg5dnZ5ZHBROHNhb2xTckpvMHpkR0RrWEdRRldCVnVWUWlxcklOYWdoS3puNXE1M3VvQXU0ZEZBQW8zMk9iSHY1UHpBRG5WOEh2OWhVTTN0THh6bUN0eXB5bEdscVFmU1JPaW1LVXg5ZGY1Q01nbmtEek52cGVjZzZvcWN4by1UZTJwOWY4NDdvUzk4QzZobzFaMHVKRWZ3QlVsZnhHdWVFMndCZmVidmJLeWpLZEF6N1ZaVEdSTmE4OUJoM0JrWUVTLURsRndfcWhGdTVSZFFHX3M5Y2dOdW03RTF0SzFrNmEwQmVGTDlpdUpvaG9ZbHRzbHk5UzFfZldZN1JkZ2syOThaTFdIb1M5eFJNT0xWZGhZNE82elk2QVJSUG1CaVd6dDhKbw?oc=5"
         }
       ],
-      "report_count": 8,
+      "report_count": 9,
       "scope": "mall",
       "location_name": "屯門市廣場一期"
     },
@@ -1607,7 +1612,7 @@
           "url": "https://news.google.com/rss/articles/CBMikwVBVV95cUxQV0VhbjdFeHhwZ0NUZWNhV3R6cWp4cGNTZm1rNDJPNjJ6UWZRZXdRTWFuWFdpZTdMOWZ0TkJqclF4NHMtRWRDcU5wMnJtbnZLVUtsamZ1d19ocTlmRWk3cEZmWnFnNGJCUlA4elk2UHBKbVUzbXdLWGdDSjlmT3o0N1hhUF9abjlPQmFadnl4LTNNbWMyeXhBZ1F6bUVGbWtJSVdEMmRTMnZkV0s2RXk1dS1VSDg0eWgzV19GMmdiNGhxVjZlWl9hYUNwcUlfNG5Ub0hNV2JqeS1UYl9Cd2JfcTVReWlxSTBPTzRGQUctaEprd1hYenRQekFYSGlmS0VqbVg5SGg0NEFLeHBlS0FEbC1fY2lXd3VpeE1iNVhEcWdfNHFqZVBBbXVib2hYbWQwQTNBcEY4cTROSXpiRzVIM0tGUFZwYjB1NzZhRndMeUpuQjJVWjA1cjRoYU1EYWFua2xOUS1DbE5DWG9QSlg5dnZ5ZHBROHNhb2xTckpvMHpkR0RrWEdRRldCVnVWUWlxcklOYWdoS3puNXE1M3VvQXU0ZEZBQW8zMk9iSHY1UHpBRG5WOEh2OWhVTTN0THh6bUN0eXB5bEdscVFmU1JPaW1LVXg5ZGY1Q01nbmtEek52cGVjZzZvcWN4by1UZTJwOWY4NDdvUzk4QzZobzFaMHVKRWZ3QlVsZnhHdWVFMndCZmVidmJLeWpLZEF6N1ZaVEdSTmE4OUJoM0JrWUVTLURsRndfcWhGdTVSZFFHX3M5Y2dOdW03RTF0SzFrNmEwQmVGTDlpdUpvaG9ZbHRzbHk5UzFfZldZN1JkZ2syOThaTFdIb1M5eFJNT0xWZGhZNE82elk2QVJSUG1CaVd6dDhKbw?oc=5"
         }
       ],
-      "report_count": 8,
+      "report_count": 9,
       "scope": "mall",
       "location_name": "屯門市廣場二期"
     }
