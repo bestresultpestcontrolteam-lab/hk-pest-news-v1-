@@ -1,6 +1,6 @@
-# 香港蟲害管理新聞每日摘要（2026-12-24）
+# 香港蟲害管理新聞每日摘要（2026-12-25）
 
-過去24小時共 9 個事件；高關注 1 個。
+過去24小時共 10 個事件；高關注 1 個。
 
 ## 【高】食環署柴灣展開片區滅鼠排查 巡查55間食物業處所提16 宗檢控
 - 類別：鼠患、政府政策及執法；地區：東區
@@ -8,6 +8,13 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[巴士的報](https://news.google.com/rss/articles/CBMi5gJBVV95cUxPaTdScHpZOFJteHBPS0U5cTYxX2dKMjgyOVNzeUozakszblBwVHRoMmxPNllaVHRWNjRVZXdIU3g2QkpvSUVySjRiVE1wTjhDeUl2bFgtZVB1U1Z1aFhCN1ppOTA2eTBrOWE5bUdvTGZCS082UWVHRUs3cmh2MG5mZ25PNEl1Ukg2aVBHY1BOZjlmNV9OaG1rWFZ0RUtjWnNTWGZ4WE5VeTBVc0pzVDYzaXBjWUVOYl93NEJEcEhrYWg2LURNckpMUV8wcE5Zc1JSVFRKRzRTVE5SaF9ZNU9MMGZVdjBpa2JGNi1KbVByamg5Sk14X284RnJYc3FFV0NuV3ZiOFlZZHVzT3VMOGxDOW9JS3Y5Qm4waEI1RmNSakJwTF8wamdyRGk2WkRvUTZrM3FNcGJiUlJMREJuaWFtOERRT3BJdGhfdFRONTVEbElydU1tNHlPckpoc0VhUE9RUGg1MHNn?oc=5)
+
+## 【中】一線搜查｜網購「曱甴粉」當蛋白粉爆紅？ 部分列明野生原料 專家警告反阻吸收兼增患病風險
+- 類別：蟑螂及室內害蟲；地區：未註明
+- 摘要：一線搜查｜網購「曱甴粉」當蛋白粉爆紅？ 部分列明野生原料 專家警告反阻吸收兼增患病風險
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[i-CABLE](https://news.google.com/rss/articles/CBMiyAJBVV95cUxPWjhxakJ6R0wtMlpVTHMtSnEta0xsd3FqeVdJNXd5aVQ3LU1kQmdjTWJ1OTVkNW5zcktnYTB0NFNfVGhuVHA1MTBuRExsZG9JSFBfckZsU3lfLXVPT2NQdkcycnFVRk4xUGcwZDJqazRtRWhrd3NoZE5VSXVXV1BMdFZSdHd0OHJ0clFWYndyTmIxZFZpcnVtRG5iamNJaDJDU1F0RS1kTERWRzdFZmZJRS1TOVdPMVJvVFRSUmtyV0FLUTBlN054NndROHozZkZ0bW9tUFE1b2RPQ1NaWjU4alMtT0RPVF9WOHBscEMzdjYwMVQ0Rkp6bExUbHk0RE9ETE82MTJXdlJaMl9Bblk2WHBZSnU0RUVoUDdpYXFOWU1teDJSRWo5cHRqWndkMERoY0p2ZzhoVWp1R212TmlnaUhxaU84YXIy?oc=5)
 
 ## 【中】女子遇「機艙老鼠」勇敢拍下犯案過程 提醒貴重物品務必隨身
 - 類別：鼠患；地區：未註明
@@ -22,6 +29,13 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[TVB](https://news.google.com/rss/articles/CBMiowNBVV95cUxNaU4zdXkxS0VIWTFwWUFRRXBGU2NaWTNhSHpNNTNmZngxcFBfcUVJR3JiTXhOaFMtUXFpcExYUlVSNll1UGxDOFhtR1hTeTIzbkwtWk51cU9rX0xiUVg0bHh6WU9jNGVQNlpkcTZWYTZsLXpjS0QzR2cyZXE4TmRQV2N4ZEI2SjNHbXR2SFpEYzVnQ0dvVUtwZWNndzRtRUxVa1pZbk8xbnc2SkFwY2JzR2FZbnhlc1Q4QlRLYndxTGljejVIejJfOFB5QlQ3ajd3WDl4OGJsYk9YQnZXMDNGOTBlS0M4WnNiODJzYmVPSHhZLWhjM2J3RXR2RDFwa0NPZGVBTXBDZVF2MFdQbjVmdVlMWU1KQWo1WFhsdlh5NTJSdlF1WTVrSWs1WC01UENJaldkMi0xc2wtbFJHdmpCQi02V2w3dWdxTmF4dlhEbktyVlpSYnlSWnhTMVRyRml5T0JXRXZ1S3o2cGNkamdmdEVadll0TlpWdTJVV25hdGFscWpyQzhYallhMDQ3UFpXbzJyMFZQOUYtLTVFLVJQWm55VQ?oc=5)；[TVB](https://news.google.com/rss/articles/CBMirwNBVV95cUxORVF4SDFLc0VXOEh2RUVMVjZqN296MWxQZ1dOMm1VVmFIVEh5MHpxVDY1REVYUFZncTdDMmlBdmRYdWlDUUdwWmdwRDhramtQUGFiQ0w1eHE0OElrMmxrUGdNOVlid0l0TmVOZWI3RTBQaTZaUzM2aXN4WC04cEJQbl9rMUl3TVY0bk44d3Yxb3R5LV9SQkRDaGg2N3ByUnFoLTlHeUw0QndmSy1ZUG5TMG12QnVDWHI1Q1hsTjRwNVRkdHc3WnhhcGV0cFZHSi1xYnJEcFdCcVVjODZmTHpXcEZPdGp6aHdNdktnNnpndExFUFhVVnhVc3J3YnpXMnFTY3R1S1hZRUlHRGZqRFlZbkhlYmdaSFNVREhVZ3JQdFBtRzhvdC1EdlE5cGpTUWprVFJvLWxIckFYNHVzVUNTWXM1VExKZ1Q0V1ZTUmx6dVBYRkkySkUyY2RkQkJXQUd4a0t4bHprVkU0UGRpaUZoVE5LSjdkaU9CY2tITXFFNXA4SDBGcEljNm4yRmpkUUFvN1BYeEZuZEJhMUJ0Skgwb1Rsd1g0QWVtSUlYdEhQYw?oc=5)
+
+## 【低】今日新聞8分鐘｜飛越南遇機艙老鼠｜外賣煲仔飯突自焚
+- 類別：鼠患；地區：未註明
+- 摘要：今日新聞8分鐘｜飛越南遇機艙老鼠｜外賣煲仔飯突自焚
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[香港01](https://news.google.com/rss/articles/CBMiggNBVV95cUxQa2RVeVRacld0RURCNE9xLWpoQ0dnUmFBS2IzY0x0TjN5WTUxU2tidXF6eUtRNHZiby0xamZiMmtlZzdvUUxFQk9aUWhTYzVvQmdfUEJsaVNhYXpSd2MzSG1tMTlSYk1XVWRhXzQzUUtwTlpXUFdXTDgxQkx0eGRDSkVYM0NBMXlKR0t5MVlQc2FqVUZrT3psTkE3aEJrZmJsY0xjTkEySEs3cTRjYXZpTkVWR01rWnctRVAzODJncUpna1FHLXhzdDRHbC1SUlo2d3VkTnBFMmNuaWN0akk4R2FlRHJEQ0lqZERWbXZxY0FMRjgtdlNDNlh4dmY3RHdkdGMtMDVsVU5ucTJJOExkWmhqcFpFSmpyZWY1ckdJa3ZvSTNCNVhUejZydWxLNXdlZXZVbVVxdUdaSmZpV2JjWFpFb21xOVU3czFYbkZHd0VQRUJqMEEzWjY4c0xDZGdGdnVOdGJtVVo0Y1RKYktram9HWGN0ZmpsQkJiWW9WSVBMQQ?oc=5)
 
 ## 【低】香港飛胡志明市航班疑現「機艙老鼠」 男乘客擅取他人行李翻找 目擊者拍片揭發 - 東張+
 - 類別：鼠患；地區：未註明
@@ -57,10 +71,3 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[香港文匯報](https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZSnZYc3NDbkJTb1VQYjk0V1M2Z3phSDFMbWEtejBLM3lVbU83MFNDTHAxRmxReXo5Z1FVc013V1RTTU1BT2dlQ2RBbWM2MHNlRE0td283UUd3akROcUNma2NPTV9obk9WVjdKYzhEMU1ZMlR0MlN3?oc=5)
-
-## 【低】(有片) 直擊食環署「夜鼠隊」尖沙咀金巴利道後巷布籠滅鼠- 香港
-- 類別：鼠患、政府政策及執法；地區：油尖旺
-- 摘要：(有片) 直擊食環署「夜鼠隊」尖沙咀金巴利道後巷布籠滅鼠- 香港
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[香港文匯報](https://news.google.com/rss/articles/CBMid0FVX3lxTE1uMFA0cUNEbDNiUWV2N0I0UjRSaXE0Um1FSkwwcktiTXFmTVZ2ZWVYbVEzbTRhNzZ5R2JrempnSXcyNW9DU2VoNllNMmlpTUQ0RFVMSDM5ckVDbU5CQ3hBNXhZeWZFTVY4Tm5lYUFiMnE5bHZjb1ZJ?oc=5)

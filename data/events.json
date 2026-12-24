@@ -1,5 +1,65 @@
 [
   {
+    "id": "1a07a101a675",
+    "title": "今日新聞8分鐘｜飛越南遇機艙老鼠｜外賣煲仔飯突自焚",
+    "description": "",
+    "first_seen": "2026-12-24T13:00:23+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "今日新聞8分鐘｜飛越南遇機艙老鼠｜外賣煲仔飯突自焚",
+        "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxQa2RVeVRacld0RURCNE9xLWpoQ0dnUmFBS2IzY0x0TjN5WTUxU2tidXF6eUtRNHZiby0xamZiMmtlZzdvUUxFQk9aUWhTYzVvQmdfUEJsaVNhYXpSd2MzSG1tMTlSYk1XVWRhXzQzUUtwTlpXUFdXTDgxQkx0eGRDSkVYM0NBMXlKR0t5MVlQc2FqVUZrT3psTkE3aEJrZmJsY0xjTkEySEs3cTRjYXZpTkVWR01rWnctRVAzODJncUpna1FHLXhzdDRHbC1SUlo2d3VkTnBFMmNuaWN0akk4R2FlRHJEQ0lqZERWbXZxY0FMRjgtdlNDNlh4dmY3RHdkdGMtMDVsVU5ucTJJOExkWmhqcFpFSmpyZWY1ckdJa3ZvSTNCNVhUejZydWxLNXdlZXZVbVVxdUdaSmZpV2JjWFpFb21xOVU3czFYbkZHd0VQRUJqMEEzWjY4c0xDZGdGdnVOdGJtVVo0Y1RKYktram9HWGN0ZmpsQkJiWW9WSVBMQQ?oc=5",
+        "media": "香港01",
+        "published": "2026-12-24T13:00:23+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": "鼠患",
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "今日新聞8分鐘｜飛越南遇機艙老鼠｜外賣煲仔飯突自焚",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-24T17:15:31.077461+00:00"
+  },
+  {
+    "id": "e361d5278c64",
+    "title": "一線搜查｜網購「曱甴粉」當蛋白粉爆紅？ 部分列明野生原料 專家警告反阻吸收兼增患病風險",
+    "description": "",
+    "first_seen": "2026-12-24T10:14:39+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "一線搜查｜網購「曱甴粉」當蛋白粉爆紅？ 部分列明野生原料 專家警告反阻吸收兼增患病風險",
+        "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPWjhxakJ6R0wtMlpVTHMtSnEta0xsd3FqeVdJNXd5aVQ3LU1kQmdjTWJ1OTVkNW5zcktnYTB0NFNfVGhuVHA1MTBuRExsZG9JSFBfckZsU3lfLXVPT2NQdkcycnFVRk4xUGcwZDJqazRtRWhrd3NoZE5VSXVXV1BMdFZSdHd0OHJ0clFWYndyTmIxZFZpcnVtRG5iamNJaDJDU1F0RS1kTERWRzdFZmZJRS1TOVdPMVJvVFRSUmtyV0FLUTBlN054NndROHozZkZ0bW9tUFE1b2RPQ1NaWjU4alMtT0RPVF9WOHBscEMzdjYwMVQ0Rkp6bExUbHk0RE9ETE82MTJXdlJaMl9Bblk2WHBZSnU0RUVoUDdpYXFOWU1teDJSRWo5cHRqWndkMERoY0p2ZzhoVWp1R212TmlnaUhxaU84YXIy?oc=5",
+        "media": "i-CABLE",
+        "published": "2026-12-24T10:14:39+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": null,
+    "categories": [
+      "蟑螂及室內害蟲"
+    ],
+    "districts": [],
+    "priority": "中",
+    "priority_reason": "警告",
+    "summary": "一線搜查｜網購「曱甴粉」當蛋白粉爆紅？ 部分列明野生原料 專家警告反阻吸收兼增患病風險",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-24T17:15:31.077461+00:00"
+  },
+  {
     "id": "c0b6172b0c57",
     "title": "香港飛胡志明市航班疑現「機艙老鼠」 男乘客擅取他人行李翻找 目擊者拍片揭發 - 東張+",
     "description": "",
@@ -57,7 +117,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-24T08:50:04.389110+00:00"
+    "updated": "2026-12-24T17:15:31.077461+00:00"
   },
   {
     "id": "fac8c51358b9",
@@ -280,7 +340,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-24T08:50:04.389110+00:00"
+    "updated": "2026-12-24T17:15:31.077461+00:00"
   },
   {
     "id": "cff1420282a9",
@@ -393,7 +453,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-24T08:50:04.389110+00:00"
+    "updated": "2026-12-24T17:15:31.077461+00:00"
   },
   {
     "id": "e06cf63e9ae9",
@@ -786,7 +846,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-24T08:50:04.389110+00:00"
+    "updated": "2026-12-24T17:15:31.077461+00:00"
   },
   {
     "id": "54977ac3c392",
@@ -1042,7 +1102,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-24T08:50:04.389110+00:00"
+    "updated": "2026-12-24T17:15:31.077461+00:00"
   },
   {
     "id": "30e1a6790a6b",
@@ -1295,7 +1355,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-16T22:43:40.214151+00:00"
+    "updated": "2026-12-24T17:15:31.077461+00:00"
   },
   {
     "id": "b81806d52107",
@@ -1426,7 +1486,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-16T00:41:14.438359+00:00"
+    "updated": "2026-12-24T17:15:31.077461+00:00"
   },
   {
     "id": "97b3b66a16cb",
@@ -1480,7 +1540,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-24T00:20:05.500148+00:00"
+    "updated": "2026-12-24T17:15:31.077461+00:00"
   },
   {
     "id": "2dbceb6ceaa7",
@@ -2624,7 +2684,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-07T03:10:13.313638+00:00"
+    "updated": "2026-12-24T17:15:31.077461+00:00"
   },
   {
     "id": "be60265fa995",
@@ -2672,22 +2732,29 @@
         "media": "香港電台新聞網",
         "published": "2026-12-04T10:11:00+00:00",
         "tier": "media"
+      },
+      {
+        "title": "本港過去一周增3 宗外地傳入登革熱個案患者潛伏期曾到越南馬爾代夫菲律賓",
+        "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOWGRub3lBZUtkVTdYRC1pb1VZSlNxUy1sMTRmRXppVEtCUzFiS3JXbEFUWGs2QWUzUFYzOElNRFBZS3BMUkZJMzVaRUF6aThyUzBfRUhlb3FIRVdJU3d4dUFreFVTSDdDOTRSMUNnSHpFRnlfYlVCNnZ2RXc5NFdjTUNwV3Y1cUJaUHBZQ0FQUXVZc1RFYVFrVE9nOXhoaHJjcFRIeU56X2dMWThXSVhabGxrYzI3LWo2bnJMZmxvV296ZWJEVjNDZkVoNDUzUUNySGlQUEJLdzN0R2VMUmJxZGNMZkJGYVJ5R185RzUtWVlIOER3RnByM3hsVXFZNThvWkZRcFRQMGJnenRqRmhNRUhXSDNDSVdwUVdhZnlpNGJRZDFMMldpRHJMWUl6Sm5SN1dXU0pBYnVvTDJTRTZjcVZLeFU2WUU2dWpMV1FucDJxNGVuZW9wRjk1UnZuVzU5LThKS3U4U1U2UmpIRkUyMw?oc=5",
+        "media": "巴士的報",
+        "published": "2026-12-04T08:00:00+00:00",
+        "tier": "media"
       }
     ],
     "needs_resummary": false,
     "relevance": 3,
-    "topic": null,
+    "topic": "蚊患及病媒疾病",
     "categories": [
       "蚊患及病媒疾病"
     ],
     "districts": [],
     "priority": "高",
     "priority_reason": "登革熱",
-    "summary": "增3宗外地傳入登革熱 患者潛伏期曾到馬爾代夫、菲律賓及越南",
+    "summary": "增3宗外地傳入登革熱 患者潛伏期曾到馬爾代夫、菲律賓及越南（共 2 個來源報道）",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-04T11:09:45.065795+00:00"
+    "updated": "2026-12-24T17:15:31.077461+00:00"
   },
   {
     "id": "8d99d1709ab0",
@@ -3072,7 +3139,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-24T08:50:04.389110+00:00"
+    "updated": "2026-12-24T17:15:31.077461+00:00"
   },
   {
     "id": "00b1ce7bbeee",
@@ -3244,7 +3311,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-24T08:50:04.389110+00:00"
+    "updated": "2026-12-24T17:15:31.077461+00:00"
   },
   {
     "id": "2bb2466e4655",
@@ -3970,7 +4037,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-24T08:50:04.389110+00:00"
+    "updated": "2026-12-24T17:15:31.077461+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -4084,6 +4151,13 @@
         "media": "香港01",
         "published": "2026-11-26T08:00:00+00:00",
         "tier": "media"
+      },
+      {
+        "title": "屯門連鎖快餐店天花現巨鼠 女子驚叫：死啦爬緊過嚟呀！",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fcUJGSTdhWEdyVk1LYmZqd1R3RXUwYXdFZ0RtcVJfV2FWejA2bm5SQTMyanh1RDRLLUI0SlVsTlVQRGt2Ym15NFp4NEpMSFF3Qmc?oc=5",
+        "media": "am730",
+        "published": "2026-11-26T08:00:00+00:00",
+        "tier": "media"
       }
     ],
     "needs_resummary": false,
@@ -4097,11 +4171,11 @@
     ],
     "priority": "低",
     "priority_reason": "一般資訊",
-    "summary": "屯門連鎖快餐店巨鼠爬天花 女聲驚呼：死啦！爬到過嚟｜有片",
+    "summary": "屯門連鎖快餐店巨鼠爬天花 女聲驚呼：死啦！爬到過嚟｜有片（共 2 個來源報道）",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-16T00:41:14.438359+00:00"
+    "updated": "2026-12-24T17:15:31.077461+00:00"
   },
   {
     "id": "94a86a105a6c",
@@ -4205,38 +4279,6 @@
     "updated": "2026-12-23T13:45:29.970194+00:00"
   },
   {
-    "id": "16462477f7b3",
-    "title": "屯門連鎖快餐店天花現巨鼠 女子驚叫：死啦爬緊過嚟呀！",
-    "description": "",
-    "first_seen": "2026-11-26T08:00:00+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "屯門連鎖快餐店天花現巨鼠 女子驚叫：死啦爬緊過嚟呀！",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fcUJGSTdhWEdyVk1LYmZqd1R3RXUwYXdFZ0RtcVJfV2FWejA2bm5SQTMyanh1RDRLLUI0SlVsTlVQRGt2Ym15NFp4NEpMSFF3Qmc?oc=5",
-        "media": "am730",
-        "published": "2026-11-26T08:00:00+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 5,
-    "topic": "鼠患",
-    "categories": [
-      "鼠患"
-    ],
-    "districts": [
-      "屯門"
-    ],
-    "priority": "低",
-    "priority_reason": "一般資訊",
-    "summary": "屯門連鎖快餐店天花現巨鼠 女子驚叫：死啦爬緊過嚟呀！",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-12-24T08:50:04.389110+00:00"
-  },
-  {
     "id": "d389c89ea846",
     "title": "屯門快餐店現大鼠爬行 食客受驚大叫 網民指附近鼠患嚴重",
     "description": "",
@@ -4266,7 +4308,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-24T08:50:04.389110+00:00"
+    "updated": "2026-12-24T17:15:31.077461+00:00"
   },
   {
     "id": "2f7460178350",
@@ -4842,7 +4884,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-22T23:04:22.641225+00:00"
+    "updated": "2026-12-24T17:15:31.077461+00:00"
   },
   {
     "id": "000ca1173f95",
@@ -4926,71 +4968,5 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-12-05T11:04:05.577482+00:00"
-  },
-  {
-    "id": "520aafce1b9a",
-    "title": "黃穎君從政後轉戰教育界任城大講師培育年輕人 曾主持《東張西望》勇闖曱甴屋成名",
-    "description": "",
-    "first_seen": "2026-11-24T13:00:43+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "黃穎君從政後轉戰教育界任城大講師培育年輕人 曾主持《東張西望》勇闖曱甴屋成名",
-        "url": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxNZVVmQkdaSlZnTVJDQTRLSHEwcV80ajVRU1RKZmhSNmRNcmN5WlRoTDc0SEtMa2JubnVsRlNwbVJCQ3N3cTlLQ3lsdXpxQ0s2T0x0Rzg2LTk4SnVjWDBrbjZQWW9Gc1VIdTZqRjNQeVhoZXRmUzBWcnNFYktEb1NsbWh1NkNFR3puNGJGczA3VWo2TVpDY2JHZkotd3VEWjlXeEFGV1JzTFpfbmNrX0tvdnBCOUllSXo0azlITjM0bmxKOGk2NmNaV2s1ZnJRaXRkR2c5eGM1RUFxcFFVR3E1MDM0NGwxZmswVE1lbEl5dW1mTjc5emRfbUR4Y2ZCdVYwNHpYV1FVQndKSzFaTDBUR3B4eDZsMGZKTFlualFYRW9hQkVtSHFIYW9rWVdXcV9Xb1RrTExTekVnTl9naEc2dGZXZG5Sdjg1eUVhVWhmNUQzMHRCUXVjeS1SVi1oWF9PTll1Y2NwUS0yVGFEQjVHNUlhZmxqblRCYXh5bWNDRjlJSkh4LXdtSExqejczbXdpdURiNWp3ZXcxSFROUlJTMnVhQW1HTmtyRHRtVzJrbmYwd3FZdC1TUzBIa2VBdWJnOHp1czRpcnVtUUMzTXZWWmw5QU5qRUMzR1FGVjlNVDE5UnpYMWNwelo5UXlGa0Q5bUlzaUJtUG15MFFxM3Uw?oc=5",
-        "media": "星島頭條",
-        "published": "2026-11-24T13:00:43+00:00",
-        "tier": "media"
-      },
-      {
-        "title": "黃穎君從政後轉戰教育界任城大講師培育年輕人 曾主持《東張西望》勇闖曱甴屋成名",
-        "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNb3JjWlFfT1hudnc1aWNtMDVnN3FaTEJRZ2xZY3dOVGh3SEJkajJEelBqb1BCc000aXdCeUNJdWVBMGpWZmMzN3ptVkxCSC00RmNzVFprSDFBUXY1ZUtQWlo5LTF2X1dvUXhSZmpOeXM3VU45RUJzRFFJRVF2bUd6Q3JpRU9pb3lXLTFQWlJsVXkxN09OX3ZGYzI2MDhueFNlSkF5OUlwSll0enBfWXU5MDUwSG5uRnJqOElFWGxiczlIRmlLckZxWXVORzUweE5IeVgyZFVJbGpwZldyOXhMeHFHXy1rYjhCdnlkSHNEeDhWT1pacjlXaHA4aG1hWG1sOUYzMXFTTWdmTWsxcy1oeVg2TDVaR29lWnBTOHZjY0RRSm9keUpiUTZ6ZlRxNEVTLXp1TFJlVEZ0QmcxN1o4OVNfa1pfcGpPeDNXSGlKWk40cGNlU1ZMRmJvLUVwbFU?oc=5",
-        "media": "加拿大星島日報",
-        "published": "2026-11-24T13:00:43+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 3,
-    "topic": "蟑螂及室內害蟲",
-    "categories": [],
-    "districts": [],
-    "priority": "低",
-    "priority_reason": "一般資訊",
-    "summary": "黃穎君從政後轉戰教育界任城大講師培育年輕人 曾主持《東張西望》勇闖曱甴屋成名（共 2 個來源報道）",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "excluded",
-    "updated": "2026-11-24T21:03:48.809024+00:00"
-  },
-  {
-    "id": "7b7740f73978",
-    "title": "粵港澳防治傳染病聯席會議 推動深度對接「健康灣區」建設（附圖）",
-    "description": "第二十三次粵港澳防治傳染病聯席會議今日（十一月二十四日）於澳門舉行，廣東、香港特別行政區（特區）及澳門特區衞生部門的代表圍繞三地傳染病疫情概況、蚊傳疾病的防控、結核病醫防融合與健康促進，以及疫苗可預防疾病的防控等議題進行深入交流。三地代表亦審視和總結三地近年在傳染病防控的經驗和合作成果，一致同意繼續深化區域協作，攜手應對傳染病跨境傳播的風險和挑戰。 是次聯席會議由澳門特區衛生局主辦，廣東省衞生健康委員會（衞健委）黨組書記及主任劉利群、香港衞生署署長林文健醫生及澳門衛生局局長羅奕龍醫生共同主持。 劉利群在會議上致辭時表示，粵港澳三地持續深化公共衞生合作，落實聯防聯控機制，不斷完善資訊通報。近年三地在病媒監測、技術研討及聯合演習等方面協作成效顯著，為重大活動提供公共衞生保障，期盼三地持續攜手築牢韌性更強的公共衞生安全根基，為「健康中國」建設貢獻灣區力量。 林文健醫生致辭時說：「今年是國家『十五五』規劃開局之年，亦是香港首個五年規劃——《香港特別行政區經濟和社會發展第一個五年規劃（2026—2030年）》啓航之年。在衞生健康領域，特區政府將堅持『民生為本』，主動積極對接『健康灣區』建設，深化醫療衞生合作，強化疾病防控體系，落實國家『多點觸發、智慧預警』與區域聯防聯控要求。」 羅奕龍醫生在致辭中表示充分肯定聯席會議機制二十多年來在疫情監測、資訊通報與聯防聯控方面所取得的成效，尤其在應對近年登革熱和基孔肯雅熱等重點傳染病方面成果顯著，並展望三地持續深化合作，將共識轉化為務實成果，共同提升大灣區公共衞生安全，助力「健康中國」建設。 粵港澳三地衞生部門（包括廣州市、深圳市、珠海市、佛山市、韶關市、惠州市、東莞市、中山市、江門市、湛江市、肇慶市、香港特區和澳門特區）及香港醫院管理局（醫管局）均有派員參與是次聯席會議，共約八十人。 與會代表就三地傳染病疫情概況及防控策略進行深入研討，重點探討具重大跨境傳播風險的傳染病（包括登革熱、基孔肯雅熱、結核病、麻疹及猴痘等）的本地及區域形勢、應對措施及面臨的挑戰，並就持續優化聯防聯控和高效溝通協作機制充分交換意見。三地代表共同簽署了會議紀要及達成多項共識（見附件），涵蓋三地傳染病科研合作、通報機制、聯合風險會商及應急演練等方面。 林文健醫生表示，粵港澳三地衞生部門長期保持緊密合作，近年合作更為深化。繼廣東和澳門特區衞生當局的代表上星期赴港，出席香港特區衞生署主辦的大型公共衞生演習後，今日再度聚首，充分展現大灣區公共衞生防線協同聯動。三地透過共享經驗、資源和成果，致力構建具備高度韌性的公共衞生防禦體系，共同推動國家「健康中國」的重要戰略，為塑造「健康灣區」貢獻力量。 出席是次聯席會議的香港特區代表團成員有衞生署衞生防護中心（中心）總監徐樂堅醫生、中心傳染病處主任歐家榮醫生、中心公共衞生服務處主任戴麗文醫生、中心公共衞生化驗服務處顧問醫生孔令蘢醫生及醫管局質素及安全總監馬沛恩醫生等。 下一次粵港澳防治傳染病聯席會議將由廣東省衞健委主辦。",
-    "first_seen": "2026-11-24T11:30:00+00:00",
-    "tier": "official",
-    "sources": [
-      {
-        "title": "粵港澳防治傳染病聯席會議 推動深度對接「健康灣區」建設（附圖）",
-        "url": "https://www.info.gov.hk/gia/general/202611/24/P2026112400574.htm",
-        "media": "政府新聞公報 RSS",
-        "published": "2026-11-24T11:30:00+00:00",
-        "tier": "official"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 5,
-    "topic": null,
-    "categories": [
-      "蚊患及病媒疾病",
-      "政府政策及執法"
-    ],
-    "districts": [],
-    "priority": "中",
-    "priority_reason": "防治",
-    "summary": "第二十三次粵港澳防治傳染病聯席會議今日（十一月二十四日）於澳門舉行，廣東、香港特別行政區（特區）及澳門特區衞生部門的代表圍繞三地傳染病疫情概況、蚊傳疾病的防控、結核病醫防融合與健康促進，以及疫苗可預防疾病的防控等議題…",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-11-24T15:12:38.851765+00:00"
   }
 ]
