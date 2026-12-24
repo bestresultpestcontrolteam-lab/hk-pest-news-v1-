@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T00:20:05.500148+00:00",
+  "generated": "2026-12-24T08:50:04.389110+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -70,13 +70,13 @@
       "lng": 114.25161
     }
   ],
-  "count": 40,
+  "count": 42,
   "hk_stats": {
-    "rat_items": 75,
-    "located_title": 38,
-    "located_body": 0,
-    "body_tried": 1,
-    "body_ok": 0,
+    "rat_items": 77,
+    "located_title": 39,
+    "located_body": 1,
+    "body_tried": 2,
+    "body_ok": 2,
     "unlocated": 33,
     "non_hk": 4
   },
@@ -106,6 +106,7 @@
     "5a8f981ab74d",
     "63374c2a4a73",
     "6989afe4870a",
+    "69b2049ed0eb",
     "6b5234e38b72",
     "6df6551e2de8",
     "6e19239669ce",
@@ -129,6 +130,7 @@
     "a7bf1f4720aa",
     "a9de2ead58fa",
     "ab8a5b920d6e",
+    "b0f945ce87d0",
     "bbce91dee81f",
     "beb69d8b3423",
     "c78509534dcb",
@@ -146,6 +148,56 @@
     "f8274a29e3af"
   ],
   "items": [
+    {
+      "key": "hk|fac8c51358b9|柴灣",
+      "id": "fac8c51358b9",
+      "type": "inspection",
+      "scope": "hk",
+      "mall_id": null,
+      "mall_name": "柴灣",
+      "location_name": "柴灣",
+      "lat": 22.264,
+      "lng": 114.237,
+      "matched_keyword": "柴灣",
+      "located_via": "title",
+      "title": "食環署柴灣展開片區滅鼠排查 巡查55間食物業處所提16 宗檢控",
+      "summary": "食環署柴灣展開片區滅鼠排查 巡查55間食物業處所提16 宗檢控",
+      "date": "2026-12-24T03:37:02+00:00",
+      "media": "巴士的報",
+      "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPaTdScHpZOFJteHBPS0U5cTYxX2dKMjgyOVNzeUozakszblBwVHRoMmxPNllaVHRWNjRVZXdIU3g2QkpvSUVySjRiVE1wTjhDeUl2bFgtZVB1U1Z1aFhCN1ppOTA2eTBrOWE5bUdvTGZCS082UWVHRUs3cmh2MG5mZ25PNEl1Ukg2aVBHY1BOZjlmNV9OaG1rWFZ0RUtjWnNTWGZ4WE5VeTBVc0pzVDYzaXBjWUVOYl93NEJEcEhrYWg2LURNckpMUV8wcE5Zc1JSVFRKRzRTVE5SaF9ZNU9MMGZVdjBpa2JGNi1KbVByamg5Sk14X284RnJYc3FFV0NuV3ZiOFlZZHVzT3VMOGxDOW9JS3Y5Qm4waEI1RmNSakJwTF8wamdyRGk2WkRvUTZrM3FNcGJiUlJMREJuaWFtOERRT3BJdGhfdFRONTVEbElydU1tNHlPckpoc0VhUE9RUGg1MHNn?oc=5",
+      "sources": [
+        {
+          "media": "巴士的報",
+          "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPaTdScHpZOFJteHBPS0U5cTYxX2dKMjgyOVNzeUozakszblBwVHRoMmxPNllaVHRWNjRVZXdIU3g2QkpvSUVySjRiVE1wTjhDeUl2bFgtZVB1U1Z1aFhCN1ppOTA2eTBrOWE5bUdvTGZCS082UWVHRUs3cmh2MG5mZ25PNEl1Ukg2aVBHY1BOZjlmNV9OaG1rWFZ0RUtjWnNTWGZ4WE5VeTBVc0pzVDYzaXBjWUVOYl93NEJEcEhrYWg2LURNckpMUV8wcE5Zc1JSVFRKRzRTVE5SaF9ZNU9MMGZVdjBpa2JGNi1KbVByamg5Sk14X284RnJYc3FFV0NuV3ZiOFlZZHVzT3VMOGxDOW9JS3Y5Qm4waEI1RmNSakJwTF8wamdyRGk2WkRvUTZrM3FNcGJiUlJMREJuaWFtOERRT3BJdGhfdFRONTVEbElydU1tNHlPckpoc0VhUE9RUGg1MHNn?oc=5"
+        }
+      ],
+      "report_count": 1
+    },
+    {
+      "key": "hk|b0f945ce87d0|牛頭角",
+      "id": "b0f945ce87d0",
+      "type": "sighting",
+      "scope": "hk",
+      "mall_id": null,
+      "mall_name": "牛頭角",
+      "location_name": "牛頭角",
+      "lat": 22.317,
+      "lng": 114.219,
+      "matched_keyword": "牛頭角",
+      "located_via": "body",
+      "title": "港人飛越南直擊飛機老鼠盜竊 暗中拍片搜證助苦主發現失竊 大嘆：未試過搭飛機咁驚！",
+      "summary": "港人飛越南直擊飛機老鼠盜竊 暗中拍片搜證助苦主發現失竊 大嘆：未試過搭飛機咁驚！",
+      "date": "2026-12-24T03:04:57+00:00",
+      "media": "TVB",
+      "url": "https://news.google.com/rss/articles/CBMihgRBVV95cUxQTlU3Mm03VTZneFZLV0s2SkxQZjNiSjh5cl9wNGFXQU5FQTFhNmNla3pzWHdRM09sWTFJeHVuUEFpZlBHRldUYlY2b0ZuZ09PRnZ6aDhJQ0tEelR2WlJhZWFxQlZORTViNU1yS0ZpX3ZpekNQNmZ2WkNYalFINkU2RE9YdEdOZVNpU0lnSGRaWW5mNFdxNmxSQ2kyNmFhSkQxZGV2WGhSaDNDYWVmZ3poMEUyVlp5QkQ2MEpqQmFJcFRBTnJJY0M4VEZIc09sTGZrbV85VHoyNm1GU2JEODNJV1YxdmxqWTNNUWFMS0piZHNzVEdHVXFNRTliZXNIal8tMDhjVklVRHlOUFhEVE5JZlVVOFJJNnVOZThiajVxM1ZXeWZGbEdfMEtwZXdOQ1hDRzktYUU0V1pCTWN6ZVotVWpQNGNvTVZxVDlreG5zUGFyNmFqeUszY2NMdzZvOGQzMU1iWTZrZllrMTRvRndDZmpqS3lCcVB1Qi1FemU3VlRGWjVLb0VXQkE4QTJtZkdaMjhldG1LUGZRUERCSHc3Qi0tWGVxY2pURnpDSnItWFg3UXlraldBT3dBSi1pQnFXcjJNM0IwR0R6cWxzek91SklBNFZOdHRPTUxiVk03VVFySEZ2S3VoSDBmWXVtRTI2enVPcHdKeTNqRFlmZ25KTzBKVFp1QQ?oc=5",
+      "sources": [
+        {
+          "media": "TVB",
+          "url": "https://news.google.com/rss/articles/CBMihgRBVV95cUxQTlU3Mm03VTZneFZLV0s2SkxQZjNiSjh5cl9wNGFXQU5FQTFhNmNla3pzWHdRM09sWTFJeHVuUEFpZlBHRldUYlY2b0ZuZ09PRnZ6aDhJQ0tEelR2WlJhZWFxQlZORTViNU1yS0ZpX3ZpekNQNmZ2WkNYalFINkU2RE9YdEdOZVNpU0lnSGRaWW5mNFdxNmxSQ2kyNmFhSkQxZGV2WGhSaDNDYWVmZ3poMEUyVlp5QkQ2MEpqQmFJcFRBTnJJY0M4VEZIc09sTGZrbV85VHoyNm1GU2JEODNJV1YxdmxqWTNNUWFMS0piZHNzVEdHVXFNRTliZXNIal8tMDhjVklVRHlOUFhEVE5JZlVVOFJJNnVOZThiajVxM1ZXeWZGbEdfMEtwZXdOQ1hDRzktYUU0V1pCTWN6ZVotVWpQNGNvTVZxVDlreG5zUGFyNmFqeUszY2NMdzZvOGQzMU1iWTZrZllrMTRvRndDZmpqS3lCcVB1Qi1FemU3VlRGWjVLb0VXQkE4QTJtZkdaMjhldG1LUGZRUERCSHc3Qi0tWGVxY2pURnpDSnItWFg3UXlraldBT3dBSi1pQnFXcjJNM0IwR0R6cWxzek91SklBNFZOdHRPTUxiVk03VVFySEZ2S3VoSDBmWXVtRTI2enVPcHdKeTNqRFlmZ25KTzBKVFp1QQ?oc=5"
+        }
+      ],
+      "report_count": 1
+    },
     {
       "key": "hk|5a8144e85728|尖沙咀",
       "id": "5a8144e85728",
@@ -952,10 +1004,6 @@
         },
         {
           "media": "香港01",
-          "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxONnZNRHVLWS0yVmNOT2dqTmhOTWkwRzdxaUhzZ05kOG9EZXpDbHJZWjh6MW5jaVhKSFRCb2lDbGRidXlibFNkNmp6dkxESlhHdERMczljYWpkMm9qcW1LOHVVM25DT252NnBKNVBNWUx0YUVtUjhmdlZueEtwNHNxREtxYlA0UWE5elJlTE5GVTB0N0dibW4xb2lERkRNUUJUMXU4OGx1Q2tORmtpdG16a3VLVHFlUENjaExwUmhRRzY2Q2pQY3YydmFSVUZTVGFOeHBBMjJSZDVJeTM4dWhGNmZRcG5xb1RPenRZaTB3eWhhUWd5VWdjVklseEpLdk1TeXVkeENUSzBWZEt2ZF9CdEFEdi1XUklNSE42Z3g1SGVoYjdOVXdHdDdMcmwwOWM5Z2tOeDFwYUpmQkl4dXZkN3pJeEdFdmthWEJSWkJKZVZlTHhGT0Vrdm1HZW9zSlh1TXFtQUlDNHJNMk9oUDZ5NGlObzRiZGJiUUFyYjZBZ3M1ZkRXMEU3ckMxU25fS1NfMUxwcDVRRldWSDJfaUJkTjNQWUJ1MzlibUlPTWxNakc?oc=5"
-        },
-        {
-          "media": "香港01",
           "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxOR1phaTlQdVRJeE1DLUs2SGdOMng0N3NHVFNQa1BEVjRUUk9lN1o2N3lHa0t1MGFFOVBvWWV2MU54b0tOX2x6MldidGtabVI1YVRRSHBPR1pVcmlVR01WWUltdlV5LU1VWkRwRl9sV2t2N1huX2VfRFNDX0hUdDlNYnhWMlJOV0JwSEdLVTNITjFVVkFqXzloZGk0THU3TzJ1RHZIN2VzOVVPNmE3QkJIQUFNUkRsSE5FNUp0akoySWJ1dTNacDl0U3ZnVGJwWjA1VDE3TXlyTTBKbnl1Q0hjaVNtWU4zam9RNXprOG5EeGhPamJkcG0tbTI0bWJnYWxtUFRNRXNsTFlpTnFUVF9aR09NclR5QkZWUkg4b044RFdQYWNiZjg1RVpnN3ZQQTFLamdNOG9GNzhYS3dwV25hS3pkZ04tZnltMVg1MC1IZTExSDc0WDBRWjM4ZDBUNUVDRS1QQnpsWmVkSHJUbDRlMEtTV0VnME1lQXI3U1Q3ZERrWFU?oc=5"
         },
         {
@@ -963,8 +1011,16 @@
           "url": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxQNW84UktfRmE3aFZuYlg0N3VVUDlKYnpZT1BoQi1Uamw1ZHhYbWtwZGdqRUwwb2gtb0lhaDdmbzE5QnRidkt6SGVHclNpTFJhZHNNTTVNVnczQ29DU3ZpUmdZcGdfbFg4WlBHSjV4WElTMGJnRUZSLVN1V1ZBTHN6VDkzWHNYVFFpenZoc0ZCVUVuaDFTVzFtS0dtRXVwV1VLUF9PdHpnT29reGpLeUJGcTVVaGJPWVVrdk1XZ19kdlAtaGMwUHh5cnA2YzUwai1Cby0tT1ZHNk01UTlvWWZXRi1nbFU0MndBZ2llVllreWhRN0I0aHc0ZkR2ZFVoX05iWE1YNlJGdEhuRDZlcmhWb01HQWQ3M2lyclF0TEl2Ui11U2YwS2t4M3R0TERRMTFySENoOFJlTFEwYm13NkU3Y2R3UDRSc2pFNVNoZUZZQVE5TFBoR2pZOW5jT3FYcWphTjhSQUJqLWQ4T09KRi1TblM4NU5XNjAxeHItTS1FLVJhUWZ0dlp4V1JzUVNqc1p6cjlGQnBVdk1mbzVkcDlYMFFndkJQRWVaS1E3bmJTOTVyRG5DekxMVzBYMkhST0lINk1oem11X2lXWU5YX0dmOTIwUkdwWjVaS01KQVU2WnNDa21MNUVQTkloano?oc=5"
         },
         {
+          "media": "am730",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fcUJGSTdhWEdyVk1LYmZqd1R3RXUwYXdFZ0RtcVJfV2FWejA2bm5SQTMyanh1RDRLLUI0SlVsTlVQRGt2Ym15NFp4NEpMSFF3Qmc?oc=5"
+        },
+        {
           "media": "星島頭條",
           "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxNYlE0SDFOVEpoTFZlZXFkZ3pIV2QyUXlnVjV0OTZKdjRRMUZFMnltbktDYzJxc29oNjhVSmtxRF9LYzN4SXVVWWtnZl9TM0pObVc3ZWtacHl1d1ZxazRBa0otdUM1OXRDUTZqa1dBVHo4VTBpMXJNOVRtWXFfRVBIcmlfV2NYZFhuRFdfOEJjOFl2TnZ5VThUejF4WmxhZUNMT3duLURZaE00WDhRamtvS3VQQ0dKZHJZa3Uxc3N5RHpyZmdBU25IYVJuUmJEOGpXMlJDaGR0SXNtQUVwNzR6R0poTTBxdFJwdU00S055WkxvODBhY193SVVMNnVDcV94d0h2WURFSEc0RVo3LVRwb3lxM2pVVmhTMHhMNXNFbTdGbzBiWU1JNndDYlpXRUg4SFhJSzhYeUx3YWlnSzdGVFctZmVkSTlkZWlFd2Q2SVJMd1hleWJ1cDk5U3JEb2RXR29ld0dlcFRWNTB2eENIcFpRekNMRHFVeVBWSzNmUm5YY3NkdHdxbnZHNA?oc=5"
+        },
+        {
+          "media": "香港01",
+          "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxONnZNRHVLWS0yVmNOT2dqTmhOTWkwRzdxaUhzZ05kOG9EZXpDbHJZWjh6MW5jaVhKSFRCb2lDbGRidXlibFNkNmp6dkxESlhHdERMczljYWpkMm9qcW1LOHVVM25DT252NnBKNVBNWUx0YUVtUjhmdlZueEtwNHNxREtxYlA0UWE5elJlTE5GVTB0N0dibW4xb2lERkRNUUJUMXU4OGx1Q2tORmtpdG16a3VLVHFlUENjaExwUmhRRzY2Q2pQY3YydmFSVUZTVGFOeHBBMjJSZDVJeTM4dWhGNmZRcG5xb1RPenRZaTB3eWhhUWd5VWdjVklseEpLdk1TeXVkeENUSzBWZEt2ZF9CdEFEdi1XUklNSE42Z3g1SGVoYjdOVXdHdDdMcmwwOWM5Z2tOeDFwYUpmQkl4dXZkN3pJeEdFdmthWEJSWkJKZVZlTHhGT0Vrdm1HZW9zSlh1TXFtQUlDNHJNMk9oUDZ5NGlObzRiZGJiUUFyYjZBZ3M1ZkRXMEU3ckMxU25fS1NfMUxwcDVRRldWSDJfaUJkTjNQWUJ1MzlibUlPTWxNakc?oc=5"
         },
         {
           "media": "星島頭條",
@@ -975,7 +1031,7 @@
           "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPcFB2d3d0ZkdFQmdtbGxycDFjRzRHd3VveGtkQmdIazVGSUV2YjFDMGdwX05yOWJxTGpWQjE3cTVBREU5amRzOWNfQlJGSnZoMDVxaElLZ0JUaUFVWUg4VG5tb29GZ3lKX003NU0tcjQzakdtSnRPYzZPa21PRFRQV0FaUEdTa2UtV0NSLUhFTjMxQkhTN0NkaElsaXN1Tk5NNmx4YlZySG5Vb2ptZUFPNTdycU9SY00tVGc1c255VXlDSHQ4d2NRMUJPZ0ZCYnpjQlh1d1d1bG1veXVhaEFPazlyU05LSGY3djFycVkxeWpRdW9Eam1QSENDLUo1UjFfWDNJWTR3RmFpcFBjMnFQZkJVZWNNZGJRa2NYeWdTTWlPbHJoN25ZdVFPbDlWTzVULWhOZzZueDNnbGNnWFAzUU9fajhqeFVObWo3aEpTYnA3MHhoQTE4TnFQRHgtOW82bTAySFMyOXlacV9yNlVDaWR4N2ozZjhjV05ZNDRlLTk2N3ExMHFqLVhUQlR1UHM?oc=5"
         }
       ],
-      "report_count": 6
+      "report_count": 7
     },
     {
       "key": "hk|a374a7a0cc2d|大埔區",
