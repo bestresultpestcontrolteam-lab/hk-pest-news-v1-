@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T05:57:31.209392+00:00",
+  "generated": "2026-12-25T13:43:58.086322+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -72,12 +72,12 @@
   ],
   "count": 43,
   "hk_stats": {
-    "rat_items": 75,
+    "rat_items": 73,
     "located_title": 38,
     "located_body": 0,
-    "body_tried": 0,
+    "body_tried": 1,
     "body_ok": 0,
-    "unlocated": 33,
+    "unlocated": 31,
     "non_hk": 4
   },
   "body_checked": [
@@ -145,6 +145,7 @@
     "e3d9f6de0d3e",
     "e920152911a9",
     "ec2906ae737d",
+    "ec56c28e8df5",
     "f3a7afc3bf2c",
     "f6e6c222e180",
     "f8274a29e3af"
