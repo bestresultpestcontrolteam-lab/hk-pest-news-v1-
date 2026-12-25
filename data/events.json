@@ -1,5 +1,35 @@
 [
   {
+    "id": "424f8c1766e6",
+    "title": "超級聖嬰｜厄爾尼諾暖冬恐令明年蚊患加劇 蚊卵無水撐8個月 家居3處易中招",
+    "description": "",
+    "first_seen": "2026-12-25T18:30:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "超級聖嬰｜厄爾尼諾暖冬恐令明年蚊患加劇 蚊卵無水撐8個月 家居3處易中招",
+        "url": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxQcTZlT2JaaEFUdmtlSXBwWlBrU2J5eUtKaF9meTdEMm4tQTRwcjMtSGZxWkpxUU9iNWdSWU5MMjR3SlpNMG93ZktJNko0TnNqd0dLRW1zaXc4a3UwQ0NWLUh2TVRYM1R1OC1xVklfSXN0ckdBS1dHb0JKOGVIOHRERFQ0eXNJTGVKc2s3Y3pGY2RfVmZBcm9menlzSEdXWnl4Nks5UVBPZl9kSkNUWkhEVVgwVlZVNVJRWTRfTHQ4cVpicVZ1T2lJWGtCSC01VGVqOTZXVzJUUWU4aTZpbE5pVzlXaG9iTVdDNWw5S0JEazJJMUR2R3FFV3l1a0d0amdRWVJOSnloaFdmWFhqZUk5WUVaTzB5X01kZFUzYV9RcVNKbkhxTnBUeTNDNURFbVBWMTZncm1rejdQaXdUYm5EY3JCWUZnWHBQakkzYkdsN2NSOWpxQ004dGc0YURFdFh2Sy1vT29VTEt2TDFkMC1wdUpwRHJrYnpSSlJSbjhvYlNrLWVfQzZsWmlTYmZROEhndFNzRTA4aTcxSV9idkRuQmYwdlRNRlBpS0ZwN3ZISXI5V09sd2hIQmJDamlDbGVHLVd5WU9BVkVfSy1xMC16S0hxbE16TUlhWlhHdnJVaVhfclFlNmVqU3E0R182dzhLUUJ2VkhaSjk?oc=5",
+        "media": "香港經濟日報HKET",
+        "published": "2026-12-25T18:30:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": null,
+    "categories": [
+      "蚊患及病媒疾病"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "超級聖嬰｜厄爾尼諾暖冬恐令明年蚊患加劇 蚊卵無水撐8個月 家居3處易中招",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-25T19:49:38.221289+00:00"
+  },
+  {
     "id": "5dc8ad6548d6",
     "title": "【直擊食環滅鼠】夥科企精準治理 早期預警防鼠患 食環署：全港逾二千點抽樣製「無鼠百分比」 由「番薯測試」升級至大數據滅鼠",
     "description": "",
@@ -148,7 +178,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-25T13:43:58.086322+00:00"
+    "updated": "2026-12-25T19:49:38.221289+00:00"
   },
   {
     "id": "fac8c51358b9",
@@ -378,7 +408,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-25T13:43:58.086322+00:00"
+    "updated": "2026-12-25T19:49:38.221289+00:00"
   },
   {
     "id": "cff1420282a9",
@@ -884,7 +914,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-25T13:43:58.086322+00:00"
+    "updated": "2026-12-25T19:49:38.221289+00:00"
   },
   {
     "id": "54977ac3c392",
@@ -1140,7 +1170,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-25T13:43:58.086322+00:00"
+    "updated": "2026-12-25T19:49:38.221289+00:00"
   },
   {
     "id": "30e1a6790a6b",
@@ -1333,7 +1363,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-25T13:43:58.086322+00:00"
+    "updated": "2026-12-25T19:49:38.221289+00:00"
   },
   {
     "id": "23a36fe86c23",
@@ -1524,7 +1554,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-25T13:43:58.086322+00:00"
+    "updated": "2026-12-25T19:49:38.221289+00:00"
   },
   {
     "id": "97b3b66a16cb",
@@ -1578,7 +1608,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-25T13:43:58.086322+00:00"
+    "updated": "2026-12-25T19:49:38.221289+00:00"
   },
   {
     "id": "2dbceb6ceaa7",
@@ -2722,7 +2752,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-25T13:43:58.086322+00:00"
+    "updated": "2026-12-25T19:49:38.221289+00:00"
   },
   {
     "id": "be60265fa995",
@@ -3177,7 +3207,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-25T13:43:58.086322+00:00"
+    "updated": "2026-12-25T19:49:38.221289+00:00"
   },
   {
     "id": "00b1ce7bbeee",
@@ -3349,7 +3379,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-25T13:43:58.086322+00:00"
+    "updated": "2026-12-25T19:49:38.221289+00:00"
   },
   {
     "id": "2bb2466e4655",
@@ -4025,6 +4055,36 @@
     "updated": "2026-12-25T13:43:58.086322+00:00"
   },
   {
+    "id": "4dc8d532d98b",
+    "title": "碩鼠快餐店天花橫行 躲風槽蹤杳疑星級熟客",
+    "description": "",
+    "first_seen": "2026-11-27T08:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "碩鼠快餐店天花橫行 躲風槽蹤杳疑星級熟客",
+        "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxQeC1EQ3FBay1uN0d3cGcyd3hmS1JYX2hRcHZEdW55enRjejBTMElaVWUxWHZtMExTVm9ZQ1djSnUyd0N0bEhoSzlfYjJZSEJoMVBzQkYzMVF4WE51clp3YmZGZVo5VDBrSjdwOU5neG9hOE9UbWlVclktUGkzNnZOek9hV19TcTBDeFpsSU1TeGZXejFJQTNNRGp0NjhQY3R0V3JkLXJwNklJOTkyZE04dzFad0NhRGpjZmdpYnY1MDk5bHdjdTlzZFV5N1lmNlA0Y0dLWUF6Q2pfOGJWR29wXzVJNFkwTDJnNGluVm5nclh6SkhhUE5rWFVZaUxpNnIyalJNQ0JVU1JGS2FmX3J6WmRvTE1hX21mTzRyeVVIdTFtN2RlcTdjdFYwbDdpZDVOTVkwd1NHVFdSTUZXVkdRbDQzYW5KWGlwM2F2MFJBTVh4QUgyMnp3WjdiRXltWjBQYUpNR2ZoTGxUR2JFMGFMdVpYX2pVR2h1WV9nOHpiSjRvOWhMR2x6ZUFn?oc=5",
+        "media": "東方日報",
+        "published": "2026-11-27T08:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": null,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "碩鼠快餐店天花橫行 躲風槽蹤杳疑星級熟客",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-25T19:49:38.221289+00:00"
+  },
+  {
     "id": "beb69d8b3423",
     "title": "老鼠鑽褲強裝鎮定 「敬業老師」帳號突轉私密被疑擺拍",
     "description": "",
@@ -4120,7 +4180,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-25T13:43:58.086322+00:00"
+    "updated": "2026-12-25T19:49:38.221289+00:00"
   },
   {
     "id": "95f9525f28b1",
@@ -4391,7 +4451,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-25T13:43:58.086322+00:00"
+    "updated": "2026-12-25T19:49:38.221289+00:00"
   },
   {
     "id": "2f7460178350",

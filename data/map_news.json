@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T13:43:58.086322+00:00",
+  "generated": "2026-12-25T19:49:38.221289+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -72,11 +72,11 @@
   ],
   "count": 43,
   "hk_stats": {
-    "rat_items": 73,
+    "rat_items": 74,
     "located_title": 38,
-    "located_body": 0,
+    "located_body": 1,
     "body_tried": 1,
-    "body_ok": 0,
+    "body_ok": 1,
     "unlocated": 31,
     "non_hk": 4
   },
@@ -100,6 +100,7 @@
     "42f67783577c",
     "458d2c3f98ed",
     "48b443ed6710",
+    "4dc8d532d98b",
     "4e77db494b4c",
     "50ab43fd174f",
     "54977ac3c392",
@@ -1051,6 +1052,10 @@
           "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxONnZNRHVLWS0yVmNOT2dqTmhOTWkwRzdxaUhzZ05kOG9EZXpDbHJZWjh6MW5jaVhKSFRCb2lDbGRidXlibFNkNmp6dkxESlhHdERMczljYWpkMm9qcW1LOHVVM25DT252NnBKNVBNWUx0YUVtUjhmdlZueEtwNHNxREtxYlA0UWE5elJlTE5GVTB0N0dibW4xb2lERkRNUUJUMXU4OGx1Q2tORmtpdG16a3VLVHFlUENjaExwUmhRRzY2Q2pQY3YydmFSVUZTVGFOeHBBMjJSZDVJeTM4dWhGNmZRcG5xb1RPenRZaTB3eWhhUWd5VWdjVklseEpLdk1TeXVkeENUSzBWZEt2ZF9CdEFEdi1XUklNSE42Z3g1SGVoYjdOVXdHdDdMcmwwOWM5Z2tOeDFwYUpmQkl4dXZkN3pJeEdFdmthWEJSWkJKZVZlTHhGT0Vrdm1HZW9zSlh1TXFtQUlDNHJNMk9oUDZ5NGlObzRiZGJiUUFyYjZBZ3M1ZkRXMEU3ckMxU25fS1NfMUxwcDVRRldWSDJfaUJkTjNQWUJ1MzlibUlPTWxNakc?oc=5"
         },
         {
+          "media": "東方日報",
+          "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxQeC1EQ3FBay1uN0d3cGcyd3hmS1JYX2hRcHZEdW55enRjejBTMElaVWUxWHZtMExTVm9ZQ1djSnUyd0N0bEhoSzlfYjJZSEJoMVBzQkYzMVF4WE51clp3YmZGZVo5VDBrSjdwOU5neG9hOE9UbWlVclktUGkzNnZOek9hV19TcTBDeFpsSU1TeGZXejFJQTNNRGp0NjhQY3R0V3JkLXJwNklJOTkyZE04dzFad0NhRGpjZmdpYnY1MDk5bHdjdTlzZFV5N1lmNlA0Y0dLWUF6Q2pfOGJWR29wXzVJNFkwTDJnNGluVm5nclh6SkhhUE5rWFVZaUxpNnIyalJNQ0JVU1JGS2FmX3J6WmRvTE1hX21mTzRyeVVIdTFtN2RlcTdjdFYwbDdpZDVOTVkwd1NHVFdSTUZXVkdRbDQzYW5KWGlwM2F2MFJBTVh4QUgyMnp3WjdiRXltWjBQYUpNR2ZoTGxUR2JFMGFMdVpYX2pVR2h1WV9nOHpiSjRvOWhMR2x6ZUFn?oc=5"
+        },
+        {
           "media": "星島頭條",
           "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxPLVNYeUlVbTA4NkM5MmNraDBsejdPMk52aG1iS2J1ckE3ZnBjYUNyV1NydVhfOWRSUmU1OEZzbXZtVE45Ymk5SXpQZDRFQm9MUW1xTXF3YTVZeGhBU2d4YTVXT0lyejNhYnBVZUpUNGlwWUNNWFVLdmZCWktQYjM3dV9IcnF3Q1pmMGRmQ2xwS3B5WU9uRVJHQjFWdXprdFhaWk4wMExSWS1EbFRiNzJCcW5rNHlxVnVuY3lLb0tPajhWSU15ZWVfaUpWdGphY3ptSGFfV2UxTEpYWTI5dzVLM0NmT0RCeXJ0MUV0YmJBYWl3S1dDT0lybDlqQ1JaQjN6UzlUWWRsYzN2RHdiRkVhZnhQemhCT1FjakhUZGY0OHFvMVR3RXVFNlUtUDVvUGVuMm1UV3BER3VfQU55MjV1NEhfSzBiNkk0RG56Tk54UVN4ckpaN0VlS2VNY1FKb1A1NTNwakQ4T2lnMGVuTFhzUTV6TU5haDRlUjZ6dkdPbW8zU19yd2lQdDJjZHRpQW16dnZ5b1RwTXF2b2pvUWhZLVdaMjI?oc=5"
         },
@@ -1059,7 +1064,7 @@
           "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPcFB2d3d0ZkdFQmdtbGxycDFjRzRHd3VveGtkQmdIazVGSUV2YjFDMGdwX05yOWJxTGpWQjE3cTVBREU5amRzOWNfQlJGSnZoMDVxaElLZ0JUaUFVWUg4VG5tb29GZ3lKX003NU0tcjQzakdtSnRPYzZPa21PRFRQV0FaUEdTa2UtV0NSLUhFTjMxQkhTN0NkaElsaXN1Tk5NNmx4YlZySG5Vb2ptZUFPNTdycU9SY00tVGc1c255VXlDSHQ4d2NRMUJPZ0ZCYnpjQlh1d1d1bG1veXVhaEFPazlyU05LSGY3djFycVkxeWpRdW9Eam1QSENDLUo1UjFfWDNJWTR3RmFpcFBjMnFQZkJVZWNNZGJRa2NYeWdTTWlPbHJoN25ZdVFPbDlWTzVULWhOZzZueDNnbGNnWFAzUU9fajhqeFVObWo3aEpTYnA3MHhoQTE4TnFQRHgtOW82bTAySFMyOXlacV9yNlVDaWR4N2ozZjhjV05ZNDRlLTk2N3ExMHFqLVhUQlR1UHM?oc=5"
         }
       ],
-      "report_count": 7
+      "report_count": 8
     },
     {
       "key": "hk|a374a7a0cc2d|大埔區",
