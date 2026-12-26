@@ -1,6 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-26）
 
-過去24小時共 2 個事件；高關注 0 個。
+過去24小時共 1 個事件；高關注 0 個。
 
 ## 【低】超級聖嬰｜厄爾尼諾暖冬恐令明年蚊患加劇 蚊卵無水撐8個月 家居3處易中招
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -8,10 +8,3 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[香港經濟日報HKET](https://news.google.com/rss/articles/CBMi-ANBVV95cUxQcTZlT2JaaEFUdmtlSXBwWlBrU2J5eUtKaF9meTdEMm4tQTRwcjMtSGZxWkpxUU9iNWdSWU5MMjR3SlpNMG93ZktJNko0TnNqd0dLRW1zaXc4a3UwQ0NWLUh2TVRYM1R1OC1xVklfSXN0ckdBS1dHb0JKOGVIOHRERFQ0eXNJTGVKc2s3Y3pGY2RfVmZBcm9menlzSEdXWnl4Nks5UVBPZl9kSkNUWkhEVVgwVlZVNVJRWTRfTHQ4cVpicVZ1T2lJWGtCSC01VGVqOTZXVzJUUWU4aTZpbE5pVzlXaG9iTVdDNWw5S0JEazJJMUR2R3FFV3l1a0d0amdRWVJOSnloaFdmWFhqZUk5WUVaTzB5X01kZFUzYV9RcVNKbkhxTnBUeTNDNURFbVBWMTZncm1rejdQaXdUYm5EY3JCWUZnWHBQakkzYkdsN2NSOWpxQ004dGc0YURFdFh2Sy1vT29VTEt2TDFkMC1wdUpwRHJrYnpSSlJSbjhvYlNrLWVfQzZsWmlTYmZROEhndFNzRTA4aTcxSV9idkRuQmYwdlRNRlBpS0ZwN3ZISXI5V09sd2hIQmJDamlDbGVHLVd5WU9BVkVfSy1xMC16S0hxbE16TUlhWlhHdnJVaVhfclFlNmVqU3E0R182dzhLUUJ2VkhaSjk?oc=5)
-
-## 【低】【直擊食環滅鼠】夥科企精準治理 早期預警防鼠患 食環署：全港逾二千點抽樣製「無鼠百分比」 由「番薯測試」升級至大數據滅鼠
-- 類別：鼠患、政府政策及執法；地區：未註明
-- 摘要：【直擊食環滅鼠】夥科企精準治理 早期預警防鼠患 食環署：全港逾二千點抽樣製「無鼠百分比」 由「番薯測試」升級至大數據滅鼠
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[香港文匯報](https://news.google.com/rss/articles/CBMid0FVX3lxTE5nbWxRcWFhWWF0b3F1SllIQ2l0a3JXcy0yZHlreE92a3J1d1NhaDloWjQ5a2lPc3c3b0k1ZDJlMDNoYUFNUkVhOS0yRlpHYU9TUjZjRm1qN3c1ckZVRkwtdko1M0JYc2tUalhUT082Q3BZUS04Z3RF?oc=5)

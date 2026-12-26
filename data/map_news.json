@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T19:49:38.221289+00:00",
+  "generated": "2026-12-25T23:58:34.667163+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -72,12 +72,12 @@
   ],
   "count": 43,
   "hk_stats": {
-    "rat_items": 74,
-    "located_title": 38,
-    "located_body": 1,
-    "body_tried": 1,
-    "body_ok": 1,
-    "unlocated": 31,
+    "rat_items": 73,
+    "located_title": 37,
+    "located_body": 0,
+    "body_tried": 0,
+    "body_ok": 0,
+    "unlocated": 32,
     "non_hk": 4
   },
   "body_checked": [
@@ -1064,7 +1064,7 @@
           "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPcFB2d3d0ZkdFQmdtbGxycDFjRzRHd3VveGtkQmdIazVGSUV2YjFDMGdwX05yOWJxTGpWQjE3cTVBREU5amRzOWNfQlJGSnZoMDVxaElLZ0JUaUFVWUg4VG5tb29GZ3lKX003NU0tcjQzakdtSnRPYzZPa21PRFRQV0FaUEdTa2UtV0NSLUhFTjMxQkhTN0NkaElsaXN1Tk5NNmx4YlZySG5Vb2ptZUFPNTdycU9SY00tVGc1c255VXlDSHQ4d2NRMUJPZ0ZCYnpjQlh1d1d1bG1veXVhaEFPazlyU05LSGY3djFycVkxeWpRdW9Eam1QSENDLUo1UjFfWDNJWTR3RmFpcFBjMnFQZkJVZWNNZGJRa2NYeWdTTWlPbHJoN25ZdVFPbDlWTzVULWhOZzZueDNnbGNnWFAzUU9fajhqeFVObWo3aEpTYnA3MHhoQTE4TnFQRHgtOW82bTAySFMyOXlacV9yNlVDaWR4N2ozZjhjV05ZNDRlLTk2N3ExMHFqLVhUQlR1UHM?oc=5"
         }
       ],
-      "report_count": 8
+      "report_count": 10
     },
     {
       "key": "hk|a374a7a0cc2d|大埔區",
