@@ -38,7 +38,12 @@ def _rule_based(event):
     if len(base) > 110:
         base = base[:108] + "…"
     n = len(event["sources"])
-    return {"summary": base + (f"（共 {n} 個來源報道）" if n > 1 else ""),
+    if base.strip() == event["title"].strip():
+        # 摘要不得重複標題
+        summary = f"共 {n} 個來源報道" if n > 1 else ""
+    else:
+        summary = base + (f"（共 {n} 個來源報道）" if n > 1 else "")
+    return {"summary": summary,
             "management_note": "資料不足，請參閱原文"}
 
 

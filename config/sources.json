@@ -214,6 +214,14 @@
       "tier": "media",
       "query": "site:mytvsuper.com (老鼠 OR 鼠患 OR 米奇 OR 曱甴 OR 蟑螂 OR 登革熱) when:30d",
       "enabled": true
+    },
+    {
+      "id": "gn_site_bpplatform",
+      "name": "BP大平台（site 搜尋）",
+      "type": "google_news",
+      "tier": "media",
+      "query": "site:bpplatform.bastillepost.com (\"鼠患\" OR \"滅鼠\" OR \"老鼠\" OR \"鼠蹤\" OR \"曱甴\" OR \"蟑螂\" OR \"木蝨\" OR \"白蟻\" OR \"滅蟲\" OR \"登革熱\")",
+      "enabled": true
     }
   ]
 }

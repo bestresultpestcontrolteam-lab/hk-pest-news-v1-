@@ -14,7 +14,21 @@ def tech_hits(text, rules):
     return _hits(text, rules.get("pest_tech_keywords", []))
 
 
+# 比喻盜竊／卡通人物：短語內的「老鼠」不是真鼠證據，不得繞過排除
+METAPHOR_EXCLUDE = ["機艙老鼠", "飛機老鼠", "航班老鼠", "米奇老鼠"]
+DISNEY_ACTIVITY = ["米奇", "七欖", "聯手", "合作", "巡遊", "表演", "活動", "登場", "踩入"]
+# 本港公共交通模式（過濾靠鼠患字眼觸發，分類／優先級共用此清單）
+TRANSPORT = ["港鐵", "輕鐵", "車廂", "巴士", "九巴", "城巴", "龍運", "小巴", "專線小巴",
+             "電車", "叮叮", "渡輪", "街渡", "纜車", "的士", "港鐵站", "輕鐵站", "巴士站",
+             "車站", "月台", "碼頭", "MTR", "Light Rail", "tram", "ferry", "minibus"]
+
+
 def _excluded(text, rules):
+    if _hits(text, METAPHOR_EXCLUDE):
+        return True
+    # 迪士尼人物／合作活動報道排除；樂園內真鼠報道（無人物活動字眼）不誤殺
+    if "迪士尼" in text and _hits(text, DISNEY_ACTIVITY):
+        return True
     hits = _hits(text, rules["exclude_keywords"])
     # 「米奇」作老鼠俗稱時（標題同時有老鼠／鼠患／鼠蹤）不排除
     if hits == ["米奇"] and _hits(text, ["老鼠", "鼠患", "鼠蹤"]):
@@ -57,7 +71,7 @@ def classify(item, rules):
     if "立法會" in item["title"] and _hits(item["title"], ["鼠"]):
         high = []
     # 公共交通工具現鼠蹤列高優先
-    if _hits(item["title"], ["港鐵","車廂","巴士","小巴","電車","渡輪"]) and _hits(item["title"], ["老鼠","鼠蹤","鼠患","鼠屍"]):
+    if _hits(item["title"], TRANSPORT) and _hits(item["title"], ["老鼠","鼠蹤","鼠患","鼠屍","死鼠","活鼠","鼠群","群鼠","現鼠"]):
         high = high or ["公共交通工具現鼠蹤"]
     # 純海外登革熱不列高優先（香港／外地傳入個案維持）
     if "登革熱" in text and not _hits(text, ["香港","本港","本地","外地傳入","傳入","輸入","衞生署","衞生防護中心","食環署"]):

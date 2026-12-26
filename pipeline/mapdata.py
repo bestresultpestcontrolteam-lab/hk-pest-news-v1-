@@ -12,12 +12,19 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 
-RAT_WORDS = ["老鼠", "鼠蹤", "鼠患", "鼠屍", "死鼠", "活鼠", "大鼠", "小鼠", "鼠群", "群鼠", "滅鼠", "捕鼠", "鼠板", "鼠洞", "碩鼠", "巨鼠", "現鼠", "鼠隨", "鼠跡"]
+RAT_WORDS = ["老鼠", "鼠蹤", "鼠患", "鼠屍", "死鼠", "活鼠", "大鼠", "小鼠", "鼠群", "群鼠", "滅鼠", "防鼠", "捕鼠", "鼠板", "鼠洞", "碩鼠", "巨鼠", "現鼠", "鼠隨", "鼠跡"]
 GOV_WORDS = ["食環署","食環", "食署", "食物環境衞生署", "食物環境衛生署", "衞生署", "衛生署", "民政事務處", "民政處", "政府部門", "跨部門", "環境及生態局", "漁護署"]
-INSPECT_WORDS = ["巡查", "巡視", "巡邏", "排查", "滅鼠行動", "滅鼠工作", "防治鼠患", "鼠患巡查", "聯合行動", "執法行動", "雷霆行動", "天羅行動", "防治措施", "消除蟲鼠通知","檢控","追擊","巡","整治"]
-EXCLUDE = ["米老鼠", "老鼠仔搵窿捐", "倉鼠", "松鼠", "滑鼠", "機艙老鼠", "老鼠藥尋短", "食老鼠藥"]
-# Lau 指示不上地圖：立法會質詢鼠患、鼠患黑點地圖報道、發現老鼠藥
-MAP_EXCLUDE_PATTERNS = [r"立法會.*鼠", r"鼠患黑點地圖", r"黑點地圖.*鼠", r"老鼠藥", r"鼠藥", r"黑點定義", r"科學滅鼠", r"片區防治"]
+INSPECT_WORDS = ["巡查", "巡視", "視察", "巡邏", "排查", "滅鼠行動", "滅鼠工作", "滅鼠安排", "防治鼠患", "鼠患巡查", "聯合行動", "執法行動", "雷霆行動", "天羅行動", "防治措施", "消除蟲鼠通知","檢控","追擊","巡","整治","防鼠視察","聯合視察","布籠滅鼠","滅鼠"]
+EXCLUDE = ["米老鼠", "老鼠仔搵窿捐", "倉鼠", "松鼠", "滑鼠", "老鼠藥尋短", "食老鼠藥"]
+# 比喻盜竊／卡通人物活動：短語內的「老鼠」不得繞過排除（新聞及地圖一致）
+HARD_EXCLUDE = ["機艙老鼠", "飛機老鼠", "航班老鼠", "米奇老鼠"]
+DISNEY_ACTIVITY = ["米奇", "七欖", "聯手", "合作", "巡遊", "表演", "活動", "登場", "踩入"]
+# Lau 指示不上地圖：立法會質詢鼠患、鼠患黑點地圖報道、發現老鼠藥；
+# 一般策略／政策訪問無具體見鼠或排查地點不上圖
+MAP_EXCLUDE_PATTERNS = [r"立法會.*鼠", r"鼠患黑點地圖", r"黑點地圖.*鼠", r"老鼠藥", r"鼠藥", r"黑點定義",
+                        r"科學滅鼠", r"片區防治", r"策略性滅鼠", r"滅鼠策略",
+                        r"策略.{0,12}(滅鼠|鼠患黑點)", r"(滅鼠|鼠患).{0,8}策略",
+                        r"鼠患黑點.{0,12}(目標|減[六七八九十\d])", r"目標.{0,12}鼠患黑點"]
 
 def map_excluded(title):
     return any(re.search(pat, title or "") for pat in MAP_EXCLUDE_PATTERNS)
@@ -37,6 +44,10 @@ def classify_type(item):
     """回傳 'inspection'（政府巡查）、'sighting'（發現老鼠/鼠蹤）或 None。"""
     text = item_text(item)
     if map_excluded(item.get("title", "")):
+        return None
+    if any(x in text for x in HARD_EXCLUDE):
+        return None
+    if "迪士尼" in text and any(w in text for w in DISNEY_ACTIVITY):
         return None
     if any(x in text for x in EXCLUDE) and not any(w in text for w in ["鼠患", "滅鼠", "鼠蹤"]):
         return None
@@ -103,19 +114,24 @@ def merge_duplicates(entries, window_days=7, threshold=0.25):
             if same_place and gap <= window_days and (gap <= 2 or D.similarity(e["title"], o["title"]) >= threshold):
                 target = o
                 break
-            if not same_place and e.get("scope")=="hk" and gap <= 2 and D.similarity(e["title"], o["title"]) >= threshold:
+            # 跨地點只在標題高度相似／同一場景時合併，避免不同地點視察報道誤併
+            # （如錦鞍苑視察曾因相似度0.27被併入大圍標記）
+            if not same_place and e.get("scope")=="hk" and gap <= 3 and (
+                    D.similarity(e["title"], o["title"]) >= 0.55
+                    or D._scene_same_event(e["title"], o["title"])
+                    or D._swarm_same_event(e["title"], o["title"])):
                 target = o
                 break
         if target is None:
             e = dict(e)
-            e["report_count"] = 1
+            e["report_count"] = len(e.get("sources", [])) or 1
             out.append(e)
         else:
-            target["report_count"] = len(target.get("sources", [])) or target.get("report_count", 1) + 1
             if e["type"] == "inspection":
                 target["type"] = "inspection"
             seen = {(x["media"], x["url"]) for x in target["sources"]}
             target["sources"] += [x for x in e["sources"] if (x["media"], x["url"]) not in seen]
+            target["report_count"] = len(target["sources"])
     return out
 
 def prune(entries, now, retention_days=365):
@@ -214,8 +230,12 @@ def to_hk_entries(items, locations, non_hk, body_checked=None, max_body=40, log=
             continue
         stats["rat_items"] += 1
         text = item_text(item)
-        found = match_location(text, locations)
+        # 標題地點優先：摘要／來源標題／正文的較長關鍵詞不得覆蓋標題具體地點
+        found = match_location(item.get("title", ""), locations)
         via = "title"
+        if not found:
+            found = match_location(text, locations)
+            via = "summary"
         if not found and item.get("districts"):
             found = match_location(" ".join(item["districts"]), locations)
             via = "district"
@@ -319,17 +339,58 @@ def update_map_data(published_items, now=None, search=True):
     now = now or datetime.now(timezone.utc)
     cfg = load_json(ROOT / "config/malls.json", {"malls": [], "radius_m": 300, "retention_days": 365})
     prev = load_json(DATA / "map_news.json", {})
-    existing = [e for e in prev.get("items", []) if not map_excluded(e.get("title", ""))]
+    locations0, _ = load_locations()
+    existing = []
+    for e in prev.get("items", []):
+        title = e.get("title", "")
+        # 清理既有錯誤標記：比喻盜竊、迪士尼人物活動、一般策略／政策訪問
+        if map_excluded(title) or any(x in title for x in HARD_EXCLUDE):
+            continue
+        if "迪士尼" in title and any(w in title for w in DISNEY_ACTIVITY):
+            continue
+        existing.append(e)
     for e in existing:
         e.setdefault("scope", "mall"); e.setdefault("location_name", e.get("mall_name"))
+        if (e.get("summary") or "").strip() == (e.get("title") or "").strip():
+            e["summary"] = ""
         if re.search(r"巡.*檢控|提\d*宗檢控", e.get("title", "")):
             e["type"] = "inspection"
+        # 既有標記按現行規則重算類型（紅色目擊／藍色政府排查）
+        typ = classify_type(e)
+        if typ:
+            e["type"] = typ
+        # 既有全港標記按標題地點覆核定位（標題具體地點優先於舊正文定位）
+        if e.get("scope") == "hk":
+            found = match_location(e.get("title", ""), locations0)
+            if found and not found[0]["name"].endswith("區") and found[0]["name"] != e.get("location_name"):
+                loc, kw = found
+                e.update({"mall_name": loc["name"], "location_name": loc["name"],
+                          "lat": loc["lat"], "lng": loc["lng"],
+                          "matched_keyword": kw, "located_via": "title",
+                          "key": f"hk|{e.get('id')}|{loc['name']}"})
     by_key = {e["key"]: e for e in existing if e.get("key")}
-    for e in to_map_entries(published_items, cfg["malls"]):
+    mall_entries = to_map_entries(published_items, cfg["malls"])
+    for e in mall_entries:
         by_key[e["key"]] = e
     locations, non_hk = load_locations()
     body_checked = set(prev.get("body_checked", []))
     hk_entries, hk_stats = to_hk_entries(published_items, locations, non_hk, body_checked)
+    # 來源對賬：既有標記如誤載其他事件（不同地點）的來源，移除之，
+    # 令每個來源只留在其自身事件地點的標記
+    fresh_by_url = {}
+    for e in mall_entries + hk_entries:
+        for s in e.get("sources", []):
+            fresh_by_url[s["url"]] = e
+    for e in list(by_key.values()):
+        kept = []
+        for s in e.get("sources", []):
+            fresh = fresh_by_url.get(s["url"])
+            if fresh and fresh.get("id") != e.get("id") \
+                    and fresh.get("location_name") != e.get("location_name"):
+                continue
+            kept.append(s)
+        if kept:
+            e["sources"] = kept
     mall_item_ids = {e.get("id") for e in by_key.values() if e.get("scope") == "mall"}
     for e in hk_entries:
         if e.get("id") not in mall_item_ids:  # 已有商場標記嘅新聞唔重複標全港
@@ -338,6 +399,10 @@ def update_map_data(published_items, now=None, search=True):
         for e in search_mall_news(cfg["malls"]):
             by_key.setdefault(e["key"], e)
     items = merge_duplicates(prune(list(by_key.values()), now, cfg.get("retention_days", 365)))
+    for e in items:
+        if (e.get("summary") or "").strip() == (e.get("title") or "").strip():
+            e["summary"] = ""
+        e["report_count"] = len(e.get("sources", [])) or e.get("report_count", 1)
     items.sort(key=lambda e: e["date"], reverse=True)
     payload = {"generated": now.isoformat(), "radius_m": cfg.get("radius_m", 300),
                "retention_days": cfg.get("retention_days", 365),

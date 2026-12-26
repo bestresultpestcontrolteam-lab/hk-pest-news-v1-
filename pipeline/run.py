@@ -114,6 +114,12 @@ def main():
     # 4b. 每次重新分類全部事件（規則改咗會即時套用到舊新聞）；非蟲害新聞剔除
     removed = 0
     for e in events:
+        # 既有摘要如只是重複標題（連來源數尾註），改為只列來源數或留空
+        s = (e.get("summary") or "").strip()
+        core = s.split("（共 ")[0].strip() if "（共 " in s else s
+        if core == (e.get("title") or "").strip():
+            n = len(e.get("sources", []))
+            e["summary"] = f"共 {n} 個來源報道" if n > 1 else ""
         C.classify(e, rules)
         if not e["categories"]:
             if e.get("status") != "excluded":

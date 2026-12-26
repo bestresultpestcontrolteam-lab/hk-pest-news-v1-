@@ -33,9 +33,23 @@ def _swarm_same_event(a, b):
     na, nb = norm(a), norm(b)
     return any(na[i:i+4] in nb for i in range(len(na)-3))
 
-SCENE_PATTERNS = [[r"屯馬[綫線]", r"車廂", r"鼠"], [r"土瓜灣", r"兩.*老鼠"], [r"文化中心", r"巡", r"鼠"]]
+SCENE_PATTERNS = [[r"屯馬[綫線]", r"車廂", r"鼠"], [r"土瓜灣", r"兩.*老鼠"], [r"文化中心", r"巡", r"鼠"],
+                  # 科大美心飯堂蟑螂湯法庭案：同一場所＋同一食品＋同一蟲害＋判罰結果
+                  [r"科大|香港科技大學", r"美心", r"湯", r"蟑螂|曱甴", r"罰|認罪|票控"]]
 def _scene_same_event(a, b):
     return any(all(re.search(pat, a) and re.search(pat, b) for pat in pats) for pats in SCENE_PATTERNS)
+
+
+def _preferred_title(a, b):
+    """合併報道數字衝突時，取有法庭記錄支持的版本（罰款3,000元另加化驗費，
+    不是「判罰5千元」把罰款與化驗費混為一談的標題）。"""
+    wrong = re.compile(r"5\s*千|5,?000")
+    right = re.compile(r"3\s*千|3,?000")
+    if wrong.search(a or "") and right.search(b or "") and not wrong.search(b or ""):
+        return b
+    if wrong.search(b or "") and right.search(a or "") and not wrong.search(a or ""):
+        return a
+    return a
 
 def merge(new_items, existing_events, threshold=0.45, window_hours=72):
     # 先合併既有事件中同一鼠群事件的拆分報道
@@ -52,6 +66,12 @@ def merge(new_items, existing_events, threshold=0.45, window_hours=72):
             _ord = {"高": 0, "中": 1, "低": 2}
             if _ord.get(e.get("priority"), 3) < _ord.get(target.get("priority"), 3):
                 target["title"] = e["title"]; target["priority"] = e["priority"]
+            preferred = _preferred_title(target["title"], e["title"])
+            if preferred != target["title"]:
+                target["title"] = preferred
+                target["description"] = ""
+            if e.get("first_seen") and e["first_seen"] < target.get("first_seen", "9999"):
+                target["first_seen"] = e["first_seen"]
             target["needs_resummary"] = True
         else:
             collapsed.append(e)
@@ -74,6 +94,10 @@ def merge(new_items, existing_events, threshold=0.45, window_hours=72):
             if not any(s["media"] == it["media"] and s["title"] == it["title"] for s in best["sources"]):
                 best["sources"].append(src)
                 merged += 1
+            preferred = _preferred_title(best["title"], it["title"])
+            if preferred != best["title"]:
+                best["title"] = preferred
+                best["description"] = it.get("description", "")
             if it["tier"] == "official":
                 best["tier"] = "official"
             best["needs_resummary"] = True

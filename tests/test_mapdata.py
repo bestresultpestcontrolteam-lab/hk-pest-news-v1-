@@ -73,3 +73,24 @@ def test_hk_body_location(monkeypatch=None):
     finally:
         mapdata.fetch_body_text = orig
     assert len(e) == 1 and e[0]["location_name"] == "旺角" and e[0]["located_via"] == "body"
+
+
+def test_metaphor_and_strategy_off_map_real_rat_on_map():
+    assert mapdata.classify_type(item("港人飛越南直擊飛機老鼠盜竊")) is None
+    assert mapdata.classify_type(item("米奇老鼠踩入七欖 香港迪士尼與欖球總會首度聯手")) is None
+    assert mapdata.classify_type(item("謝展寰：採取策略性滅鼠措施目標年底前鼠患黑點減六成")) is None
+    assert mapdata.classify_type(item("東涌冰室米奇陪食飯 老鼠直闖座位旁")) == "sighting"
+
+
+def test_title_location_beats_body_and_victoria_park():
+    locations, non_hk = mapdata.load_locations()
+    e, _ = mapdata.to_hk_entries(
+        [item("康文署維園展開綜合防治鼠患 邀食環署聯合視察")], locations, non_hk)
+    assert len(e) == 1 and e[0]["location_name"] == "維多利亞公園" and e[0]["type"] == "inspection"
+
+
+def test_kam_on_court_inspection_marker():
+    locations, non_hk = mapdata.load_locations()
+    e, _ = mapdata.to_hk_entries(
+        [item("李貞儀聯同食環署視察錦鞍苑鼠患 提三項改善建議")], locations, non_hk)
+    assert len(e) == 1 and e[0]["location_name"] == "錦鞍苑" and e[0]["type"] == "inspection"
