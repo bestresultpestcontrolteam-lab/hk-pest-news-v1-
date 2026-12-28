@@ -36,13 +36,32 @@ def _swarm_same_event(a, b):
 SCENE_PATTERNS = [[r"屯馬[綫線]", r"車廂", r"鼠"], [r"土瓜灣", r"兩.*老鼠"], [r"文化中心", r"巡", r"鼠"],
                   # 科大美心飯堂蟑螂湯法庭案：同一場所＋同一食品＋同一蟲害＋判罰結果
                   [r"科大|香港科技大學", r"美心", r"湯", r"蟑螂|曱甴", r"罰|認罪|票控"]]
+def _market_stall_same_event(a, b):
+    """街市菜檔群鼠片段：首報未透露地點（收檔菜檔變「老鼠食堂」），
+    翌日報章跟進具名地點（街市外菜檔群鼠）。兩種標題形式配對才算同一場景，
+    避免不同街市的菜檔鼠患報道誤併。"""
+    initial = r"街市.*收檔.*老鼠食堂|老鼠食堂.*街市"
+    follow = r"街市.*菜檔.*(群鼠|老鼠)|(群鼠|老鼠).*菜檔"
+    return bool((re.search(initial, a or "") and re.search(follow, b or ""))
+                or (re.search(initial, b or "") and re.search(follow, a or "")))
+
+
 def _scene_same_event(a, b):
+    if _market_stall_same_event(a, b):
+        return True
     return any(all(re.search(pat, a) and re.search(pat, b) for pat in pats) for pats in SCENE_PATTERNS)
 
 
 def _preferred_title(a, b):
     """合併報道數字衝突時，取有法庭記錄支持的版本（罰款3,000元另加化驗費，
     不是「判罰5千元」把罰款與化驗費混為一談的標題）。"""
+    # 街市菜檔群鼠：取具名地點的跟進報道標題，不取未透露地點的首報標題
+    if _market_stall_same_event(a, b):
+        follow = r"街市.*菜檔.*(群鼠|老鼠)|(群鼠|老鼠).*菜檔"
+        if re.search(follow, b or "") and not re.search(follow, a or ""):
+            return b
+        if re.search(follow, a or "") and not re.search(follow, b or ""):
+            return a
     wrong = re.compile(r"5\s*千|5,?000")
     right = re.compile(r"3\s*千|3,?000")
     if wrong.search(a or "") and right.search(b or "") and not wrong.search(b or ""):

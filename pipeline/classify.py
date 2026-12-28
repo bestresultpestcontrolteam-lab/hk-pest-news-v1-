@@ -1,4 +1,5 @@
 """相關度過濾及分類：標題或描述必須出現蟲害／滅蟲字眼，否則一律剔除。"""
+import re
 
 
 def _hits(text, words):
@@ -21,6 +22,25 @@ DISNEY_ACTIVITY = ["米奇", "七欖", "聯手", "合作", "巡遊", "表演", "
 TRANSPORT = ["港鐵", "輕鐵", "車廂", "巴士", "九巴", "城巴", "龍運", "小巴", "專線小巴",
              "電車", "叮叮", "渡輪", "街渡", "纜車", "的士", "港鐵站", "輕鐵站", "巴士站",
              "車站", "月台", "碼頭", "MTR", "Light Rail", "tram", "ferry", "minibus"]
+
+
+# 評論／社論報道類型：以欄目形式識別（非單一標題字串）。
+# 評論並非具體鼠蹤／排查事件，不列高優先、不上地圖（正文地名不作定位）。
+COMMENTARY_PATTERNS = [
+    r"[｜|]\s*(評論|社論|時評)\s*([｜|]|$)",
+    r"^\s*(正論|社論|評論|時評|筆下風雲|功夫茶|龍門陣|產評|世界視線|神州縱橫)\s*[：:｜|]",
+    r"(東方日報正論|正論專欄|社論專欄)",
+]
+
+
+def is_commentary(item):
+    """item 可為標題字串或事件 dict；合併事件同時檢查來源標題，
+    因主標題可能採用無欄目標記的報章版本。"""
+    if isinstance(item, dict):
+        titles = [item.get("title", "")] + [s.get("title", "") for s in item.get("sources", [])]
+    else:
+        titles = [item or ""]
+    return any(re.search(pat, t or "") for t in titles for pat in COMMENTARY_PATTERNS)
 
 
 def _excluded(text, rules):
@@ -78,6 +98,9 @@ def classify(item, rules):
         high = [w for w in high if w not in ("登革熱","本地個案","基孔肯雅熱")]
     # 演習、會議、指數回落不列高優先
     if _hits(item["title"], ["演習","聯席會議"]) or ("指數" in item["title"] and _hits(item["title"], ["回落","下降"])):
+        high = []
+    # 評論／社論不列高優先（場所字眼＋鼠患字眼同現亦不例外）
+    if is_commentary(item):
         high = []
     med = _hits(text, rules["medium_priority_keywords"])
     if high:

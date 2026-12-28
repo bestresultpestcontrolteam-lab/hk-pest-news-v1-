@@ -65,6 +65,47 @@ def test_light_rail_high_priority():
     assert it["priority"] == "高"
 
 
+def test_commentary_not_high_priority_real_market_rat_still_high():
+    it = classify.classify(
+        {"title": "正論：忽然積極清街市卻對鼠患不作為｜評論｜港澳｜on.cc東網",
+         "description": ""}, RULES)
+    assert it["priority"] != "高"
+    # 主標題用報章版本、來源標題有欄目標記，仍識別為評論
+    it = classify.classify(
+        {"title": "忽然積極清街市 卻對鼠患不作為", "description": "",
+         "sources": [{"title": "正論：忽然積極清街市卻對鼠患不作為｜評論｜港澳｜on.cc東網"}]},
+        RULES)
+    assert it["priority"] != "高"
+    # 真正街市鼠蹤報道維持高優先
+    it = classify.classify(
+        {"title": "東張西望報料｜天瑞街市老鼠大搖大擺現身 寒流下米奇照出巡惹衞生關注 - 東張+",
+         "description": ""}, RULES)
+    assert it["priority"] == "高"
+
+
+def test_market_stall_swarm_scene_dedupe():
+    a = {"id": "a", "title": "鼠蹤處處 街市收檔變老鼠食堂",
+         "first_seen": "2026-12-26T20:00:48+00:00", "tier": "media", "priority": "高",
+         "sources": [{"title": "鼠蹤處處 街市收檔變老鼠食堂",
+                      "url": "https://example.com/a", "media": "on.cc東網",
+                      "published": "2026-12-26T20:00:48+00:00", "tier": "media"}]}
+    b = {"id": "b", "title": "屯門街市外爬菜檔 群鼠恐播大鼠戊肝",
+         "first_seen": "2026-12-27T19:51:50+00:00", "tier": "media", "priority": "高",
+         "sources": [{"title": "屯門街市外爬菜檔 群鼠恐播大鼠戊肝",
+                      "url": "https://example.com/b", "media": "東方日報",
+                      "published": "2026-12-27T19:51:50+00:00", "tier": "media"}]}
+    events, _, _ = dedupe.merge([], [b, a])
+    assert len(events) == 1
+    assert events[0]["title"] == b["title"]
+    assert len(events[0]["sources"]) == 2
+    # 不同街市的真鼠報道不誤併
+    c = dict(a, id="c", title="天瑞街市老鼠大搖大擺現身",
+             sources=[dict(a["sources"][0], title="天瑞街市老鼠大搖大擺現身",
+                           url="https://example.com/c")])
+    events, _, _ = dedupe.merge([], [dict(b, sources=list(b["sources"])), c])
+    assert len(events) == 2
+
+
 def test_hkust_maxim_scene_dedupe_prefers_correct_fine():
     a = {"id": "a", "title": "美心科大飯堂湯內含蟑螂 判罰5千元及須繳交化驗費",
          "first_seen": "2026-12-22T10:10:22+00:00", "tier": "media", "priority": "低",

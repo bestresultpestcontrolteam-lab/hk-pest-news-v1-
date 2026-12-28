@@ -82,6 +82,13 @@ def test_metaphor_and_strategy_off_map_real_rat_on_map():
     assert mapdata.classify_type(item("東涌冰室米奇陪食飯 老鼠直闖座位旁")) == "sighting"
 
 
+def test_commentary_off_map_real_market_rat_on_map():
+    assert mapdata.classify_type(
+        item("正論：忽然積極清街市卻對鼠患不作為｜評論｜港澳｜on.cc東網")) is None
+    assert mapdata.classify_type(
+        item("東張西望報料｜天瑞街市老鼠大搖大擺現身 寒流下米奇照出巡惹衞生關注 - 東張+")) == "sighting"
+
+
 def test_title_location_beats_body_and_victoria_park():
     locations, non_hk = mapdata.load_locations()
     e, _ = mapdata.to_hk_entries(

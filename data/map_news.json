@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T06:26:15.136809+00:00",
+  "generated": "2026-12-28T09:28:02.005457+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -70,14 +70,14 @@
       "lng": 114.25161
     }
   ],
-  "count": 55,
+  "count": 54,
   "hk_stats": {
-    "rat_items": 73,
+    "rat_items": 70,
     "located_title": 43,
-    "located_body": 1,
-    "body_tried": 1,
-    "body_ok": 1,
-    "unlocated": 26,
+    "located_body": 0,
+    "body_tried": 0,
+    "body_ok": 0,
+    "unlocated": 24,
     "non_hk": 3
   },
   "body_checked": [
@@ -187,31 +187,6 @@
       "report_count": 1
     },
     {
-      "key": "hk|d685aac7542c|屯門",
-      "id": "d685aac7542c",
-      "type": "sighting",
-      "scope": "hk",
-      "mall_id": null,
-      "mall_name": "屯門",
-      "location_name": "屯門",
-      "lat": 22.391,
-      "lng": 113.977,
-      "matched_keyword": "屯門",
-      "located_via": "title",
-      "title": "屯門街市外爬菜檔 群鼠恐播大鼠戊肝",
-      "summary": "",
-      "date": "2026-12-27T19:51:50+00:00",
-      "media": "東方日報",
-      "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPTVBaSDI5dC1Jdk84MmNQRUNqMGM5dkVWbkJxd3lPYV9CSl83Z1pBSGJld1RfNEs5VENqZjBVckJ5UVNVUzFiUzdZVVJXVVk5OG5vT2xaTmdBbVF1TWo0NG84VTB4a0VHQ3pJYlI1ZGhNRFRHVzA0RlV5ejhQTEJaXzRjTkQzXzZUYm1SNmltcFZWNVA1YmdVOE1rQVB3dUlHTEplcFp1X3dZdlJkRVZhNXo1RmNqTUg2cHlNb180S3RrWGJfWUdfbkRWT0oxTG9SdUJkekJ0THRUZGlCNXNEbHRDYjdIbEZZYkdya3FneXpCM2ZxalpjT19kQnJ4c25ZOWJRVjdTUUREZm9xckhBelZUcHB4a0k2YmdwcVhvS0UwbW1ZVndWaDRHckNkUTVHZzR4VFpmalFxeWZhWTdBMzVETGVLdzFWOHNSTm1pbEtUTWV5Q2xHWFZTQWxVVUZXX2ttdllR?oc=5",
-      "sources": [
-        {
-          "media": "東方日報",
-          "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPTVBaSDI5dC1Jdk84MmNQRUNqMGM5dkVWbkJxd3lPYV9CSl83Z1pBSGJld1RfNEs5VENqZjBVckJ5UVNVUzFiUzdZVVJXVVk5OG5vT2xaTmdBbVF1TWo0NG84VTB4a0VHQ3pJYlI1ZGhNRFRHVzA0RlV5ejhQTEJaXzRjTkQzXzZUYm1SNmltcFZWNVA1YmdVOE1rQVB3dUlHTEplcFp1X3dZdlJkRVZhNXo1RmNqTUg2cHlNb180S3RrWGJfWUdfbkRWT0oxTG9SdUJkekJ0THRUZGlCNXNEbHRDYjdIbEZZYkdya3FneXpCM2ZxalpjT19kQnJ4c25ZOWJRVjdTUUREZm9xckhBelZUcHB4a0k2YmdwcVhvS0UwbW1ZVndWaDRHckNkUTVHZzR4VFpmalFxeWZhWTdBMzVETGVLdzFWOHNSTm1pbEtUTWV5Q2xHWFZTQWxVVUZXX2ttdllR?oc=5"
-        }
-      ],
-      "report_count": 1
-    },
-    {
       "key": "hk|11679b8b62dd|新蒲崗",
       "id": "11679b8b62dd",
       "type": "sighting",
@@ -237,30 +212,30 @@
       "report_count": 1
     },
     {
-      "key": "hk|0eb8c5ccc24a|佐敦",
-      "id": "0eb8c5ccc24a",
+      "key": "hk|d685aac7542c|屯門",
+      "id": "d685aac7542c",
       "type": "sighting",
       "scope": "hk",
       "mall_id": null,
-      "mall_name": "佐敦",
-      "location_name": "佐敦",
-      "lat": 22.305,
-      "lng": 114.172,
-      "matched_keyword": "佐敦",
-      "located_via": "body",
-      "title": "正論：忽然積極清街市卻對鼠患不作為｜評論｜港澳｜on.cc東網",
+      "mall_name": "屯門",
+      "location_name": "屯門",
+      "lat": 22.391,
+      "lng": 113.977,
+      "matched_keyword": "屯門",
+      "located_via": "title",
+      "title": "屯門街市外爬菜檔 群鼠恐播大鼠戊肝",
       "summary": "共 2 個來源報道",
-      "date": "2026-12-27T19:08:48+00:00",
-      "media": "on.cc東網",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS0pLdTMtRENSdmpPODJaczhlVnVPdVpPc05mNDYtRFlYZHpHZHJnTXZza1Q2V3dValN2dkk0QUdwdGxOM3llZWtOMXpLU2pQc3Z6SXdDNjZwWE1wZ1NOM3R5MExQUDZ3RHd2LURRS2NNclh1VUNGRE1qb09IYTZYSGZnWnBRRnVCNEJTcFVQdk5zd3c?oc=5",
+      "date": "2026-12-26T20:00:48+00:00",
+      "media": "東方日報",
+      "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPTVBaSDI5dC1Jdk84MmNQRUNqMGM5dkVWbkJxd3lPYV9CSl83Z1pBSGJld1RfNEs5VENqZjBVckJ5UVNVUzFiUzdZVVJXVVk5OG5vT2xaTmdBbVF1TWo0NG84VTB4a0VHQ3pJYlI1ZGhNRFRHVzA0RlV5ejhQTEJaXzRjTkQzXzZUYm1SNmltcFZWNVA1YmdVOE1rQVB3dUlHTEplcFp1X3dZdlJkRVZhNXo1RmNqTUg2cHlNb180S3RrWGJfWUdfbkRWT0oxTG9SdUJkekJ0THRUZGlCNXNEbHRDYjdIbEZZYkdya3FneXpCM2ZxalpjT19kQnJ4c25ZOWJRVjdTUUREZm9xckhBelZUcHB4a0k2YmdwcVhvS0UwbW1ZVndWaDRHckNkUTVHZzR4VFpmalFxeWZhWTdBMzVETGVLdzFWOHNSTm1pbEtUTWV5Q2xHWFZTQWxVVUZXX2ttdllR?oc=5",
       "sources": [
         {
-          "media": "on.cc東網",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS0pLdTMtRENSdmpPODJaczhlVnVPdVpPc05mNDYtRFlYZHpHZHJnTXZza1Q2V3dValN2dkk0QUdwdGxOM3llZWtOMXpLU2pQc3Z6SXdDNjZwWE1wZ1NOM3R5MExQUDZ3RHd2LURRS2NNclh1VUNGRE1qb09IYTZYSGZnWnBRRnVCNEJTcFVQdk5zd3c?oc=5"
+          "media": "東方日報",
+          "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPTVBaSDI5dC1Jdk84MmNQRUNqMGM5dkVWbkJxd3lPYV9CSl83Z1pBSGJld1RfNEs5VENqZjBVckJ5UVNVUzFiUzdZVVJXVVk5OG5vT2xaTmdBbVF1TWo0NG84VTB4a0VHQ3pJYlI1ZGhNRFRHVzA0RlV5ejhQTEJaXzRjTkQzXzZUYm1SNmltcFZWNVA1YmdVOE1rQVB3dUlHTEplcFp1X3dZdlJkRVZhNXo1RmNqTUg2cHlNb180S3RrWGJfWUdfbkRWT0oxTG9SdUJkekJ0THRUZGlCNXNEbHRDYjdIbEZZYkdya3FneXpCM2ZxalpjT19kQnJ4c25ZOWJRVjdTUUREZm9xckhBelZUcHB4a0k2YmdwcVhvS0UwbW1ZVndWaDRHckNkUTVHZzR4VFpmalFxeWZhWTdBMzVETGVLdzFWOHNSTm1pbEtUTWV5Q2xHWFZTQWxVVUZXX2ttdllR?oc=5"
         },
         {
-          "media": "東方日報",
-          "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPT2I1OV9OQjBHQllpSlJ2SmFlNTdqbmR5Y0poNEppMlZVYVF0dS1tVHZaUnVkc1JuYVhhNlZENVhIUDJzRTViOUtTUHl0MXFPdUt5dUZnaVJBX1V5REtRMmI1TUNRbWtTYzdOUW1EdTJtMXdHeEgzRWt0N0dzc2xiT0ZXWXM2UVM4ZFZCVjJsMFpreDJwaEVILXdGTENhSnV0VmctZEVXWnhWSW5MSlRRTURydTlJVHdHbjlHbFhpckFXMkFlQ1RmME9Bdlc3b0IyZ2g0alhUUzhEYi10azVpdGhqLTV4ODZVZFdZTFNmWWl3YTljalBmNFhXX0pPNkVBTmdVTFVzUVVHSThoTnVTS2cwS2tGY25wWEI5V000a1IwcGk1TG8tQjBXenRsSm9VbWhBTEZBSTh4UV9vMEUwSjNpdElNQlZmNkJDQk1R?oc=5"
+          "media": "on.cc東網",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV2N0ZU1YX3JrQm9lRXA4ZVk0bE1LRUFwWlZZd1FIaHNudmhiVDhIcUliQmpNSEItUE1lU3Y4aUhJLUtuYThLLWVSckJ3Z0d3NE9NNmhSc1B6VUthS0o5djB5STNoNkZDV0pUUWVrcUZQeHg4MGRiX2RHSFdlODk5M2NRcXdnOEMxdl93?oc=5"
         }
       ],
       "report_count": 2
@@ -1113,7 +1088,7 @@
     {
       "key": "hk|0165a10a6a49|黃大仙下邨",
       "id": "0165a10a6a49",
-      "type": "sighting",
+      "type": "inspection",
       "scope": "hk",
       "mall_id": null,
       "mall_name": "黃大仙下邨",
@@ -1151,9 +1126,13 @@
         {
           "media": "BP大平台",
           "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPVThLaG9BS0Z6RDFQV2JPZE9MRHBqSk9EUnU4cEFPenQyTHUxTmZCdXpDbFllUmo3OHlDdkI3dVBoNmVacURDRk1ibGVINUFqbzFWR0xDb0pHTU1HRllNSDdhZ21ic3R5akRub0I3d1hMOFFFQkFXRHdXYUY2N0NpV2JaV20tN2Q5UWNRMktKdHNtREo5NUVtXzBkOUlTNTctN3lrSDFxSlRfbjNBQWZzUjBPUDdENXU5cG1hS1FqblJCWWlPNngyUDdLSzRrY1Y4Ykk0WjQtMjFNNldwQU5fYm1TVW4tQXY5UWNNODFWSE1vZi1GSHBhOVh5bzE2b2xqQWFxYXZaSk8wVFVTWW9vLUI4OWRELTdjcE9WUElOajRuUQ?oc=5"
+        },
+        {
+          "media": "BP大平台",
+          "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNVFBNZ2pRa19vWWZndGRQSk9XcF9SSUhWLWtMeVVNaUFpdHVPTTZ0YmRTSWNabWNhSkR3Vm5wd3V3eDlncFJtRVkwVy1GWlhKbllEM2VMYmpIbW52NUEtRkplQzlPa0tDZl9RUTlzNi1wX1EwOXM4QngxZ2JLR3kxYnBRcThTT3pzOXY1dEd5dzNHOFY0dU9TT25vMlI1VUlvZERCYmJfU2xSUndYRlVuZk53UENyNjVEUnY0TzlnWVp2WS1UdHJqTGIxUjVQQ2pncWZPVzh2OEJVaUhENnVMNm9WUTlZNlYwNENfUlBTWmVaYjFPLUNHeGRreHVveWxmckNCX0hWZ2l3QTR2NnJHTXNPM2tLTzl4T0FiZ1p2X0oyNERNNWRReEozU0VNT1U?oc=5"
         }
       ],
-      "report_count": 6
+      "report_count": 7
     },
     {
       "key": "9b7da73eb170|tmtplaza-1",

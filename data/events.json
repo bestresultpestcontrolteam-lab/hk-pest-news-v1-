@@ -30,38 +30,6 @@
     "updated": "2026-12-28T06:26:15.136809+00:00"
   },
   {
-    "id": "d685aac7542c",
-    "title": "屯門街市外爬菜檔 群鼠恐播大鼠戊肝",
-    "description": "",
-    "first_seen": "2026-12-27T19:51:50+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "屯門街市外爬菜檔 群鼠恐播大鼠戊肝",
-        "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPTVBaSDI5dC1Jdk84MmNQRUNqMGM5dkVWbkJxd3lPYV9CSl83Z1pBSGJld1RfNEs5VENqZjBVckJ5UVNVUzFiUzdZVVJXVVk5OG5vT2xaTmdBbVF1TWo0NG84VTB4a0VHQ3pJYlI1ZGhNRFRHVzA0RlV5ejhQTEJaXzRjTkQzXzZUYm1SNmltcFZWNVA1YmdVOE1rQVB3dUlHTEplcFp1X3dZdlJkRVZhNXo1RmNqTUg2cHlNb180S3RrWGJfWUdfbkRWT0oxTG9SdUJkekJ0THRUZGlCNXNEbHRDYjdIbEZZYkdya3FneXpCM2ZxalpjT19kQnJ4c25ZOWJRVjdTUUREZm9xckhBelZUcHB4a0k2YmdwcVhvS0UwbW1ZVndWaDRHckNkUTVHZzR4VFpmalFxeWZhWTdBMzVETGVLdzFWOHNSTm1pbEtUTWV5Q2xHWFZTQWxVVUZXX2ttdllR?oc=5",
-        "media": "東方日報",
-        "published": "2026-12-27T19:51:50+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 5,
-    "topic": null,
-    "categories": [
-      "鼠患"
-    ],
-    "districts": [
-      "屯門"
-    ],
-    "priority": "高",
-    "priority_reason": "街市、群鼠",
-    "summary": "",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-12-27T23:50:48.866599+00:00"
-  },
-  {
     "id": "11679b8b62dd",
     "title": "百佳一田超市屢現鼠蹤 市民斥衞生問題嚴重",
     "description": "",
@@ -120,8 +88,8 @@
       "鼠患"
     ],
     "districts": [],
-    "priority": "高",
-    "priority_reason": "街市",
+    "priority": "低",
+    "priority_reason": "一般資訊",
     "summary": "共 2 個來源報道",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
@@ -129,12 +97,19 @@
     "updated": "2026-12-27T23:50:48.866599+00:00"
   },
   {
-    "id": "f04155bee08f",
-    "title": "鼠蹤處處 街市收檔變老鼠食堂",
+    "id": "d685aac7542c",
+    "title": "屯門街市外爬菜檔 群鼠恐播大鼠戊肝",
     "description": "",
     "first_seen": "2026-12-26T20:00:48+00:00",
     "tier": "media",
     "sources": [
+      {
+        "title": "屯門街市外爬菜檔 群鼠恐播大鼠戊肝",
+        "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPTVBaSDI5dC1Jdk84MmNQRUNqMGM5dkVWbkJxd3lPYV9CSl83Z1pBSGJld1RfNEs5VENqZjBVckJ5UVNVUzFiUzdZVVJXVVk5OG5vT2xaTmdBbVF1TWo0NG84VTB4a0VHQ3pJYlI1ZGhNRFRHVzA0RlV5ejhQTEJaXzRjTkQzXzZUYm1SNmltcFZWNVA1YmdVOE1rQVB3dUlHTEplcFp1X3dZdlJkRVZhNXo1RmNqTUg2cHlNb180S3RrWGJfWUdfbkRWT0oxTG9SdUJkekJ0THRUZGlCNXNEbHRDYjdIbEZZYkdya3FneXpCM2ZxalpjT19kQnJ4c25ZOWJRVjdTUUREZm9xckhBelZUcHB4a0k2YmdwcVhvS0UwbW1ZVndWaDRHckNkUTVHZzR4VFpmalFxeWZhWTdBMzVETGVLdzFWOHNSTm1pbEtUTWV5Q2xHWFZTQWxVVUZXX2ttdllR?oc=5",
+        "media": "東方日報",
+        "published": "2026-12-27T19:51:50+00:00",
+        "tier": "media"
+      },
       {
         "title": "鼠蹤處處 街市收檔變老鼠食堂",
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV2N0ZU1YX3JrQm9lRXA4ZVk0bE1LRUFwWlZZd1FIaHNudmhiVDhIcUliQmpNSEItUE1lU3Y4aUhJLUtuYThLLWVSckJ3Z0d3NE9NNmhSc1B6VUthS0o5djB5STNoNkZDV0pUUWVrcUZQeHg4MGRiX2RHSFdlODk5M2NRcXdnOEMxdl93?oc=5",
@@ -144,19 +119,21 @@
       }
     ],
     "needs_resummary": false,
-    "relevance": 6,
+    "relevance": 5,
     "topic": null,
     "categories": [
       "鼠患"
     ],
-    "districts": [],
+    "districts": [
+      "屯門"
+    ],
     "priority": "高",
-    "priority_reason": "街市",
-    "summary": "",
+    "priority_reason": "街市、群鼠",
+    "summary": "共 2 個來源報道",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-27T05:42:08.640947+00:00"
+    "updated": "2026-12-28T09:28:02.005457+00:00"
   },
   {
     "id": "2721a015faf2",
@@ -216,7 +193,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-28T06:26:15.136809+00:00"
+    "updated": "2026-12-28T09:28:02.005457+00:00"
   },
   {
     "id": "5dc8ad6548d6",
@@ -583,7 +560,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-28T06:26:15.136809+00:00"
+    "updated": "2026-12-28T09:28:02.005457+00:00"
   },
   {
     "id": "ba2d41723c15",
@@ -827,7 +804,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-28T06:26:15.136809+00:00"
+    "updated": "2026-12-28T09:28:02.005457+00:00"
   },
   {
     "id": "4b7cf9a143e0",
@@ -1128,7 +1105,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-28T06:26:15.136809+00:00"
+    "updated": "2026-12-28T09:28:02.005457+00:00"
   },
   {
     "id": "54977ac3c392",
@@ -1384,7 +1361,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-28T06:26:15.136809+00:00"
+    "updated": "2026-12-28T09:28:02.005457+00:00"
   },
   {
     "id": "30e1a6790a6b",
@@ -1768,7 +1745,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-28T06:26:15.136809+00:00"
+    "updated": "2026-12-28T09:28:02.005457+00:00"
   },
   {
     "id": "97b3b66a16cb",
@@ -1822,7 +1799,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-28T06:26:15.136809+00:00"
+    "updated": "2026-12-28T09:28:02.005457+00:00"
   },
   {
     "id": "2dbceb6ceaa7",
@@ -3091,7 +3068,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-28T06:26:15.136809+00:00"
+    "updated": "2026-12-28T09:28:02.005457+00:00"
   },
   {
     "id": "be60265fa995",
@@ -3332,6 +3309,38 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-12-21T00:48:37.488152+00:00"
+  },
+  {
+    "id": "4da50d0e3072",
+    "title": "黃大仙下邨鼠患 跨部門視察提防鼠建議",
+    "description": "",
+    "first_seen": "2026-12-04T08:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "黃大仙下邨鼠患 跨部門視察提防鼠建議",
+        "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNVFBNZ2pRa19vWWZndGRQSk9XcF9SSUhWLWtMeVVNaUFpdHVPTTZ0YmRTSWNabWNhSkR3Vm5wd3V3eDlncFJtRVkwVy1GWlhKbllEM2VMYmpIbW52NUEtRkplQzlPa0tDZl9RUTlzNi1wX1EwOXM4QngxZ2JLR3kxYnBRcThTT3pzOXY1dEd5dzNHOFY0dU9TT25vMlI1VUlvZERCYmJfU2xSUndYRlVuZk53UENyNjVEUnY0TzlnWVp2WS1UdHJqTGIxUjVQQ2pncWZPVzh2OEJVaUhENnVMNm9WUTlZNlYwNENfUlBTWmVaYjFPLUNHeGRreHVveWxmckNCX0hWZ2l3QTR2NnJHTXNPM2tLTzl4T0FiZ1p2X0oyNERNNWRReEozU0VNT1U?oc=5",
+        "media": "BP大平台",
+        "published": "2026-12-04T08:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 8,
+    "topic": null,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [
+      "黃大仙"
+    ],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-28T09:28:02.005457+00:00"
   },
   {
     "id": "d8a5ce52e29d",
@@ -3643,7 +3652,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-28T06:26:15.136809+00:00"
+    "updated": "2026-12-28T09:28:02.005457+00:00"
   },
   {
     "id": "00b1ce7bbeee",
@@ -3815,7 +3824,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-28T06:26:15.136809+00:00"
+    "updated": "2026-12-28T09:28:02.005457+00:00"
   },
   {
     "id": "2bb2466e4655",
@@ -4165,35 +4174,5 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-12-17T02:16:19.251865+00:00"
-  },
-  {
-    "id": "27203360bed7",
-    "title": "東張西望跟進｜理大飯堂再有「米奇」陪食飯 學生食到尾先知有老鼠 - 東張+",
-    "description": "",
-    "first_seen": "2026-11-28T08:00:00+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "東張西望跟進｜理大飯堂再有「米奇」陪食飯 學生食到尾先知有老鼠 - 東張+",
-        "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxOVFFCdFlpc21jSjExai1BTGg4Qm54eVN1Yjd2TjhxOGx4Ny0tbGdyNTZBQ2VzTy1QNHJsRl9uOGp3VDRWR2NpUzY4ZGR6UW9IVFNwd1NBellSbnkyMXJ0Zkt2RHdubEtoZUJHM2s4ektxQklmZ3VHYkdxdGRkekxVeTQ2VGZRNGVjVktpZFVoTFlqYVN2VFlVWW5pOVBfN3l2RHdxVkNkRFlSbVVkMnhHdXYtNG1wQ2RFSHFCOF9zZUhhWjhlSkNOTm8wbzhjdEZNdmhWNTh6OXNTNnJlM3NFTjBtYU11SlQ5UEhTTmJrMnVEV1Bob0Z4QmZ1MWxIVlQzZlV2Z2ZTUGxqbmhOc2tQU2l3aXMwSzZ4cEozQjNYV1NOaEN4dTNWNE1ORkJ0N3FkeW1pQUhJVzUxLW9lU1BaQVExWFUwMWxXYk1VUm9YVURlZ1BldVdDc0Q1T0IyeE1PTmZGYzVSSm1xU3Q3SkJfMjNWZjd6OUtRWHJfbkVldU1oYzk3dkpiQVJ1U1lJY1JCVkVrOEhpOGRRS1lDMms4eGEtcEwzS0k0RFgzcGdsdk9ydGRFdjRiTnpFQ0lnamF3dlNsd29BR0NjOXpFeGRRSDd3Wm1ZWE1LVnFGX21pNzd1dmtDV2l1MW9wclNlQXJHM3c?oc=5",
-        "media": "myTV SUPER",
-        "published": "2026-11-28T08:00:00+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 3,
-    "topic": null,
-    "categories": [
-      "鼠患"
-    ],
-    "districts": [],
-    "priority": "低",
-    "priority_reason": "一般資訊",
-    "summary": "",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-12-22T01:06:44.499741+00:00"
   }
 ]
