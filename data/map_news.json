@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T23:50:48.866599+00:00",
+  "generated": "2026-12-28T06:26:15.136809+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -70,14 +70,14 @@
       "lng": 114.25161
     }
   ],
-  "count": 54,
+  "count": 55,
   "hk_stats": {
-    "rat_items": 72,
+    "rat_items": 73,
     "located_title": 43,
-    "located_body": 2,
-    "body_tried": 2,
-    "body_ok": 2,
-    "unlocated": 24,
+    "located_body": 1,
+    "body_tried": 1,
+    "body_ok": 1,
+    "unlocated": 26,
     "non_hk": 3
   },
   "body_checked": [
@@ -100,6 +100,7 @@
     "36cd4f43d7ab",
     "38e702a3065d",
     "3f4db167cf35",
+    "411fa2ca2ce1",
     "42f67783577c",
     "458d2c3f98ed",
     "4720f0d035e0",
@@ -160,6 +161,31 @@
     "fa60cfb269ef"
   ],
   "items": [
+    {
+      "key": "hk|411fa2ca2ce1|天水圍",
+      "id": "411fa2ca2ce1",
+      "type": "sighting",
+      "scope": "hk",
+      "mall_id": null,
+      "mall_name": "天水圍",
+      "location_name": "天水圍",
+      "lat": 22.46,
+      "lng": 114.003,
+      "matched_keyword": "天水圍",
+      "located_via": "body",
+      "title": "東張西望報料｜天瑞街市老鼠大搖大擺現身 寒流下米奇照出巡惹衞生關注 - 東張+",
+      "summary": "",
+      "date": "2026-12-28T06:07:16+00:00",
+      "media": "myTV SUPER",
+      "url": "https://news.google.com/rss/articles/CBMinwRBVV95cUxPcUZ3ZG5jY1hfQnYwcmwyVlNPMThZWVVMUk9wRlVjVUR2bnlFMWJraUdxUlJ0NFg4VVAtcUJlS3VRM3JJMW9laU1PRjVYMWctWlc4SW5iZkRTajZUTlQ2QmV0a2FzS1V6VlhKbWJURzk0WTc5NUdKY2luem1WNHdXQ1hQd0hBOTFDOWpqbTNYME5ic3QwNnZabEJya0ZMTWpQZEZ1MF80R09tMzY3YkR0QmttVXowSE13OUhqMTJWUUJYZGNRZ0pGYjFFSk90Tjg5NGMzRklzXzhXNWNXM0tuMkdBbklkTERKNnlXdFdUaGxtRG5IN2I1b2Z4bzZVX2NfaGota2Itb0tHeHd1bk9mZzI3VENDWFprLUZYSXVCV2JZdnVDdjZUNFdIQVgyZHM2dTZpSks4U3dsb3VoUXFUczVWQlFpQlB0YldrV1c0bTdWb3JxR2lGYWxuZnhoVjJpSEE0b2NvN0dGQjFpWHpxcDVNbzVSakJjVUFVN3JnbW84Y19VQ3BVdEpncmFRd1d3ekZiTHZHZ1BIR3Nod3ZER1ROZTRrcF9HMlJuNURhNFRtWTlLVTJ5YWhkb2Jmakt1d1g3RUtYNUtVTE44T2FoaE1BeEhjdjRycXJ2SE45S0dvTjZPdlppcWFPeFFPYjRKZm5uSE8zTng1OTQ3R1R1QmVYUlIta1JKd1E2VTJBbFpaR1RfSzJTS2R1aXVKMVE?oc=5",
+      "sources": [
+        {
+          "media": "myTV SUPER",
+          "url": "https://news.google.com/rss/articles/CBMinwRBVV95cUxPcUZ3ZG5jY1hfQnYwcmwyVlNPMThZWVVMUk9wRlVjVUR2bnlFMWJraUdxUlJ0NFg4VVAtcUJlS3VRM3JJMW9laU1PRjVYMWctWlc4SW5iZkRTajZUTlQ2QmV0a2FzS1V6VlhKbWJURzk0WTc5NUdKY2luem1WNHdXQ1hQd0hBOTFDOWpqbTNYME5ic3QwNnZabEJya0ZMTWpQZEZ1MF80R09tMzY3YkR0QmttVXowSE13OUhqMTJWUUJYZGNRZ0pGYjFFSk90Tjg5NGMzRklzXzhXNWNXM0tuMkdBbklkTERKNnlXdFdUaGxtRG5IN2I1b2Z4bzZVX2NfaGota2Itb0tHeHd1bk9mZzI3VENDWFprLUZYSXVCV2JZdnVDdjZUNFdIQVgyZHM2dTZpSks4U3dsb3VoUXFUczVWQlFpQlB0YldrV1c0bTdWb3JxR2lGYWxuZnhoVjJpSEE0b2NvN0dGQjFpWHpxcDVNbzVSakJjVUFVN3JnbW84Y19VQ3BVdEpncmFRd1d3ekZiTHZHZ1BIR3Nod3ZER1ROZTRrcF9HMlJuNURhNFRtWTlLVTJ5YWhkb2Jmakt1d1g3RUtYNUtVTE44T2FoaE1BeEhjdjRycXJ2SE45S0dvTjZPdlppcWFPeFFPYjRKZm5uSE8zTng1OTQ3R1R1QmVYUlIta1JKd1E2VTJBbFpaR1RfSzJTS2R1aXVKMVE?oc=5"
+        }
+      ],
+      "report_count": 1
+    },
     {
       "key": "hk|d685aac7542c|屯門",
       "id": "d685aac7542c",

@@ -6074,5 +6074,35 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-11-27T07:31:40.662187+00:00"
+  },
+  {
+    "id": "f1c7e02a6cd0",
+    "title": "父為子儲逾23萬現金 遭白蟻蛀蝕",
+    "description": "",
+    "first_seen": "2026-11-28T00:10:23+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "父為子儲逾23萬現金 遭白蟻蛀蝕",
+        "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQc3BiOWdudTNNZkVKUUhtQUFxZXZhbjJ6Yk44MEhQdDdCU1VLQUZHZDdYRlRVbU9JaWZDbkt0dVJnTmlUZE04V0RuejZhbmVWdU81WEZkZWxUZXNPeWZNdEZyWFVOVklHQXpiN3JPSWhabTFfQkNxcFNMU1UyUDVWeXgya2RpRHdnV3REV2o5aEZZTHdYUm5oV3R0VklqV014SlZtMmQ0Uk5fbmx0MGx3ZEhfSkZqUjRsSVFvSU9lZXAzcmU0czQ0SjVVbkdNRm5rWFRlNnhCWkNkbC1DMmpnMmdWY2xiaEw2NzRHWW9jMGp6SUIxdjFFQXI4TVg1R3RCZk1xc2JhVlZ3U3VTUXlSRHhMOVhEeHFxRGkwdkN2SF9ybWlJUGJZS21TNHYxdVhEazBHOEdnM05oQTVDeHNVVGpiTVA?oc=5",
+        "media": "東方日報",
+        "published": "2026-11-28T00:10:23+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": null,
+    "categories": [
+      "白蟻及木材害蟲"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-11-28T01:26:18.914845+00:00"
   }
 ]

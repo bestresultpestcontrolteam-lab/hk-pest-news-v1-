@@ -1,5 +1,35 @@
 [
   {
+    "id": "411fa2ca2ce1",
+    "title": "東張西望報料｜天瑞街市老鼠大搖大擺現身 寒流下米奇照出巡惹衞生關注 - 東張+",
+    "description": "",
+    "first_seen": "2026-12-28T06:07:16+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "東張西望報料｜天瑞街市老鼠大搖大擺現身 寒流下米奇照出巡惹衞生關注 - 東張+",
+        "url": "https://news.google.com/rss/articles/CBMinwRBVV95cUxPcUZ3ZG5jY1hfQnYwcmwyVlNPMThZWVVMUk9wRlVjVUR2bnlFMWJraUdxUlJ0NFg4VVAtcUJlS3VRM3JJMW9laU1PRjVYMWctWlc4SW5iZkRTajZUTlQ2QmV0a2FzS1V6VlhKbWJURzk0WTc5NUdKY2luem1WNHdXQ1hQd0hBOTFDOWpqbTNYME5ic3QwNnZabEJya0ZMTWpQZEZ1MF80R09tMzY3YkR0QmttVXowSE13OUhqMTJWUUJYZGNRZ0pGYjFFSk90Tjg5NGMzRklzXzhXNWNXM0tuMkdBbklkTERKNnlXdFdUaGxtRG5IN2I1b2Z4bzZVX2NfaGota2Itb0tHeHd1bk9mZzI3VENDWFprLUZYSXVCV2JZdnVDdjZUNFdIQVgyZHM2dTZpSks4U3dsb3VoUXFUczVWQlFpQlB0YldrV1c0bTdWb3JxR2lGYWxuZnhoVjJpSEE0b2NvN0dGQjFpWHpxcDVNbzVSakJjVUFVN3JnbW84Y19VQ3BVdEpncmFRd1d3ekZiTHZHZ1BIR3Nod3ZER1ROZTRrcF9HMlJuNURhNFRtWTlLVTJ5YWhkb2Jmakt1d1g3RUtYNUtVTE44T2FoaE1BeEhjdjRycXJ2SE45S0dvTjZPdlppcWFPeFFPYjRKZm5uSE8zTng1OTQ3R1R1QmVYUlIta1JKd1E2VTJBbFpaR1RfSzJTS2R1aXVKMVE?oc=5",
+        "media": "myTV SUPER",
+        "published": "2026-12-28T06:07:16+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": null,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [],
+    "priority": "高",
+    "priority_reason": "街市",
+    "summary": "",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-28T06:26:15.136809+00:00"
+  },
+  {
     "id": "d685aac7542c",
     "title": "屯門街市外爬菜檔 群鼠恐播大鼠戊肝",
     "description": "",
@@ -129,6 +159,36 @@
     "updated": "2026-12-27T05:42:08.640947+00:00"
   },
   {
+    "id": "2721a015faf2",
+    "title": "世上最貴電蚊拍？網民顯示卡遭蚊子電爆報銷｜揭秘「Bug」的由來",
+    "description": "",
+    "first_seen": "2026-12-26T16:01:53+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "世上最貴電蚊拍？網民顯示卡遭蚊子電爆報銷｜揭秘「Bug」的由來",
+        "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxPNzlnOUQybTNueE9KaDZPandBRVgwY09oUk1yVVNpLUt1ZTdPRmRWZUFha3FWQk1zUENNdUNCRjF6dzZYbDB3VF9oTnB6M05YbjBoUWRqNFRXdEF5UjJWVDA0YUhLeG0zR2tYQlg5eDU1alhGMlZ2enhXMFBFcVkwRG5xUFA0bWxVRFFrX2l5aGY3VEYwRXIwSUdTYXpzN0VDYkhCNktUNk55U0tWRmpuclVncEJwZzdJa2hBQzUzYzI2Y0RaZ0ZnenN5ZjdRTXVIelZEWFZnU0lBY0xrRnhCY0xWbk80ellvWGdybTVmUGJ1MERmVk5zc1RnTDhSVS1rd1N5MEtOY0F0WXZDOTN0WU9yQU5SYVBaM2VzelBDcG5rVV9yNVItTXAxVU1fLUlzcjllQTRpX2lmUkdCNml4TEFhUHhBWG1iWjRqMGlhS3dDWXBwTDZYS3VBTWVITUxzWEFaSmI1WlB1Qlp2MG5wYVMxUEpoYnhJMHFhbDFheXJKeml2MkUweFFoVkk1ZjVYZ3lOVHNQWEZYWkY4WnJv?oc=5",
+        "media": "香港01",
+        "published": "2026-12-26T16:01:53+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": null,
+    "categories": [
+      "技術及藥劑"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-28T06:26:15.136809+00:00"
+  },
+  {
     "id": "424f8c1766e6",
     "title": "超級聖嬰｜厄爾尼諾暖冬恐令明年蚊患加劇 蚊卵無水撐8個月 家居3處易中招",
     "description": "",
@@ -156,7 +216,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-27T23:50:48.866599+00:00"
+    "updated": "2026-12-28T06:26:15.136809+00:00"
   },
   {
     "id": "5dc8ad6548d6",
@@ -523,7 +583,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-27T23:50:48.866599+00:00"
+    "updated": "2026-12-28T06:26:15.136809+00:00"
   },
   {
     "id": "ba2d41723c15",
@@ -767,7 +827,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-27T23:50:48.866599+00:00"
+    "updated": "2026-12-28T06:26:15.136809+00:00"
   },
   {
     "id": "4b7cf9a143e0",
@@ -1068,7 +1128,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-27T23:50:48.866599+00:00"
+    "updated": "2026-12-28T06:26:15.136809+00:00"
   },
   {
     "id": "54977ac3c392",
@@ -1324,7 +1384,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-27T23:50:48.866599+00:00"
+    "updated": "2026-12-28T06:26:15.136809+00:00"
   },
   {
     "id": "30e1a6790a6b",
@@ -1708,7 +1768,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-27T23:50:48.866599+00:00"
+    "updated": "2026-12-28T06:26:15.136809+00:00"
   },
   {
     "id": "97b3b66a16cb",
@@ -1762,7 +1822,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-27T23:50:48.866599+00:00"
+    "updated": "2026-12-28T06:26:15.136809+00:00"
   },
   {
     "id": "2dbceb6ceaa7",
@@ -3031,7 +3091,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-27T23:50:48.866599+00:00"
+    "updated": "2026-12-28T06:26:15.136809+00:00"
   },
   {
     "id": "be60265fa995",
@@ -3583,7 +3643,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-27T23:50:48.866599+00:00"
+    "updated": "2026-12-28T06:26:15.136809+00:00"
   },
   {
     "id": "00b1ce7bbeee",
@@ -3755,7 +3815,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-27T23:50:48.866599+00:00"
+    "updated": "2026-12-28T06:26:15.136809+00:00"
   },
   {
     "id": "2bb2466e4655",
@@ -4135,35 +4195,5 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-12-22T01:06:44.499741+00:00"
-  },
-  {
-    "id": "f1c7e02a6cd0",
-    "title": "父為子儲逾23萬現金 遭白蟻蛀蝕",
-    "description": "",
-    "first_seen": "2026-11-28T00:10:23+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "父為子儲逾23萬現金 遭白蟻蛀蝕",
-        "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQc3BiOWdudTNNZkVKUUhtQUFxZXZhbjJ6Yk44MEhQdDdCU1VLQUZHZDdYRlRVbU9JaWZDbkt0dVJnTmlUZE04V0RuejZhbmVWdU81WEZkZWxUZXNPeWZNdEZyWFVOVklHQXpiN3JPSWhabTFfQkNxcFNMU1UyUDVWeXgya2RpRHdnV3REV2o5aEZZTHdYUm5oV3R0VklqV014SlZtMmQ0Uk5fbmx0MGx3ZEhfSkZqUjRsSVFvSU9lZXAzcmU0czQ0SjVVbkdNRm5rWFRlNnhCWkNkbC1DMmpnMmdWY2xiaEw2NzRHWW9jMGp6SUIxdjFFQXI4TVg1R3RCZk1xc2JhVlZ3U3VTUXlSRHhMOVhEeHFxRGkwdkN2SF9ybWlJUGJZS21TNHYxdVhEazBHOEdnM05oQTVDeHNVVGpiTVA?oc=5",
-        "media": "東方日報",
-        "published": "2026-11-28T00:10:23+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 3,
-    "topic": null,
-    "categories": [
-      "白蟻及木材害蟲"
-    ],
-    "districts": [],
-    "priority": "低",
-    "priority_reason": "一般資訊",
-    "summary": "",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-11-28T01:26:18.914845+00:00"
   }
 ]
