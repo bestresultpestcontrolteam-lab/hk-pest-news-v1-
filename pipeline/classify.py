@@ -43,8 +43,38 @@ def is_commentary(item):
     return any(re.search(pat, t or "") for t in titles for pat in COMMENTARY_PATTERNS)
 
 
+# 電腦硬件損壞趣聞：硬件字眼與蚊／短路／報銷等同現，屬科技趣聞而非蟲害報道；
+# 真正蟲害／滅蟲報道（蚊患、滅蚊、鼠患、食環署行動等）不誤殺
+HARDWARE = ["顯示卡", "顯卡", "GPU", "主機板", "主板", "處理器", "CPU",
+            "記憶體", "RAM", "硬碟", "SSD", "電源供應器", "電腦硬件"]
+HARDWARE_DAMAGE = ["蚊", "短路", "電爆", "報銷", "燒毀", "損壞", "故障", "維修", "bug"]
+GENUINE_PEST = ["蚊患", "滅蚊", "蟲患", "蟲害", "鼠患", "老鼠", "蟑螂", "曱甴",
+                "登革熱", "基孔肯雅", "食環署", "衞生署", "衛生署", "滅蟲", "除害"]
+
+
+def is_hardware_trivia(text):
+    return bool(_hits(text, HARDWARE) and _hits(text, HARDWARE_DAMAGE)
+                and not _hits(text, GENUINE_PEST))
+
+
+# 多店舊案匯總：標題同時提及兩間或以上超市連鎖，或「屢現／屢揭」＋超市，
+# 並非單一地點新事件，不上地圖（避免把匯總當成其中一店的新事件）
+SUPERMARKET_CHAINS = ["百佳", "惠康", "一田", "華潤萬家", "大昌食品", "U購", "759阿信屋"]
+
+
+def is_supermarket_roundup(item):
+    title = item.get("title", "") if isinstance(item, dict) else (item or "")
+    chains = _hits(title, SUPERMARKET_CHAINS)
+    if len(chains) >= 2 and _hits(title, ["鼠", "蟑螂", "曱甴"]):
+        return True
+    return bool(re.search(r"(屢現|屢揭|屢爆)", title)
+                and _hits(title, ["超市", "超級市場"] + SUPERMARKET_CHAINS))
+
+
 def _excluded(text, rules):
     if _hits(text, METAPHOR_EXCLUDE):
+        return True
+    if is_hardware_trivia(text):
         return True
     # 迪士尼人物／合作活動報道排除；樂園內真鼠報道（無人物活動字眼）不誤殺
     if "迪士尼" in text and _hits(text, DISNEY_ACTIVITY):
@@ -84,8 +114,9 @@ def classify(item, rules):
     item["districts"] = [d for d, al in rules.get("district_map", {}).items() if _hits(text, al)] or _hits(text, rules["districts"])
     high = _hits(text, rules["high_priority_keywords"])
     # 場所字眼（商場、學校等）本身不構成高優先，須標題同時出現蟲鼠跡象
-    venue = {"商場","廣場","食肆","酒樓","街市","熟食","屋苑","學校","醫院"}
-    if high and all(w in venue for w in high) and not _hits(item["title"], ["老鼠","鼠蹤","鼠患","鼠屍","蟑螂","曱甴","蚊患","蟲患","白蟻","登革熱","基孔肯雅"]):
+    venue = {"商場","廣場","食肆","酒樓","街市","熟食","屋苑","學校","醫院",
+             "超市","超級市場","百佳","惠康","一田"}
+    if high and all(w in venue for w in high) and not _hits(item["title"], ["老鼠","鼠蹤","鼠患","鼠屍","碩鼠","巨鼠","活鼠","死鼠","鼠群","群鼠","現鼠","蟑螂","曱甴","蚊患","蟲患","白蟻","登革熱","基孔肯雅"]):
         high = []
     # 立法會質詢類不列高優先（Lau 指示）
     if "立法會" in item["title"] and _hits(item["title"], ["鼠"]):

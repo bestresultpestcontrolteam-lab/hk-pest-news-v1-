@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T02:57:22.449460+00:00",
+  "generated": "2026-12-29T04:48:39.046644+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -70,14 +70,14 @@
       "lng": 114.25161
     }
   ],
-  "count": 54,
+  "count": 53,
   "hk_stats": {
-    "rat_items": 67,
+    "rat_items": 66,
     "located_title": 39,
     "located_body": 0,
-    "body_tried": 1,
-    "body_ok": 1,
-    "unlocated": 25,
+    "body_tried": 0,
+    "body_ok": 0,
+    "unlocated": 24,
     "non_hk": 3
   },
   "body_checked": [
@@ -183,31 +183,6 @@
         {
           "media": "myTV SUPER",
           "url": "https://news.google.com/rss/articles/CBMinwRBVV95cUxPcUZ3ZG5jY1hfQnYwcmwyVlNPMThZWVVMUk9wRlVjVUR2bnlFMWJraUdxUlJ0NFg4VVAtcUJlS3VRM3JJMW9laU1PRjVYMWctWlc4SW5iZkRTajZUTlQ2QmV0a2FzS1V6VlhKbWJURzk0WTc5NUdKY2luem1WNHdXQ1hQd0hBOTFDOWpqbTNYME5ic3QwNnZabEJya0ZMTWpQZEZ1MF80R09tMzY3YkR0QmttVXowSE13OUhqMTJWUUJYZGNRZ0pGYjFFSk90Tjg5NGMzRklzXzhXNWNXM0tuMkdBbklkTERKNnlXdFdUaGxtRG5IN2I1b2Z4bzZVX2NfaGota2Itb0tHeHd1bk9mZzI3VENDWFprLUZYSXVCV2JZdnVDdjZUNFdIQVgyZHM2dTZpSks4U3dsb3VoUXFUczVWQlFpQlB0YldrV1c0bTdWb3JxR2lGYWxuZnhoVjJpSEE0b2NvN0dGQjFpWHpxcDVNbzVSakJjVUFVN3JnbW84Y19VQ3BVdEpncmFRd1d3ekZiTHZHZ1BIR3Nod3ZER1ROZTRrcF9HMlJuNURhNFRtWTlLVTJ5YWhkb2Jmakt1d1g3RUtYNUtVTE44T2FoaE1BeEhjdjRycXJ2SE45S0dvTjZPdlppcWFPeFFPYjRKZm5uSE8zTng1OTQ3R1R1QmVYUlIta1JKd1E2VTJBbFpaR1RfSzJTS2R1aXVKMVE?oc=5"
-        }
-      ],
-      "report_count": 1
-    },
-    {
-      "key": "hk|11679b8b62dd|新蒲崗",
-      "id": "11679b8b62dd",
-      "type": "sighting",
-      "scope": "hk",
-      "mall_id": null,
-      "mall_name": "新蒲崗",
-      "location_name": "新蒲崗",
-      "lat": 22.337,
-      "lng": 114.198,
-      "matched_keyword": "新蒲崗",
-      "located_via": "body",
-      "title": "百佳一田超市屢現鼠蹤 市民斥衞生問題嚴重",
-      "summary": "",
-      "date": "2026-12-27T19:51:50+00:00",
-      "media": "東方日報",
-      "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxPR2VTa1BRN2tZcXFCb0NaNTZwV21fdlQ2TE5Fc0tBUkJoaTZqZ00tRlRmZXVBQXZ1ZjVlUlU5eGUxMUNhaU9iQlpMdmxYVWJONkJLTkNIQlBLVUtkR2xncVBabHJqenJocjFkT19kNHdRa2dOYWV2ZVJpbGR0S2R6c0Q4NXBHSzV0YTdlZXUtd1ZULWFkU0hDWWxvSk1Vd2tUeG9JemcxazdpanMzY19IYkV6MkFPa1JUVGtxV182YVZacFVzRnRDTGJPdHJmWWdiYkY1b3h1OXc2M3lYTmhXb2t6VC1obDBONVlfSGFGSFJWS0F5SEJWbndQUDRwN0ZYNEVzX2xoMHZRb1BHODJ2TW52a1ozM3lzOHZsVGRDTkdPaFh5NDVjYXZNTlNFdHNrWUJKRm85QTZ2Z1o4SnpTQU5yX19ZeG9tMDRTY0VmVWJ5a3YwTmZYc2pocTlvX3ZjOERnUzVtWU43QVNwUEdiQ2NLWnVKSTdIeEZWT0FEZlRoYzlDU1Rsa0l3?oc=5",
-      "sources": [
-        {
-          "media": "東方日報",
-          "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxPR2VTa1BRN2tZcXFCb0NaNTZwV21fdlQ2TE5Fc0tBUkJoaTZqZ00tRlRmZXVBQXZ1ZjVlUlU5eGUxMUNhaU9iQlpMdmxYVWJONkJLTkNIQlBLVUtkR2xncVBabHJqenJocjFkT19kNHdRa2dOYWV2ZVJpbGR0S2R6c0Q4NXBHSzV0YTdlZXUtd1ZULWFkU0hDWWxvSk1Vd2tUeG9JemcxazdpanMzY19IYkV6MkFPa1JUVGtxV182YVZacFVzRnRDTGJPdHJmWWdiYkY1b3h1OXc2M3lYTmhXb2t6VC1obDBONVlfSGFGSFJWS0F5SEJWbndQUDRwN0ZYNEVzX2xoMHZRb1BHODJ2TW52a1ozM3lzOHZsVGRDTkdPaFh5NDVjYXZNTlNFdHNrWUJKRm85QTZ2Z1o4SnpTQU5yX19ZeG9tMDRTY0VmVWJ5a3YwTmZYc2pocTlvX3ZjOERnUzVtWU43QVNwUEdiQ2NLWnVKSTdIeEZWT0FEZlRoYzlDU1Rsa0l3?oc=5"
         }
       ],
       "report_count": 1

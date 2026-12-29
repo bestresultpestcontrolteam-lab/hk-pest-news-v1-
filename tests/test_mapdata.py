@@ -89,6 +89,15 @@ def test_commentary_off_map_real_market_rat_on_map():
         item("東張西望報料｜天瑞街市老鼠大搖大擺現身 寒流下米奇照出巡惹衞生關注 - 東張+")) == "sighting"
 
 
+def test_supermarket_roundup_off_map_single_store_on_map():
+    # 多店匯總（兩間連鎖＋屢現）不上地圖，避免標作其中一店的新事件
+    assert mapdata.classify_type(
+        item("百佳一田超市屢現鼠蹤 市民斥衞生問題嚴重")) is None
+    # 單一超市具體鼠蹤仍上地圖
+    assert mapdata.classify_type(
+        item("新蒲崗一田超市發現老鼠穿梭蔬菜貨架")) == "sighting"
+
+
 def test_title_location_beats_body_and_victoria_park():
     locations, non_hk = mapdata.load_locations()
     e, _ = mapdata.to_hk_entries(

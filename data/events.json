@@ -111,8 +111,8 @@
       "鼠患"
     ],
     "districts": [],
-    "priority": "低",
-    "priority_reason": "一般資訊",
+    "priority": "高",
+    "priority_reason": "超市、百佳、一田",
     "summary": "",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
@@ -213,16 +213,14 @@
     "needs_resummary": false,
     "relevance": 3,
     "topic": null,
-    "categories": [
-      "技術及藥劑"
-    ],
+    "categories": [],
     "districts": [],
     "priority": "低",
     "priority_reason": "一般資訊",
     "summary": "",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
-    "status": "published",
+    "status": "excluded",
     "updated": "2026-12-28T06:26:15.136809+00:00"
   },
   {
@@ -2046,8 +2044,8 @@
     "districts": [
       "東區"
     ],
-    "priority": "低",
-    "priority_reason": "一般資訊",
+    "priority": "高",
+    "priority_reason": "食肆",
     "summary": "",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
@@ -4043,8 +4041,8 @@
     "districts": [
       "屯門"
     ],
-    "priority": "低",
-    "priority_reason": "一般資訊",
+    "priority": "高",
+    "priority_reason": "百佳",
     "summary": "",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",

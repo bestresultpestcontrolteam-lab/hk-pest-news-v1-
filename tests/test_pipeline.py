@@ -60,6 +60,32 @@ def test_metaphor_theft_and_disney_excluded_real_rat_kept():
     assert "鼠患" in cats("東涌冰室米奇陪食飯 老鼠直闖座位旁")
 
 
+def test_hardware_trivia_excluded_real_mosquito_kept():
+    for t in ["世上最貴電蚊拍？網民顯示卡遭蚊子電爆報銷｜揭秘「Bug」的由來",
+              "蚊子飛入機箱令主機板短路 GPU報銷"]:
+        assert cats(t) == [], t
+        assert classify.relevance({"title": t}, RULES) == 0, t
+    # 真正香港蚊患／滅蟲報道保留
+    assert cats("食環署加強滅蚊 巡查屋苑蚊患黑點")
+    assert cats("消委會測試電蚊拍滅蚊效能")
+
+
+def test_supermarket_rat_high_priority_no_rat_not_high():
+    it = classify.classify(
+        {"title": "百佳一田超市屢現鼠蹤 市民斥衞生問題嚴重", "description": ""}, RULES)
+    assert it["priority"] == "高"
+    it = classify.classify(
+        {"title": "屯門百佳肉檔現碩鼠搵食 爬上砧板播菌", "description": ""}, RULES)
+    assert it["priority"] == "高"
+    # 超市無鼠跡不高優先；評論提及超市鼠患仍不高優先
+    it = classify.classify(
+        {"title": "百佳超市推出新春優惠 市民排隊搶購", "description": ""}, RULES)
+    assert it["priority"] != "高"
+    it = classify.classify(
+        {"title": "正論：超市鼠患屢現卻無人問責｜評論", "description": ""}, RULES)
+    assert it["priority"] != "高"
+
+
 def test_light_rail_high_priority():
     it = classify.classify({"title": "屯門輕鐵現鼠蹤 老鼠沿水渠石隙四竄", "description": ""}, RULES)
     assert it["priority"] == "高"

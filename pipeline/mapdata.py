@@ -46,6 +46,11 @@ def classify_type(item):
     # 評論／社論不上地圖：正文提及地名不作鼠蹤定位
     if C.is_commentary(item):
         return None
+    # 多店舊案匯總不上地圖：標題涉及多間連鎖／屢現，並非單一地點新事件
+    if C.is_supermarket_roundup(item):
+        return None
+    if C.is_hardware_trivia(text):
+        return None
     if map_excluded(item.get("title", "")):
         return None
     if any(x in text for x in HARD_EXCLUDE):
@@ -346,8 +351,8 @@ def update_map_data(published_items, now=None, search=True):
     existing = []
     for e in prev.get("items", []):
         title = e.get("title", "")
-        # 清理既有錯誤標記：比喻盜竊、迪士尼人物活動、一般策略／政策訪問、評論／社論
-        if C.is_commentary(e) or map_excluded(title) or any(x in title for x in HARD_EXCLUDE):
+        # 清理既有錯誤標記：比喻盜竊、迪士尼人物活動、一般策略／政策訪問、評論／社論、多店匯總
+        if C.is_commentary(e) or C.is_supermarket_roundup(e) or map_excluded(title) or any(x in title for x in HARD_EXCLUDE):
             continue
         if "迪士尼" in title and any(w in title for w in DISNEY_ACTIVITY):
             continue

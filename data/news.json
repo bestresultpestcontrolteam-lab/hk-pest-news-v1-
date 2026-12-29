@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-29T02:57:22.449460+00:00",
-  "count": 109,
+  "generated": "2026-12-29T04:48:39.046644+00:00",
+  "count": 108,
   "items": [
     {
       "id": "8feca6a4c9b3",
@@ -79,8 +79,8 @@
       "categories": [
         "鼠患"
       ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
+      "priority": "高",
+      "priority_reason": "超市、百佳、一田",
       "districts": [],
       "first_seen": "2026-12-27T19:51:50+00:00",
       "tier": "media",
@@ -152,29 +152,6 @@
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV2N0ZU1YX3JrQm9lRXA4ZVk0bE1LRUFwWlZZd1FIaHNudmhiVDhIcUliQmpNSEItUE1lU3Y4aUhJLUtuYThLLWVSckJ3Z0d3NE9NNmhSc1B6VUthS0o5djB5STNoNkZDV0pUUWVrcUZQeHg4MGRiX2RHSFdlODk5M2NRcXdnOEMxdl93?oc=5",
           "media": "on.cc東網",
           "published": "2026-12-26T20:00:48+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "2721a015faf2",
-      "title": "世上最貴電蚊拍？網民顯示卡遭蚊子電爆報銷｜揭秘「Bug」的由來",
-      "summary": "",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "技術及藥劑"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [],
-      "first_seen": "2026-12-26T16:01:53+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "世上最貴電蚊拍？網民顯示卡遭蚊子電爆報銷｜揭秘「Bug」的由來",
-          "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxPNzlnOUQybTNueE9KaDZPandBRVgwY09oUk1yVVNpLUt1ZTdPRmRWZUFha3FWQk1zUENNdUNCRjF6dzZYbDB3VF9oTnB6M05YbjBoUWRqNFRXdEF5UjJWVDA0YUhLeG0zR2tYQlg5eDU1alhGMlZ2enhXMFBFcVkwRG5xUFA0bWxVRFFrX2l5aGY3VEYwRXIwSUdTYXpzN0VDYkhCNktUNk55U0tWRmpuclVncEJwZzdJa2hBQzUzYzI2Y0RaZ0ZnenN5ZjdRTXVIelZEWFZnU0lBY0xrRnhCY0xWbk80ellvWGdybTVmUGJ1MERmVk5zc1RnTDhSVS1rd1N5MEtOY0F0WXZDOTN0WU9yQU5SYVBaM2VzelBDcG5rVV9yNVItTXAxVU1fLUlzcjllQTRpX2lmUkdCNml4TEFhUHhBWG1iWjRqMGlhS3dDWXBwTDZYS3VBTWVITUxzWEFaSmI1WlB1Qlp2MG5wYVMxUEpoYnhJMHFhbDFheXJKeml2MkUweFFoVkk1ZjVYZ3lOVHNQWEZYWkY4WnJv?oc=5",
-          "media": "香港01",
-          "published": "2026-12-26T16:01:53+00:00",
           "tier": "media"
         }
       ]
@@ -1396,8 +1373,8 @@
       "categories": [
         "鼠患"
       ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
+      "priority": "高",
+      "priority_reason": "食肆",
       "districts": [
         "東區"
       ],
@@ -2868,8 +2845,8 @@
       "categories": [
         "鼠患"
       ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
+      "priority": "高",
+      "priority_reason": "百佳",
       "districts": [
         "屯門"
       ],
