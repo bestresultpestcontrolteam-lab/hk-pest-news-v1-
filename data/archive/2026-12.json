@@ -6287,5 +6287,68 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-12-17T02:16:19.251865+00:00"
+  },
+  {
+    "id": "9b7da73eb170",
+    "title": "屯門百佳肉檔現碩鼠搵食 爬上砧板播菌 片主：鼠不勝數",
+    "description": "",
+    "first_seen": "2026-11-29T08:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "屯門百佳肉檔現碩鼠搵食 爬上砧板播菌 片主：鼠不勝數",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOc043aERib0F1MGpxeEtjakRWSEIxTi0xaEw4YTJCNFpRSGJYWGxkVWozUmRBNTR3VXFraUM3cjc4VWpsaGhrN29QdHdHRFljYWxCeV9seldaTi14NEVQRUk3M295cHZXNk90U0hfUWNlcnA3OGVxR0lueUk3bWdyY2ZPS0R1emRyTUZJ?oc=5",
+        "media": "on.cc東網",
+        "published": "2026-11-29T08:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 5,
+    "topic": "鼠患",
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [
+      "屯門"
+    ],
+    "priority": "高",
+    "priority_reason": "百佳",
+    "summary": "",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-16T00:41:14.438359+00:00"
+  },
+  {
+    "id": "6989afe4870a",
+    "title": "東張西望跟進｜科大飯堂「第三寶」現身 繼老鼠螺絲後 餐廳現死曱甴蹤影 - 東張+",
+    "description": "",
+    "first_seen": "2026-11-29T08:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "東張西望跟進｜科大飯堂「第三寶」現身 繼老鼠螺絲後 餐廳現死曱甴蹤影 - 東張+",
+        "url": "https://news.google.com/rss/articles/CBMiiwRBVV95cUxPcl85TnZOdTJsZE1RN2ppa3RyU1JvdC1NblFVS2M3Y0ZBRUtQN1hJRWk5RUR2QWYxMl9pdkZYRXMyclpoVktncTZ2bDM0cWRvZnBkVEtHbk9WMDYtS0UxOXpEWjU0RjdLbXR3QXQydFVJNHRSanBPSnNLQXhZeUZlUUpSRVBfRXFkSldzMkg1UW5OSlpqaFpudjVoVlhzNGcydnpsaGk5NWVCNkt4MWxkN25lWjRJZ1lzR1htS0U5VGN0aGdJUTE5bHVEdGNHQThOMDJYYXJhNU1Nb001UVo1VmVwQXp4UW9pWlpYOEFLUE5MVXZzZnNEUkxoSzduU0x2N0tMb3dNQlhNbXlGdW92TS1HM3lEM0E2YWdhQjVMZW5Qb2hqQ3NLMFprQlhZN1gteHRWUUhwYi1FYlF2czNGdm0wdkRCaGF2cmxjZ2lwWlZPdV9QbHQxZTYxRUQyV0gxNVRkN2RibW9tQTY3WTRzaFpmeUZVX0d6WUprX04zWVJqd3lCckY1YVc5akQ2NnZ2STUzem9wOVB6VG5RSzFIRVFNVWI3eTJzYXRLQl8xaFhqLUFCZGdDX3ZJZExrb01QR1E4T216bUhEUHJuZDFkWDRMTnRySHhoNXp3dXktNzhxc1RUNkM4a0R4WHdpOUxyVHJlLXRGWW14Vl90R01ZcU9SSHQ2LUZQbzJj?oc=5",
+        "media": "myTV SUPER",
+        "published": "2026-11-29T08:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 6,
+    "topic": null,
+    "categories": [
+      "鼠患",
+      "蟑螂及室內害蟲"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-22T01:06:44.499741+00:00"
   }
 ]
