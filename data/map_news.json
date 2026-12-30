@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T02:41:11.050197+00:00",
+  "generated": "2026-12-30T11:51:40.867219+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -70,14 +70,14 @@
       "lng": 114.25161
     }
   ],
-  "count": 53,
+  "count": 54,
   "hk_stats": {
-    "rat_items": 64,
-    "located_title": 38,
+    "rat_items": 67,
+    "located_title": 39,
     "located_body": 0,
-    "body_tried": 0,
+    "body_tried": 3,
     "body_ok": 0,
-    "unlocated": 23,
+    "unlocated": 25,
     "non_hk": 3
   },
   "body_checked": [
@@ -97,6 +97,7 @@
     "334bb104f7fe",
     "33ed03cfb279",
     "33f4cfd8934b",
+    "340c81e0e700",
     "36cd4f43d7ab",
     "38e702a3065d",
     "3f4db167cf35",
@@ -105,6 +106,7 @@
     "458d2c3f98ed",
     "4720f0d035e0",
     "48b443ed6710",
+    "49bd27e65802",
     "4dc8d532d98b",
     "4e77db494b4c",
     "50ab43fd174f",
@@ -143,6 +145,7 @@
     "ab8a5b920d6e",
     "b0f945ce87d0",
     "bbce91dee81f",
+    "bdcc3b0b51f4",
     "beb69d8b3423",
     "c78509534dcb",
     "ca9edf4b76bc",
@@ -162,6 +165,31 @@
     "fa60cfb269ef"
   ],
   "items": [
+    {
+      "key": "hk|b4a2caf8fc92|理大",
+      "id": "b4a2caf8fc92",
+      "type": "inspection",
+      "scope": "hk",
+      "mall_id": null,
+      "mall_name": "理大",
+      "location_name": "理大",
+      "lat": 22.304,
+      "lng": 114.18,
+      "matched_keyword": "理大",
+      "located_via": "title",
+      "title": "郭芙蓉回顧2026年滅蚊滅鼠工作 促跨部門處理大隴街鼠患",
+      "summary": "",
+      "date": "2026-12-30T01:56:12+00:00",
+      "media": "BP大平台",
+      "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQemZQWnd5WkFMZzlLSTVLb21oWXJWMTAwUE1mQWpYNW1lU1F4bFdLQWtBdVVIMzJ2cl94ZmJGUzRvT0Y4MFo5Tk1ldTVTSGotb1ZLeU9RcUdBQVBkTzNEYlBRd3U5YUgyMjg1a3BGN0xiaU42NjZJeXdJZF9kT1JIMzBDNlpSdnVGa0F2ckk4b09VTVBvWExsWjVCemR3QU0wUXJrTFRoTGloNGo4V0FzVWEyOTNxSy1mSkZVSUhmWUxLVmI2Q0NOZ0szTlA5Rm1GdWcwcVpTMnhyOW1FYkFyX2hRazJxLV8yNndCMXUtcFVKeE80RjBKa2xTWDJROFlzQlZ5azQxS3k4Z3MwSGFxQmJaY0tMR09jX3MtdVQ2NW1oam12WlFpN2REeG9YVW85RE9XQ3dmWjNKa0Y1NjhxUk9SN0EtRUxNb2QyUURYREJhZFpEUGxMMG53S1A3RG1XVXNZZg?oc=5",
+      "sources": [
+        {
+          "media": "BP大平台",
+          "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQemZQWnd5WkFMZzlLSTVLb21oWXJWMTAwUE1mQWpYNW1lU1F4bFdLQWtBdVVIMzJ2cl94ZmJGUzRvT0Y4MFo5Tk1ldTVTSGotb1ZLeU9RcUdBQVBkTzNEYlBRd3U5YUgyMjg1a3BGN0xiaU42NjZJeXdJZF9kT1JIMzBDNlpSdnVGa0F2ckk4b09VTVBvWExsWjVCemR3QU0wUXJrTFRoTGloNGo4V0FzVWEyOTNxSy1mSkZVSUhmWUxLVmI2Q0NOZ0szTlA5Rm1GdWcwcVpTMnhyOW1FYkFyX2hRazJxLV8yNndCMXUtcFVKeE80RjBKa2xTWDJROFlzQlZ5azQxS3k4Z3MwSGFxQmJaY0tMR09jX3MtdVQ2NW1oam12WlFpN2REeG9YVW85RE9XQ3dmWjNKa0Y1NjhxUk9SN0EtRUxNb2QyUURYREJhZFpEUGxMMG53S1A3RG1XVXNZZg?oc=5"
+        }
+      ],
+      "report_count": 1
+    },
     {
       "key": "hk|411fa2ca2ce1|天水圍",
       "id": "411fa2ca2ce1",

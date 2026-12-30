@@ -6387,5 +6387,131 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-11-29T20:58:18.646672+00:00"
+  },
+  {
+    "id": "2bb2466e4655",
+    "title": "黑點定義模糊協調欠奉 多區現鼠蹤",
+    "description": "",
+    "first_seen": "2026-11-30T08:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "黑點定義模糊協調欠奉 多區現鼠蹤",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdlFRckdCbnJfWFoxMDAwVUFocHZCMWhiZUh3Rk05RVRmQ1JXT25ZekFJVS1ET0dubDJGU0o1VVhCbHhvUjVqOVBDTjkyODZWN21RalU2UDBRNFpZSlVpY09HYzVRcXhpR1p2RFgxczFOamREcndkVU5qbFNScmpzZGFOUUoxekxjOWdv?oc=5",
+        "media": "on.cc東網",
+        "published": "2026-11-30T08:00:00+00:00",
+        "tier": "media"
+      },
+      {
+        "title": "黑點定義模糊協調欠奉 多區現鼠蹤",
+        "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQM1FndGVrVjV0QzJ6WWxPcVRhUk1UbDJLT2FPU3h5X3ZxQ2ZVSkJqVFVZdjZHNmlMTGVfMjlpTDRtLU4yM3pzRm1ocmo2WkpqTTYtZXdveGFnZ2Q0Nmd0cjkyNWlmS2lKMndtWElNUnlxYjNrZW9kaGY3Ykp2eDdrNWZGY0VocTJNUGs4dG1tbEU4UU9TSnppRTBHR0U2VThyUWZZUjVrSWRHX3ptTzNfLV9VY1JsblRRMzlCX2FCVkFaSEk4ZzFEcFh4bXJXOF9JcGpTM0EwY1Y2aThvS0x5ZmYwZXJXZlI5V0NiUU9NS3pIZGxkQlM4TDdsQkdqZWdhUThXR1B4OHVobUlzV2dGRUYycnpSakJuYzZ6UzZ2aUxjNFVMSjNyYlNUdjh6d1R0MDJIdHlpQVNXQ0RZbm55YUxySExkSzZQU0xubDRydkpSQmVGQkFyNHRR?oc=5",
+        "media": "東方日報",
+        "published": "2026-11-30T08:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": "鼠患",
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "共 2 個來源報道",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-25T13:43:58.086322+00:00"
+  },
+  {
+    "id": "7cea33f7f9fd",
+    "title": "東張西望報料｜科大食堂連環爆衛生風波繼老鼠曱甴螺絲後再有膠紙加料- 東張+",
+    "description": "",
+    "first_seen": "2026-11-30T08:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "東張西望報料｜科大食堂連環爆衛生風波繼老鼠曱甴螺絲後再有膠紙加料- 東張+",
+        "url": "https://news.google.com/rss/articles/CBMinwRBVV95cUxOUFhmOFFNZGY4Yjh5RGJQN2o1eFJMbGkyYzV3Wm9yeEZQeXlfVHJhWXF2TnNSX20wVjh3SW1vWnhHbVgwbFcwQmZmcG04cjdvSHNuZkJPY1BwN2tLam05bGgteHFfbUdWbVBjaGd3LVVhcUw0d21XR0xnTjVVaHlnc0VWNnVyaHBvTjlQYUgxSThHMGtkc2lMX1ZZeHVuOHo2ZXh6eTI5ei1NY2toRm10OHNZZUhORkhpcm56ZEx0VnpKTUNySDQ2ZEF4Uk5CSkd5T1ZhVXJKRzBvWFYwdFBZN21WNlNWY1JwSF9Ua1AxVzhZanJuZUdFZXd1aEZkT2UtNnpnS1BKbV81d0l1ZmxKUGxEYWFHU2x2ZFJ1ZWJWZm1aZC1PSXowcndGaHZuZEJlcGVwN3JvcFpkdXV1UnlOMGVmclJfQmhndUc3Z2JKMlRHbG9Qa0NQUDZRZ0ZZenN2ZGZUOFBROEF6el9YSktMVTBSdXFPUkFtS0Z3U0JPU0JVd2dtdDhGdThabTZPeHFNbk5kMi1fUkxhZ1JMN0FGVUo4WU5ZV29oLXdJR0NYUnl3cVdhLXctVEhvMk9UVFhOXzg1bW5qNy1ZQWlDVmZGT3ZJTlFBVzkxRnd6bkJicXBUekZOcjB3NFdNM096QXlmX1JlaGRyVWlvWHRlS3psZEpqZE9KbzRyZGdPOHZ1Y0tlWEQ2UlBWVl82cXlibjQ?oc=5",
+        "media": "myTV SUPER",
+        "published": "2026-11-30T08:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 6,
+    "topic": "蟑螂及室內害蟲",
+    "categories": [
+      "鼠患",
+      "蟑螂及室內害蟲"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-22T01:06:44.499741+00:00"
+  },
+  {
+    "id": "f3a7afc3bf2c",
+    "title": "正論：老鼠為患已失控清潔香港淪笑柄｜評論｜港澳｜on.cc東網",
+    "description": "",
+    "first_seen": "2026-11-30T08:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "正論：老鼠為患已失控清潔香港淪笑柄｜評論｜港澳｜on.cc東網",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNWsweTk2dl9vUzVSS2xzNTBwd1BSYXMyTzMzck5MRTRHRnc1VzgyX3lzQ2tVWkNMME1wQjFKZ0d6MWYzcEdjMWxjSW1Gek9oZUNPdDYyT0VEUDFzQ1F5a2dNRHZ2Q1lnMDBTRklDSGo4c3FVSk9pMGdQcnNuMk00U2YwejVyOG94RzZjLWZMMGRQWDQ?oc=5",
+        "media": "on.cc東網",
+        "published": "2026-11-30T08:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 5,
+    "topic": null,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [],
+    "priority": "中",
+    "priority_reason": "清潔",
+    "summary": "",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "published",
+    "updated": "2026-12-30T02:41:11.050197+00:00"
+  },
+  {
+    "id": "b86d50157818",
+    "title": "食安中心公布十月份食物安全報告",
+    "description": "食物環境衞生署食物安全中心（中心）今日（十一月三十日）公布上月食物安全報告，結果顯示在約六千三百個檢測的食物樣本中（包括網購食品），除較早前公布的十三個樣本外，其餘樣本全部通過檢測，整體合格率為百分之九十九點八。 中心發言人表示，中心對約一千七百個食物樣本作微生物檢測和約四千六百個樣本進行化學及輻射水平檢測。 微生物檢測包括致病原及衞生情況指標，化學檢測則包括除害劑、防腐劑、金屬雜質、染色料及獸藥殘餘等。輻射水平檢測包括從不同地區進口的食品中抽取樣本測試放射性銫和碘的含量。 檢測樣本包括約一千九百個蔬菜、水果及其製品樣本；約五百個穀類及穀類製品樣本；約九百個肉類、家禽及其製品樣本；約九百個奶類、奶類製品及冰凍甜點樣本；約八百個水產及其製品樣本；以及約一千三百個其他類別的食物樣本（包括飲品、烘焙食品及零食）。 十三個不合格樣本分別為一個違反食物標籤規例的預先包裝竹筍樣本；除害劑殘餘超出法例標準的一個青瓜樣本、一個車厘茄樣本和一個鮮柑桔樣本；一個檢出硝基呋喃類代謝物的預先包裝冷藏蝦肉樣本；一個檢出孔雀石綠的藍鰭吞拿魚樣本；一個檢出鎘含量超出法例標準的進口蟹樣本；四個檢出脫氫醋酸鈉的綠豆水晶粉皮及其製品樣本；以及檢出含過量蠟樣芽孢桿菌的一個瓶裝腐乳樣本和一個鮮肉榨菜包樣本。 中心已跟進以上不合格樣本，包括通知涉事商戶有關化驗結果、指令有關商戶停售相關問題食物和追查問題食物來源等。 發言人提醒業界應確保其提供的食物適宜供人食用和符合法例要求，消費者則應光顧可靠的商鋪及保持均衡飲食，以減低風險。 此外，因應日本政府在福島核電站排放核污水，中心會繼續加強對日本進口食品的檢測，並會按風險評估的結果適時調整相關監測工作；中心亦會在每個工作天於專題網頁（ www.cfs.gov.hk/tc_chi/programme/programme_rafs/daily_japan_nuclear_incidents.html ）公布有關日本進口食品樣本的輻射檢測結果，讓業界和市民掌握相關最新安全資訊。",
+    "first_seen": "2026-11-30T07:00:00+00:00",
+    "tier": "official",
+    "sources": [
+      {
+        "title": "食安中心公布十月份食物安全報告",
+        "url": "https://www.info.gov.hk/gia/general/202611/30/P2026112700513.htm",
+        "media": "政府新聞公報 RSS",
+        "published": "2026-11-30T07:00:00+00:00",
+        "tier": "official"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": null,
+    "categories": [],
+    "districts": [],
+    "priority": "中",
+    "priority_reason": "提醒",
+    "summary": "食物環境衞生署食物安全中心（中心）今日（十一月三十日）公布上月食物安全報告，結果顯示在約六千三百個檢測的食物樣本中（包括網購食品），除較早前公布的十三個樣本外，其餘樣本全部通過檢測，整體合格率為百分之九十九點八。 中…",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "rule",
+    "status": "excluded",
+    "updated": "2026-11-30T07:47:10.245645+00:00"
   }
 ]
