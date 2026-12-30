@@ -1,13 +1,6 @@
 # 香港蟲害管理新聞每日摘要（2026-12-30）
 
-過去24小時共 3 個事件；高關注 1 個。
-
-## 【高】港鐵座椅下驚現老鼠 遭用腳驅趕驚慌彈跳逃竄
-- 類別：鼠患；地區：未註明
-- 摘要：
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[TVB](https://news.google.com/rss/articles/CBMitwJBVV95cUxNWVJwNmxEWnF3Mmp1bTUtZGdZWWNJRHI3cmN2YjI0VG5HT3ZEMmRzVThXZDhoOVJwVG5NY1NOTWlBYlJWSFJiMVZZSHlaaFYxZHR6cTV2amZ1cUdSbkpzVkFIOXVqakdaSVBVUGpybzE3UEZvTi1jRjgzdldzNGVrZExqTzMtd2gyVEFCYmNtUDROc3U5a2Z1UzEtSkhLQk9VREZ5Y3I5UkMzalFiSlhQUlhwRF9pZEpqVXoxT3FtWWExcmN6cGs2RXNRakp4c1d0RzlSaTg3d1A5cnlPUGxFZllUOWxJbnR1Ml9RekpUZXpZLVFDcWtCNXVvclk5MXZqODBOcDMwVzRrVktvWG9lZXEyNmtjMlpGSks1RVBhV0RSbmJHWGg3UTEteFlsNlhqM1hKMkZBSQ?oc=5)
+過去24小時共 1 個事件；高關注 0 個。
 
 ## 【低】除夕過澳門小心！單日增2宗登革熱 新濠影滙等9處列滅蚊範圍
 - 類別：蚊患及病媒疾病；地區：未註明
@@ -15,10 +8,3 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[香港01](https://news.google.com/rss/articles/CBMilANBVV95cUxNanN4VlowMEMwQ2VzbUFBNG9wLXBwRC1tTmN1a1RadmRMckxVQ0tXZ1N1UmtaczgwWnlORXJyZzJ6WHpKTS1ENVN3VUZoeVlYZHdSZVJCcDg3cDRhbFdpU2xmdTJYYnhoaGVONkNnUWpFRjZEM3ZqbDM0ZnNLNHQ2cVNabE15NzVWSUxFOURJMlBpcmh0T2JRcW9obmp3aDBTejFwRmpkWHVIWmIzY2lxVmhBR1NINWV5Uk5pNlhIbEZBakZObUlCYjBMODRHaUYySXhSWUNEUlNkU0VNNklLYnpqMzJvWEdfTDE5UUI4anhqVzVKYnplVnpqeTFHQzFEYk9CSXFLNXpLd1BpOGlHZjB0R0E4Wm1RMHZWN0NJb2pFamlzUEdhZVM4eWg0ZlBvbzVkLXp2RUxGTV95cnlJLTZRRTB6ZlFRTWZvZmdhamNDak0tbXJwM2h0OWlieG44ZjdXTXkwU1BCNEhRTUNmMGVsOE9vYzhEbWJIWTE2V2ZPQ3c4VllfNTJLd1JoM2NaMEVnNw?oc=5)
-
-## 【低】房協推「AI大腦」 預測蚊患、監測防煙門開閂 明年覆蓋23屋邨
-- 類別：蚊患及病媒疾病；地區：未註明
-- 摘要：
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[香港01](https://news.google.com/rss/articles/CBMiiANBVV95cUxOWXVEZFpnUlowbk1KRHhtcm81NDA5S3lnOWh1S0k4TmZhd1NMbTI1Z2JZWFBpemxhVHRlcnh6bEVQbGxhTF9SMDNJekhOSGhtWUpjbF91bm5wV0llYU9ZSExyTUtqZEt3TTdteGFOMkEzRkcxQlR0YWRUcXM2U09LSUw0OUh3aTJHaUtYcjVXX2lwTXFnREhaMkJ3ZWkzM0JjUkVSLWgzVzh2VDhRV3RnTzdLV01ZU3JhTHZJUEl0dUdtcE1IMHhLemw3OEhHenZEQmdZQkdIX3BXMVQzYllyZUVZc3l5VUFuc09SQ0UxMWl5N1hXZTE3ZFB3MW5PQW9BalBmNkdhNzdhY3Q0UmlBSkJIY0tWaUQwRDJ1RUVkQkRTcG9HaTUwRDJ4U09iZGxqbF9hYWs1TlZpWkhwUG9XZXA3QUJxbE9qcGNtS3lKM0NacDlIOFJ5V21kV1FudzdyblVLdFMySks2R2s3aUhaY3VWdThDRk8xd3ZFT2VNZHJBUkFIU2FxUA?oc=5)
