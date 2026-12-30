@@ -1,6 +1,6 @@
-# 香港蟲害管理新聞每日摘要（2026-12-30）
+# 香港蟲害管理新聞每日摘要（2026-12-31）
 
-過去24小時共 3 個事件；高關注 0 個。
+過去24小時共 4 個事件；高關注 0 個。
 
 ## 【低】網上熱話｜DAISO驚見「曱甴家族」 網民爭相入手笑稱心理治療減輕恐懼
 - 類別：蟑螂及室內害蟲；地區：未註明
@@ -15,6 +15,13 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[BP大平台](https://news.google.com/rss/articles/CBMi6wJBVV95cUxOX2xlTjhCVm9vREZidkFqa0xNejY4MmM5dk1HMDh6czB1RzAzSmpOemJhaDNvY1djNURHN0cxV2huX1BnWEFCRjhQT0lYZkMxUFg1TUtDZlBvd1hOX3BpNjRvZzVCelpPalhZNUNFTXhpOFNTMzlTSF9GQzd5TEF5MnVaWlpwby0zbWQ0RDhQUllaaXVyQjNIWFlLVGNrTG9kUUtnSUVfT0hiS3hpVjM2NFAwZk1JZTFTYThic0Q4enZXVDlHZUJQNkw2Q2pQYWEtRXhwWjVqZjNtdkZ6NE4xMHdUR2V2RXdBZWFaV2xGakRRcEFiNzZmYm5aNzYyMWFhT1IyQlNpRWJxWlRqeHFLXy1rOFdLV3RxOTNyeTZoM0ZXVE5abHhIYm1QOG1rLXJIbkNlNVJfS25UY2M1cERJM2dFNTVqMXBXM2Vvc0FPOXNOdjNFZHM2UERJMnVDdVBvaU5sYXdXSkl0eTA?oc=5)
+
+## 【低】東區區議員聯同食環署巡視衛生黑點 督促清理積存垃圾滅鼠
+- 類別：鼠患、政府政策及執法；地區：東區
+- 摘要：
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[BP大平台](https://news.google.com/rss/articles/CBMi6wJBVV95cUxPeHRsRnZrVWI1b3ZuZEpaRF9ocDk5RTgzUHhuNThrNEJWTHNNaVhqUmZhNTRaOTU5M3FGcm1qNEtaMnNwcnRtQkFQQkswcDcyM1VuNmpMQndPM3RnTWFPZnNNX3ZYMndXcU5OUGh2QTE4d2dBa3FKTWk3dVpLR2o2REtFdllHRnB0RE5ITk9RMjR5MXZzdVZSRHRSVEpDeDk2ZFkyd1E1VUdaMExlTlRxTTNfSFk5LTNLY2VERjU4UGluVzNuSFFWaXU0c2VzRnlxTW9Ec3BNNnMwVVhON1dXdHBEd2R4aDFOLXczalROR0tHajZrRmZENlVBTWRET1pyWGQ3RVJLUkJ6dWRyNTY5MEdkQ0VxcWNSMS1DM0tBejJObHRqOWVPNGJhczgyLTBmY0FyU3BPZURZWklzbEx1OHFFTFp5Q2loQzZLb0xKOEM2SzQ0aTFPRUQ1QVhHM1ZSRDhpeTFrSnZvYXM?oc=5)
 
 ## 【低】郭芙蓉回顧2026年滅蚊滅鼠工作 促跨部門處理大隴街鼠患
 - 類別：鼠患、蚊患及病媒疾病；地區：未註明

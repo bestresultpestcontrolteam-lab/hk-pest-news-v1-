@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T11:51:40.867219+00:00",
+  "generated": "2026-12-30T19:29:48.753497+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -70,14 +70,14 @@
       "lng": 114.25161
     }
   ],
-  "count": 54,
+  "count": 55,
   "hk_stats": {
-    "rat_items": 67,
-    "located_title": 39,
+    "rat_items": 70,
+    "located_title": 40,
     "located_body": 0,
-    "body_tried": 3,
+    "body_tried": 2,
     "body_ok": 0,
-    "unlocated": 25,
+    "unlocated": 27,
     "non_hk": 3
   },
   "body_checked": [
@@ -89,6 +89,7 @@
     "23a36fe86c23",
     "24dcfd0f4597",
     "25a64cdbb0bd",
+    "286f152ed275",
     "2bb2466e4655",
     "2dcadbaa897a",
     "2e73400f697e",
@@ -127,6 +128,7 @@
     "7f1b2e3ee143",
     "85652efdefed",
     "85b05c3fe501",
+    "865f1a8b3a91",
     "86e2020f27ee",
     "89c33e7e8e92",
     "8e0ee0e058c4",
@@ -165,6 +167,31 @@
     "fa60cfb269ef"
   ],
   "items": [
+    {
+      "key": "hk|865f1a8b3a91|東區",
+      "id": "865f1a8b3a91",
+      "type": "inspection",
+      "scope": "hk",
+      "mall_id": null,
+      "mall_name": "東區",
+      "location_name": "東區",
+      "lat": 22.284,
+      "lng": 114.222,
+      "matched_keyword": "東區",
+      "located_via": "title",
+      "title": "東區區議員聯同食環署巡視衛生黑點 督促清理積存垃圾滅鼠",
+      "summary": "",
+      "date": "2026-12-30T03:04:58+00:00",
+      "media": "BP大平台",
+      "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPeHRsRnZrVWI1b3ZuZEpaRF9ocDk5RTgzUHhuNThrNEJWTHNNaVhqUmZhNTRaOTU5M3FGcm1qNEtaMnNwcnRtQkFQQkswcDcyM1VuNmpMQndPM3RnTWFPZnNNX3ZYMndXcU5OUGh2QTE4d2dBa3FKTWk3dVpLR2o2REtFdllHRnB0RE5ITk9RMjR5MXZzdVZSRHRSVEpDeDk2ZFkyd1E1VUdaMExlTlRxTTNfSFk5LTNLY2VERjU4UGluVzNuSFFWaXU0c2VzRnlxTW9Ec3BNNnMwVVhON1dXdHBEd2R4aDFOLXczalROR0tHajZrRmZENlVBTWRET1pyWGQ3RVJLUkJ6dWRyNTY5MEdkQ0VxcWNSMS1DM0tBejJObHRqOWVPNGJhczgyLTBmY0FyU3BPZURZWklzbEx1OHFFTFp5Q2loQzZLb0xKOEM2SzQ0aTFPRUQ1QVhHM1ZSRDhpeTFrSnZvYXM?oc=5",
+      "sources": [
+        {
+          "media": "BP大平台",
+          "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPeHRsRnZrVWI1b3ZuZEpaRF9ocDk5RTgzUHhuNThrNEJWTHNNaVhqUmZhNTRaOTU5M3FGcm1qNEtaMnNwcnRtQkFQQkswcDcyM1VuNmpMQndPM3RnTWFPZnNNX3ZYMndXcU5OUGh2QTE4d2dBa3FKTWk3dVpLR2o2REtFdllHRnB0RE5ITk9RMjR5MXZzdVZSRHRSVEpDeDk2ZFkyd1E1VUdaMExlTlRxTTNfSFk5LTNLY2VERjU4UGluVzNuSFFWaXU0c2VzRnlxTW9Ec3BNNnMwVVhON1dXdHBEd2R4aDFOLXczalROR0tHajZrRmZENlVBTWRET1pyWGQ3RVJLUkJ6dWRyNTY5MEdkQ0VxcWNSMS1DM0tBejJObHRqOWVPNGJhczgyLTBmY0FyU3BPZURZWklzbEx1OHFFTFp5Q2loQzZLb0xKOEM2SzQ0aTFPRUQ1QVhHM1ZSRDhpeTFrSnZvYXM?oc=5"
+        }
+      ],
+      "report_count": 1
+    },
     {
       "key": "hk|b4a2caf8fc92|理大",
       "id": "b4a2caf8fc92",
