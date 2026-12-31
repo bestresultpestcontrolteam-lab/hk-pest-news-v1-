@@ -147,3 +147,14 @@ def test_hkust_maxim_scene_dedupe_prefers_correct_fine():
     assert len(events) == 1
     assert "3000" in events[0]["title"] and "5千" not in events[0]["title"]
     assert len(events[0]["sources"]) == 2
+
+
+def test_plush_trivia_excluded_real_cockroach_kept():
+    for t in ["網上熱話｜DAISO驚見「曱甴家族」 網民爭相入手笑稱心理治療減輕恐懼",
+              "結業潮︱火炭AEON $12蚊店結業限時7日全場半價 1公斤裝白米低至$6/蟑螂公仔$10",
+              "新推蟑螂毛公仔鎖匙扣 網民搶購"]:
+        assert cats(t) == [], t
+        assert classify.relevance({"title": t}, RULES) == 0, t
+    # 真正蟑螂蟲害報道保留（食環署／檢控／橫行訊號）
+    assert cats("食環署巡查食肆發現活蟑螂 提檢控")
+    assert cats("網上熱話｜食肆驚見曱甴橫行 食環署到場檢控")

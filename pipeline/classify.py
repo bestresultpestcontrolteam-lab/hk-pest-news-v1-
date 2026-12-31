@@ -57,6 +57,27 @@ def is_hardware_trivia(text):
                 and not _hits(text, GENUINE_PEST))
 
 
+# 公仔／產品趣聞：蟲名公仔、鎖匙扣等產品報道並非蟲害個案；
+# 標題無產品字眼時，網上熱話＋入手／笑稱等購買趣聞訊號同樣屬此類。
+# 真蟲害訊號（食環署、檢控、橫行、活蟲等）同現時不誤殺
+PLUSH_PRODUCT = ["公仔", "毛公仔", "鎖匙扣", "鑰匙扣", "匙扣", "玩偶",
+                 "絨毛玩具", "毛絨玩具", "吊飾", "盲盒", "扭蛋", "周邊商品"]
+PLUSH_PEST = ["蟑螂", "曱甴", "老鼠", "蜘蛛", "螞蟻", "白蟻", "木蝨", "臭蟲", "蚊子"]
+PLUSH_FUN = ["爭相入手", "入手", "搶購", "熱賣", "開箱", "笑稱", "減輕恐懼",
+             "心理治療", "療癒", "可愛"]
+PLUSH_GENUINE = ["食環署", "檢控", "橫行", "活蟑螂", "活曱甴", "蟲患", "鼠患",
+                 "現蹤", "衞生問題", "衛生問題", "消除蟲鼠", "滅蟲", "除害"]
+
+
+def is_plush_trivia(text):
+    if _hits(text, PLUSH_GENUINE):
+        return False
+    if _hits(text, PLUSH_PRODUCT) and _hits(text, PLUSH_PEST):
+        return True
+    return bool(_hits(text, ["網上熱話", "熱話"]) and _hits(text, PLUSH_PEST)
+                and _hits(text, PLUSH_FUN))
+
+
 # 多店舊案匯總：標題同時提及兩間或以上超市連鎖，或「屢現／屢揭」＋超市，
 # 並非單一地點新事件，不上地圖（避免把匯總當成其中一店的新事件）
 SUPERMARKET_CHAINS = ["百佳", "惠康", "一田", "華潤萬家", "大昌食品", "U購", "759阿信屋"]
@@ -75,6 +96,8 @@ def _excluded(text, rules):
     if _hits(text, METAPHOR_EXCLUDE):
         return True
     if is_hardware_trivia(text):
+        return True
+    if is_plush_trivia(text):
         return True
     # 迪士尼人物／合作活動報道排除；樂園內真鼠報道（無人物活動字眼）不誤殺
     if "迪士尼" in text and _hits(text, DISNEY_ACTIVITY):

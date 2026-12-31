@@ -110,3 +110,17 @@ def test_kam_on_court_inspection_marker():
     e, _ = mapdata.to_hk_entries(
         [item("李貞儀聯同食環署視察錦鞍苑鼠患 提三項改善建議")], locations, non_hk)
     assert len(e) == 1 and e[0]["location_name"] == "錦鞍苑" and e[0]["type"] == "inspection"
+
+
+def test_cross_word_polyu_not_matched_real_polyu_on_map():
+    locations, non_hk = mapdata.load_locations()
+    # 「處理大隴街」跨字「理大」不配對理大，改標大角咀（大隴街）
+    e, _ = mapdata.to_hk_entries(
+        [item("郭芙蓉回顧2026年滅蚊滅鼠工作 促跨部門處理大隴街鼠患")], locations, non_hk)
+    assert len(e) == 1 and e[0]["location_name"] == "大角咀"
+    assert e[0]["matched_keyword"] == "大隴街"
+    # 真理大個案仍上圖
+    for t in ["理大校園餐廳驚現鼠蹤 老鼠橫行陪食",
+              "東張西望跟進｜理大飯堂再有「米奇」陪食飯 學生食到尾先知有老鼠"]:
+        e, _ = mapdata.to_hk_entries([item(t)], locations, non_hk)
+        assert len(e) == 1 and e[0]["location_name"] == "理大", t

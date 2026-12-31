@@ -47,16 +47,14 @@
     "needs_resummary": false,
     "relevance": 3,
     "topic": null,
-    "categories": [
-      "蟑螂及室內害蟲"
-    ],
+    "categories": [],
     "districts": [],
     "priority": "低",
     "priority_reason": "一般資訊",
     "summary": "",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
-    "status": "published",
+    "status": "excluded",
     "updated": "2026-12-30T11:51:40.867219+00:00"
   },
   {
@@ -533,7 +531,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-31T01:01:38.420483+00:00"
+    "updated": "2026-12-31T04:14:24.220820+00:00"
   },
   {
     "id": "5dc8ad6548d6",
@@ -1242,7 +1240,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-31T01:01:38.420483+00:00"
+    "updated": "2026-12-31T04:14:24.220820+00:00"
   },
   {
     "id": "4b7cf9a143e0",
@@ -1543,7 +1541,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-31T01:01:38.420483+00:00"
+    "updated": "2026-12-31T04:14:24.220820+00:00"
   },
   {
     "id": "54977ac3c392",
@@ -2244,7 +2242,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-31T01:01:38.420483+00:00"
+    "updated": "2026-12-31T04:14:24.220820+00:00"
   },
   {
     "id": "97b3b66a16cb",
@@ -2298,7 +2296,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-31T01:01:38.420483+00:00"
+    "updated": "2026-12-31T04:14:24.220820+00:00"
   },
   {
     "id": "2dbceb6ceaa7",
@@ -3924,9 +3922,7 @@
     "needs_resummary": false,
     "relevance": 5,
     "topic": null,
-    "categories": [
-      "蟑螂及室內害蟲"
-    ],
+    "categories": [],
     "districts": [
       "沙田"
     ],
@@ -3935,7 +3931,7 @@
     "summary": "",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
-    "status": "published",
+    "status": "excluded",
     "updated": "2026-12-04T23:03:44.190141+00:00"
   },
   {
@@ -4216,7 +4212,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",
-    "updated": "2026-12-31T01:01:38.420483+00:00"
+    "updated": "2026-12-31T04:14:24.220820+00:00"
   },
   {
     "id": "00b1ce7bbeee",
@@ -4360,68 +4356,6 @@
     "priority": "低",
     "priority_reason": "一般資訊",
     "summary": "共 2 個來源報道",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-12-31T01:01:38.420483+00:00"
-  },
-  {
-    "id": "eb555d36b123",
-    "title": "姪女房間床底驚現大量蟑螂 舅舅崩潰求救 附6招家居滅蟲方法",
-    "description": "",
-    "first_seen": "2026-12-01T03:19:07+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "姪女房間床底驚現大量蟑螂 舅舅崩潰求救 附6招家居滅蟲方法",
-        "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxPTUlEeDUxSEpTYTh2ZDNlR2tEYWp5YzBKNXdicFM0TTNYS2Z4c21xWnhNcE03Ym1wV0s1aDNvd0R4TzMyQ0I3REhwa0lGdjVZLUxlZ1N1ZDhXX2pTN3NXSHVwQ29PWUF0Ukk5QWFCNS1nU3c1N0Z6NE9ERFNTdlJjRkc4WUtxbTR5WUVtR0hDUU9xX2JQcUMtOTNUVGR6NG5oRlloSEttbTZ3S0Y4ZzdjNXZUTndLaTAwYm1oWVB2dkRhZ19mbzVGcjhwMFJlSkw0djlIZWNGWW1GMVN2ZFF0SXhyLVhfaW5DNzFaZ2JTZmtvbkV2RS1hQ1ptMFRaREQ4SExGRmRJdVM3bGg4a180ZFU2OWZvbHFqbmJab3EzWEc5YXJZb3NyUkNiWnF5a1pJNUt4VXc4NDdra2p1b1BJczNEak1NLWVrdHBOVmJtU3A2b1otclQxa3Vvc0pPcm50WDUtUkJNMTUzTXRUSnlBY09PMUpMSDZrLTg2eG92OTZydjkxRktocTBIQ2s2WmRCZWZWUnRuUWY5UQ?oc=5",
-        "media": "香港01",
-        "published": "2026-12-01T03:19:07+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 6,
-    "topic": null,
-    "categories": [
-      "蟑螂及室內害蟲"
-    ],
-    "districts": [],
-    "priority": "低",
-    "priority_reason": "一般資訊",
-    "summary": "",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "rule",
-    "status": "published",
-    "updated": "2026-12-01T04:11:42.282604+00:00"
-  },
-  {
-    "id": "1995dd7ee9f1",
-    "title": "黃大仙下邨老鼠沿外牆水渠 極速爬行潛入開窗單位 網民：瞓覺記得關好窗",
-    "description": "",
-    "first_seen": "2026-12-01T01:45:00+00:00",
-    "tier": "media",
-    "sources": [
-      {
-        "title": "黃大仙下邨老鼠沿外牆水渠 極速爬行潛入開窗單位 網民：瞓覺記得關好窗",
-        "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxNelYtMUhJenlfLV82c3NZbEY3Nmp4S29IaG8waDN0Qlo0bnhWQkVjdUZGRUJ0X19QYnEyVWQxbHppcExXT2JTM2RRTEkzdDlfTk0ySGlvZ092N1F3YTRGcUFfeklQdkVZZFlETE00MTNmNG9MdWNza1RXRmFkUEtqcnFteVdCNTJzRzR6WWJlVHVsRWNwTkNGXzh6SXlNejJSUkpPdVFTWFM4aXIxWXJxeEpyV2NObFMyN3NpRnFwX3MtZkZZTG5SZVpOS0wyOWY2OGpoS2paNk5HWUFGTEZuOTBhclNQbjRKQTdaTTZBMWZmU2dzQWdybXlUSjdRWjZuaVlQNTRSa1Z2ZDZVV1IxWEp2TndYWmU4cUR0X2FfQUFkYmhFVFRqSGVXbHg3YXFyekZYM29OcmlkQ3dFbFRmV1UwMFBtTzlUaXhPTTJRX0ZjaFJGaFpxWkp2bXpJTGV5VHJndENiMHhpdUU1TXd4TnVlNEdaZTVyaldadTFxc2RIclRqYUNzeW5OYzVaQ00wN0tBR19MdkJMWEowME92d0ttbUNNRS1qbGxmQVF5d0oxa21KZmlNY3RMRQ?oc=5",
-        "media": "TVB",
-        "published": "2026-12-01T01:45:00+00:00",
-        "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 5,
-    "topic": "鼠患",
-    "categories": [
-      "鼠患"
-    ],
-    "districts": [
-      "黃大仙"
-    ],
-    "priority": "低",
-    "priority_reason": "一般資訊",
-    "summary": "",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "rule",
     "status": "published",

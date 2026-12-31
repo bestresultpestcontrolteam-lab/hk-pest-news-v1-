@@ -51,6 +51,8 @@ def classify_type(item):
         return None
     if C.is_hardware_trivia(text):
         return None
+    if C.is_plush_trivia(text):
+        return None
     if map_excluded(item.get("title", "")):
         return None
     if any(x in text for x in HARD_EXCLUDE):
@@ -164,12 +166,20 @@ def load_locations():
     return cfg.get("locations", []), cfg.get("non_hk_keywords", [])
 
 
+def _keyword_count(text, kw):
+    """跨字組合不算地點命中：「處理大隴街」的「理大」是「處理」＋街名，
+    與理工大學無關；「理大飯堂」等真個案（理大前非「處」）不受影響。"""
+    if kw == "理大":
+        return len(re.findall(r"(?<!處)理大", text))
+    return text.count(kw)
+
+
 def match_location(text, locations):
     """長關鍵字優先；同長取出現次數多者。回傳 (location, keyword) 或 None。"""
     best = None
     for loc in locations:
         for kw in loc["keywords"]:
-            n = text.count(kw)
+            n = _keyword_count(text, kw)
             if n and (best is None or (len(kw), n) > (len(best[1]), best[2])):
                 best = (loc, kw, n)
     return (best[0], best[1]) if best else None
@@ -351,8 +361,8 @@ def update_map_data(published_items, now=None, search=True):
     existing = []
     for e in prev.get("items", []):
         title = e.get("title", "")
-        # 清理既有錯誤標記：比喻盜竊、迪士尼人物活動、一般策略／政策訪問、評論／社論、多店匯總
-        if C.is_commentary(e) or C.is_supermarket_roundup(e) or map_excluded(title) or any(x in title for x in HARD_EXCLUDE):
+        # 清理既有錯誤標記：比喻盜竊、迪士尼人物活動、一般策略／政策訪問、評論／社論、多店匯總、公仔趣聞
+        if C.is_commentary(e) or C.is_supermarket_roundup(e) or C.is_plush_trivia(title) or map_excluded(title) or any(x in title for x in HARD_EXCLUDE):
             continue
         if "迪士尼" in title and any(w in title for w in DISNEY_ACTIVITY):
             continue

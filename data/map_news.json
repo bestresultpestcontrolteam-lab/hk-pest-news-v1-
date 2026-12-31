@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T01:01:38.420483+00:00",
+  "generated": "2026-12-31T04:14:24.220820+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -72,13 +72,13 @@
   ],
   "count": 57,
   "hk_stats": {
-    "rat_items": 76,
-    "located_title": 42,
+    "rat_items": 75,
+    "located_title": 41,
     "located_body": 0,
-    "body_tried": 6,
-    "body_ok": 2,
-    "unlocated": 29,
-    "non_hk": 5
+    "body_tried": 0,
+    "body_ok": 0,
+    "unlocated": 31,
+    "non_hk": 3
   },
   "body_checked": [
     "05878e8014bf",
@@ -224,16 +224,16 @@
       "report_count": 1
     },
     {
-      "key": "hk|b4a2caf8fc92|理大",
+      "key": "hk|b4a2caf8fc92|大角咀",
       "id": "b4a2caf8fc92",
       "type": "inspection",
       "scope": "hk",
       "mall_id": null,
-      "mall_name": "理大",
-      "location_name": "理大",
-      "lat": 22.304,
-      "lng": 114.18,
-      "matched_keyword": "理大",
+      "mall_name": "大角咀",
+      "location_name": "大角咀",
+      "lat": 22.322,
+      "lng": 114.162,
+      "matched_keyword": "大隴街",
       "located_via": "title",
       "title": "郭芙蓉回顧2026年滅蚊滅鼠工作 促跨部門處理大隴街鼠患",
       "summary": "",
