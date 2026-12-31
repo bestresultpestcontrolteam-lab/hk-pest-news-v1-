@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T08:33:39.636059+00:00",
+  "generated": "2026-12-31T09:24:25.580221+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -72,12 +72,12 @@
   ],
   "count": 58,
   "hk_stats": {
-    "rat_items": 75,
+    "rat_items": 74,
     "located_title": 40,
     "located_body": 0,
     "body_tried": 0,
     "body_ok": 0,
-    "unlocated": 30,
+    "unlocated": 29,
     "non_hk": 5
   },
   "body_checked": [
@@ -199,8 +199,7 @@
       ],
       "report_count": 1,
       "summary_method": "fallback",
-      "summary_version": 3,
-      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
+      "summary_version": null
     },
     {
       "key": "hk|fba4be962fbe|大埔區",
@@ -227,8 +226,7 @@
       ],
       "report_count": 1,
       "summary_method": "fallback",
-      "summary_version": 3,
-      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
+      "summary_version": null
     },
     {
       "key": "hk|371ccd187acd|石硤尾",
@@ -255,8 +253,7 @@
       ],
       "report_count": 1,
       "summary_method": "fallback",
-      "summary_version": 3,
-      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
+      "summary_version": null
     },
     {
       "key": "hk|b4a2caf8fc92|大角咀",
@@ -283,8 +280,7 @@
       ],
       "report_count": 1,
       "summary_method": "fallback",
-      "summary_version": 3,
-      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
+      "summary_version": null
     },
     {
       "key": "hk|411fa2ca2ce1|天水圍",
@@ -311,7 +307,7 @@
       ],
       "report_count": 1,
       "summary_method": "fallback",
-      "summary_version": 3,
+      "summary_version": null,
       "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
     },
     {
@@ -343,8 +339,7 @@
       ],
       "report_count": 2,
       "summary_method": "bing",
-      "summary_version": null,
-      "summary_retry_after": null
+      "summary_version": null
     },
     {
       "key": "hk|5dc8ad6548d6|文化中心",
@@ -371,7 +366,7 @@
       ],
       "report_count": 1,
       "summary_method": "bing",
-      "summary_version": 2,
+      "summary_version": null,
       "summary_retry_after": null
     },
     {
@@ -399,8 +394,7 @@
       ],
       "report_count": 1,
       "summary_method": "bing",
-      "summary_version": 2,
-      "summary_retry_after": null
+      "summary_version": null
     },
     {
       "key": "hk|5a8144e85728|尖沙咀",
@@ -427,8 +421,7 @@
       ],
       "report_count": 1,
       "summary_method": "bing",
-      "summary_version": 2,
-      "summary_retry_after": null
+      "summary_version": null
     },
     {
       "key": "hk|ba2d41723c15|東勝道",
@@ -455,8 +448,7 @@
       ],
       "report_count": 1,
       "summary_method": "fallback",
-      "summary_version": 3,
-      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
+      "summary_version": null
     },
     {
       "key": "hk|667551d507c9|屯門",
@@ -483,8 +475,7 @@
       ],
       "report_count": 1,
       "summary_method": "bing",
-      "summary_version": null,
-      "summary_retry_after": null
+      "summary_version": null
     },
     {
       "key": "hk|7f0a86eea958|錦鞍苑",
@@ -511,8 +502,7 @@
       ],
       "report_count": 1,
       "summary_method": "fallback",
-      "summary_version": 3,
-      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
+      "summary_version": null
     },
     {
       "key": "hk|e06cf63e9ae9|元朗區",
@@ -555,7 +545,7 @@
       "matched_keyword": "東涌",
       "located_via": "title",
       "title": "東張西望報料｜東涌冰室米奇陪食飯 老鼠直闖座位旁嚇窒食客惹熱議 - 東張+",
-      "summary": "東張西望報料｜東涌冰室米奇陪食飯。老鼠直闖座位旁嚇窒食客惹熱議。該報道來源為myTV SUPER，涉及離島的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
+      "summary": "林先生表示，當日到東涌翔東潮薈地下的華樂冰室用餐，期間發現老鼠出沒，「今日喺華樂冰室用餐時發現老鼠。相比在街邊或後巷發現鼠蹤，今次老鼠直接走入食肆堂食區，自然更加引人注目。若老鼠進入食肆範圍，除了影響顧客觀感，亦可能引起食物衞生方面的疑慮。",
       "date": "2026-12-20T09:40:38+00:00",
       "media": "myTV SUPER",
       "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxOcVppczZzOU5TZl9xdnExemZGVV82UlhsMHBiakVHT3c4aEJYS3cyUDRpSTU3NVlUZUZPRXd2MVZ1RDFhUVRWX2I2NHBpMGwtdGNSNlhYRnRiQm04VTE1WjRLb29LVEQ2c3ZOeTk5TGdpQkE4bWRubkNtY3piTGlIbWpnNEdKbVhqQ1lqbktiYmNEUThENzR1dXRaUHBMYk1LbkFPdWNZVlBHNVZRYnlZbURUVmlTNUIzNlFSN0xoQlFPX3JsckFJMnM4ZEwwTW9pdGpFZVpoTjFua3c2WGw3RnlZT1dhOGY1c3hIMEM0X3hmNW9VRjlyU3dSOGJnNDZ0VGFkRXRfQVFBazBVSjEtbnZ3RHNpb3ZTQWRlMGJfWm8tSjRUZlY3dnFVWjljblp0SGQteFNZNGl2QTJ6TGVFY1hUeDUzWl91Y1NFLWlOWXhudE1lVTFscHBQTmt0ZXptblU4bW5Dbm10OVFOU0x4LUlqZFRMNkVMdXotOUhtVzIxeEZwTkVvTGRscHVwYmlibmtvR25xSC1CQ090ajRMNTRSM3JTczhQQjU2TUhjNGp3MkR2UW5tTmtDcGlKemlwMzdRbkFxNVlNU19KTm9wbWFZX1JNVUpMeWNKNHg2VHdkVzc3TmJNelVwa3E3eXhBcDB6Qm80bGxSQ0tWR1l3eUlONF9lN1E?oc=5",
@@ -566,9 +556,8 @@
         }
       ],
       "report_count": 1,
-      "summary_method": "fallback",
-      "summary_version": 3,
-      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
+      "summary_method": "body",
+      "summary_version": null
     },
     {
       "key": "hk|894180a8fa05|大圍",
@@ -595,8 +584,7 @@
       ],
       "report_count": 1,
       "summary_method": "fallback",
-      "summary_version": 3,
-      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
+      "summary_version": null
     },
     {
       "key": "hk|25a64cdbb0bd|九龍城區",
@@ -746,7 +734,7 @@
       ],
       "report_count": 1,
       "summary_method": "fallback",
-      "summary_version": 3,
+      "summary_version": null,
       "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
     },
     {
@@ -802,7 +790,7 @@
       "matched_keyword": "環翠商場",
       "located_via": "body",
       "title": "巡19間處所提10宗檢控 兩屋苑一商場昨晚捉5活鼠",
-      "summary": "因應近日出現今年第五宗大鼠戊型肝炎個案，​食物環境衞生署今日(13日)繼續在患者曾到訪的食物業處所採取防鼠措施及執法行動。該報道來源為on.cc東網，涉及鼠患、政府政策及執法議題，具體經過及跟進見原文。",
+      "summary": "因應近日出現今年第五宗大鼠戊型肝炎個案，​食物環境衞生署今日(13日)繼續在患者曾到訪的食物業處所採取防鼠措施及執法行動。該報道來源為on.cc東網，涉及鼠患、政府政策及執法議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-12-13T19:54:12+00:00",
       "media": "on.cc東網",
       "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQZk5QVWppeW53VHhMbkIwczQ4Y2N5RnNJUVUwVTBPRDBXSU44V2FOS25XejBsQUVIYmRMZ1RIUHlUWHpvTU5lTnkyWGE0RFdiZHA5UTdHaVluVUpadXVnalBJSWFrQU5OeTFSTG1yeGRHbkJWMWdBTm5kc3I1ZHVPVENrSkt3SEU0QzhnQnltd00xbDZPanNOZ2tWWWN5OEJ1LVJTYU56azVCVjU1eF9VRDctNHF5b0tFVmFxOEQxeU1BZF8wWjJtTjJtWXNSRW9OMElMNFBwREtEY3lXSUM1T2prTFFJbXpyR1RDNXRBckwzbmh1YTFoTjY1Y2V3dkE4UW43bmJFdVlOSUVYZWpPZnpuZ2NhcnBpbFNxUlNEcjdadExHUmNuWnNuRF9EZG9mX0NLcFpnWUlsMUhrMzl6bmdR?oc=5",
@@ -814,7 +802,7 @@
       ],
       "report_count": 1,
       "summary_method": "bing",
-      "summary_version": 2,
+      "summary_version": null,
       "summary_retry_after": null
     },
     {
@@ -846,8 +834,7 @@
       ],
       "report_count": 2,
       "summary_method": "fallback",
-      "summary_version": 3,
-      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
+      "summary_version": null
     },
     {
       "key": "hk|5b00942047bc|柴灣",
@@ -898,8 +885,7 @@
       ],
       "report_count": 7,
       "summary_method": "fallback",
-      "summary_version": 3,
-      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
+      "summary_version": null
     },
     {
       "key": "hk|99cc484dca2b|東區",
@@ -965,8 +951,7 @@
       ],
       "report_count": 1,
       "summary_method": "fallback",
-      "summary_version": 3,
-      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
+      "summary_version": null
     },
     {
       "key": "hk|1faea5ca9c24|青衣",
@@ -993,8 +978,7 @@
       ],
       "report_count": 1,
       "summary_method": "fallback",
-      "summary_version": 3,
-      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
+      "summary_version": null
     },
     {
       "key": "hk|ddc192ed7dab|黃埔",
@@ -1021,8 +1005,7 @@
       ],
       "report_count": 1,
       "summary_method": "fallback",
-      "summary_version": 3,
-      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
+      "summary_version": null
     },
     {
       "key": "hk|f7947964ae7e|旺角",
@@ -1049,8 +1032,7 @@
       ],
       "report_count": 1,
       "summary_method": "fallback",
-      "summary_version": 3,
-      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
+      "summary_version": null
     },
     {
       "key": "hk|967878a0a209|長康邨",
@@ -1077,8 +1059,7 @@
       ],
       "report_count": 1,
       "summary_method": "fallback",
-      "summary_version": 3,
-      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
+      "summary_version": null
     },
     {
       "key": "hk|ec49c0b9d15f|白石角",
@@ -1105,8 +1086,7 @@
       ],
       "report_count": 1,
       "summary_method": "fallback",
-      "summary_version": 3,
-      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
+      "summary_version": null
     },
     {
       "key": "hk|8ef8aca90851|深水埗區",
@@ -1133,8 +1113,7 @@
       ],
       "report_count": 1,
       "summary_method": "fallback",
-      "summary_version": 3,
-      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
+      "summary_version": null
     },
     {
       "key": "hk|be60265fa995|小西灣",
@@ -1161,8 +1140,7 @@
       ],
       "report_count": 1,
       "summary_method": "fallback",
-      "summary_version": 3,
-      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
+      "summary_version": null
     },
     {
       "key": "hk|1d3a73325b75|逸東邨",
@@ -1189,8 +1167,7 @@
       ],
       "report_count": 1,
       "summary_method": "fallback",
-      "summary_version": 3,
-      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
+      "summary_version": null
     },
     {
       "key": "hk|fa60cfb269ef|葵青區",
@@ -1217,8 +1194,7 @@
       ],
       "report_count": 1,
       "summary_method": "fallback",
-      "summary_version": 3,
-      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
+      "summary_version": null
     },
     {
       "key": "hk|eb78c0ee8e49|利安邨",
@@ -1245,8 +1221,7 @@
       ],
       "report_count": 1,
       "summary_method": "fallback",
-      "summary_version": 3,
-      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
+      "summary_version": null
     },
     {
       "key": "hk|b3a40203b5ad|小西灣",
@@ -1273,8 +1248,7 @@
       ],
       "report_count": 1,
       "summary_method": "fallback",
-      "summary_version": 3,
-      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
+      "summary_version": null
     },
     {
       "key": "hk|00b1ce7bbeee|黃大仙",
@@ -1301,8 +1275,7 @@
       ],
       "report_count": 1,
       "summary_method": "fallback",
-      "summary_version": 3,
-      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
+      "summary_version": null
     },
     {
       "key": "hk|0165a10a6a49|黃大仙下邨",

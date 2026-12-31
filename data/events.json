@@ -59,9 +59,9 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "bing",
     "status": "published",
-    "updated": "2026-12-31T08:33:39.636059+00:00",
+    "updated": "2026-12-31T09:24:25.580221+00:00",
     "summary_retry_after": null,
-    "summary_version": 2
+    "summary_version": 3
   },
   {
     "id": "db71f80ef568",
@@ -617,9 +617,9 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "bing",
     "status": "published",
-    "updated": "2026-12-31T08:33:39.636059+00:00",
+    "updated": "2026-12-31T09:24:25.580221+00:00",
     "summary_retry_after": null,
-    "summary_version": 2
+    "summary_version": 3
   },
   {
     "id": "5dc8ad6548d6",
@@ -1027,9 +1027,9 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "bing",
     "status": "published",
-    "updated": "2026-12-31T08:33:39.636059+00:00",
+    "updated": "2026-12-31T09:24:25.580221+00:00",
     "summary_retry_after": null,
-    "summary_version": 2
+    "summary_version": 3
   },
   {
     "id": "ba2d41723c15",
@@ -1347,12 +1347,12 @@
     ],
     "priority": "低",
     "priority_reason": "一般資訊",
-    "summary": "東張西望報料｜東涌冰室米奇陪食飯。老鼠直闖座位旁嚇窒食客惹熱議。該報道來源為myTV SUPER，涉及離島的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
+    "summary": "林先生表示，當日到東涌翔東潮薈地下的華樂冰室用餐，期間發現老鼠出沒，「今日喺華樂冰室用餐時發現老鼠。相比在街邊或後巷發現鼠蹤，今次老鼠直接走入食肆堂食區，自然更加引人注目。若老鼠進入食肆範圍，除了影響顧客觀感，亦可能引起食物衞生方面的疑慮。",
     "management_note": "資料不足，請參閱原文",
-    "summary_method": "fallback",
+    "summary_method": "body",
     "status": "published",
-    "updated": "2026-12-31T08:33:39.636059+00:00",
-    "summary_retry_after": "2027-01-01T08:58:34.386886+00:00",
+    "updated": "2026-12-31T09:24:25.580221+00:00",
+    "summary_retry_after": null,
     "summary_version": 3
   },
   {
@@ -1660,12 +1660,12 @@
     "districts": [],
     "priority": "中",
     "priority_reason": "防治",
-    "summary": "報道指，科學滅鼠追蹤剿「大本營」跨部門片區防治。該報道來源為星島頭條，涉及鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
+    "summary": "食環署署長袁旭健表示，署方正進一步調整滅鼠策略，採取短線快速應變、長線科學治理的雙軌模式，除了迅速處理市民反映的鼠患問題。該報道來源為星島頭條，涉及鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
     "management_note": "資料不足，請參閱原文",
-    "summary_method": "fallback",
+    "summary_method": "bing",
     "status": "published",
-    "updated": "2026-12-31T08:33:39.636059+00:00",
-    "summary_retry_after": "2027-01-01T08:58:34.386886+00:00",
+    "updated": "2026-12-31T09:24:25.580221+00:00",
+    "summary_retry_after": null,
     "summary_version": 3
   },
   {
@@ -2191,12 +2191,12 @@
     "districts": [],
     "priority": "高",
     "priority_reason": "公共交通工具現鼠蹤",
-    "summary": "屯馬線車廂現鼠蹤。緊貼車門邊縫隙探頭張望。該報道來源為TVB、am730，涉及鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
+    "summary": "一段老鼠在港鐵車視亂竄的影片昨日（13日）於網上流傳。該條影片標題為「屯馬米奇老鼠」，從影片中可見，一列往烏溪沙方向的港鐵屯馬綫列車即將駛入石門站之際，車門下方突然出現一隻小老鼠。在 Threads 查看 ADVERTISEMENT。",
     "management_note": "資料不足，請參閱原文",
-    "summary_method": "fallback",
+    "summary_method": "body",
     "status": "published",
-    "updated": "2026-12-31T08:33:39.636059+00:00",
-    "summary_retry_after": "2027-01-01T08:58:34.386886+00:00",
+    "updated": "2026-12-31T09:24:25.580221+00:00",
+    "summary_retry_after": null,
     "summary_version": 3
   },
   {
@@ -2392,13 +2392,13 @@
     "districts": [],
     "priority": "高",
     "priority_reason": "檢控、商場、屋苑",
-    "summary": "因應近日出現今年第五宗大鼠戊型肝炎個案，​食物環境衞生署今日(13日)繼續在患者曾到訪的食物業處所採取防鼠措施及執法行動。該報道來源為on.cc東網，涉及鼠患、政府政策及執法議題，具體經過及跟進見原文。",
+    "summary": "因應近日出現今年第五宗大鼠戊型肝炎個案，​食物環境衞生署今日(13日)繼續在患者曾到訪的食物業處所採取防鼠措施及執法行動。該報道來源為on.cc東網，涉及鼠患、政府政策及執法議題，具體經過、涉事地點及後續跟進見原文連結。",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "bing",
     "status": "published",
-    "updated": "2026-12-31T08:33:39.636059+00:00",
+    "updated": "2026-12-31T09:24:25.580221+00:00",
     "summary_retry_after": null,
-    "summary_version": 2
+    "summary_version": 3
   },
   {
     "id": "97b3b66a16cb",
@@ -2448,11 +2448,13 @@
     ],
     "priority": "高",
     "priority_reason": "大鼠戊型肝炎",
-    "summary": "衞生署衞生防護中心（中心）今日（十二月十二日）表示，正調查一宗人類感染大鼠戊型肝炎的個案，並呼籲市民保持良好個人、食物和環境衞生。該報道來源為TVB、政府新聞公報 RSS，涉及東區的鼠患、政府政策及執法議題，具體經過及跟進見原文。",
+    "summary": "東區出現人類感染大鼠戊型肝炎個案。食環署展開排查及滅鼠行動。該報道來源為TVB、政府新聞公報 RSS，涉及東區的鼠患、政府政策及執法議題，具體經過、涉事地點及後續跟進見原文連結。",
     "management_note": "資料不足，請參閱原文",
-    "summary_method": "body",
+    "summary_method": "fallback",
     "status": "published",
-    "updated": "2026-12-31T07:47:48.271436+00:00"
+    "updated": "2026-12-31T09:24:25.580221+00:00",
+    "summary_version": 3,
+    "summary_retry_after": "2027-01-01T09:24:25.580221+00:00"
   },
   {
     "id": "2dbceb6ceaa7",
@@ -4462,8 +4464,8 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "fallback",
     "status": "published",
-    "updated": "2026-12-31T08:33:39.636059+00:00",
-    "summary_retry_after": "2027-01-01T08:58:34.386886+00:00",
+    "updated": "2026-12-31T09:24:25.580221+00:00",
+    "summary_retry_after": "2027-01-01T09:24:25.580221+00:00",
     "summary_version": 3
   },
   {
