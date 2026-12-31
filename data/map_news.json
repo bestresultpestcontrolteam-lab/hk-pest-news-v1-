@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T04:14:24.220820+00:00",
+  "generated": "2026-12-31T08:33:39.636059+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -70,15 +70,15 @@
       "lng": 114.25161
     }
   ],
-  "count": 57,
+  "count": 58,
   "hk_stats": {
     "rat_items": 75,
-    "located_title": 41,
+    "located_title": 40,
     "located_body": 0,
     "body_tried": 0,
     "body_ok": 0,
-    "unlocated": 31,
-    "non_hk": 3
+    "unlocated": 30,
+    "non_hk": 5
   },
   "body_checked": [
     "05878e8014bf",
@@ -168,6 +168,7 @@
     "f3a7afc3bf2c",
     "f3fd3dfd6cd8",
     "f6e6c222e180",
+    "f7bfa04f9567",
     "f8274a29e3af",
     "fa60cfb269ef",
     "fba4be962fbe"
@@ -186,7 +187,7 @@
       "matched_keyword": "東區",
       "located_via": "title",
       "title": "東區區議員聯同食環署巡視衛生黑點 督促清理積存垃圾滅鼠",
-      "summary": "",
+      "summary": "東區區議員聯同食環署巡視衛生黑點。督促清理積存垃圾滅鼠。該報道來源為BP大平台，涉及東區的鼠患、政府政策及執法議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-12-30T03:04:58+00:00",
       "media": "BP大平台",
       "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPeHRsRnZrVWI1b3ZuZEpaRF9ocDk5RTgzUHhuNThrNEJWTHNNaVhqUmZhNTRaOTU5M3FGcm1qNEtaMnNwcnRtQkFQQkswcDcyM1VuNmpMQndPM3RnTWFPZnNNX3ZYMndXcU5OUGh2QTE4d2dBa3FKTWk3dVpLR2o2REtFdllHRnB0RE5ITk9RMjR5MXZzdVZSRHRSVEpDeDk2ZFkyd1E1VUdaMExlTlRxTTNfSFk5LTNLY2VERjU4UGluVzNuSFFWaXU0c2VzRnlxTW9Ec3BNNnMwVVhON1dXdHBEd2R4aDFOLXczalROR0tHajZrRmZENlVBTWRET1pyWGQ3RVJLUkJ6dWRyNTY5MEdkQ0VxcWNSMS1DM0tBejJObHRqOWVPNGJhczgyLTBmY0FyU3BPZURZWklzbEx1OHFFTFp5Q2loQzZLb0xKOEM2SzQ0aTFPRUQ1QVhHM1ZSRDhpeTFrSnZvYXM?oc=5",
@@ -196,7 +197,10 @@
           "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPeHRsRnZrVWI1b3ZuZEpaRF9ocDk5RTgzUHhuNThrNEJWTHNNaVhqUmZhNTRaOTU5M3FGcm1qNEtaMnNwcnRtQkFQQkswcDcyM1VuNmpMQndPM3RnTWFPZnNNX3ZYMndXcU5OUGh2QTE4d2dBa3FKTWk3dVpLR2o2REtFdllHRnB0RE5ITk9RMjR5MXZzdVZSRHRSVEpDeDk2ZFkyd1E1VUdaMExlTlRxTTNfSFk5LTNLY2VERjU4UGluVzNuSFFWaXU0c2VzRnlxTW9Ec3BNNnMwVVhON1dXdHBEd2R4aDFOLXczalROR0tHajZrRmZENlVBTWRET1pyWGQ3RVJLUkJ6dWRyNTY5MEdkQ0VxcWNSMS1DM0tBejJObHRqOWVPNGJhczgyLTBmY0FyU3BPZURZWklzbEx1OHFFTFp5Q2loQzZLb0xKOEM2SzQ0aTFPRUQ1QVhHM1ZSRDhpeTFrSnZvYXM?oc=5"
         }
       ],
-      "report_count": 1
+      "report_count": 1,
+      "summary_method": "fallback",
+      "summary_version": 3,
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
     },
     {
       "key": "hk|fba4be962fbe|大埔區",
@@ -211,7 +215,7 @@
       "matched_keyword": "大埔",
       "located_via": "title",
       "title": "大埔民政處聯同食環署康文署辦宣傳活動 推廣防蚊防鼠信息",
-      "summary": "",
+      "summary": "大埔民政處聯同食環署康文署辦宣傳活動。推廣防蚊防鼠信息。該報道來源為BP大平台，涉及大埔的鼠患、蚊患及病媒疾病、政府政策及執法議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-12-30T03:04:58+00:00",
       "media": "BP大平台",
       "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxOd1Rvak5tbUQxRkszQmlUbnJ1NlVlN2RjMnJuSXVRNVBFMDM5RUIyd1ZCTk1mRFpXalJMenoybU81WXY1U2VnNC03UG0xdE5tNmNmbFpkQTZFb212VWhWRHI1ZE5lbUhMc0dLOE9SNm5zSXNDMkNDV2huUnBONlFhMDZCTFMtemNwYzVjREhvNVo3d3RDUHYtMTlVSlhqSWc2VnNvdzA4LVVIdV83TExick5mc3NfN29VMHlUcXhhYWVDVXhvU0pmMENPSzhOOGQyUDB1ZW1zYUhjcy0xVWhwUnRkaWZrcGVtdFBnUW9wZ3doUEtEaDR0LWR2YzB4RlplYXl6MGpSVmFCMUZra2EtM05QQndEbmE1eHBxM1NUUXo5SjZXWXJMU2lCSnNIV2N2S250ejB0VzVnb2hyUHFDb2xidkdOb2JKNGFfLTJmcnpUT0djVXZhS2RBRTZ5WW9MSXE1Z0wxQzBhUlU?oc=5",
@@ -221,7 +225,38 @@
           "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxOd1Rvak5tbUQxRkszQmlUbnJ1NlVlN2RjMnJuSXVRNVBFMDM5RUIyd1ZCTk1mRFpXalJMenoybU81WXY1U2VnNC03UG0xdE5tNmNmbFpkQTZFb212VWhWRHI1ZE5lbUhMc0dLOE9SNm5zSXNDMkNDV2huUnBONlFhMDZCTFMtemNwYzVjREhvNVo3d3RDUHYtMTlVSlhqSWc2VnNvdzA4LVVIdV83TExick5mc3NfN29VMHlUcXhhYWVDVXhvU0pmMENPSzhOOGQyUDB1ZW1zYUhjcy0xVWhwUnRkaWZrcGVtdFBnUW9wZ3doUEtEaDR0LWR2YzB4RlplYXl6MGpSVmFCMUZra2EtM05QQndEbmE1eHBxM1NUUXo5SjZXWXJMU2lCSnNIV2N2S250ejB0VzVnb2hyUHFDb2xidkdOb2JKNGFfLTJmcnpUT0djVXZhS2RBRTZ5WW9MSXE1Z0wxQzBhUlU?oc=5"
         }
       ],
-      "report_count": 1
+      "report_count": 1,
+      "summary_method": "fallback",
+      "summary_version": 3,
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
+    },
+    {
+      "key": "hk|371ccd187acd|石硤尾",
+      "id": "371ccd187acd",
+      "type": "sighting",
+      "scope": "hk",
+      "mall_id": null,
+      "mall_name": "石硤尾",
+      "location_name": "石硤尾",
+      "lat": 22.332,
+      "lng": 114.169,
+      "matched_keyword": "石硤尾",
+      "located_via": "title",
+      "title": "石硤尾邨美柏樓垃圾房鼠患改善後今日重開",
+      "summary": "報道指，石硤尾邨美柏樓垃圾房鼠患改善後今日重開。該報道來源為BP大平台，涉及深水埗的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
+      "date": "2026-12-30T03:04:58+00:00",
+      "media": "BP大平台",
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNY0x4c3hGSXVIR3NiUkV2R2lEaWFBb3FLR1RrSk4yZHVma2kwWXpMX0I4M2hQSW9aOEtVZUR0cjZWZGhZVXNzVDZWa015YXRaMVdrS1J6dHVOaElxTk1JbDNOSjR2MjFXWEJkdlRSX1FnV045b2VocUp5U01JbFAyTHo1Q25PUE83aENyM0kyRzRqM0xyd0l4SjMzcER3VUcySmlmVzdsWWFBbUEtbGdlcGhVdV9zdHBiUE1oOGtXRUd0N2QyTFBZT1VKS056QzNQQnFXbFJrS0lMaDlUQzhpTTNrckM1TGdhZjRlOWVJeUdhdTZ3b2gtVDl3dDMxNFgteGVSak54RjdITFRTcDNmSDRQYkxUVDcwMGxYaWtUVC1VZENOa2VnQU82Tm5sbzBxT3FYZm5FbzQ1eXFjVklJV1VqTGRUZw?oc=5",
+      "sources": [
+        {
+          "media": "BP大平台",
+          "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNY0x4c3hGSXVIR3NiUkV2R2lEaWFBb3FLR1RrSk4yZHVma2kwWXpMX0I4M2hQSW9aOEtVZUR0cjZWZGhZVXNzVDZWa015YXRaMVdrS1J6dHVOaElxTk1JbDNOSjR2MjFXWEJkdlRSX1FnV045b2VocUp5U01JbFAyTHo1Q25PUE83aENyM0kyRzRqM0xyd0l4SjMzcER3VUcySmlmVzdsWWFBbUEtbGdlcGhVdV9zdHBiUE1oOGtXRUd0N2QyTFBZT1VKS056QzNQQnFXbFJrS0lMaDlUQzhpTTNrckM1TGdhZjRlOWVJeUdhdTZ3b2gtVDl3dDMxNFgteGVSak54RjdITFRTcDNmSDRQYkxUVDcwMGxYaWtUVC1VZENOa2VnQU82Tm5sbzBxT3FYZm5FbzQ1eXFjVklJV1VqTGRUZw?oc=5"
+        }
+      ],
+      "report_count": 1,
+      "summary_method": "fallback",
+      "summary_version": 3,
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
     },
     {
       "key": "hk|b4a2caf8fc92|大角咀",
@@ -236,7 +271,7 @@
       "matched_keyword": "大隴街",
       "located_via": "title",
       "title": "郭芙蓉回顧2026年滅蚊滅鼠工作 促跨部門處理大隴街鼠患",
-      "summary": "",
+      "summary": "郭芙蓉回顧2026年滅蚊滅鼠工作。促跨部門處理大隴街鼠患。該報道來源為BP大平台，涉及鼠患、蚊患及病媒疾病議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-12-30T01:56:12+00:00",
       "media": "BP大平台",
       "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQemZQWnd5WkFMZzlLSTVLb21oWXJWMTAwUE1mQWpYNW1lU1F4bFdLQWtBdVVIMzJ2cl94ZmJGUzRvT0Y4MFo5Tk1ldTVTSGotb1ZLeU9RcUdBQVBkTzNEYlBRd3U5YUgyMjg1a3BGN0xiaU42NjZJeXdJZF9kT1JIMzBDNlpSdnVGa0F2ckk4b09VTVBvWExsWjVCemR3QU0wUXJrTFRoTGloNGo4V0FzVWEyOTNxSy1mSkZVSUhmWUxLVmI2Q0NOZ0szTlA5Rm1GdWcwcVpTMnhyOW1FYkFyX2hRazJxLV8yNndCMXUtcFVKeE80RjBKa2xTWDJROFlzQlZ5azQxS3k4Z3MwSGFxQmJaY0tMR09jX3MtdVQ2NW1oam12WlFpN2REeG9YVW85RE9XQ3dmWjNKa0Y1NjhxUk9SN0EtRUxNb2QyUURYREJhZFpEUGxMMG53S1A3RG1XVXNZZg?oc=5",
@@ -246,7 +281,10 @@
           "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQemZQWnd5WkFMZzlLSTVLb21oWXJWMTAwUE1mQWpYNW1lU1F4bFdLQWtBdVVIMzJ2cl94ZmJGUzRvT0Y4MFo5Tk1ldTVTSGotb1ZLeU9RcUdBQVBkTzNEYlBRd3U5YUgyMjg1a3BGN0xiaU42NjZJeXdJZF9kT1JIMzBDNlpSdnVGa0F2ckk4b09VTVBvWExsWjVCemR3QU0wUXJrTFRoTGloNGo4V0FzVWEyOTNxSy1mSkZVSUhmWUxLVmI2Q0NOZ0szTlA5Rm1GdWcwcVpTMnhyOW1FYkFyX2hRazJxLV8yNndCMXUtcFVKeE80RjBKa2xTWDJROFlzQlZ5azQxS3k4Z3MwSGFxQmJaY0tMR09jX3MtdVQ2NW1oam12WlFpN2REeG9YVW85RE9XQ3dmWjNKa0Y1NjhxUk9SN0EtRUxNb2QyUURYREJhZFpEUGxMMG53S1A3RG1XVXNZZg?oc=5"
         }
       ],
-      "report_count": 1
+      "report_count": 1,
+      "summary_method": "fallback",
+      "summary_version": 3,
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
     },
     {
       "key": "hk|411fa2ca2ce1|天水圍",
@@ -261,7 +299,7 @@
       "matched_keyword": "天水圍",
       "located_via": "body",
       "title": "東張西望報料｜天瑞街市老鼠大搖大擺現身 寒流下米奇照出巡惹衞生關注 - 東張+",
-      "summary": "",
+      "summary": "東張西望報料｜天瑞街市老鼠大搖大擺現身。寒流下米奇照出巡惹衞生關注。該報道來源為myTV SUPER，涉及鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-12-28T06:07:16+00:00",
       "media": "myTV SUPER",
       "url": "https://news.google.com/rss/articles/CBMinwRBVV95cUxPcUZ3ZG5jY1hfQnYwcmwyVlNPMThZWVVMUk9wRlVjVUR2bnlFMWJraUdxUlJ0NFg4VVAtcUJlS3VRM3JJMW9laU1PRjVYMWctWlc4SW5iZkRTajZUTlQ2QmV0a2FzS1V6VlhKbWJURzk0WTc5NUdKY2luem1WNHdXQ1hQd0hBOTFDOWpqbTNYME5ic3QwNnZabEJya0ZMTWpQZEZ1MF80R09tMzY3YkR0QmttVXowSE13OUhqMTJWUUJYZGNRZ0pGYjFFSk90Tjg5NGMzRklzXzhXNWNXM0tuMkdBbklkTERKNnlXdFdUaGxtRG5IN2I1b2Z4bzZVX2NfaGota2Itb0tHeHd1bk9mZzI3VENDWFprLUZYSXVCV2JZdnVDdjZUNFdIQVgyZHM2dTZpSks4U3dsb3VoUXFUczVWQlFpQlB0YldrV1c0bTdWb3JxR2lGYWxuZnhoVjJpSEE0b2NvN0dGQjFpWHpxcDVNbzVSakJjVUFVN3JnbW84Y19VQ3BVdEpncmFRd1d3ekZiTHZHZ1BIR3Nod3ZER1ROZTRrcF9HMlJuNURhNFRtWTlLVTJ5YWhkb2Jmakt1d1g3RUtYNUtVTE44T2FoaE1BeEhjdjRycXJ2SE45S0dvTjZPdlppcWFPeFFPYjRKZm5uSE8zTng1OTQ3R1R1QmVYUlIta1JKd1E2VTJBbFpaR1RfSzJTS2R1aXVKMVE?oc=5",
@@ -271,12 +309,15 @@
           "url": "https://news.google.com/rss/articles/CBMinwRBVV95cUxPcUZ3ZG5jY1hfQnYwcmwyVlNPMThZWVVMUk9wRlVjVUR2bnlFMWJraUdxUlJ0NFg4VVAtcUJlS3VRM3JJMW9laU1PRjVYMWctWlc4SW5iZkRTajZUTlQ2QmV0a2FzS1V6VlhKbWJURzk0WTc5NUdKY2luem1WNHdXQ1hQd0hBOTFDOWpqbTNYME5ic3QwNnZabEJya0ZMTWpQZEZ1MF80R09tMzY3YkR0QmttVXowSE13OUhqMTJWUUJYZGNRZ0pGYjFFSk90Tjg5NGMzRklzXzhXNWNXM0tuMkdBbklkTERKNnlXdFdUaGxtRG5IN2I1b2Z4bzZVX2NfaGota2Itb0tHeHd1bk9mZzI3VENDWFprLUZYSXVCV2JZdnVDdjZUNFdIQVgyZHM2dTZpSks4U3dsb3VoUXFUczVWQlFpQlB0YldrV1c0bTdWb3JxR2lGYWxuZnhoVjJpSEE0b2NvN0dGQjFpWHpxcDVNbzVSakJjVUFVN3JnbW84Y19VQ3BVdEpncmFRd1d3ekZiTHZHZ1BIR3Nod3ZER1ROZTRrcF9HMlJuNURhNFRtWTlLVTJ5YWhkb2Jmakt1d1g3RUtYNUtVTE44T2FoaE1BeEhjdjRycXJ2SE45S0dvTjZPdlppcWFPeFFPYjRKZm5uSE8zTng1OTQ3R1R1QmVYUlIta1JKd1E2VTJBbFpaR1RfSzJTS2R1aXVKMVE?oc=5"
         }
       ],
-      "report_count": 1
+      "report_count": 1,
+      "summary_method": "fallback",
+      "summary_version": 3,
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
     },
     {
       "key": "hk|d685aac7542c|屯門",
       "id": "d685aac7542c",
-      "type": "sighting",
+      "type": "inspection",
       "scope": "hk",
       "mall_id": null,
       "mall_name": "屯門",
@@ -286,7 +327,7 @@
       "matched_keyword": "屯門",
       "located_via": "title",
       "title": "屯門街市外爬菜檔 群鼠恐播大鼠戊肝",
-      "summary": "共 2 個來源報道",
+      "summary": "本港鼠患問題持續困擾社區，食物安全及環境衞生再響警鐘。不少市民直斥本港近年環境衞生惡劣，質疑食環署日常滅鼠工作成效不彰，並擔心鼠輩污染待售食材，增加感染大鼠戊型肝炎風險，促請相關部門加強執法及跟進。",
       "date": "2026-12-26T20:00:48+00:00",
       "media": "東方日報",
       "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPTVBaSDI5dC1Jdk84MmNQRUNqMGM5dkVWbkJxd3lPYV9CSl83Z1pBSGJld1RfNEs5VENqZjBVckJ5UVNVUzFiUzdZVVJXVVk5OG5vT2xaTmdBbVF1TWo0NG84VTB4a0VHQ3pJYlI1ZGhNRFRHVzA0RlV5ejhQTEJaXzRjTkQzXzZUYm1SNmltcFZWNVA1YmdVOE1rQVB3dUlHTEplcFp1X3dZdlJkRVZhNXo1RmNqTUg2cHlNb180S3RrWGJfWUdfbkRWT0oxTG9SdUJkekJ0THRUZGlCNXNEbHRDYjdIbEZZYkdya3FneXpCM2ZxalpjT19kQnJ4c25ZOWJRVjdTUUREZm9xckhBelZUcHB4a0k2YmdwcVhvS0UwbW1ZVndWaDRHckNkUTVHZzR4VFpmalFxeWZhWTdBMzVETGVLdzFWOHNSTm1pbEtUTWV5Q2xHWFZTQWxVVUZXX2ttdllR?oc=5",
@@ -300,7 +341,10 @@
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV2N0ZU1YX3JrQm9lRXA4ZVk0bE1LRUFwWlZZd1FIaHNudmhiVDhIcUliQmpNSEItUE1lU3Y4aUhJLUtuYThLLWVSckJ3Z0d3NE9NNmhSc1B6VUthS0o5djB5STNoNkZDV0pUUWVrcUZQeHg4MGRiX2RHSFdlODk5M2NRcXdnOEMxdl93?oc=5"
         }
       ],
-      "report_count": 2
+      "report_count": 2,
+      "summary_method": "bing",
+      "summary_version": null,
+      "summary_retry_after": null
     },
     {
       "key": "hk|5dc8ad6548d6|文化中心",
@@ -315,7 +359,7 @@
       "matched_keyword": "文化中心",
       "located_via": "body",
       "title": "【直擊食環滅鼠】夥科企精準治理 早期預警防鼠患 食環署：全港逾二千點抽樣製「無鼠百分比」 由「番薯測試」升級至大數據滅鼠",
-      "summary": "",
+      "summary": "現時食環署已自2024年起大規模應用熱能影像技術，每半年進行一次全港鼠患調查。全港預先設定逾5,000個潛在監測點，再按統計學方法抽取逾2,000個地點進行監察；每區約抽樣100個至120個高風險地點。",
       "date": "2026-12-24T20:30:41+00:00",
       "media": "香港文匯報",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5nbWxRcWFhWWF0b3F1SllIQ2l0a3JXcy0yZHlreE92a3J1d1NhaDloWjQ5a2lPc3c3b0k1ZDJlMDNoYUFNUkVhOS0yRlpHYU9TUjZjRm1qN3c1ckZVRkwtdko1M0JYc2tUalhUT082Q3BZUS04Z3RF?oc=5",
@@ -325,7 +369,10 @@
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5nbWxRcWFhWWF0b3F1SllIQ2l0a3JXcy0yZHlreE92a3J1d1NhaDloWjQ5a2lPc3c3b0k1ZDJlMDNoYUFNUkVhOS0yRlpHYU9TUjZjRm1qN3c1ckZVRkwtdko1M0JYc2tUalhUT082Q3BZUS04Z3RF?oc=5"
         }
       ],
-      "report_count": 1
+      "report_count": 1,
+      "summary_method": "bing",
+      "summary_version": 2,
+      "summary_retry_after": null
     },
     {
       "key": "hk|fac8c51358b9|柴灣",
@@ -340,7 +387,7 @@
       "matched_keyword": "柴灣",
       "located_via": "title",
       "title": "食環署柴灣展開片區滅鼠排查 巡查55間食物業處所提16 宗檢控",
-      "summary": "",
+      "summary": "食物環境衞生署表示，自12月11日起，署方持續在柴灣相關片區展開大規模片區排查及源頭治理，範圍涵蓋商場、公共屋邨、私人屋苑、柴灣工業區、公園。署方持續巡查柴灣區內食物業處所並嚴格執法，12月11日起累計巡查55間處所，提出16宗檢控。",
       "date": "2026-12-24T03:37:02+00:00",
       "media": "巴士的報",
       "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPaTdScHpZOFJteHBPS0U5cTYxX2dKMjgyOVNzeUozakszblBwVHRoMmxPNllaVHRWNjRVZXdIU3g2QkpvSUVySjRiVE1wTjhDeUl2bFgtZVB1U1Z1aFhCN1ppOTA2eTBrOWE5bUdvTGZCS082UWVHRUs3cmh2MG5mZ25PNEl1Ukg2aVBHY1BOZjlmNV9OaG1rWFZ0RUtjWnNTWGZ4WE5VeTBVc0pzVDYzaXBjWUVOYl93NEJEcEhrYWg2LURNckpMUV8wcE5Zc1JSVFRKRzRTVE5SaF9ZNU9MMGZVdjBpa2JGNi1KbVByamg5Sk14X284RnJYc3FFV0NuV3ZiOFlZZHVzT3VMOGxDOW9JS3Y5Qm4waEI1RmNSakJwTF8wamdyRGk2WkRvUTZrM3FNcGJiUlJMREJuaWFtOERRT3BJdGhfdFRONTVEbElydU1tNHlPckpoc0VhUE9RUGg1MHNn?oc=5",
@@ -350,7 +397,10 @@
           "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPaTdScHpZOFJteHBPS0U5cTYxX2dKMjgyOVNzeUozakszblBwVHRoMmxPNllaVHRWNjRVZXdIU3g2QkpvSUVySjRiVE1wTjhDeUl2bFgtZVB1U1Z1aFhCN1ppOTA2eTBrOWE5bUdvTGZCS082UWVHRUs3cmh2MG5mZ25PNEl1Ukg2aVBHY1BOZjlmNV9OaG1rWFZ0RUtjWnNTWGZ4WE5VeTBVc0pzVDYzaXBjWUVOYl93NEJEcEhrYWg2LURNckpMUV8wcE5Zc1JSVFRKRzRTVE5SaF9ZNU9MMGZVdjBpa2JGNi1KbVByamg5Sk14X284RnJYc3FFV0NuV3ZiOFlZZHVzT3VMOGxDOW9JS3Y5Qm4waEI1RmNSakJwTF8wamdyRGk2WkRvUTZrM3FNcGJiUlJMREJuaWFtOERRT3BJdGhfdFRONTVEbElydU1tNHlPckpoc0VhUE9RUGg1MHNn?oc=5"
         }
       ],
-      "report_count": 1
+      "report_count": 1,
+      "summary_method": "bing",
+      "summary_version": 2,
+      "summary_retry_after": null
     },
     {
       "key": "hk|5a8144e85728|尖沙咀",
@@ -365,7 +415,7 @@
       "matched_keyword": "尖沙咀",
       "located_via": "title",
       "title": "(有片) 直擊食環署「夜鼠隊」尖沙咀金巴利道後巷布籠滅鼠- 香港",
-      "summary": "",
+      "summary": "鼠患除了造成財物損失，亦會威脅公共衞生，故食物環境衞生署近年不斷投入人力物力，以及引入新技術滅鼠。香港文匯報記者日前就跟隨署方的滅鼠特別部隊、俗稱「夜鼠隊」的夜間防治鼠患流動隊，夜探尖沙咀金巴利道一帶的布籠滅鼠行動，直擊隊員細心視察鼠蹤。",
       "date": "2026-12-23T16:00:00+00:00",
       "media": "香港文匯報",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uMFA0cUNEbDNiUWV2N0I0UjRSaXE0Um1FSkwwcktiTXFmTVZ2ZWVYbVEzbTRhNzZ5R2JrempnSXcyNW9DU2VoNllNMmlpTUQ0RFVMSDM5ckVDbU5CQ3hBNXhZeWZFTVY4Tm5lYUFiMnE5bHZjb1ZJ?oc=5",
@@ -375,7 +425,10 @@
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uMFA0cUNEbDNiUWV2N0I0UjRSaXE0Um1FSkwwcktiTXFmTVZ2ZWVYbVEzbTRhNzZ5R2JrempnSXcyNW9DU2VoNllNMmlpTUQ0RFVMSDM5ckVDbU5CQ3hBNXhZeWZFTVY4Tm5lYUFiMnE5bHZjb1ZJ?oc=5"
         }
       ],
-      "report_count": 1
+      "report_count": 1,
+      "summary_method": "bing",
+      "summary_version": 2,
+      "summary_retry_after": null
     },
     {
       "key": "hk|ba2d41723c15|東勝道",
@@ -390,7 +443,7 @@
       "matched_keyword": "東勝道",
       "located_via": "title",
       "title": "林詠欣與關愛隊助食環署 東勝道大廈防鼠視察",
-      "summary": "",
+      "summary": "林詠欣與關愛隊助食環署。東勝道大廈防鼠視察。該報道來源為BP大平台，涉及鼠患、政府政策及執法議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-12-23T02:05:05+00:00",
       "media": "BP大平台",
       "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxONlY2UHRIRzBjd3lFSkZrMm1TeGNYZXBEb2V4a25qMlJWM0laRkJwYlJKTVo4Z3Myb0xkZGVqcmhwV29VSmVFMTFFOXpEcEVoM3lzUE5yS3dGOW9MQlJfeHdRVlA5VV8waTNQUjdyeXpreDJqNlVHcXJIZ0JhZEhOQmgtZEx1OGx5V2U0NlljaWR5aTkweWR2a0Z3X29yZDRuZnBkRlBaWjVjTkduZ21kU2dMYk5mRk1LaTcxXzBaTm1QZC1kNlhzM19pTHV4ZUl4OHVHQlBycDFLdFVnVGhFNFdabnlMQk1QZ0NWWThBNWctLVhTZkV3MVZyYUthT1hCVWxaU2pnaUxGMDlzNmtyYWRZX3lxU3V6YmtXQ2xLazkzSmpKYVNEcEZLNm1TTTdjT2psNXpkZzdqTmZ3UE1xU2pmMWdLWElubjd3SGUwSkloUlE?oc=5",
@@ -400,7 +453,10 @@
           "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxONlY2UHRIRzBjd3lFSkZrMm1TeGNYZXBEb2V4a25qMlJWM0laRkJwYlJKTVo4Z3Myb0xkZGVqcmhwV29VSmVFMTFFOXpEcEVoM3lzUE5yS3dGOW9MQlJfeHdRVlA5VV8waTNQUjdyeXpreDJqNlVHcXJIZ0JhZEhOQmgtZEx1OGx5V2U0NlljaWR5aTkweWR2a0Z3X29yZDRuZnBkRlBaWjVjTkduZ21kU2dMYk5mRk1LaTcxXzBaTm1QZC1kNlhzM19pTHV4ZUl4OHVHQlBycDFLdFVnVGhFNFdabnlMQk1QZ0NWWThBNWctLVhTZkV3MVZyYUthT1hCVWxaU2pnaUxGMDlzNmtyYWRZX3lxU3V6YmtXQ2xLazkzSmpKYVNEcEZLNm1TTTdjT2psNXpkZzdqTmZ3UE1xU2pmMWdLWElubjd3SGUwSkloUlE?oc=5"
         }
       ],
-      "report_count": 1
+      "report_count": 1,
+      "summary_method": "fallback",
+      "summary_version": 3,
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
     },
     {
       "key": "hk|667551d507c9|屯門",
@@ -415,7 +471,7 @@
       "matched_keyword": "屯門",
       "located_via": "title",
       "title": "屯門輕鐵現鼠蹤 老鼠沿水渠石隙四竄 街坊嘆：呢個位成日都好多",
-      "summary": "",
+      "summary": "」根據片段顯示，拍攝者當時站在印有「小心輕鐵通過」字樣的行人過路處欄杆旁，向著前方路軌及旁邊的黑色水渠位置拍攝。該報道來源為TVB，涉及屯門的鼠患議題，具體經過及跟進見原文。",
       "date": "2026-12-22T04:56:00+00:00",
       "media": "TVB",
       "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPUmUwN0N5aVQ5NFd6WUV1ZmpVSFVhdDU2RjRiXzAtYldMbWltZTFBazJfUmpmYW8zTk5UUjAwckVSX1gzUGFzbFp1WDB2YzdlVy03cWNmQUxWZUdHM2xFTWcxUVY0Z2FPZWxLOUpTZWI5Q1dCUEQtYlJzWjZ2MXRUaG11em04QzRWYVM0b2EwSzNZSUNpLUozVmstaWFwQzl3NUFiVmwwMHhvMUNkbWRhaFkxMzgxNnROaEJLUTVSeG1GMmF3LVR4cVJuSXdpbXJJZDcwa2dNbnRER3IxV0NUVWhvbzlXczVUWXdGc0JXRElDRnJsUWYtY2JMZHlvZVJObF9lZi0yOHA4TlVXdlByTkRWblQyelhhSkdXZlFhVXpwSmF2cHBhQ19fNWlWb1A2SlB1WUx0T01HeWxGRnlGNHhaaWcxUWFXNk1kTHN1U3p5T0FPZEg4MkFCUnJLcnQyVTVqQ2ItUU1wTTFSVUhGeEhhdjl1Mm5oZTh1eW82YVY0MzFBcHFBTzE0UQ?oc=5",
@@ -425,7 +481,10 @@
           "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPUmUwN0N5aVQ5NFd6WUV1ZmpVSFVhdDU2RjRiXzAtYldMbWltZTFBazJfUmpmYW8zTk5UUjAwckVSX1gzUGFzbFp1WDB2YzdlVy03cWNmQUxWZUdHM2xFTWcxUVY0Z2FPZWxLOUpTZWI5Q1dCUEQtYlJzWjZ2MXRUaG11em04QzRWYVM0b2EwSzNZSUNpLUozVmstaWFwQzl3NUFiVmwwMHhvMUNkbWRhaFkxMzgxNnROaEJLUTVSeG1GMmF3LVR4cVJuSXdpbXJJZDcwa2dNbnRER3IxV0NUVWhvbzlXczVUWXdGc0JXRElDRnJsUWYtY2JMZHlvZVJObF9lZi0yOHA4TlVXdlByTkRWblQyelhhSkdXZlFhVXpwSmF2cHBhQ19fNWlWb1A2SlB1WUx0T01HeWxGRnlGNHhaaWcxUWFXNk1kTHN1U3p5T0FPZEg4MkFCUnJLcnQyVTVqQ2ItUU1wTTFSVUhGeEhhdjl1Mm5oZTh1eW82YVY0MzFBcHFBTzE0UQ?oc=5"
         }
       ],
-      "report_count": 1
+      "report_count": 1,
+      "summary_method": "bing",
+      "summary_version": null,
+      "summary_retry_after": null
     },
     {
       "key": "hk|7f0a86eea958|錦鞍苑",
@@ -440,7 +499,7 @@
       "matched_keyword": "錦鞍苑",
       "located_via": "title",
       "title": "李貞儀聯同食環署視察錦鞍苑鼠患 提三項改善建議",
-      "summary": "",
+      "summary": "李貞儀聯同食環署視察錦鞍苑鼠患。提三項改善建議。該報道來源為BP大平台，涉及鼠患、政府政策及執法議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-12-22T02:25:13+00:00",
       "media": "BP大平台",
       "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxQNUctMWhQV00xbFB2bXhGUllENjVXMkd4eFpneFRUaktReUxVVWdqNWVUOUJQZzZURDd6cUhTUmp2dXJNYVRoUHB5bUkxV09WZWxfbzJiQ0dTRkd2YVZBanVlb0Z1eE5XLWQ4ZkkxR1dQRXNjQ3lYN0tjUmhtRDlDUjhER1dlMVJ4NzM5Y2hlZFJFTktMZWgzMGFZdUNKVHIxRzVLcThfNG1vdElocTdHYzFidkhjekRNMi10MzFfUkp2aWNCMmZXOWZIM20tUDZQNGNWaWZsV0lqYmZIZ3BoUWF0ekZGZjZ5QUROSDRtV0ktTzA5TFJYR0p1SmhBN1dsUk1sSk9mVTlmd3BkUktRU25OcUZkS3B3OEU5TzBGOUJ3aDNaNllnN3U2RWNha09ac05UeHVqbTdBYVlVd3B0TXozYzNIWWtKN21hM1dteW9mb1YxVjI0RWFoLUx5ay01eDhVTXpzN0o5NkE?oc=5",
@@ -450,7 +509,10 @@
           "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxQNUctMWhQV00xbFB2bXhGUllENjVXMkd4eFpneFRUaktReUxVVWdqNWVUOUJQZzZURDd6cUhTUmp2dXJNYVRoUHB5bUkxV09WZWxfbzJiQ0dTRkd2YVZBanVlb0Z1eE5XLWQ4ZkkxR1dQRXNjQ3lYN0tjUmhtRDlDUjhER1dlMVJ4NzM5Y2hlZFJFTktMZWgzMGFZdUNKVHIxRzVLcThfNG1vdElocTdHYzFidkhjekRNMi10MzFfUkp2aWNCMmZXOWZIM20tUDZQNGNWaWZsV0lqYmZIZ3BoUWF0ekZGZjZ5QUROSDRtV0ktTzA5TFJYR0p1SmhBN1dsUk1sSk9mVTlmd3BkUktRU25OcUZkS3B3OEU5TzBGOUJ3aDNaNllnN3U2RWNha09ac05UeHVqbTdBYVlVd3B0TXozYzNIWWtKN21hM1dteW9mb1YxVjI0RWFoLUx5ay01eDhVTXpzN0o5NkE?oc=5"
         }
       ],
-      "report_count": 1
+      "report_count": 1,
+      "summary_method": "fallback",
+      "summary_version": 3,
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
     },
     {
       "key": "hk|e06cf63e9ae9|元朗區",
@@ -465,7 +527,7 @@
       "matched_keyword": "元朗",
       "located_via": "body",
       "title": "東張西望｜神秘男深夜餵鴿惹鼠患 街坊每晚窗邊蒐證與餵鴿男對峙",
-      "summary": "",
+      "summary": "李先生受訪時表示，自己晚上偶爾會過來抽煙，因而留意到樓下公園的異樣：「有晚我就發現到有個戴口罩、周圍望嘅男人，咁我就留意佢一陣之後呢。」他指首次發現對方是在3月底，8月起最頻密，至12月仍未停止，每日凌晨約一時半至二時半都會遊遍整個公園。",
       "date": "2026-12-21T03:30:20+00:00",
       "media": "香港01",
       "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNcWRFZEdyYlZ5WnJ4alVIQ0s2MHlFMHJTaGFyYmxsN0NEck1ZYUhUcENBR3pZM1dtb1otUG50TEd2eFdGSlRBQjBBRnEwcEdObmwtOHVab2hjN3BKcVV2R2hCbUhGYnNOWEpVWHV5X3I4NU5XcEk0QjVJNlVjRzhubkU1QXVtcG1GY3VPTmQ3dTFBNHhZYlZRYzNEaFQ3aVJfWHJ4MGNEUzVWd0hsRTJoUTBiYVRjeFh6Vkl3TjRNT1NqRnpVTElRZGM4NGpIOFQ1cUU5bl9sLS1HRll6RzhOVmZYaDAwYUNMR0R0MkxWZFlLQ2t5TmFxR2RjaEl0dnkzUEJhYzRVM08xbWxlZlpHellzU1FsQjhoSFY2a3VMNlo0YjNyX2FLU05Uck1MT0gyd1YzODBrY3ZFdllST0tkTW9jcnpGLS05cXR2ZW90S3BOQXdiNjVsVmhUeXBiZ3R2YUc5RHhtbGJMLUlVLWJpU2JDYTMwbVFtUUpzeUFQc3RtMUpTdXRuY2Q4Yk1rZnpvWlc4MjVndXEteDhuOWJlTmFfZGRCeXQtdTlrdGlXcGV1aTBoV1o3Q3RPSHlQcUtMczJyZVJobnU?oc=5",
@@ -475,7 +537,10 @@
           "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNcWRFZEdyYlZ5WnJ4alVIQ0s2MHlFMHJTaGFyYmxsN0NEck1ZYUhUcENBR3pZM1dtb1otUG50TEd2eFdGSlRBQjBBRnEwcEdObmwtOHVab2hjN3BKcVV2R2hCbUhGYnNOWEpVWHV5X3I4NU5XcEk0QjVJNlVjRzhubkU1QXVtcG1GY3VPTmQ3dTFBNHhZYlZRYzNEaFQ3aVJfWHJ4MGNEUzVWd0hsRTJoUTBiYVRjeFh6Vkl3TjRNT1NqRnpVTElRZGM4NGpIOFQ1cUU5bl9sLS1HRll6RzhOVmZYaDAwYUNMR0R0MkxWZFlLQ2t5TmFxR2RjaEl0dnkzUEJhYzRVM08xbWxlZlpHellzU1FsQjhoSFY2a3VMNlo0YjNyX2FLU05Uck1MT0gyd1YzODBrY3ZFdllST0tkTW9jcnpGLS05cXR2ZW90S3BOQXdiNjVsVmhUeXBiZ3R2YUc5RHhtbGJMLUlVLWJpU2JDYTMwbVFtUUpzeUFQc3RtMUpTdXRuY2Q4Yk1rZnpvWlc4MjVndXEteDhuOWJlTmFfZGRCeXQtdTlrdGlXcGV1aTBoV1o3Q3RPSHlQcUtMczJyZVJobnU?oc=5"
         }
       ],
-      "report_count": 1
+      "report_count": 1,
+      "summary_method": "bing",
+      "summary_version": null,
+      "summary_retry_after": null
     },
     {
       "key": "hk|45b6495c5b5a|東涌",
@@ -490,7 +555,7 @@
       "matched_keyword": "東涌",
       "located_via": "title",
       "title": "東張西望報料｜東涌冰室米奇陪食飯 老鼠直闖座位旁嚇窒食客惹熱議 - 東張+",
-      "summary": "",
+      "summary": "東張西望報料｜東涌冰室米奇陪食飯。老鼠直闖座位旁嚇窒食客惹熱議。該報道來源為myTV SUPER，涉及離島的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-12-20T09:40:38+00:00",
       "media": "myTV SUPER",
       "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxOcVppczZzOU5TZl9xdnExemZGVV82UlhsMHBiakVHT3c4aEJYS3cyUDRpSTU3NVlUZUZPRXd2MVZ1RDFhUVRWX2I2NHBpMGwtdGNSNlhYRnRiQm04VTE1WjRLb29LVEQ2c3ZOeTk5TGdpQkE4bWRubkNtY3piTGlIbWpnNEdKbVhqQ1lqbktiYmNEUThENzR1dXRaUHBMYk1LbkFPdWNZVlBHNVZRYnlZbURUVmlTNUIzNlFSN0xoQlFPX3JsckFJMnM4ZEwwTW9pdGpFZVpoTjFua3c2WGw3RnlZT1dhOGY1c3hIMEM0X3hmNW9VRjlyU3dSOGJnNDZ0VGFkRXRfQVFBazBVSjEtbnZ3RHNpb3ZTQWRlMGJfWm8tSjRUZlY3dnFVWjljblp0SGQteFNZNGl2QTJ6TGVFY1hUeDUzWl91Y1NFLWlOWXhudE1lVTFscHBQTmt0ZXptblU4bW5Dbm10OVFOU0x4LUlqZFRMNkVMdXotOUhtVzIxeEZwTkVvTGRscHVwYmlibmtvR25xSC1CQ090ajRMNTRSM3JTczhQQjU2TUhjNGp3MkR2UW5tTmtDcGlKemlwMzdRbkFxNVlNU19KTm9wbWFZX1JNVUpMeWNKNHg2VHdkVzc3TmJNelVwa3E3eXhBcDB6Qm80bGxSQ0tWR1l3eUlONF9lN1E?oc=5",
@@ -500,7 +565,10 @@
           "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxOcVppczZzOU5TZl9xdnExemZGVV82UlhsMHBiakVHT3c4aEJYS3cyUDRpSTU3NVlUZUZPRXd2MVZ1RDFhUVRWX2I2NHBpMGwtdGNSNlhYRnRiQm04VTE1WjRLb29LVEQ2c3ZOeTk5TGdpQkE4bWRubkNtY3piTGlIbWpnNEdKbVhqQ1lqbktiYmNEUThENzR1dXRaUHBMYk1LbkFPdWNZVlBHNVZRYnlZbURUVmlTNUIzNlFSN0xoQlFPX3JsckFJMnM4ZEwwTW9pdGpFZVpoTjFua3c2WGw3RnlZT1dhOGY1c3hIMEM0X3hmNW9VRjlyU3dSOGJnNDZ0VGFkRXRfQVFBazBVSjEtbnZ3RHNpb3ZTQWRlMGJfWm8tSjRUZlY3dnFVWjljblp0SGQteFNZNGl2QTJ6TGVFY1hUeDUzWl91Y1NFLWlOWXhudE1lVTFscHBQTmt0ZXptblU4bW5Dbm10OVFOU0x4LUlqZFRMNkVMdXotOUhtVzIxeEZwTkVvTGRscHVwYmlibmtvR25xSC1CQ090ajRMNTRSM3JTczhQQjU2TUhjNGp3MkR2UW5tTmtDcGlKemlwMzdRbkFxNVlNU19KTm9wbWFZX1JNVUpMeWNKNHg2VHdkVzc3TmJNelVwa3E3eXhBcDB6Qm80bGxSQ0tWR1l3eUlONF9lN1E?oc=5"
         }
       ],
-      "report_count": 1
+      "report_count": 1,
+      "summary_method": "fallback",
+      "summary_version": 3,
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
     },
     {
       "key": "hk|894180a8fa05|大圍",
@@ -515,7 +583,7 @@
       "matched_keyword": "大圍",
       "located_via": "title",
       "title": "食環署聯同五部門整治大圍後巷鼠患",
-      "summary": "",
+      "summary": "報道指，食環署聯同五部門整治大圍後巷鼠患。該報道來源為巴士的報，涉及沙田的鼠患、政府政策及執法議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-12-20T01:40:05+00:00",
       "media": "巴士的報",
       "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQekFuem52QmJBNUhyWTM4TW5rNTJUdlJVS19MR3NLWHNTS0tQbGZNVXQxb0c1ZzlqN1R0UFc4U1RoZ2ItQnpLSnJyd2x2SmFZZVVBT1FxNWZ0TFNTQ29kMGREV3FDSjdCRXlDZ3FMeEdSWVoyNTJzWXVqOWNTVDB2UFJxai0xdUtoYkxnREpxWHhtWE1SZjI1ODVMdU5jdnAwQUdjV3VwQlFsVmJRVk9FRHU0ZzNIa28xNklaMTdkX1NoN0h3eXk0TDg5SzNIelF5VG40R2JrZUhweEk5YWNqUjlyWDN3aThrdjV6V2d4dVpKYm5VcHlQRGkyYnJ6VTN6YWgxZUhNLVd6UEJ4dzVmVlYyUlhxWjF4YXh3ZmluVkRMUkVwc1E?oc=5",
@@ -525,7 +593,10 @@
           "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQekFuem52QmJBNUhyWTM4TW5rNTJUdlJVS19MR3NLWHNTS0tQbGZNVXQxb0c1ZzlqN1R0UFc4U1RoZ2ItQnpLSnJyd2x2SmFZZVVBT1FxNWZ0TFNTQ29kMGREV3FDSjdCRXlDZ3FMeEdSWVoyNTJzWXVqOWNTVDB2UFJxai0xdUtoYkxnREpxWHhtWE1SZjI1ODVMdU5jdnAwQUdjV3VwQlFsVmJRVk9FRHU0ZzNIa28xNklaMTdkX1NoN0h3eXk0TDg5SzNIelF5VG40R2JrZUhweEk5YWNqUjlyWDN3aThrdjV6V2d4dVpKYm5VcHlQRGkyYnJ6VTN6YWgxZUhNLVd6UEJ4dzVmVlYyUlhxWjF4YXh3ZmluVkRMUkVwc1E?oc=5"
         }
       ],
-      "report_count": 1
+      "report_count": 1,
+      "summary_method": "fallback",
+      "summary_version": 3,
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
     },
     {
       "key": "hk|25a64cdbb0bd|九龍城區",
@@ -540,7 +611,7 @@
       "matched_keyword": "九龍城",
       "located_via": "title",
       "title": "九龍城廣場附近 鼠群爬垃圾袋鑽通風口 目擊者：旁若無人｜有片",
-      "summary": "九龍城廣場附近 鼠群爬垃圾袋鑽通風口 目擊者：旁若無人｜有片（共 3 個來源報道）",
+      "summary": "根據食環署資料，香港家居環境常見的鼠類包括溝鼠、黑家鼠及小家鼠。老鼠可傳播多種疾病，包括鼠疫、鼠斑疹傷寒、鈎端螺旋體病及漢坦病毒感染等，亦可透過排泄物污染食物及周遭環境。",
       "date": "2026-12-15T20:38:57+00:00",
       "media": "香港01",
       "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPbWJyeTA5Y0lSRHJRaTJ0bnFMbE1sVTBEOHNPLUh5OEtER2RPSThzcU1hX3JneC1jdTdYYkU5TTJGLXJVd29Uc1B3NV82aVhub0dzX2QtTVJWY0ZOVWxackktamhHUWh5LXozc1RsTDF5LXBUR244ek04TDh6UWxvcUVyWkxnRHEwRFU3VTFfaXctS0oxTUQ2Vm1BVE9oTjFqYmxnbWZNT3prN1RBNi04TkNjWmJDVkV6Rnl1Z2ZidS0zQkZPSXJEcGUwUnZISThQb1g0Yy1WeEY1Q0ZRVXMtSm1QUXpvVkVlV1E0ZVhST3BSQzlRYXF4ckxVM2ZoTDhCQk04ZENzbkNDLVE4NkMxMndkelBNaEgtY0NBbmw4TUlqWm94WFJLc0hGSGVMMG83dUlyTjUxTlZnZGx5eTMxWlJSZktJWERfMnQtTk5MWW5xbm1ObHJ4WmN1VTdDNTl6TklXeHlySGhPcnNQTWFUNS1ueEtUTWJpalNkb1ZfcXBQbklzSkpFaThmaWIzZGdhQWk0Q3BXM3J0X1E?oc=5",
@@ -618,7 +689,9 @@
           "url": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxQeW1KaElFdEhjcmFnOVpYZlpsWEhManBhNUhJN2pNRTktRnp3Zk13blVOVU5EaGVEa3IwekdRWXNlanRxMjFWUkRfZHpTREJrU3lKdWhXQ3ZlQkxDNHJVZVVteGZjcjBJZHRJdnozNjJnSl9Jb2prZ3d3YzJ2ZlpyTkFyVDNrdDNyeGJuQWFsZi04dUd0TWZHRjJDeGFPaWV6TEw2Q284VVFjRzVTa25vOUZfXzkxTFM2WHhEUmdrRWNrNWFrX21SaVZlUXNsV1o5alJjUE4zM2k3a1JHRHBxTUdvY1ZvVnJYaDh5eGhUZWotMUZfODlEWmxEWTZIRkVycG1JcTRMcUxkczFwMjM4U3NuM3lrVVJBZmlaMFRmb2RUbk1ZVXplRFVGTkgza3FhbWkyQVQ5U1R5VVd6TmMtMHZTWDAtVkhsYU1xQ0h1Nnk4UkVhajBQNmg1SUZHZktRSmIzWXVRNXF1a1phcm5BTUt3ekxMdVhYaUZzbXY3VHl4cXpDcUYwcEU3dFMtRHpOTWFqV2VYWEFuelpid1dNNHRtZmRRcDEwcUIxNkVEVGtJUmJBVFl2N2xENXdCZkdVQWJMSERUc2VPQk9qbk5ZR2dxT3M5amdkUkd6VkxfMEpQTjE4V1ljMW1ic3o2aUE1d3FTd19zWnJnZGk1ZGc?oc=5"
         }
       ],
-      "report_count": 18
+      "report_count": 18,
+      "summary_method": "bing",
+      "summary_retry_after": null
     },
     {
       "key": "hk|42f67783577c|香港仔",
@@ -633,7 +706,7 @@
       "matched_keyword": "香港仔",
       "located_via": "body",
       "title": "【透視代辦工程 系列之二】舊廈想逃出圍標網 誰知「代辦」變「代慢」 棚網遮天日拖兩年未完工 現鼠患蚊患夜夜驚竊匪",
-      "summary": "",
+      "summary": "特區政府代辦工程制度原意是為舊樓維修兜底。過往三年全港每年完成200幢相關樓宇的代辦工程。主因是工程「埋單」後由政府直接向業主逐一追收款項。",
       "date": "2026-12-14T20:37:47+00:00",
       "media": "香港文匯報",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qbU5NZUVzSU9aM2tBck1wZVc5RW9IbVZTR2lpVEh0Q29QS2l5V0hwalBoS0lxX3YwdUJqTXphZjhzd3gtNXVVSk1MeUZIWVhvZjNVS1pISDY3Z3M5NHRSVEd2eXotMF8xOFJCSWJpNHNMOWlFNnhZ?oc=5",
@@ -643,7 +716,10 @@
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qbU5NZUVzSU9aM2tBck1wZVc5RW9IbVZTR2lpVEh0Q29QS2l5V0hwalBoS0lxX3YwdUJqTXphZjhzd3gtNXVVSk1MeUZIWVhvZjNVS1pISDY3Z3M5NHRSVEd2eXotMF8xOFJCSWJpNHNMOWlFNnhZ?oc=5"
         }
       ],
-      "report_count": 1
+      "report_count": 1,
+      "summary_method": "bing",
+      "summary_version": null,
+      "summary_retry_after": null
     },
     {
       "key": "hk|23a36fe86c23|長沙灣",
@@ -658,7 +734,7 @@
       "matched_keyword": "長沙灣",
       "located_via": "body",
       "title": "一線搜查｜綠置居宏緻苑入伙兩月爆嚴重鼠患 專家揭毗鄰工地、環保斗成兩大元兇",
-      "summary": "",
+      "summary": "一線搜查｜綠置居宏緻苑入伙兩月爆嚴重鼠患。專家揭毗鄰工地、環保斗成兩大元兇。該報道來源為i-CABLE，涉及鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-12-14T06:34:37+00:00",
       "media": "i-CABLE",
       "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOTXhtOHFQUTE5OE15ZGVlRDZRZDdDOUhOdHc2bUZlVU5hX003bkF2OVVZV1NmeVBrd1B2TlhmenlNRFl1dnA3bjJtTTVDbnprZmhrWGVoRmE0alUydXNlZ3dZMHlJaHR0czdmQ0dOLWV2QnFuOERfYVBLUTlKQkNHUGgtdHl6Rm5GbndKTTF1alh2ZjVTdC1mVTJLMGo4QXNHUjhXdVZaWW1MU1VnRC1rZ25YNFZmU2Z1ZUhhRUIxakxmV3VNMFRMVHYxMXJLWFZhSDVGNHZSRjhRWWJTcjFseEZKeWR6UlAyaXYyZjI5ODR0VDRualBXSHFGY2FjMmVnTkpPNFZCdmJBa0VTX3ladkRHeWZsNW0zbHBWaWpMN1lZUWVDZGI1NGV0N0NMZG9WQ3pYemtNRDI4WXEwbDFTTkNOVjhQbU5DSFI2T05xUGVWX21TaWtYSkVZZzBNZmpuZ3k3dmEzcDVBUQ?oc=5",
@@ -668,7 +744,10 @@
           "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOTXhtOHFQUTE5OE15ZGVlRDZRZDdDOUhOdHc2bUZlVU5hX003bkF2OVVZV1NmeVBrd1B2TlhmenlNRFl1dnA3bjJtTTVDbnprZmhrWGVoRmE0alUydXNlZ3dZMHlJaHR0czdmQ0dOLWV2QnFuOERfYVBLUTlKQkNHUGgtdHl6Rm5GbndKTTF1alh2ZjVTdC1mVTJLMGo4QXNHUjhXdVZaWW1MU1VnRC1rZ25YNFZmU2Z1ZUhhRUIxakxmV3VNMFRMVHYxMXJLWFZhSDVGNHZSRjhRWWJTcjFseEZKeWR6UlAyaXYyZjI5ODR0VDRualBXSHFGY2FjMmVnTkpPNFZCdmJBa0VTX3ladkRHeWZsNW0zbHBWaWpMN1lZUWVDZGI1NGV0N0NMZG9WQ3pYemtNRDI4WXEwbDFTTkNOVjhQbU5DSFI2T05xUGVWX21TaWtYSkVZZzBNZmpuZ3k3dmEzcDVBUQ?oc=5"
         }
       ],
-      "report_count": 1
+      "report_count": 1,
+      "summary_method": "fallback",
+      "summary_version": 3,
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
     },
     {
       "key": "hk|dc269afa9db6|石門",
@@ -683,7 +762,7 @@
       "matched_keyword": "石門",
       "located_via": "body",
       "title": "有片｜港鐵屯馬綫現鼠蹤 車廂內快速竄過 網民笑言：轉迪士尼綫",
-      "summary": "有片｜港鐵屯馬綫現鼠蹤 車廂內快速竄過 網民笑言：轉迪士尼綫（共 2 個來源報道）",
+      "summary": "有片｜港鐵屯馬綫現鼠蹤。車廂內快速竄過。該報道來源為香港01、星島頭條，涉及石門的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-12-14T01:26:44+00:00",
       "media": "香港01",
       "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxOVjE3Y3ItYzlvTTJPWnl1S1VGeU1xMHB4S0xyT1EwZ0w0Uk1EVzg5ZUp6V2dNQkkteDl4c0ZuV0tpY0s3VzRzMWNMN0xkYzZtZjQ0cGMtMUFVUVBWWUIwNnFWdlo4dFFIbEpsTy1oaVVGZnJGbWJTUWRXNWZfdUVoSl80YVR3TFZaOUxYWF9acXRDWlFfZXIzQnZ0UHcxTWhfVkJJWEh2ZVM5SVpUZ0RyZ2lmazlxY25XUXliSWpISVVWV0c2MkZFZ1BQbHVqNnhGYjFWUldXbDhscE1IM1B6TzJXZTZKUmV6bVNCS2dWSmFtNDA1RVM3VFFiNTBXLWM2Ync5SWdGMGhSbG5RVFBoaGduWDNzeGtOd2tfdmh1aHQxY0UtY2doeFI0cTJOSHRtUHl6N3lscHNNSThsb1BCTVdaellINXp3YUk4U1g5WkRPRzZBUlBNLU40dGExcmltNmthTnBTVmhZbnhmdVhxYnhSQk1VZ0hkOVI5cnNXWlluWGZ3VllNV09kSHpiaUVIdGpKNl9CTXExcjA?oc=5",
@@ -705,7 +784,10 @@
           "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQTFZ0Nl9NcVUyRXcyWVNqTGd1YXI2dXFObDBxdE83cTlpS1gtOGZYSVdnTUZqbncyMHZSVFUwUXFXUFJBSF9OWkRGUHVYQ195RC1BbXBBTmVtUjMwTlRMWWRpSzlodEIyaHdzRjFwcldlbUxtU1doYmtzN0x3cWRGa1pJZzR3cHZIOUtKczc5cHduNDV1aUFEa2FlUmtyNV9TRmY1bnc2ZTdHcVNIeVZiWmZQd3FFYWgxSzB4MXR0enBsb0RlTTFmWER4d01vZFE0TXNkeWVFdTdoM1p0ZVlad0JLVi1LZm1wVVhjU2FEVTcxQlUyT0FzZlMyMHpnbXRjZ0N2ckRWSDFyOUtDNkhKa3k4azJtdkVicEg4OGQyMA?oc=5"
         }
       ],
-      "report_count": 4
+      "report_count": 4,
+      "summary_method": "fallback",
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00",
+      "summary_version": 3
     },
     {
       "key": "hk|89c33e7e8e92|環翠商場",
@@ -720,7 +802,7 @@
       "matched_keyword": "環翠商場",
       "located_via": "body",
       "title": "巡19間處所提10宗檢控 兩屋苑一商場昨晚捉5活鼠",
-      "summary": "",
+      "summary": "因應近日出現今年第五宗大鼠戊型肝炎個案，​食物環境衞生署今日(13日)繼續在患者曾到訪的食物業處所採取防鼠措施及執法行動。該報道來源為on.cc東網，涉及鼠患、政府政策及執法議題，具體經過及跟進見原文。",
       "date": "2026-12-13T19:54:12+00:00",
       "media": "on.cc東網",
       "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQZk5QVWppeW53VHhMbkIwczQ4Y2N5RnNJUVUwVTBPRDBXSU44V2FOS25XejBsQUVIYmRMZ1RIUHlUWHpvTU5lTnkyWGE0RFdiZHA5UTdHaVluVUpadXVnalBJSWFrQU5OeTFSTG1yeGRHbkJWMWdBTm5kc3I1ZHVPVENrSkt3SEU0QzhnQnltd00xbDZPanNOZ2tWWWN5OEJ1LVJTYU56azVCVjU1eF9VRDctNHF5b0tFVmFxOEQxeU1BZF8wWjJtTjJtWXNSRW9OMElMNFBwREtEY3lXSUM1T2prTFFJbXpyR1RDNXRBckwzbmh1YTFoTjY1Y2V3dkE4UW43bmJFdVlOSUVYZWpPZnpuZ2NhcnBpbFNxUlNEcjdadExHUmNuWnNuRF9EZG9mX0NLcFpnWUlsMUhrMzl6bmdR?oc=5",
@@ -730,7 +812,10 @@
           "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQZk5QVWppeW53VHhMbkIwczQ4Y2N5RnNJUVUwVTBPRDBXSU44V2FOS25XejBsQUVIYmRMZ1RIUHlUWHpvTU5lTnkyWGE0RFdiZHA5UTdHaVluVUpadXVnalBJSWFrQU5OeTFSTG1yeGRHbkJWMWdBTm5kc3I1ZHVPVENrSkt3SEU0QzhnQnltd00xbDZPanNOZ2tWWWN5OEJ1LVJTYU56azVCVjU1eF9VRDctNHF5b0tFVmFxOEQxeU1BZF8wWjJtTjJtWXNSRW9OMElMNFBwREtEY3lXSUM1T2prTFFJbXpyR1RDNXRBckwzbmh1YTFoTjY1Y2V3dkE4UW43bmJFdVlOSUVYZWpPZnpuZ2NhcnBpbFNxUlNEcjdadExHUmNuWnNuRF9EZG9mX0NLcFpnWUlsMUhrMzl6bmdR?oc=5"
         }
       ],
-      "report_count": 1
+      "report_count": 1,
+      "summary_method": "bing",
+      "summary_version": 2,
+      "summary_retry_after": null
     },
     {
       "key": "hk|cce144c5235b|新翠商場",
@@ -745,7 +830,7 @@
       "matched_keyword": "新翠商場",
       "located_via": "title",
       "title": "大鼠戊型肝炎｜柴灣64歲女中招 曾訪環翠、新翠商場四食及屋苑垃圾房肆現鼠蹤",
-      "summary": "",
+      "summary": "大鼠戊型肝炎｜柴灣64歲女中招。曾訪環翠、新翠商場四食及屋苑垃圾房肆現鼠蹤。該報道來源為i-CABLE，涉及東區的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-12-12T08:36:16+00:00",
       "media": "i-CABLE",
       "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNaDdHVU1pU2J1THQ2eTdUbVh4SVNQOFJoTFdrNzFrSm5nQU5QQ0piOVM0TjB1N2hLaUcxTHZpRmRQaUN2T1FyOTBsTEFSTDhjXzUtNEdnOXlnSGxBNnhkNGk0a0NkM1ZWSlFWeGlpMWVsY1dFa0YweFNSM1hyWUVkb2tHQU9ZUjlMZXJ1cmtTcUdjSkx1RWtuSFdrM1o0QUhaX2w5TWlzV2pybDVDTEgxVjVHczFiX09mUUI5Vkttd3EwamI5OGc3bTdXX2hOdWw5YVNuWEJNLXU4dFVqVWd0SlNiZzU5eDJYR1pIUVJ3a1B1T2Rvak5qZ09QQjc0TGViUkdYRTVRQUY2VUdTUXk1TDFLWnY5blJOZnJOTEpGLWMxc0NTTVBzSWNlRWotMjVfOFowdm1wNnh6NUdTX3pobTF6QW15Q0ttRk9CVGNsSHMwWS1UbnpGWS1OT2xLSEJRbEE?oc=5",
@@ -759,7 +844,10 @@
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01OVZXb2hONG1HdTRGZ21qOHRkZmlmang4cTl2NkcxZE4yZl83dFQtTjRNWmJOT0NuV2d6VlBJWEVVOXR0aVAtM2hlVGhXcl9XbkVFcVpiRVBEUTc0UDVFalBVMklIOVpXaVUtTFNndw?oc=5"
         }
       ],
-      "report_count": 2
+      "report_count": 2,
+      "summary_method": "fallback",
+      "summary_version": 3,
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
     },
     {
       "key": "hk|5b00942047bc|柴灣",
@@ -774,7 +862,7 @@
       "matched_keyword": "柴灣",
       "located_via": "title",
       "title": "64歲女子染大鼠戊型肝炎 為今年第五宗 曾訪四間柴灣食肆現鼠跡",
-      "summary": "共 3 個來源報道",
+      "summary": "64歲女子染大鼠戊型肝炎。為今年第五宗。該報道來源為香港01、明報新聞網，涉及東區的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-12-12T06:01:25+00:00",
       "media": "香港01",
       "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxQQnplMUJDUW5lSG9BRVRLTWFYQk9UeV9sVEt2aWlwN0RNTHNDQUptS21KNjE2ZjZPamVELV9USVJLMzF5UzljRlRRMHNLLVkwTUhsS0FEM1JhTHhsMmhfMnFBN25NVGFjQlMxanpWUmxfcGgxR1VQLTlYUzQzN25TU3drX3FWeWt2X21nOWVzQjVmNEdaN3VOU0x5bGFJRlFKNmRBeDJBSV8xYVdFRDdBejlfc3hsUlhFc3BTc0hnMU5wZmRCRXNVSHhmejdzT1J3T0dmQm5NY0tZYmFfUDc3ckU4VXIyaHd1V2poU0hBLWw5RHVDTTVkSnFhUUFJMWhVcWp3RjZ4NlRTZ2RmR3M5NE5DaHJ1WlRlWG5uUnRvM0ZNZjVzNVo0Uno4bDdZZ3NDSE5GNTFNUGJVTEM3RzVRUTBfVnV2MmRlQVpNcER6UzlkZmJhYUtYX3N0Ukh1M1hVeFpMMm1XYWRBVzRQZGZsclhxeDE3WkVVM0tiRHo0SDNVaUd5TnIxM3l2WFNjdko5bzZtajBjWDU2bWwwaEhTTFk5dHpTMUpucnZ0VnpDWVBTVVFPSW16OF9CTnNzbXc?oc=5",
@@ -808,7 +896,10 @@
           "url": "https://news.google.com/rss/articles/CBMilgRBVV95cUxNZ1NmbGVoNEpadTNmWTRJX1RpaWVVd1I3Tml3cXFEa2stLVlhcWpldzJMc0h2QmpRVWhZOWc1eWlQcEVpWkotendidzhuamJMcnVmNk5jVW0wMktZbGNtNkVIWGQzRF9GeWRNdzkyMkRfRTFiT05YOWx5dW5Ucmp3VmR6MzJoSUcza3dBS0NTbHZOSklqRFBUUExaS3BoeTY5bkQ0dDc2U2NGWDhmZ1ozMHk3WlA3bEdLMEhfVmY1NFFvTmVGVWd1ckF1dE1oSHZPMy1wWkFRMjUwOURlR2tpVG1xNjJOTjNlZ2stUUpEVlFET0RxV2hZSUxRZGVnZDhHTTRqSnZQQUYtSG55bGlUdi1ZSXBZZHhaTGI5QUN3YTJNdmd6VnZKTzNvd2hBckptbk01UGNpaVJ6T0o1ZDN3Z3NObVRjLXFoV2FKTGx4S1hWbEtrcFdlT0ZDbHE1WGNPemhPTmNsWjNNNXVfWDRaak1jVEN5a0ZZdXctUWNZUGV5STJYNnJ6ak5oT2s0VjF3WWIzY21jTWdZU2toUjZxUnlodHpONDFjd1gxbF84OEN4VElCR2hMd242Y1RKOFFtcDhfWnJ4ZWtGRGxidzZYdHJjZ3lEQWM3UGotVUNMSXRDcVNTQXdJTFNGRnFqOThxUWZqd01uTEJ0NkNKMkdkeDVyVGpsOVpOSTlKLVhRYVp1WkJ5M3c?oc=5"
         }
       ],
-      "report_count": 7
+      "report_count": 7,
+      "summary_method": "fallback",
+      "summary_version": 3,
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
     },
     {
       "key": "hk|99cc484dca2b|東區",
@@ -823,7 +914,7 @@
       "matched_keyword": "東區",
       "located_via": "title",
       "title": "衞生防護中心調查一宗人類感染大鼠戊型肝炎個案",
-      "summary": "衞生署衞生防護中心（中心）今日（十二月十二日）表示，正調查一宗人類感染大鼠戊型肝炎的個案，並呼籲市民保持良好個人、食物和環境衞生，做好防治鼠患措施，以預防感染大鼠戊型肝炎。 個案資料 ———— 個案涉及一名有長期病患…（共 2 個來源報道）",
+      "summary": "衞生署衞生防護中心（中心）今日（十二月十二日）表示，正調查一宗人類感染大鼠戊型肝炎的個案，並呼籲市民保持良好個人、食物和環境衞生。該報道來源為政府新聞公報 RSS、TVB，涉及東區的鼠患議題，具體經過及跟進見原文。",
       "date": "2026-12-12T05:00:00+00:00",
       "media": "政府新聞公報 RSS",
       "url": "https://www.info.gov.hk/gia/general/202612/12/P2026121200299.htm",
@@ -845,7 +936,9 @@
           "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxPcmRBNU5hWmVGamdYdHY0XzIxS3J6djNZNTY5cGtHSnkwbEw3V1pZaEM3Umotd0t1UjNLcUZldXI2THBfRFpvODk4enBZQ0RjTGcxQ0dFSkxBRlRxdWxjbEVkQk8tMERxMWtUWVhTY0xpV1pkMUFvdTdlSjZCZHBDZkZCWXE4Uk1wLTh3b0ZtVzAtMl9sME12Ync5cGJsN0I3NTZEQmstYmxVV1NnRzg1Rkt4eDhvTXBUQV94clVMOXdWaUU3b3ZNME5meFQxTV9wZGxGVFRxajlUblo2X00tMHE0cU5aM3BURWlzQktMM25SNGE5c1BfaHhkSDM5bzlfSDREMzZYNzVyMUx3TFhqd1RnX2MyenF5NkdQWTdMVFFvVHFVZjJmaERfWHE4VU5UcEZJeTZ2ZzJ3OEZ4b1dlaXl3UGMwazhxTzdpcEpjYVVyZk5GNlpvVFRVTXBPNFdZMDBNWHN3QmZHODVGUUlJekg0RWJ4TVdMMnBTWUkyTDE3endLMktRT0U2QUxUTGRzWHY4UnZLTXYyUF80YXZFU185NzRvYzhVZkd3ZWhsaw?oc=5"
         }
       ],
-      "report_count": 4
+      "report_count": 4,
+      "summary_method": "body",
+      "summary_retry_after": null
     },
     {
       "key": "hk|e76eeefb0241|美景樓",
@@ -860,7 +953,7 @@
       "matched_keyword": "美景樓",
       "located_via": "title",
       "title": "每日雜誌｜美景樓搭棚3年未拆疑發霉鬆散危危乎業主歎大維修後滲水鼠患加劇憂被追收10萬工程費",
-      "summary": "",
+      "summary": "報道指，每日雜誌｜美景樓搭棚3年未拆疑發霉鬆散危危乎業主歎大維修後滲水鼠患加劇憂被追收10萬工程費。該報道來源為星島頭條，涉及鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-12-11T02:15:00+00:00",
       "media": "星島頭條",
       "url": "https://news.google.com/rss/articles/CBMiygRBVV95cUxNd2pnMzJBbnZMM0JLZUF6aEtvTTNhWF9Ed2xXZlE1dVJ2c3F5Q3FrdGt5WGtseWxSZ2RsMEp2UU9BRWw3MWZWSFo2c3JUNExJbkR0aWRTQXhTbWdWU2phalNBanM5anN4a2NuZWlFMDB5bFJZa1VGc3JfdjdkOHdDVGZuLVBjaUt3X09hRmdLdnhMVENlVVhrdERhODFSV1NYLXhuUldJcVFYZ185ZXByVEtsdUpNVG8tWHRnZXl1Rnd6M2FoZTJUT0o1aHFiUHhPRF82NDBpT3BHRlRydC11YmFzNl9NUmRWSFBjMDdlR2N0cFgxWEZuQWJxSnFSNy10X19VUHBIVEhOTlgta00tdi1qSUluTmlHbktaMFFxZ3FrU0NjaFg2WjlJX3diNXJHVm14RjhuUXhJQmNUdmY2Q2s1TW42d2M0VzA0TE50b3FGbGo3NlBEMlhYX05HUm04VXlUX29tNW05TEdGZklRZ2VMeDAtaWlGX25wZHh5OW9OTnRiTUlaVkI1QjdnM3FReGstN3pDY0daNTNLLWI3Wk5rdkM5X1Y4X1RDNUhVai1RU3JxMFNzV0dod1NhdTZuR2VhNW5aNkVITFRWaXZUd3VDWW1nUldSSkJTeFBEQWZvaVJxYW8zVzVUTWk2STB4UV9BVjI3LUgxU1NkVlBNMjVkbVFUdS1WdUM3YzJkeFhfVzRIWmtjU2VUZG5JWi1QSnE1WlRMTWtjNFpEdmN6a3FHeHBYVzc1eEd4bk8tYXRyUFhrMS05Yzl3?oc=5",
@@ -870,7 +963,10 @@
           "url": "https://news.google.com/rss/articles/CBMiygRBVV95cUxNd2pnMzJBbnZMM0JLZUF6aEtvTTNhWF9Ed2xXZlE1dVJ2c3F5Q3FrdGt5WGtseWxSZ2RsMEp2UU9BRWw3MWZWSFo2c3JUNExJbkR0aWRTQXhTbWdWU2phalNBanM5anN4a2NuZWlFMDB5bFJZa1VGc3JfdjdkOHdDVGZuLVBjaUt3X09hRmdLdnhMVENlVVhrdERhODFSV1NYLXhuUldJcVFYZ185ZXByVEtsdUpNVG8tWHRnZXl1Rnd6M2FoZTJUT0o1aHFiUHhPRF82NDBpT3BHRlRydC11YmFzNl9NUmRWSFBjMDdlR2N0cFgxWEZuQWJxSnFSNy10X19VUHBIVEhOTlgta00tdi1qSUluTmlHbktaMFFxZ3FrU0NjaFg2WjlJX3diNXJHVm14RjhuUXhJQmNUdmY2Q2s1TW42d2M0VzA0TE50b3FGbGo3NlBEMlhYX05HUm04VXlUX29tNW05TEdGZklRZ2VMeDAtaWlGX25wZHh5OW9OTnRiTUlaVkI1QjdnM3FReGstN3pDY0daNTNLLWI3Wk5rdkM5X1Y4X1RDNUhVai1RU3JxMFNzV0dod1NhdTZuR2VhNW5aNkVITFRWaXZUd3VDWW1nUldSSkJTeFBEQWZvaVJxYW8zVzVUTWk2STB4UV9BVjI3LUgxU1NkVlBNMjVkbVFUdS1WdUM3YzJkeFhfVzRIWmtjU2VUZG5JWi1QSnE1WlRMTWtjNFpEdmN6a3FHeHBYVzc1eEd4bk8tYXRyUFhrMS05Yzl3?oc=5"
         }
       ],
-      "report_count": 1
+      "report_count": 1,
+      "summary_method": "fallback",
+      "summary_version": 3,
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
     },
     {
       "key": "hk|1faea5ca9c24|青衣",
@@ -885,7 +981,7 @@
       "matched_keyword": "青衣",
       "located_via": "title",
       "title": "彭熠銘跟進青衣邨防鼠 食環署聯同屋邨管理處實地巡視",
-      "summary": "",
+      "summary": "彭熠銘跟進青衣邨防鼠。食環署聯同屋邨管理處實地巡視。該報道來源為BP大平台，涉及葵青的鼠患、政府政策及執法議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-12-10T08:00:00+00:00",
       "media": "BP大平台",
       "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPc3JXckxwU1IybXpCLTNPaVRUd0VIVmZVVGJDR1dxUzJSM3hYRFlxRVRMWWF4WTF5V3E1VVNUY2tBUmdJdlVNNkh0cDJVU1c5RWN5VzJhQ1Brak54SUk3V0N5ZTJ0MkxxOHJadERiVUpRR3JmRzNfOEFFbDVORmNYOFpPZWlETmJXVV8zMDlEam5GWXFoNUlJdVpwQWtwbjZuOFJpcTN4Um1CLWpkVVh3NGpLcXBmekZqdXUwY1ZMUzhKY0NFWENOS2VWcDk4MC13UzdMLU5wMjYtYjgxMU5KVHV2aVVSaWpTaWVudmZ5MHd6RHBsSV9nMktTTVVCNWJ5NzRDeGp0RGtaM1htR0R0eGR1bTdIbUlXRHd6MTFGb21iVVk4UlFBNHFPc1JoM09jaGdLeDZFTkJVMWN1bjhvZExnNWZXN2UtTFE4TXdnbHNLaTM5VjM0MHhmTnNYMlVpVllzMVJhRVpQZTA?oc=5",
@@ -895,7 +991,10 @@
           "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPc3JXckxwU1IybXpCLTNPaVRUd0VIVmZVVGJDR1dxUzJSM3hYRFlxRVRMWWF4WTF5V3E1VVNUY2tBUmdJdlVNNkh0cDJVU1c5RWN5VzJhQ1Brak54SUk3V0N5ZTJ0MkxxOHJadERiVUpRR3JmRzNfOEFFbDVORmNYOFpPZWlETmJXVV8zMDlEam5GWXFoNUlJdVpwQWtwbjZuOFJpcTN4Um1CLWpkVVh3NGpLcXBmekZqdXUwY1ZMUzhKY0NFWENOS2VWcDk4MC13UzdMLU5wMjYtYjgxMU5KVHV2aVVSaWpTaWVudmZ5MHd6RHBsSV9nMktTTVVCNWJ5NzRDeGp0RGtaM1htR0R0eGR1bTdIbUlXRHd6MTFGb21iVVk4UlFBNHFPc1JoM09jaGdLeDZFTkJVMWN1bjhvZExnNWZXN2UtTFE4TXdnbHNLaTM5VjM0MHhmTnNYMlVpVllzMVJhRVpQZTA?oc=5"
         }
       ],
-      "report_count": 1
+      "report_count": 1,
+      "summary_method": "fallback",
+      "summary_version": 3,
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
     },
     {
       "key": "hk|ddc192ed7dab|黃埔",
@@ -910,7 +1009,7 @@
       "matched_keyword": "黃埔街",
       "located_via": "title",
       "title": "黃馳隨林苡晴到黃埔街聽取食環署講解滅鼠安排",
-      "summary": "",
+      "summary": "報道指，黃馳隨林苡晴到黃埔街聽取食環署講解滅鼠安排。該報道來源為BP大平台，涉及鼠患、政府政策及執法議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-12-09T08:00:00+00:00",
       "media": "BP大平台",
       "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPRWthVV9TTWM2Xzh3RG9zdjBET1l1ZjZTTEFjSmtGRnJxUC0tVFd4ZnRreEd6ZHNYYnd3eThONVBCWTJXcGktVmlnUnVFaGNGYkV0d2E3eUhzTzVqSU9NZFJFdnVSdGI4WUp5c1VWb3BBYkJha0lRQ1hGVGpSWGpibUd3Qm9QU3lRbFZnVTMtaHNHSHJjTVM4UFZoRTVDMlpEWjJhYnpmbzVoLVZBR2ZwYTBlaUk1SUx6SGpaVWJFVm10X0ZCNVZ1RmFIb29FemJBa2pWTDNQM01mMG54cm9JRkU1VndrZXVxX09mLWVUX0k1Nkl1SXJTN2FRX1JZY1QyOGVDQVllV0l2ZnRZMGdzejVoM3lpX0twQzRsUEd4VWhTZDJ1elgtSlZUb2VNcUUtR1E3LXRiX3VSaGlwOWUzaDBqVkJtR0o1OGdNY3JaZ05EV211MUpUQTM3U0k5Zw?oc=5",
@@ -920,7 +1019,10 @@
           "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPRWthVV9TTWM2Xzh3RG9zdjBET1l1ZjZTTEFjSmtGRnJxUC0tVFd4ZnRreEd6ZHNYYnd3eThONVBCWTJXcGktVmlnUnVFaGNGYkV0d2E3eUhzTzVqSU9NZFJFdnVSdGI4WUp5c1VWb3BBYkJha0lRQ1hGVGpSWGpibUd3Qm9QU3lRbFZnVTMtaHNHSHJjTVM4UFZoRTVDMlpEWjJhYnpmbzVoLVZBR2ZwYTBlaUk1SUx6SGpaVWJFVm10X0ZCNVZ1RmFIb29FemJBa2pWTDNQM01mMG54cm9JRkU1VndrZXVxX09mLWVUX0k1Nkl1SXJTN2FRX1JZY1QyOGVDQVllV0l2ZnRZMGdzejVoM3lpX0twQzRsUEd4VWhTZDJ1elgtSlZUb2VNcUUtR1E3LXRiX3VSaGlwOWUzaDBqVkJtR0o1OGdNY3JaZ05EV211MUpUQTM3U0k5Zw?oc=5"
         }
       ],
-      "report_count": 1
+      "report_count": 1,
+      "summary_method": "fallback",
+      "summary_version": 3,
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
     },
     {
       "key": "hk|f7947964ae7e|旺角",
@@ -935,7 +1037,7 @@
       "matched_keyword": "旺角",
       "located_via": "title",
       "title": "旺角鬧市小老鼠出沒 爬渠蓋徘徊 兩女途人一微笑一驚訝｜有片",
-      "summary": "",
+      "summary": "旺角鬧市小老鼠出沒。爬渠蓋徘徊。該報道來源為香港01，涉及油尖旺的鼠患議題，具體經過、涉事地點及後續跟進見原文連結，讀者可按連結查閱完整報道。",
       "date": "2026-12-08T20:33:28+00:00",
       "media": "香港01",
       "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxOZVpSUGJpTnY5QjlUeW5ad0pndGxXRjFTZExFeE1PLWE3Y01GS056UlRCNURWQUNlY3ZFOUF6aDh4YkRwY3N3dkRkT2ZOMmRjX214SzRFZDQ5VnhTMUZNdFdLODNyeS03TEZHdXNQTWpUaWhwVFlvSE5qRFhMOWQ3M1g2Q25BckJZeXphT0JPS2Z2bE9QSm1Ja2RRSms4R0F6RzRqRDhkWVZtWVVVbWVRVzNiTG9hMlVmei1XR3JEM1o3OThZLW82UFVrOEFOM3NWb19yUU5sOVpzZDQxcWM1RVRzbW5ndk5VR0Q0aDVfRTZPQWltY2tXVWlUOXRCbW9GYkJCeDVmRDEwWGVSNUlvODEzZnIzU3dlR3dkd3NtaTJXU2NZM2podTc2U0ROWjVnTV84M3JIUE9uYk1QNFZ5QV9VanpiRW42M0lRTjRYeE04N1VuNjRfYlFtelpCdXR0SnpCMHByd2dDZHBGa3o5THoxVGNLMGhMUUpPYmJNeVUxdlNmLWZ6SWFSRmZYRVZBRHdzbFdfWHJPUQ?oc=5",
@@ -945,7 +1047,10 @@
           "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxOZVpSUGJpTnY5QjlUeW5ad0pndGxXRjFTZExFeE1PLWE3Y01GS056UlRCNURWQUNlY3ZFOUF6aDh4YkRwY3N3dkRkT2ZOMmRjX214SzRFZDQ5VnhTMUZNdFdLODNyeS03TEZHdXNQTWpUaWhwVFlvSE5qRFhMOWQ3M1g2Q25BckJZeXphT0JPS2Z2bE9QSm1Ja2RRSms4R0F6RzRqRDhkWVZtWVVVbWVRVzNiTG9hMlVmei1XR3JEM1o3OThZLW82UFVrOEFOM3NWb19yUU5sOVpzZDQxcWM1RVRzbW5ndk5VR0Q0aDVfRTZPQWltY2tXVWlUOXRCbW9GYkJCeDVmRDEwWGVSNUlvODEzZnIzU3dlR3dkd3NtaTJXU2NZM2podTc2U0ROWjVnTV84M3JIUE9uYk1QNFZ5QV9VanpiRW42M0lRTjRYeE04N1VuNjRfYlFtelpCdXR0SnpCMHByd2dDZHBGa3o5THoxVGNLMGhMUUpPYmJNeVUxdlNmLWZ6SWFSRmZYRVZBRHdzbFdfWHJPUQ?oc=5"
         }
       ],
-      "report_count": 1
+      "report_count": 1,
+      "summary_method": "fallback",
+      "summary_version": 3,
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
     },
     {
       "key": "hk|967878a0a209|長康邨",
@@ -960,7 +1065,7 @@
       "matched_keyword": "長康邨",
       "located_via": "title",
       "title": "徐曉杰聯同食環署等巡視長康邨鼠患黑點",
-      "summary": "",
+      "summary": "報道指，徐曉杰聯同食環署等巡視長康邨鼠患黑點。該報道來源為BP大平台，涉及鼠患、政府政策及執法議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-12-08T08:00:00+00:00",
       "media": "BP大平台",
       "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPTlZUSGVHLVBIZjRaeTAyTDM4Vy1XS05rN1hNeUNyUmFER0h4OWx3R1BNeWN2NWpSNGRRaDlITUdENGotWnpBOE5zM09zc2FrRmdHZ0czTkI4bjlURFB4NHFfaEJYSEhOWFFMWWg0OWxnVEl6RDUxT2JJelpZcjF2TVdoa2hxYW9LVXI1Z3l1c2V5N3lXN3RnQnladVgwWjFNM01NVm9nbFJrN2JxeGQ0Wk1mdzVvbkU0eXFmN2JQRV90aWctdm9UTzVuU2VRZEo3N25tMU01RXZ2a3N5d2VGeDdsVWJTeUZVNHZ1YVJvOGJMR0FyMkJSWlR3ZzZZRlJ2eFI1VE9PY25VT0FKYlhjNTNhaHh4OF96VDdUcGpSbVRRaGNuR3cyMmU5bzBUaHJ6aklBS3dUTW50UQ?oc=5",
@@ -970,7 +1075,10 @@
           "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPTlZUSGVHLVBIZjRaeTAyTDM4Vy1XS05rN1hNeUNyUmFER0h4OWx3R1BNeWN2NWpSNGRRaDlITUdENGotWnpBOE5zM09zc2FrRmdHZ0czTkI4bjlURFB4NHFfaEJYSEhOWFFMWWg0OWxnVEl6RDUxT2JJelpZcjF2TVdoa2hxYW9LVXI1Z3l1c2V5N3lXN3RnQnladVgwWjFNM01NVm9nbFJrN2JxeGQ0Wk1mdzVvbkU0eXFmN2JQRV90aWctdm9UTzVuU2VRZEo3N25tMU01RXZ2a3N5d2VGeDdsVWJTeUZVNHZ1YVJvOGJMR0FyMkJSWlR3ZzZZRlJ2eFI1VE9PY25VT0FKYlhjNTNhaHh4OF96VDdUcGpSbVRRaGNuR3cyMmU5bzBUaHJ6aklBS3dUTW50UQ?oc=5"
         }
       ],
-      "report_count": 1
+      "report_count": 1,
+      "summary_method": "fallback",
+      "summary_version": 3,
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
     },
     {
       "key": "hk|ec49c0b9d15f|白石角",
@@ -985,7 +1093,7 @@
       "matched_keyword": "白石角",
       "located_via": "title",
       "title": "羅曉楓聯同議員食環署視察白石角鼠患 研究增設鼠餌盒修補鼠洞",
-      "summary": "",
+      "summary": "羅曉楓聯同議員食環署視察白石角鼠患。研究增設鼠餌盒修補鼠洞。該報道來源為BP大平台，涉及鼠患、政府政策及執法議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-12-08T08:00:00+00:00",
       "media": "BP大平台",
       "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPM2dBcW5nTVFwMG1McVptSzFBeU14VTRheFhxWWhsaDdlaEM5OU5iRnhQRThua01GRldUdUUxT2RleXA1M09jOGppS0pGMVBZWFlDMTRnQXB3THhSbzZaWVZ6Zks5M18xMGs0cUliV1hHTHUwYnJVWGpWTlJKTXR0NGU2cEJDTDBiZjNlb1JOUVlEWHhmZnBwVjdUemN2dTZmZFNteEtBbmY4LU5laldKcXFYaTZzVGVKTlM1X3Zkbk5jMlFqWkppazBaMWpna3VGYzVBYUFRTnNKVGVIYk0zS09tLWZjdmU5M0Z5NmRlUHN0TmlVYU9Ta2YySXV3TndYQmpmUDZMSlRnWkRLMTRXUEVpSGFFcXdSYTJ1OE95Yk02MEY1TkNVOUNELVBzWkVnTHEydEVWdnJVQU9CSWE1ZndkcnhkVWQ5LS14NzFjZnMzcVRmb09aVjdkNVA5bDlNV1RFNDN3ZWRlTzQ?oc=5",
@@ -995,7 +1103,10 @@
           "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPM2dBcW5nTVFwMG1McVptSzFBeU14VTRheFhxWWhsaDdlaEM5OU5iRnhQRThua01GRldUdUUxT2RleXA1M09jOGppS0pGMVBZWFlDMTRnQXB3THhSbzZaWVZ6Zks5M18xMGs0cUliV1hHTHUwYnJVWGpWTlJKTXR0NGU2cEJDTDBiZjNlb1JOUVlEWHhmZnBwVjdUemN2dTZmZFNteEtBbmY4LU5laldKcXFYaTZzVGVKTlM1X3Zkbk5jMlFqWkppazBaMWpna3VGYzVBYUFRTnNKVGVIYk0zS09tLWZjdmU5M0Z5NmRlUHN0TmlVYU9Ta2YySXV3TndYQmpmUDZMSlRnWkRLMTRXUEVpSGFFcXdSYTJ1OE95Yk02MEY1TkNVOUNELVBzWkVnTHEydEVWdnJVQU9CSWE1ZndkcnhkVWQ5LS14NzFjZnMzcVRmb09aVjdkNVA5bDlNV1RFNDN3ZWRlTzQ?oc=5"
         }
       ],
-      "report_count": 1
+      "report_count": 1,
+      "summary_method": "fallback",
+      "summary_version": 3,
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
     },
     {
       "key": "hk|8ef8aca90851|深水埗區",
@@ -1010,7 +1121,7 @@
       "matched_keyword": "深水埗",
       "located_via": "title",
       "title": "黃國到深水埗實地了解鼠患 指多部門各管一攤需協調",
-      "summary": "",
+      "summary": "黃國到深水埗實地了解鼠患。指多部門各管一攤需協調。該報道來源為BP大平台，涉及深水埗的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-12-08T05:11:39+00:00",
       "media": "BP大平台",
       "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxORV9JSVQ2TVhJQU80b3BjdzBqZUViODdXM1R6bHJXUnZVdmMzVF9pcU1pX2tjcy1CVUdUWkJtQjBKa2pfMFVuM2ZLbzdDUXpTc09XM1BfbWVBQU9aRUJRQThrZGJsd0FLUW5UYm9hWXM0WVpNQmFUaXpQdHA4MGlMTktpUUhRcGdZUE9pVWpaazdDZWlGYzhWdDBYZlpWZ0oyT2R1OG03cmI4U3pGajV1SEYtQkxjRmdJeDNvY3U3eWpoVUxXcUtJN2hFTFhzUjNibjdlY2RibThRNDhldzFQc0Q1MjB6Yl8tMEMwVHZxRTJsRDdfVVdpbUc2YjVDRE8wblhkdUROc3V5a3QwTkVQcVNBMExSQjg5MXdVN1pzbWJNYmlJcTVONU5nU29vY1BMRFhDUFVfVlRjVFBLbWlXNmFRejhwRWcwWTN1Vk05bHZublRtVl93aWFBSDVGVjVwSnRCZThIdGxkZE0?oc=5",
@@ -1020,7 +1131,10 @@
           "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxORV9JSVQ2TVhJQU80b3BjdzBqZUViODdXM1R6bHJXUnZVdmMzVF9pcU1pX2tjcy1CVUdUWkJtQjBKa2pfMFVuM2ZLbzdDUXpTc09XM1BfbWVBQU9aRUJRQThrZGJsd0FLUW5UYm9hWXM0WVpNQmFUaXpQdHA4MGlMTktpUUhRcGdZUE9pVWpaazdDZWlGYzhWdDBYZlpWZ0oyT2R1OG03cmI4U3pGajV1SEYtQkxjRmdJeDNvY3U3eWpoVUxXcUtJN2hFTFhzUjNibjdlY2RibThRNDhldzFQc0Q1MjB6Yl8tMEMwVHZxRTJsRDdfVVdpbUc2YjVDRE8wblhkdUROc3V5a3QwTkVQcVNBMExSQjg5MXdVN1pzbWJNYmlJcTVONU5nU29vY1BMRFhDUFVfVlRjVFBLbWlXNmFRejhwRWcwWTN1Vk05bHZublRtVl93aWFBSDVGVjVwSnRCZThIdGxkZE0?oc=5"
         }
       ],
-      "report_count": 1
+      "report_count": 1,
+      "summary_method": "fallback",
+      "summary_version": 3,
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
     },
     {
       "key": "hk|be60265fa995|小西灣",
@@ -1035,7 +1149,7 @@
       "matched_keyword": "小西灣",
       "located_via": "title",
       "title": "東張西望跟進｜小西灣廣場疑出現鼠蹤 食環署：向一間涉違規食物業處所提檢控 - 東張+",
-      "summary": "",
+      "summary": "東張西望跟進｜小西灣廣場疑出現鼠蹤。食環署：向一間涉違規食物業處所提檢控。該報道來源為myTV SUPER，涉及東區的鼠患、政府政策及執法議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-12-06T04:00:13+00:00",
       "media": "myTV SUPER",
       "url": "https://news.google.com/rss/articles/CBMiuARBVV95cUxOSnhucUdrUXdrZjhTRncyVHBRMmZuekMtTFAxNjA0dFlaNklpZTAtZXVaOEtBYkg2N0ozal9Ua3FjbWg3azI2WXpUeFFTNThGOWFSVGRDcy04NE1CS25GdTVIMHh2UTRJTjRUVFdLd3lldzBCX1pLTTMzeXM1S2lzSjFSRGR0ZzZtWVQ5Mm5zdXUwRjZKaTZzQ1dhVVZ2bjQwbEZUQTJmMVRid3hVWjNCVll4Q2RzS3FySm94Mzc5X2ZDX1ZoQlYzWTAxckxoUGpBTHRjRk9Sdm9aelFEYWNWUkQ1eWdVRjlsUU9vWmRKSDFiaFFIMnNrcndFSExuRFZraFBVUGxHeTQ4Y2pqT0VPaE41TXBzLUM3NDA2c0p4Q3d0dUhTMGZiRUhlQzRjaTlCYkVQa2V4a0I2cHREWkFNbDlFa1M3T1RMejctVDlTTjRIdXN3TVlUOHFfRzBZcDlqOFlZTE5ZbzE2Q2JfcmlyZFJLMmRWb3hMbTNXWDE4dXU2VlAtRVVCcURPVTF5b3N0WXlfSGp6Sl9VdG82YzRZdjJieHVnamExMWFabFNtVzVpMzEtSGlnMlluYnZFQWZLeFV3WkN6aVRtVnNtb0pVS1VGSHJtZk1VYzQ5aVdrODdoeTUxbjE1OU1oYlh4LUl3NkpueUQ4XzFBdFZzMWNYWDVNYl9ncFcyN1NLUm5Ebi13RjBRMGNiWDdWUHpVbjVtWkZEVDdmVVNNa2UtUXpqeE1qSHB4RTR2?oc=5",
@@ -1045,7 +1159,10 @@
           "url": "https://news.google.com/rss/articles/CBMiuARBVV95cUxOSnhucUdrUXdrZjhTRncyVHBRMmZuekMtTFAxNjA0dFlaNklpZTAtZXVaOEtBYkg2N0ozal9Ua3FjbWg3azI2WXpUeFFTNThGOWFSVGRDcy04NE1CS25GdTVIMHh2UTRJTjRUVFdLd3lldzBCX1pLTTMzeXM1S2lzSjFSRGR0ZzZtWVQ5Mm5zdXUwRjZKaTZzQ1dhVVZ2bjQwbEZUQTJmMVRid3hVWjNCVll4Q2RzS3FySm94Mzc5X2ZDX1ZoQlYzWTAxckxoUGpBTHRjRk9Sdm9aelFEYWNWUkQ1eWdVRjlsUU9vWmRKSDFiaFFIMnNrcndFSExuRFZraFBVUGxHeTQ4Y2pqT0VPaE41TXBzLUM3NDA2c0p4Q3d0dUhTMGZiRUhlQzRjaTlCYkVQa2V4a0I2cHREWkFNbDlFa1M3T1RMejctVDlTTjRIdXN3TVlUOHFfRzBZcDlqOFlZTE5ZbzE2Q2JfcmlyZFJLMmRWb3hMbTNXWDE4dXU2VlAtRVVCcURPVTF5b3N0WXlfSGp6Sl9VdG82YzRZdjJieHVnamExMWFabFNtVzVpMzEtSGlnMlluYnZFQWZLeFV3WkN6aVRtVnNtb0pVS1VGSHJtZk1VYzQ5aVdrODdoeTUxbjE1OU1oYlh4LUl3NkpueUQ4XzFBdFZzMWNYWDVNYl9ncFcyN1NLUm5Ebi13RjBRMGNiWDdWUHpVbjVtWkZEVDdmVVNNa2UtUXpqeE1qSHB4RTR2?oc=5"
         }
       ],
-      "report_count": 1
+      "report_count": 1,
+      "summary_method": "fallback",
+      "summary_version": 3,
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
     },
     {
       "key": "hk|1d3a73325b75|逸東邨",
@@ -1060,7 +1177,7 @@
       "matched_keyword": "逸東邨",
       "located_via": "title",
       "title": "葉培基聯同食環署等巡查逸東邨 加強清潔防治鼠患",
-      "summary": "",
+      "summary": "葉培基聯同食環署等巡查逸東邨。加強清潔防治鼠患。該報道來源為BP大平台，涉及鼠患、政府政策及執法議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-12-05T07:43:27+00:00",
       "media": "BP大平台",
       "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPMFowQlk5d0Z4OGdnVXhVZ3ZxWVZLR00zamItSnliY29TQzgtSjRNX1VFaW9aWlNvQTcxRWVnNGl3ZTdnZjByOFhpUnNXMGVNNDJUX2o1X2ZfX1FGLWQ2TG1FY3ZZV3V6dlhrZUZ6TzhNZDlUME5yUksxdFE2QzZCOTg5M21Iek5DYnBQeWdKSHVJc2Y0Z3BBZXFRR19RdU9YQS1kblBIMXZCSG1GY21KN3dEVk9qeDg5SDRwbUxIWTJGaWpIUUFqNHYwWXhwM1JLUnRuanBfUFFsaXRoTGpFRm1URkZiZ2FiVC02UEo5Q2JJaGRXem53akxfT1ZJaFRqcUFMLTlPdjNiT0JYajhCVXc0UEo4M3kzWHRfZmxXanNlTnRGRk9Wd0VNS3U2YTAxb01mTkg4dGZFYnhPV05yZmdUeVhmVlhqbXpRN1I1VFJ6MF9uRUMyRmNwbXZjbFdKaVlaYThYWVNuc00?oc=5",
@@ -1070,7 +1187,10 @@
           "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPMFowQlk5d0Z4OGdnVXhVZ3ZxWVZLR00zamItSnliY29TQzgtSjRNX1VFaW9aWlNvQTcxRWVnNGl3ZTdnZjByOFhpUnNXMGVNNDJUX2o1X2ZfX1FGLWQ2TG1FY3ZZV3V6dlhrZUZ6TzhNZDlUME5yUksxdFE2QzZCOTg5M21Iek5DYnBQeWdKSHVJc2Y0Z3BBZXFRR19RdU9YQS1kblBIMXZCSG1GY21KN3dEVk9qeDg5SDRwbUxIWTJGaWpIUUFqNHYwWXhwM1JLUnRuanBfUFFsaXRoTGpFRm1URkZiZ2FiVC02UEo5Q2JJaGRXem53akxfT1ZJaFRqcUFMLTlPdjNiT0JYajhCVXc0UEo4M3kzWHRfZmxXanNlTnRGRk9Wd0VNS3U2YTAxb01mTkg4dGZFYnhPV05yZmdUeVhmVlhqbXpRN1I1VFJ6MF9uRUMyRmNwbXZjbFdKaVlaYThYWVNuc00?oc=5"
         }
       ],
-      "report_count": 1
+      "report_count": 1,
+      "summary_method": "fallback",
+      "summary_version": 3,
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
     },
     {
       "key": "hk|fa60cfb269ef|葵青區",
@@ -1085,7 +1205,7 @@
       "matched_keyword": "葵青",
       "located_via": "title",
       "title": "徐曉杰巡視葵青區衞生黑點 跟進臭味鼠患蚊蟲問題",
-      "summary": "",
+      "summary": "徐曉杰巡視葵青區衞生黑點。跟進臭味鼠患蚊蟲問題。該報道來源為BP大平台，涉及葵青的鼠患、蚊患及病媒疾病議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-12-05T05:12:31+00:00",
       "media": "BP大平台",
       "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxQMjgyWDZuVGxDRlhjUi14eTRuUTFZejl4VFR6R0dNaWh2NlFDcVJrTFV0bURObDFzXy1iUWZhU3Y2UC0wRWpiaXg2RF9nZmt5SlhRZ2NzQ3JJM2ZGczh0UFVSam45YmRKREVLS1dpaW94bHNiX0FYcldFeFg5Q2drRkg0WDJLa3h1RnRIdXdVelNXVVVEZzFxZFdBczZVUnpfbFdvZnBiX0dxUjVNYlFORG43VWdXbXdCLXkwZGVxdUlfaFI1UjFKT2I1dTd0OW90N1ExaUdsSjJjVi1ZZUZRVG9OVTBwRlNmeGdHZUZaLUJWa0ZKMFowZV94TjkzX21zZlVTU1lMc2c5OHZSNGdKMHY3Qm51Ql94cTVMMlFCaks3S3l5OWJJRVlNT2lKaC1RcmNmVDFLc2hwc2F6RU9YRnR0QXFmRC1NWUJZR1lvcEM3b2RnR1pQV3JaU2xla0tIelNsQks2NjdmLUE?oc=5",
@@ -1095,7 +1215,10 @@
           "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxQMjgyWDZuVGxDRlhjUi14eTRuUTFZejl4VFR6R0dNaWh2NlFDcVJrTFV0bURObDFzXy1iUWZhU3Y2UC0wRWpiaXg2RF9nZmt5SlhRZ2NzQ3JJM2ZGczh0UFVSam45YmRKREVLS1dpaW94bHNiX0FYcldFeFg5Q2drRkg0WDJLa3h1RnRIdXdVelNXVVVEZzFxZFdBczZVUnpfbFdvZnBiX0dxUjVNYlFORG43VWdXbXdCLXkwZGVxdUlfaFI1UjFKT2I1dTd0OW90N1ExaUdsSjJjVi1ZZUZRVG9OVTBwRlNmeGdHZUZaLUJWa0ZKMFowZV94TjkzX21zZlVTU1lMc2c5OHZSNGdKMHY3Qm51Ql94cTVMMlFCaks3S3l5OWJJRVlNT2lKaC1RcmNmVDFLc2hwc2F6RU9YRnR0QXFmRC1NWUJZR1lvcEM3b2RnR1pQV3JaU2xla0tIelNsQks2NjdmLUE?oc=5"
         }
       ],
-      "report_count": 1
+      "report_count": 1,
+      "summary_method": "fallback",
+      "summary_version": 3,
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
     },
     {
       "key": "hk|eb78c0ee8e49|利安邨",
@@ -1110,7 +1233,7 @@
       "matched_keyword": "利安邨",
       "located_via": "title",
       "title": "沙田民政處赴利安邨清潔公用設施 跟進會議指鼠患改善",
-      "summary": "",
+      "summary": "沙田民政處赴利安邨清潔公用設施。跟進會議指鼠患改善。該報道來源為BP大平台，涉及沙田的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-12-04T03:08:01+00:00",
       "media": "BP大平台",
       "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPMUNmTXJlVG9aZm1WR0U1YWtlLXo1dkE4cTB6ajltTjFEYUN5blZRdFE5TUd3ZWhzVnZhMkh4d3hOTlpRRXdNODhnQ3ZfalhZZC10RzVEUkNITlpWZ1pSWHh6SlI1b0YwN0tVcEtNbExFdEFoQ2RlVWpTUDNDOFBoZFlpM1NwZFNhRHVKWEk0alpUNFpMRjJsXzBTMk9tdVlRR1BtSVR2VGFybkN2S2p6WGxKUWpVQkZ0aE5BWGFFZDlLUUJkcFI5ZXFfVlM2b1JoTXJtcTdETFg5eGNKUXM5QllldmE4ZFVTaTQ2ZVdtMU1nQTVGaEZZQjhOblNhT0hyT1JfbU80d2lhcjY0c0lqblpZd3hXdDgzMkVocGhqdUhUMmE5d2E0NzNUT1g1TWl6c1l0Q3FsNlYybTVDS3UzMW5aZVo1cXFWOXNTajQwSmZXak1GLVFMa1BxZHh3YnRweDlva1NseE9GcWc?oc=5",
@@ -1120,7 +1243,10 @@
           "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPMUNmTXJlVG9aZm1WR0U1YWtlLXo1dkE4cTB6ajltTjFEYUN5blZRdFE5TUd3ZWhzVnZhMkh4d3hOTlpRRXdNODhnQ3ZfalhZZC10RzVEUkNITlpWZ1pSWHh6SlI1b0YwN0tVcEtNbExFdEFoQ2RlVWpTUDNDOFBoZFlpM1NwZFNhRHVKWEk0alpUNFpMRjJsXzBTMk9tdVlRR1BtSVR2VGFybkN2S2p6WGxKUWpVQkZ0aE5BWGFFZDlLUUJkcFI5ZXFfVlM2b1JoTXJtcTdETFg5eGNKUXM5QllldmE4ZFVTaTQ2ZVdtMU1nQTVGaEZZQjhOblNhT0hyT1JfbU80d2lhcjY0c0lqblpZd3hXdDgzMkVocGhqdUhUMmE5d2E0NzNUT1g1TWl6c1l0Q3FsNlYybTVDS3UzMW5aZVo1cXFWOXNTajQwSmZXak1GLVFMa1BxZHh3YnRweDlva1NseE9GcWc?oc=5"
         }
       ],
-      "report_count": 1
+      "report_count": 1,
+      "summary_method": "fallback",
+      "summary_version": 3,
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
     },
     {
       "key": "hk|b3a40203b5ad|小西灣",
@@ -1135,7 +1261,7 @@
       "matched_keyword": "小西灣",
       "located_via": "title",
       "title": "東張西望報料｜小西灣廣場淪米奇樂園 老鼠商場橫行無忌 街坊：好猖狂 - 東張+",
-      "summary": "",
+      "summary": "東張西望報料｜小西灣廣場淪米奇樂園。老鼠商場橫行無忌。該報道來源為myTV SUPER，涉及東區的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-12-02T08:00:00+00:00",
       "media": "myTV SUPER",
       "url": "https://news.google.com/rss/articles/CBMiigRBVV95cUxPQ0tBd09UQnRYUV9lTk1rMy16enN4cDRWRkJHdjNZUjR1ZWdFX0FWWE93TTAwMjN6VGFEREZrazZUcl85S0pRVU9TaHhLdTBLU0ZMTlpFeVdqUmhoTFlZTTZfWjFaTGFOa2dUTTl4SGRYZjRpQlhGYW1uZllQVkZyZDJ1NnkyN0pJRUg4aTU1XzQ3WWJTaWZCdVVuMFBCZzg2bDRqaXpwSFZrUUtScXBGdGw4UzNaSG1xVUNTaUljT2ZIY2dMcGlmdGRWTTI5eDBuR21TeG9OVDA4RlB1LXVqeTZRQmRXazZaT0UwYlp0b0ppU3hOUWRVVVpKNTNZOGZCb1lPMFM4RVJGd0l6XzhkSmh1anBKSkEyUGh2R250TFViWnFfbjNiWDZGaWhlT2wzcm4wdDduMDBVQ1JvTFAzTkVMLVU4TzNHMl9YU0sxaVYxSnVab092NWcxNUVlRmtkNFppb2xWYkdFdzFtSXlWSGh2UExpVy01d0VESngwWXZfcW5uN3BGQXVCNGZnQ3psY2FOaHBJLWV6QVhGMEkwMkh1bmVsX29Pbm0tOWRYc1dHRHU0MVJvSHlWYmtRc2laamxvTkFGLTdsMkt4Q0x3bUNZZkJYODd1OE1xTGlqQUVpazlpYXRuRlcxYURTb2lkU1ZjeXhURHBoX09LOW5YQnNkeE5yLTlqbnc?oc=5",
@@ -1145,7 +1271,10 @@
           "url": "https://news.google.com/rss/articles/CBMiigRBVV95cUxPQ0tBd09UQnRYUV9lTk1rMy16enN4cDRWRkJHdjNZUjR1ZWdFX0FWWE93TTAwMjN6VGFEREZrazZUcl85S0pRVU9TaHhLdTBLU0ZMTlpFeVdqUmhoTFlZTTZfWjFaTGFOa2dUTTl4SGRYZjRpQlhGYW1uZllQVkZyZDJ1NnkyN0pJRUg4aTU1XzQ3WWJTaWZCdVVuMFBCZzg2bDRqaXpwSFZrUUtScXBGdGw4UzNaSG1xVUNTaUljT2ZIY2dMcGlmdGRWTTI5eDBuR21TeG9OVDA4RlB1LXVqeTZRQmRXazZaT0UwYlp0b0ppU3hOUWRVVVpKNTNZOGZCb1lPMFM4RVJGd0l6XzhkSmh1anBKSkEyUGh2R250TFViWnFfbjNiWDZGaWhlT2wzcm4wdDduMDBVQ1JvTFAzTkVMLVU4TzNHMl9YU0sxaVYxSnVab092NWcxNUVlRmtkNFppb2xWYkdFdzFtSXlWSGh2UExpVy01d0VESngwWXZfcW5uN3BGQXVCNGZnQ3psY2FOaHBJLWV6QVhGMEkwMkh1bmVsX29Pbm0tOWRYc1dHRHU0MVJvSHlWYmtRc2laamxvTkFGLTdsMkt4Q0x3bUNZZkJYODd1OE1xTGlqQUVpazlpYXRuRlcxYURTb2lkU1ZjeXhURHBoX09LOW5YQnNkeE5yLTlqbnc?oc=5"
         }
       ],
-      "report_count": 1
+      "report_count": 1,
+      "summary_method": "fallback",
+      "summary_version": 3,
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
     },
     {
       "key": "hk|00b1ce7bbeee|黃大仙",
@@ -1160,7 +1289,7 @@
       "matched_keyword": "黃大仙",
       "located_via": "title",
       "title": "黃大仙老鼠爬管潛單位 求自保門窗緊閉",
-      "summary": "",
+      "summary": "黃大仙老鼠爬管潛單位。求自保門窗緊閉。該報道來源為東方日報，涉及黃大仙的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-12-01T19:47:19+00:00",
       "media": "東方日報",
       "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNOHFONDBTRGJJREhxaGw3LV92TUl2R1lxTW9KOGNDdTZQSGpYeE5OUkJ1MFJya09ybERJbUVPdmhEMHRFQVNNVG9vNHNJUXQ2dThzY0p1b04wS1FiU2l2X0JqUDlQYk9GckxIYXZESTE5XzExU2ZaZ0dhUGJISjdZaldnbVUzS1lucGlZNldmd19NRVQ1RjJWbldUMlhGbXVkZVJtcHctQk9jdkFGMGVGbGwyVzNFLXdMblJfRG51OU5EVjZZOXJ4b3RBaVVISEttTjJpS3pFdjd4SEtIWkd5Q05NVXN6WHNwamlUeTB6d2Z1Y0sxckFhOGUybDJMS05xcU5MbEhFdUNueHNSUzJRcXl1MTJsMV9mbXlkX0xRdXZRMW9BODJjNzNZRzIyM0VxY2YyV2NxTHpLYjgwTTNPQ3hBX1VCREs0LUd3SlR2bkRTRFVZWGM2WFdzZ0x3NjhYR1MxSEtpTm43dVpTYmtPMQ?oc=5",
@@ -1170,7 +1299,10 @@
           "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNOHFONDBTRGJJREhxaGw3LV92TUl2R1lxTW9KOGNDdTZQSGpYeE5OUkJ1MFJya09ybERJbUVPdmhEMHRFQVNNVG9vNHNJUXQ2dThzY0p1b04wS1FiU2l2X0JqUDlQYk9GckxIYXZESTE5XzExU2ZaZ0dhUGJISjdZaldnbVUzS1lucGlZNldmd19NRVQ1RjJWbldUMlhGbXVkZVJtcHctQk9jdkFGMGVGbGwyVzNFLXdMblJfRG51OU5EVjZZOXJ4b3RBaVVISEttTjJpS3pFdjd4SEtIWkd5Q05NVXN6WHNwamlUeTB6d2Z1Y0sxckFhOGUybDJMS05xcU5MbEhFdUNueHNSUzJRcXl1MTJsMV9mbXlkX0xRdXZRMW9BODJjNzNZRzIyM0VxY2YyV2NxTHpLYjgwTTNPQ3hBX1VCREs0LUd3SlR2bkRTRFVZWGM2WFdzZ0x3NjhYR1MxSEtpTm43dVpTYmtPMQ?oc=5"
         }
       ],
-      "report_count": 1
+      "report_count": 1,
+      "summary_method": "fallback",
+      "summary_version": 3,
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00"
     },
     {
       "key": "hk|0165a10a6a49|黃大仙下邨",
@@ -1185,7 +1317,7 @@
       "matched_keyword": "黃大仙下邨",
       "located_via": "title",
       "title": "黃大仙下邨老鼠爬水渠跳窗入屋 網民驚呼：嚇死人！",
-      "summary": "黃大仙下邨老鼠爬水渠跳窗入屋 網民驚呼：嚇死人！（共 2 個來源報道）",
+      "summary": "黃大仙下邨老鼠爬水渠跳窗入屋。網民驚呼：嚇死人。該報道來源為TVB、on.cc東網，涉及黃大仙下邨的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-12-01T01:31:21+00:00",
       "media": "TVB",
       "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPc05wVG9aSkwycWZZaHNRQlN4eXlrcVRvYS1OeVM1ZlpXZktnYnQ1ODc4eVFjRVUybVBxWXV5bVA3a1p6cXJ3NkMySFJYZXhvVEdad3VSZ1VFRC1fVlczWnZRNmV6bXNCaXJUbHVjU3FGLXdUWGZvbW9Odm10MnpMQTBKTXZHcEloQTlnSzkya3BiWEVJYzFwNFowZWdabW0wSUNwRmRSUHU1cW9OZmJ1SjhKbk5sVWhhdm5wVjRJaHVwTTNkRGRUeFZJOUlFcmcydC1BRkR0cUFUNjVEaFJFSXRKa21BZEF6UmJ0bnd0NW95ZTJOSzJVdlhwSWlQcjVOal9BV3QzMFpONUUwN2R6cjNVakJDMVRkTV8zbHVSSVNyU0RzOThRZVRCbDk3VjUyQzI4cm1falpWVXJ4dVdmQVN0amhlQXNOaWc1OGhheFI?oc=5",
@@ -1219,7 +1351,10 @@
           "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNVFBNZ2pRa19vWWZndGRQSk9XcF9SSUhWLWtMeVVNaUFpdHVPTTZ0YmRTSWNabWNhSkR3Vm5wd3V3eDlncFJtRVkwVy1GWlhKbllEM2VMYmpIbW52NUEtRkplQzlPa0tDZl9RUTlzNi1wX1EwOXM4QngxZ2JLR3kxYnBRcThTT3pzOXY1dEd5dzNHOFY0dU9TT25vMlI1VUlvZERCYmJfU2xSUndYRlVuZk53UENyNjVEUnY0TzlnWVp2WS1UdHJqTGIxUjVQQ2pncWZPVzh2OEJVaUhENnVMNm9WUTlZNlYwNENfUlBTWmVaYjFPLUNHeGRreHVveWxmckNCX0hWZ2l3QTR2NnJHTXNPM2tLTzl4T0FiZ1p2X0oyNERNNWRReEozU0VNT1U?oc=5"
         }
       ],
-      "report_count": 7
+      "report_count": 7,
+      "summary_method": "fallback",
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00",
+      "summary_version": 3
     },
     {
       "key": "9b7da73eb170|tmtplaza-1",
@@ -1231,7 +1366,7 @@
       "lng": 113.97636,
       "matched_keyword": "屯門市廣場",
       "title": "屯門百佳肉檔現碩鼠搵食 爬上砧板播菌 片主：鼠不勝數",
-      "summary": "",
+      "summary": "屯門百佳肉檔現碩鼠搵食。爬上砧板播菌。該報道來源為on.cc東網，涉及屯門市廣場一期的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-11-29T08:00:00+00:00",
       "media": "on.cc東網",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOc043aERib0F1MGpxeEtjakRWSEIxTi0xaEw4YTJCNFpRSGJYWGxkVWozUmRBNTR3VXFraUM3cjc4VWpsaGhrN29QdHdHRFljYWxCeV9seldaTi14NEVQRUk3M295cHZXNk90U0hfUWNlcnA3OGVxR0lueUk3bWdyY2ZPS0R1emRyTUZJ?oc=5",
@@ -1247,7 +1382,10 @@
       ],
       "report_count": 2,
       "scope": "mall",
-      "location_name": "屯門市廣場一期"
+      "location_name": "屯門市廣場一期",
+      "summary_method": "fallback",
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00",
+      "summary_version": 3
     },
     {
       "key": "9b7da73eb170|tmtplaza-2",
@@ -1259,7 +1397,7 @@
       "lng": 113.9786,
       "matched_keyword": "屯門市廣場",
       "title": "屯門百佳肉檔現碩鼠搵食 爬上砧板播菌 片主：鼠不勝數",
-      "summary": "",
+      "summary": "屯門百佳肉檔現碩鼠搵食。爬上砧板播菌。該報道來源為on.cc東網，涉及屯門市廣場二期的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-11-29T08:00:00+00:00",
       "media": "on.cc東網",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOc043aERib0F1MGpxeEtjakRWSEIxTi0xaEw4YTJCNFpRSGJYWGxkVWozUmRBNTR3VXFraUM3cjc4VWpsaGhrN29QdHdHRFljYWxCeV9seldaTi14NEVQRUk3M295cHZXNk90U0hfUWNlcnA3OGVxR0lueUk3bWdyY2ZPS0R1emRyTUZJ?oc=5",
@@ -1275,7 +1413,10 @@
       ],
       "report_count": 2,
       "scope": "mall",
-      "location_name": "屯門市廣場二期"
+      "location_name": "屯門市廣場二期",
+      "summary_method": "fallback",
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00",
+      "summary_version": 3
     },
     {
       "key": "hk|4720f0d035e0|九龍城區",
@@ -1290,7 +1431,7 @@
       "matched_keyword": "九龍城",
       "located_via": "title",
       "title": "林博聯同食環署視察九龍城 提三階段滅鼠措施",
-      "summary": "",
+      "summary": "林博聯同食環署視察九龍城。提三階段滅鼠措施。該報道來源為BP大平台，涉及九龍城區的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-11-29T02:52:47+00:00",
       "media": "BP大平台",
       "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOWmhWUE94VUpHakttT29GWjluUDlaSDRYTXFoQ0xWT3kzd29GY25sM0pBeXRiNmd5ZHh1eklJRTVpRm9rU2ozYVVJd1IxdUZnTHI2UWRuNS15eVB0SHluV3RqV3NTZ2tlTmRBeWRBdkNETzRMTXdYeTNvcl8yelZuekRZLUdpWVpMSTRIR3oxM3ZSV1ZrUTZPSnpUNS1HeVJ1aG1NdUdXdGlRcWdHcTRkOG51c1FoZldjUEVoQUo0SE0ycE9oQ0JFVXRMeTVjajNubE1GRlBzeElQMVlYbk1Ednp2TmU0WDFIZkRwT2FibWJ4dnJ1RGQ1Yk1DbmI4ZWtuQVNKOHU4T2VkS0dzVURKWFJsR2pVOGVWcVEtTnNTcDNoQVY3NDFQT2pwYXNWcjYwb19Cb25sb3N2WkZ0eFJhRDB5VVBvMWVBbTJaQ1k4NG5DSUE?oc=5",
@@ -1300,7 +1441,10 @@
           "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOWmhWUE94VUpHakttT29GWjluUDlaSDRYTXFoQ0xWT3kzd29GY25sM0pBeXRiNmd5ZHh1eklJRTVpRm9rU2ozYVVJd1IxdUZnTHI2UWRuNS15eVB0SHluV3RqV3NTZ2tlTmRBeWRBdkNETzRMTXdYeTNvcl8yelZuekRZLUdpWVpMSTRIR3oxM3ZSV1ZrUTZPSnpUNS1HeVJ1aG1NdUdXdGlRcWdHcTRkOG51c1FoZldjUEVoQUo0SE0ycE9oQ0JFVXRMeTVjajNubE1GRlBzeElQMVlYbk1Ednp2TmU0WDFIZkRwT2FibWJ4dnJ1RGQ1Yk1DbmI4ZWtuQVNKOHU4T2VkS0dzVURKWFJsR2pVOGVWcVEtTnNTcDNoQVY3NDFQT2pwYXNWcjYwb19Cb25sb3N2WkZ0eFJhRDB5VVBvMWVBbTJaQ1k4NG5DSUE?oc=5"
         }
       ],
-      "report_count": 1
+      "report_count": 1,
+      "summary_method": "fallback",
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00",
+      "summary_version": 3
     },
     {
       "key": "hk|82aa5b3cd8da|理大",
@@ -1315,7 +1459,7 @@
       "matched_keyword": "理大校園",
       "located_via": "title",
       "title": "理大校園餐廳驚現鼠蹤 老鼠橫行陪食 目擊者：食完反胃｜有片",
-      "summary": "共 3 個來源報道",
+      "summary": "理大校園餐廳驚現鼠蹤。老鼠橫行陪食。該報道來源為香港01、星島頭條，涉及理大的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-11-28T20:31:29+00:00",
       "media": "香港01",
       "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxQaTl6VGROQktadS1JcmNnMVZZenE4b1A4bGVmT2tLRDhRN19mTXF0UVAwZGFxRnRlRzRjdDJncjFpZUd4Vk04czY1UEgwMndTbWU4QlkwYWF5YkFTMmF3VEo5Z2pyZ2NzN1FVVTNiWjFQNjlHdjU5eUIza0VsSDlyT1lmYktSSTN2b1pjNTgxMVZERG8yOXFPTVhnY0JJc0lwTXFyUlg1UzJUX0NQVDI3Q0NqOWhSSWNjOHZSakx3eVR5SFNBQlFPNlA3Rl9oUkY1NkJSbHg1anNBck9QZExpQ1pzbWE2Zy1qb2JuNGpncHlwV0tsYmxuNUtlUVliRy13eTc4RC1mWmVHV3JabVRIYjNHTy1HSi1jUi14QmwzRWR1MTZabGR3TTBzQ09sN2E3UlItWjBZZG96a3J4UnNHczJoTlJrVk1PeEpkcUNFa1l4MlZQejg3TUVhS202OXJ6VHlBeWdlLXgzbXlqdTEzQ2tvcndrZVpZOGlacnE2SjRGT0MzMDFQUEQyQmZzbW8?oc=5",
@@ -1341,7 +1485,10 @@
           "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxOdDRoclFubWx3YzM4UnFMcE53T3lZV0wxVzBxaFJ4M093cmJ0LUVWRFJFalBvaUJ3OG93YTd5Um50ck1yQzVtcEx4Mld6N3NNbk9majFXWUh6bVBiNzVmU2xIdko4cGJZV2F1dWlqaS1zNjRPTVhNdlF1QkFMRGJIMElOV1M1ZFlWMy12WUJETjAxRmdmWlR5MFA5aUdoaGJERzBkVWJHc19nbjF0bzlvZFU5NVY1NmtJeVdtWEtxTVR1LW1uRkdQYkRYTzZ1Sk5PSUlfY2xQUnIwQ3RtQnp1VWprRFQ3OGVXYjdaZ0VwdmVSV2JLQktrMkQ1eUJjdGNZNlkySVFXNHZld0ZlV2dwaVoweTI5aGtCMGl4Umo1ZVo5Y2JiekpjRTFqZHhpb3NXWFhiSnloeUxoUEFGNFdjanctRUN5dFlqNXo5cGM4RUhxVk5ZaEtYYzNkcEZ5Ym84WE9XREhTeHRMc2d1T1FjVWxVb1NhaEVqYnpsZEhTSl9adzNYcXpXamFlX01FNVJYb1RsRkFlS1dPZXZvX0pLazVzWnRzcUp6Rk1GRm1CRWhWWnBoQWhyaldIU1Q?oc=5"
         }
       ],
-      "report_count": 5
+      "report_count": 5,
+      "summary_method": "fallback",
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00",
+      "summary_version": 3
     },
     {
       "key": "hk|27203360bed7|理大",
@@ -1356,7 +1503,7 @@
       "matched_keyword": "理大",
       "located_via": "title",
       "title": "東張西望跟進｜理大飯堂再有「米奇」陪食飯 學生食到尾先知有老鼠 - 東張+",
-      "summary": "",
+      "summary": "東張西望跟進｜理大飯堂再有「米奇」陪食飯。學生食到尾先知有老鼠。該報道來源為myTV SUPER，涉及理大的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-11-28T08:00:00+00:00",
       "media": "myTV SUPER",
       "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxOVFFCdFlpc21jSjExai1BTGg4Qm54eVN1Yjd2TjhxOGx4Ny0tbGdyNTZBQ2VzTy1QNHJsRl9uOGp3VDRWR2NpUzY4ZGR6UW9IVFNwd1NBellSbnkyMXJ0Zkt2RHdubEtoZUJHM2s4ektxQklmZ3VHYkdxdGRkekxVeTQ2VGZRNGVjVktpZFVoTFlqYVN2VFlVWW5pOVBfN3l2RHdxVkNkRFlSbVVkMnhHdXYtNG1wQ2RFSHFCOF9zZUhhWjhlSkNOTm8wbzhjdEZNdmhWNTh6OXNTNnJlM3NFTjBtYU11SlQ5UEhTTmJrMnVEV1Bob0Z4QmZ1MWxIVlQzZlV2Z2ZTUGxqbmhOc2tQU2l3aXMwSzZ4cEozQjNYV1NOaEN4dTNWNE1ORkJ0N3FkeW1pQUhJVzUxLW9lU1BaQVExWFUwMWxXYk1VUm9YVURlZ1BldVdDc0Q1T0IyeE1PTmZGYzVSSm1xU3Q3SkJfMjNWZjd6OUtRWHJfbkVldU1oYzk3dkpiQVJ1U1lJY1JCVkVrOEhpOGRRS1lDMms4eGEtcEwzS0k0RFgzcGdsdk9ydGRFdjRiTnpFQ0lnamF3dlNsd29BR0NjOXpFeGRRSDd3Wm1ZWE1LVnFGX21pNzd1dmtDV2l1MW9wclNlQXJHM3c?oc=5",
@@ -1366,7 +1513,10 @@
           "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxOVFFCdFlpc21jSjExai1BTGg4Qm54eVN1Yjd2TjhxOGx4Ny0tbGdyNTZBQ2VzTy1QNHJsRl9uOGp3VDRWR2NpUzY4ZGR6UW9IVFNwd1NBellSbnkyMXJ0Zkt2RHdubEtoZUJHM2s4ektxQklmZ3VHYkdxdGRkekxVeTQ2VGZRNGVjVktpZFVoTFlqYVN2VFlVWW5pOVBfN3l2RHdxVkNkRFlSbVVkMnhHdXYtNG1wQ2RFSHFCOF9zZUhhWjhlSkNOTm8wbzhjdEZNdmhWNTh6OXNTNnJlM3NFTjBtYU11SlQ5UEhTTmJrMnVEV1Bob0Z4QmZ1MWxIVlQzZlV2Z2ZTUGxqbmhOc2tQU2l3aXMwSzZ4cEozQjNYV1NOaEN4dTNWNE1ORkJ0N3FkeW1pQUhJVzUxLW9lU1BaQVExWFUwMWxXYk1VUm9YVURlZ1BldVdDc0Q1T0IyeE1PTmZGYzVSSm1xU3Q3SkJfMjNWZjd6OUtRWHJfbkVldU1oYzk3dkpiQVJ1U1lJY1JCVkVrOEhpOGRRS1lDMms4eGEtcEwzS0k0RFgzcGdsdk9ydGRFdjRiTnpFQ0lnamF3dlNsd29BR0NjOXpFeGRRSDd3Wm1ZWE1LVnFGX21pNzd1dmtDV2l1MW9wclNlQXJHM3c?oc=5"
         }
       ],
-      "report_count": 1
+      "report_count": 1,
+      "summary_method": "fallback",
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00",
+      "summary_version": 3
     },
     {
       "key": "hk|8309182d6107|香港仔",
@@ -1381,7 +1531,7 @@
       "matched_keyword": "香港仔",
       "located_via": "title",
       "title": "香港仔商場現鼠蹤｜食環：發消除蟲鼠通知 已向涉事處所提檢控",
-      "summary": "",
+      "summary": "香港仔商場現鼠蹤｜食環：發消除蟲鼠通知。已向涉事處所提檢控。該報道來源為香港01，涉及香港仔的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-11-27T08:00:00+00:00",
       "media": "香港01",
       "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNdW1QQTBtc3pQWTlKT19KMU1BNUZJTEtvQV8xSHZuYy1waXptRHUxVk1CYlYwUFhNU3g0Y3prTGtzQU9sUkR6Y0Q5VmVPUXY1NHlPSGFZZjY1eS0xSVB0RUdyOWxRSTF0dTNLcmlYdFcyZEI0YmRXczZnbVpaYlE5YVZ4MGdCVERSaVUwUnhNQlFKd0c0MGxqLTF4czYzb1pfV3I5cGNDd1dkMlNBM1NRZWt6Um9vQWtHU0k3UXNQaDkzanNXMVluUzRKQkJsXy1OR1Z0MHZnMl9RUk01UVpndzhUZG0zQWw3OV81Nk9Oa0E5OUJlWWpDUHpaUjZWSUtKbEN5MVpvYm9kdWw5Z01pLTM2Y0hxd21XbkV0X2oxMHBSTnZmVUVDaFdNcVNieWNrOG9iaERKVVJEQXFBSnRRb2xlX3I4dmFLQXpPcUhybTNGNTVhZ0dETExNa21BZVFqekxkQnJsZEtBLS1id19HREYtZ1B2TzRHdDNKeTZ2MlJIdDZUY1lXTjUtdm9hS05tSTg5TmZQX0diQQ?oc=5",
@@ -1391,7 +1541,10 @@
           "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNdW1QQTBtc3pQWTlKT19KMU1BNUZJTEtvQV8xSHZuYy1waXptRHUxVk1CYlYwUFhNU3g0Y3prTGtzQU9sUkR6Y0Q5VmVPUXY1NHlPSGFZZjY1eS0xSVB0RUdyOWxRSTF0dTNLcmlYdFcyZEI0YmRXczZnbVpaYlE5YVZ4MGdCVERSaVUwUnhNQlFKd0c0MGxqLTF4czYzb1pfV3I5cGNDd1dkMlNBM1NRZWt6Um9vQWtHU0k3UXNQaDkzanNXMVluUzRKQkJsXy1OR1Z0MHZnMl9RUk01UVpndzhUZG0zQWw3OV81Nk9Oa0E5OUJlWWpDUHpaUjZWSUtKbEN5MVpvYm9kdWw5Z01pLTM2Y0hxd21XbkV0X2oxMHBSTnZmVUVDaFdNcVNieWNrOG9iaERKVVJEQXFBSnRRb2xlX3I4dmFLQXpPcUhybTNGNTVhZ0dETExNa21BZVFqekxkQnJsZEtBLS1id19HREYtZ1B2TzRHdDNKeTZ2MlJIdDZUY1lXTjUtdm9hS05tSTg5TmZQX0diQQ?oc=5"
         }
       ],
-      "report_count": 1
+      "report_count": 1,
+      "summary_method": "fallback",
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00",
+      "summary_version": 3
     },
     {
       "key": "hk|e9f455f58f22|屯門",
@@ -1406,7 +1559,7 @@
       "matched_keyword": "屯門",
       "located_via": "title",
       "title": "屯門連鎖快餐店天花老鼠橫行 女食客喊「死喇走過嚟喇！」",
-      "summary": "",
+      "summary": "屯門連鎖快餐店天花老鼠橫行。女食客喊「死喇走過嚟喇，」。該報道來源為on.cc東網、TVB，涉及屯門的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-11-25T19:59:19+00:00",
       "media": "on.cc東網",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ3JNbjFVVFBINXliTDE5QXBfc0NrTDdhVHJBQWp5OGJ4cDJJVERjMkxIT1JZMDBfQUQzdlctYXlMZmJQY3B1TldIM3hWdTZnVlpRZ3Y1RWJxRmUyakFoajRBWVJVQzRnWHZhcUt3R3FYc2VTZzZZS2xCeFdPbUZhdm1lU0Q5YmxhT3hn?oc=5",
@@ -1452,7 +1605,10 @@
           "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPcFB2d3d0ZkdFQmdtbGxycDFjRzRHd3VveGtkQmdIazVGSUV2YjFDMGdwX05yOWJxTGpWQjE3cTVBREU5amRzOWNfQlJGSnZoMDVxaElLZ0JUaUFVWUg4VG5tb29GZ3lKX003NU0tcjQzakdtSnRPYzZPa21PRFRQV0FaUEdTa2UtV0NSLUhFTjMxQkhTN0NkaElsaXN1Tk5NNmx4YlZySG5Vb2ptZUFPNTdycU9SY00tVGc1c255VXlDSHQ4d2NRMUJPZ0ZCYnpjQlh1d1d1bG1veXVhaEFPazlyU05LSGY3djFycVkxeWpRdW9Eam1QSENDLUo1UjFfWDNJWTR3RmFpcFBjMnFQZkJVZWNNZGJRa2NYeWdTTWlPbHJoN25ZdVFPbDlWTzVULWhOZzZueDNnbGNnWFAzUU9fajhqeFVObWo3aEpTYnA3MHhoQTE4TnFQRHgtOW82bTAySFMyOXlacV9yNlVDaWR4N2ozZjhjV05ZNDRlLTk2N3ExMHFqLVhUQlR1UHM?oc=5"
         }
       ],
-      "report_count": 10
+      "report_count": 10,
+      "summary_method": "fallback",
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00",
+      "summary_version": 3
     },
     {
       "key": "hk|f6e6c222e180|維多利亞公園",
@@ -1467,7 +1623,7 @@
       "matched_keyword": "維園",
       "located_via": "title",
       "title": "康文署維園展開綜合防治鼠患 邀食環署聯合視察",
-      "summary": "",
+      "summary": "康文署維園展開綜合防治鼠患。邀食環署聯合視察。該報道來源為巴士的報，涉及維多利亞公園的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-11-24T08:00:00+00:00",
       "media": "巴士的報",
       "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQbzRpZFZFMGhFR3loY1dVOUkyZU1KYmhhRWtqTTFqNVFhQnJfY1FVdDduLThCX2ZsVFFYRHdzLTdJdHpjLXZCOVFYbHRFTW9WYWx0U1FkNk8wdU9TSzUtM2xNRzJwel84anllZE9hSUlSZEE4b05ZNndMUlZJRlhxVFdNb0dhMHZCMmVYeVcwekJtakRQZ1hkVDhQbkJSS0M5amwzSUtKRWZQXzFCYkdNZVNVTFFCNnkwUlZqWHpzS2VHcXpRNFJLb1d4OV91b3BwajBDdnZ1ajRDZVF2N0cwVVlGUmdrdWMyaEhPaDhSOFdGeUhQVVJmeER3QjZ5S0x6dnlQNUVadWcwUEVhWHBhNlRTNjNHSFJLdm8tdHV4UTN0UGlNcS1ZaWE3TE85UnNRMlZ1SU1yMlNYMEJuLU5sbVdHZzJPb2x0aEswOHpyRm16cXgzWGtQNXBwN3Z2RHQ4TGxj?oc=5",
@@ -1477,7 +1633,10 @@
           "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQbzRpZFZFMGhFR3loY1dVOUkyZU1KYmhhRWtqTTFqNVFhQnJfY1FVdDduLThCX2ZsVFFYRHdzLTdJdHpjLXZCOVFYbHRFTW9WYWx0U1FkNk8wdU9TSzUtM2xNRzJwel84anllZE9hSUlSZEE4b05ZNndMUlZJRlhxVFdNb0dhMHZCMmVYeVcwekJtakRQZ1hkVDhQbkJSS0M5amwzSUtKRWZQXzFCYkdNZVNVTFFCNnkwUlZqWHpzS2VHcXpRNFJLb1d4OV91b3BwajBDdnZ1ajRDZVF2N0cwVVlGUmdrdWMyaEhPaDhSOFdGeUhQVVJmeER3QjZ5S0x6dnlQNUVadWcwUEVhWHBhNlRTNjNHSFJLdm8tdHV4UTN0UGlNcS1ZaWE3TE85UnNRMlZ1SU1yMlNYMEJuLU5sbVdHZzJPb2x0aEswOHpyRm16cXgzWGtQNXBwN3Z2RHQ4TGxj?oc=5"
         }
       ],
-      "report_count": 1
+      "report_count": 1,
+      "summary_method": "fallback",
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00",
+      "summary_version": 3
     },
     {
       "key": "hk|143f769289d5|土瓜灣",
@@ -1492,7 +1651,7 @@
       "matched_keyword": "土瓜灣",
       "located_via": "title",
       "title": "土瓜灣食肆兩老鼠爬圍板依偎 目擊者：啱啱去完迪士尼樂園｜有片",
-      "summary": "土瓜灣食肆兩老鼠爬圍板依偎 目擊者：啱啱去完迪士尼樂園｜有片（共 2 個來源報道）",
+      "summary": "土瓜灣食肆兩老鼠爬圍板依偎。目擊者：啱啱去完迪士尼樂園。該報道來源為香港01、星島頭條，涉及土瓜灣的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-11-21T18:53:05+00:00",
       "media": "香港01",
       "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxQc1lkN0xWcEpMYjIxRVdNQ3A5cEN1TXNic2ZpWkJCRFhlU202ZmNLWE1CRXBoMGtTTG41SEpMOWlGLU03dmxSZWZTaVVQNy0xbmVLV2gzS3NoZjFrTmNJOHpGX3prUF81QWJjYkVIS2xZWjBXenVGRE1RMzgzLXBfVzZKTHcwSUFQbnFrOFplTGJyUi1BMS12RlVkR1paVEFSdk5BcjZLYVlHQXd1YzdsSG9uVmdWZ3Z6aWpmQTZEenVuQTdxMnpnZVpvWmZGbVNIc3d0TFRDOTJSOFJJQzB3b2xHTm5lM1lHSlJIcjJQbWRGS2F1QnhyQVRUTDBOMHZWYng2S3BIUF8yaTdrY2g3bWFmSWlVeHNuS3dCajdLenpkYkNtSzVYUWJqSm40c0ZEX3pOS290a2p3WmFrdHhjQkxQWTc0YWhQNElpTUJ4cFJmMHNNb2l4NmxhcGZIRXY0RTB6ZXZrblczakdnVk1tWkc2b0I2NHI2QkJvYlQtczQzNmRiYTFUeGx2aHFPWThQdUpLU2txVm9NcmZkcUNGc3NUalB2dw?oc=5",
@@ -1538,7 +1697,10 @@
           "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxNZE5tMEtYRW1vSmtHRWRpQU1qWnAxb3IxUkdVRGNJYWhUTnNCX29WcXVzUXdFUm0yanB1MG5jZ3E3X0RlNmgtVTBKaWs5ajVLXzJsV1JGTEJITERlRDIwekwyVy1lbVhQQ0xHdlk4b29rU3YxcVF0Tjd5Rjg1TVgwejJBNUI4OHhhTk9nTXZvUGl1aDJEUkN6cEpnR0NNUlNidFA1N01xMU00dy1NUkZDZm9kUWk4a1dTdk8zM2FXYnJQYW9Ucl9tUUpFSFcxOUV6NXhTQnp6dzdfb1hVU0xBRHk5UWlOaHFVYzJFdk4xOUFJaVh0bURrZVpOUFlqb0prOFpWdlhNOW5LSVhkUHVDbnJlVUY5RFJpVGloX2dVcm5pVXhOLW8wX1N5S1h3V3hVNmlUYUR5dXVqSGEySDhMcmpYVE1yQXFkUjkxT0VQek5Va0kwUVdWLW1UMlBKLWpNUXk1b3gwcTZMZS11NTJTSC1oX05lRjl5dmtYVHlhQUc2cS0ycm11XzhhSjYxcWc3Y3M0d1Q2MlNkS19DZVM4azA5dTRHbXA0Vkg0TUNVSEx6bE05aDN3OXhnVUg0S1hnQ0FpNFFhaDRzX1NnVHNqZUxJX3NtUnM0WGR6R2l2YXk1V1o5N1lPeGRGektvSkJfdUViT3plMHFaLVE2Yjh3cUk0V0I3TDRwSVMyZVdsNWV0dUN3NjVtQW81Q1dIUWFsd0xFVDhn?oc=5"
         }
       ],
-      "report_count": 10
+      "report_count": 10,
+      "summary_method": "fallback",
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00",
+      "summary_version": 3
     },
     {
       "key": "hk|6f1a150bdad0|九龍城區",
@@ -1553,7 +1715,7 @@
       "matched_keyword": "九龍城區",
       "located_via": "body",
       "title": "​食環署持續推展「雷霆行動」和「天羅行動」打擊鼠患 （附圖）",
-      "summary": "食物環境衞生署（食環署）發言人今日（十一月二十日）表示，署方持續在全港各區推展「雷霆行動」和「天羅行動」，以專項巡查和精準措施全方位打擊鼠患問題，旨在堵截鼠患源頭，改善社區環境衞生。 自十一月四日開展的「雷霆行動」秉…（共 5 個來源報道）",
+      "summary": "報道指，​食環署持續推展「雷霆行動」和「天羅行動」打擊鼠患（附圖）。該報道來源為政府新聞公報 RSS、香港政府資訊中心，涉及九龍城區的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-11-20T11:33:04+00:00",
       "media": "政府新聞公報 RSS",
       "url": "https://www.info.gov.hk/gia/general/202611/20/P2026112000723.htm",
@@ -1579,7 +1741,10 @@
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE55cDZKV01uaEZHVEs2S1I5M0dfSGRIdlRGSU5oNnZZWEtpTS1JeUgtdjBPSXhsZWVUUHZFVnhvQkV6S2JUeHFvRXNJVVBCTlBFWXc1OUhoWjkzZTgzRVJHdFVWdEwtcGR2eG9MeXZ4N1dIMEU?oc=5"
         }
       ],
-      "report_count": 5
+      "report_count": 5,
+      "summary_method": "fallback",
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00",
+      "summary_version": 3
     },
     {
       "key": "hk|bab5ca6690c2|尖沙咀",
@@ -1594,7 +1759,7 @@
       "matched_keyword": "尖沙咀",
       "located_via": "title",
       "title": "港鐵尖沙咀站扶手電梯旁發現老鼠 網民關注車站衛生情況",
-      "summary": "",
+      "summary": "港鐵尖沙咀站扶手電梯旁發現老鼠。網民關注車站衛生情況。該報道來源為星島日報美國版，涉及尖沙咀的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-11-20T08:00:00+00:00",
       "media": "星島日報美國版",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNko5M2VwV2Q3SkZLeDZKNE9OZEdtQjlpa3I2YVZHWkR6ZzJzckVvYWVaR0VpV0htT3oyM29ZWjJiWG1zMzliUl9pS0diR0hTRGJaNWtJdHE1R0R1amdacXhmQ0p6TjlKaVdTOVpHMlJpSTZuZmUzRnZJUW5VU2pfT1BiN3hzcjNHMkhYQkg0UkVZWVpw?oc=5",
@@ -1604,7 +1769,10 @@
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNko5M2VwV2Q3SkZLeDZKNE9OZEdtQjlpa3I2YVZHWkR6ZzJzckVvYWVaR0VpV0htT3oyM29ZWjJiWG1zMzliUl9pS0diR0hTRGJaNWtJdHE1R0R1amdacXhmQ0p6TjlKaVdTOVpHMlJpSTZuZmUzRnZJUW5VU2pfT1BiN3hzcjNHMkhYQkg0UkVZWVpw?oc=5"
         }
       ],
-      "report_count": 1
+      "report_count": 1,
+      "summary_method": "fallback",
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00",
+      "summary_version": 3
     },
     {
       "key": "hk|0a1dc2439536|文化中心",
@@ -1619,7 +1787,7 @@
       "matched_keyword": "文化中心",
       "located_via": "title",
       "title": "食環署追擊尖沙咀文化中心一帶鼠穴 初步點算捕獲逾百隻老鼠",
-      "summary": "",
+      "summary": "食環署追擊尖沙咀文化中心一帶鼠穴。初步點算捕獲逾百隻老鼠。該報道來源為i-CABLE、信報網站，涉及文化中心的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-11-20T08:00:00+00:00",
       "media": "i-CABLE",
       "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQYjNlVG5Qc2VsS0hFWTR1VHVVckdMQXlXTFYxOTlRVHZJYzdzVDhIM3RsQkVPUVVtV1dtbHVPMjdpSDRHeWNjcXlBOUxDVVE2T1JNWnVBZ0N1UDZnQ2hmaGlVTmUzM1BGVDFSOFV3SzBXZXlGYjRlNkVieE9yRnZZYjNPMXlNZk5pWW5QNTgyd0dUb3JoSDJGQjlsbERwUEhPWGF0TDFSd2RlLS1WUGFvazFIMllCSTNoeHllVm0zSUF2eEtLVy1mNl9RTVJyRFU1ZGVzc0Z1VE9aLU9sd25wYnlkUm02YkVFd0hISTBlWmQzRW1FU3prb0xaZHBVVDZaUU41U19uNXlnbm9aVF9zUjRpcEdNMVhyMEpfV2RtaVVnRmpYZkJWZHYxNlZVbkMyM0xWemtlc25sdkJCS2pEUWluV0Q4S1JrQWlEaFBhMjRlQWRpZmJZWDNkd2JROFBoeDA3dHp6QzluRVFRZk9SYUNxdXdsYktQUmdIOF9uY3U?oc=5",
@@ -1641,7 +1809,10 @@
           "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPZm5qY2VOVEpLdExXZkpoRkFYSnJ0UEcySFdMekhHY204czE2aENIdlIwNXpkOEU2ZDZnSl9MTjh1NTdnVDBNakRHd2RMczZQSUtyNTBJUjE0bmhOWjc3VmJtZmRPcWxyYlR6QXRKRTBFMDV1ek1yY3hPTFpuOFZyUFJZbms0RG5tNlZUc09USXJ3SU9YWkNSMnJJam9vLU1fdkd5WUZmQjJweHBvZUFyUmFpUG9Sa2FhRXJlaThpb2FSWTdCcXJqMGpnRTQ3aGNfV2lfeDlOVXBkYkRHOEVoZ0hWSHA5QTBYeXk4bUVkMU5uNHRNUTBmWUwtcWpsakZ0X1pMNEU4a29Yc2VyNi1uMmx0Y0Y3eGxlWm5kQzFmZElDTEVlOS1tZ3NsVUhORl9ackFmWTRLUGRXWmlwdzNnSHBUdDJpYm9zMnpVZk1sZlVSekhGLUtzdzljTkl3T1cxTExZaVY0cUY3UEVjWEVr?oc=5"
         }
       ],
-      "report_count": 4
+      "report_count": 4,
+      "summary_method": "fallback",
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00",
+      "summary_version": 3
     },
     {
       "key": "hk|a8174b9c6e36|香港仔",
@@ -1656,7 +1827,7 @@
       "matched_keyword": "香港仔",
       "located_via": "title",
       "title": "香港仔巨鼠逛商場 網民：愈嚟愈污糟",
-      "summary": "",
+      "summary": "本港多區現鼠蹤，繼續受巿民關注，香港仔利群商場疑有巨鼠出沒。有網民周四(19日)在社交平台發相帖文，指在一個商場地下電梯位置目擊老鼠橫行，引起網民熱議。",
       "date": "2026-11-20T08:00:00+00:00",
       "media": "on.cc東網",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZEZjUzNpVXVUTHdta1RHMm1kWDNZbXp3VW93RF9wQkhuMVp4TG5IUEwtZHJ2VUpOS0N1SlhHMXV3djdlc2lHWE1ILVVvM2xhbzB6d1lLQlY5Nk5LWE5nR1pRYzB4bXZKLVRvVkNDbjgtaGhsYV9GMlROeGsyZHJHLWp0akJqbV9QOHQw?oc=5",
@@ -1674,7 +1845,9 @@
           "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxOVEZybVpfVTZRdDBLV0VfcG0tdHpRVDN2UGhLUllhMmJhbG40SVFlLW10NmhkQnhUMDJfM0NFUTE4c2R4MzFQbTFfUlJ6VnhJTzlTUGIyMkplOExzMXByaXhuYkkxV0xuZkNuZGZQT1FRd3l1YWhMWTA2NkhjYnBIaU03OVZMcE8tZGttNzNlakVXWFVyMVFLV0hTMDRQR25uMTNtZWJ4Z2RYVVlWazd4MG1MTUR0MGZUbTRhVmRPZng2cW1HaktublR4VG1ZWGltSEx4bEwxZTFiMnZmWmZHX09lcnlRUGp5U3U4ZXJQLUROT3IzVWJXcUlwUDF3UzAyVEhNZFh6VGFoUDc2SllPVV9yWFF0ekhQMUZCeVBKMWtIZHFGMUVWZTg3X2JJQ3kzOUlGTHllU2E4ZGx6eDAzRDFZWElPZWppdERTQVhXYWlxbmQyclNRTExhWGp4azh5X1hRSkhXd0VzckFpY1ZWdEpJWkV6Y3YwbUcyaGp6azFfZw?oc=5"
         }
       ],
-      "report_count": 3
+      "report_count": 3,
+      "summary_method": "bing",
+      "summary_retry_after": null
     },
     {
       "key": "e61c10efb8c6|olympian-city-1",
@@ -1686,7 +1859,7 @@
       "lng": 114.15858,
       "matched_keyword": "櫻桃街",
       "title": "（有片）大角咀「老鼠樂園」原來是櫻桃街小園地？記者直擊多隻老鼠「跑酷」",
-      "summary": "",
+      "summary": "報道指，（有片）大角咀「老鼠樂園」原來是櫻桃街小園地？記者直擊多隻老鼠「跑酷」。該報道來源為香港文匯報，涉及奧海城一期的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-10-23T07:00:00+00:00",
       "media": "香港文匯報",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFNkw3UHE4dTZoT3A2bUkzNkN2Umd6U2g0VGtDemg0RVg5NTVwdHEtMXZGY2d4dThWVWt6NDJUOXhlOXRvXzdCTXNuVWlwLUdHeGdHeXg0bjBKNEZDUTRMX0xDNnhUdVlubG1JUk5qLURPOG9aWWg4?oc=5",
@@ -1698,7 +1871,10 @@
       ],
       "report_count": 1,
       "scope": "mall",
-      "location_name": "奧海城一期"
+      "location_name": "奧海城一期",
+      "summary_method": "fallback",
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00",
+      "summary_version": 3
     },
     {
       "key": "e61c10efb8c6|olympian-city-2",
@@ -1710,7 +1886,7 @@
       "lng": 114.1618,
       "matched_keyword": "櫻桃街",
       "title": "（有片）大角咀「老鼠樂園」原來是櫻桃街小園地？記者直擊多隻老鼠「跑酷」",
-      "summary": "",
+      "summary": "報道指，（有片）大角咀「老鼠樂園」原來是櫻桃街小園地？記者直擊多隻老鼠「跑酷」。該報道來源為香港文匯報，涉及奧海城二期的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-10-23T07:00:00+00:00",
       "media": "香港文匯報",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFNkw3UHE4dTZoT3A2bUkzNkN2Umd6U2g0VGtDemg0RVg5NTVwdHEtMXZGY2d4dThWVWt6NDJUOXhlOXRvXzdCTXNuVWlwLUdHeGdHeXg0bjBKNEZDUTRMX0xDNnhUdVlubG1JUk5qLURPOG9aWWg4?oc=5",
@@ -1722,7 +1898,10 @@
       ],
       "report_count": 1,
       "scope": "mall",
-      "location_name": "奧海城二期"
+      "location_name": "奧海城二期",
+      "summary_method": "fallback",
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00",
+      "summary_version": 3
     },
     {
       "key": "e61c10efb8c6|olympian-city-3",
@@ -1734,7 +1913,7 @@
       "lng": 114.16354,
       "matched_keyword": "櫻桃街",
       "title": "（有片）大角咀「老鼠樂園」原來是櫻桃街小園地？記者直擊多隻老鼠「跑酷」",
-      "summary": "",
+      "summary": "報道指，（有片）大角咀「老鼠樂園」原來是櫻桃街小園地？記者直擊多隻老鼠「跑酷」。該報道來源為香港文匯報，涉及奧海城三期的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-10-23T07:00:00+00:00",
       "media": "香港文匯報",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFNkw3UHE4dTZoT3A2bUkzNkN2Umd6U2g0VGtDemg0RVg5NTVwdHEtMXZGY2d4dThWVWt6NDJUOXhlOXRvXzdCTXNuVWlwLUdHeGdHeXg0bjBKNEZDUTRMX0xDNnhUdVlubG1JUk5qLURPOG9aWWg4?oc=5",
@@ -1746,7 +1925,10 @@
       ],
       "report_count": 1,
       "scope": "mall",
-      "location_name": "奧海城三期"
+      "location_name": "奧海城三期",
+      "summary_method": "fallback",
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00",
+      "summary_version": 3
     },
     {
       "key": "fe9df43bd198|olympian-city-1",
@@ -1758,7 +1940,7 @@
       "lng": 114.15858,
       "matched_keyword": "櫻桃街",
       "title": "食環署跟進櫻桃街公園附近鼠患籲場地管理部門履行責任- 香港",
-      "summary": "",
+      "summary": "報道指，食環署跟進櫻桃街公園附近鼠患籲場地管理部門履行責任。該報道來源為香港文匯報、香港01，涉及奧海城一期的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-10-19T07:00:00+00:00",
       "media": "香港文匯報",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sWHZ0b3RGcmtSUDFiYlFTcmJhak0xcUVHMXZIX3p4aHdJZzc2NENZaGZId0Z1dVFOSzFLMlRfbVUza1J4cHBZcVpMcmdsY3pQN0tleVlNZ0VxcXpHRDRPZm9DMjFjVzhTUWR1cWUzM2RFaGFvRDZz?oc=5",
@@ -1814,7 +1996,10 @@
       ],
       "report_count": 12,
       "scope": "mall",
-      "location_name": "奧海城一期"
+      "location_name": "奧海城一期",
+      "summary_method": "fallback",
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00",
+      "summary_version": 3
     },
     {
       "key": "fe9df43bd198|olympian-city-2",
@@ -1826,7 +2011,7 @@
       "lng": 114.1618,
       "matched_keyword": "櫻桃街",
       "title": "食環署跟進櫻桃街公園附近鼠患籲場地管理部門履行責任- 香港",
-      "summary": "",
+      "summary": "報道指，食環署跟進櫻桃街公園附近鼠患籲場地管理部門履行責任。該報道來源為香港文匯報、香港01，涉及奧海城二期的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-10-19T07:00:00+00:00",
       "media": "香港文匯報",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sWHZ0b3RGcmtSUDFiYlFTcmJhak0xcUVHMXZIX3p4aHdJZzc2NENZaGZId0Z1dVFOSzFLMlRfbVUza1J4cHBZcVpMcmdsY3pQN0tleVlNZ0VxcXpHRDRPZm9DMjFjVzhTUWR1cWUzM2RFaGFvRDZz?oc=5",
@@ -1882,7 +2067,10 @@
       ],
       "report_count": 12,
       "scope": "mall",
-      "location_name": "奧海城二期"
+      "location_name": "奧海城二期",
+      "summary_method": "fallback",
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00",
+      "summary_version": 3
     },
     {
       "key": "fe9df43bd198|olympian-city-3",
@@ -1894,7 +2082,7 @@
       "lng": 114.16354,
       "matched_keyword": "櫻桃街",
       "title": "食環署跟進櫻桃街公園附近鼠患籲場地管理部門履行責任- 香港",
-      "summary": "",
+      "summary": "報道指，食環署跟進櫻桃街公園附近鼠患籲場地管理部門履行責任。該報道來源為香港文匯報、香港01，涉及奧海城三期的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-10-19T07:00:00+00:00",
       "media": "香港文匯報",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sWHZ0b3RGcmtSUDFiYlFTcmJhak0xcUVHMXZIX3p4aHdJZzc2NENZaGZId0Z1dVFOSzFLMlRfbVUza1J4cHBZcVpMcmdsY3pQN0tleVlNZ0VxcXpHRDRPZm9DMjFjVzhTUWR1cWUzM2RFaGFvRDZz?oc=5",
@@ -1950,7 +2138,10 @@
       ],
       "report_count": 12,
       "scope": "mall",
-      "location_name": "奧海城三期"
+      "location_name": "奧海城三期",
+      "summary_method": "fallback",
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00",
+      "summary_version": 3
     },
     {
       "key": "7bfc19376cf9|tmtplaza-1",
@@ -1962,7 +2153,7 @@
       "lng": 113.97636,
       "matched_keyword": "屯門市廣場",
       "title": "Donki 屯門市廣場分店現鼠蹤 爬過多盒壽司 食環署：向持牌人提出檢控｜有片｜Yahoo",
-      "summary": "",
+      "summary": "Donki屯門市廣場分店現鼠蹤。爬過多盒壽司。該報道來源為Yahoo、星島頭條，涉及屯門市廣場一期的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-02-11T08:00:00+00:00",
       "media": "Yahoo",
       "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxQWDVXTDE5eFRPV00tQW9UVWxzdW50WlQ4UzFaMERRZ2hXclNXb1ktS3JOaW1iN1g0ZHVWbjNZVGFpZTB3N3NOUDBTVWo0cVhPZ2tHano2aE9zbkMtQ1M1aTk1RVZuc2ZXNTNicXBoY0MxVVN4YnRfbzFISHpvT3g2NWVfMmNmN2sxTFRRZFpTenJ6NFJGTmJMZ0w1cHBkYXpDc0t2RzFiamVvMENJYXVuTURqbzNWaExZNGdjY0NKOGRFSGFXd19PNUI4QVlJNjdpWWJUSjNqMzVDa3AxSFZlRERqWERCU1Jnc1l2SkRCLVlYSU9QenkzRFNBb3QwQzVWLTVsTGphTVhHMHVaSkNQX3p2N0hUeVZIM0VrdFRDWmR3MWlrOGRoZzQ2QV8xMU16QTBZSFJ1YjVYWDNDQ2FZVVFaNlRZRWxnaExjQjlFRFB4a0l6bFdlbnlHdHRsQTR4c3VWTnNyRFJ2c05ERGlVVnBvZ2ptZm9FSDVSSHRPN0pmMWltQl9KMF9mNEJUN3VheDZOSXV2UWpPdWczUHlvOTd0X0hJeklCZnZIV3UyM19jSGN5YUE4dVVxNF9XNV8wcjhsSGlmQU5ka0xhYmpYWjBONEVnSjZ6MXNMWmVJRy1PSHdp?oc=5",
@@ -2010,7 +2201,10 @@
       ],
       "report_count": 10,
       "scope": "mall",
-      "location_name": "屯門市廣場一期"
+      "location_name": "屯門市廣場一期",
+      "summary_method": "fallback",
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00",
+      "summary_version": 3
     },
     {
       "key": "7bfc19376cf9|tmtplaza-2",
@@ -2022,7 +2216,7 @@
       "lng": 113.9786,
       "matched_keyword": "屯門市廣場",
       "title": "Donki 屯門市廣場分店現鼠蹤 爬過多盒壽司 食環署：向持牌人提出檢控｜有片｜Yahoo",
-      "summary": "",
+      "summary": "Donki屯門市廣場分店現鼠蹤。爬過多盒壽司。該報道來源為Yahoo、星島頭條，涉及屯門市廣場二期的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-02-11T08:00:00+00:00",
       "media": "Yahoo",
       "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxQWDVXTDE5eFRPV00tQW9UVWxzdW50WlQ4UzFaMERRZ2hXclNXb1ktS3JOaW1iN1g0ZHVWbjNZVGFpZTB3N3NOUDBTVWo0cVhPZ2tHano2aE9zbkMtQ1M1aTk1RVZuc2ZXNTNicXBoY0MxVVN4YnRfbzFISHpvT3g2NWVfMmNmN2sxTFRRZFpTenJ6NFJGTmJMZ0w1cHBkYXpDc0t2RzFiamVvMENJYXVuTURqbzNWaExZNGdjY0NKOGRFSGFXd19PNUI4QVlJNjdpWWJUSjNqMzVDa3AxSFZlRERqWERCU1Jnc1l2SkRCLVlYSU9QenkzRFNBb3QwQzVWLTVsTGphTVhHMHVaSkNQX3p2N0hUeVZIM0VrdFRDWmR3MWlrOGRoZzQ2QV8xMU16QTBZSFJ1YjVYWDNDQ2FZVVFaNlRZRWxnaExjQjlFRFB4a0l6bFdlbnlHdHRsQTR4c3VWTnNyRFJ2c05ERGlVVnBvZ2ptZm9FSDVSSHRPN0pmMWltQl9KMF9mNEJUN3VheDZOSXV2UWpPdWczUHlvOTd0X0hJeklCZnZIV3UyM19jSGN5YUE4dVVxNF9XNV8wcjhsSGlmQU5ka0xhYmpYWjBONEVnSjZ6MXNMWmVJRy1PSHdp?oc=5",
@@ -2070,7 +2264,10 @@
       ],
       "report_count": 10,
       "scope": "mall",
-      "location_name": "屯門市廣場二期"
+      "location_name": "屯門市廣場二期",
+      "summary_method": "fallback",
+      "summary_retry_after": "2027-01-01T08:58:34.386886+00:00",
+      "summary_version": 3
     }
   ]
 }

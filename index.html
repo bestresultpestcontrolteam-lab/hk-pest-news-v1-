@@ -35,13 +35,14 @@ aside select,aside input[type=search]{width:100%;padding:8px;border:1px solid va
 .bar{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--sub);margin-bottom:8px;flex-wrap:wrap;gap:6px}
 .card{background:var(--card);border-radius:10px;padding:14px 16px;margin-bottom:12px;border-left:5px solid var(--lo);box-shadow:0 1px 4px rgba(0,0,0,.05)}
 .card.p高{border-left-color:var(--hi)}.card.p中{border-left-color:var(--md)}
-.card h2{font-size:17px;margin:4px 0 6px}
+.card h2{font-size:17px;margin:4px 0 6px;overflow-wrap:anywhere}
 .meta{font-size:12px;color:var(--sub);display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .tag{background:#eef3ec;color:var(--g);border-radius:4px;padding:1px 7px;font-size:12px}
 .pr{color:#fff;border-radius:4px;padding:1px 7px;font-size:12px;background:var(--lo)}
 .pr.高{background:var(--hi)}.pr.中{background:var(--md)}
 .off{background:#e3ecf7;color:#1f4e8c;border-radius:4px;padding:1px 7px;font-size:12px}
-.sum{margin:6px 0;font-size:14.5px}
+.sum{margin:6px 0;font-size:14.5px;color:#33413a;overflow-wrap:anywhere}
+@media(max-width:820px){.card{padding:12px 14px}.card h2{font-size:16px}.sum{font-size:14px}}
 .note{background:#fff8e6;border-radius:6px;padding:6px 10px;font-size:13.5px;margin:6px 0}
 .src{font-size:13px;margin-top:6px}
 .src a{color:var(--g2);margin-right:10px;text-decoration:none;white-space:nowrap}
@@ -151,7 +152,7 @@ footer{font-size:12px;color:var(--sub);text-align:center;padding:24px 18px 40px}
 </main>
   </div>
 </div>
-<footer>本站只顯示新聞標題、自動生成摘要及原文連結，版權屬原媒體所有。摘要由程式／AI 根據報道標題及描述生成，可能有誤，請以原文為準。<br>如需更正或移除內容，請聯絡網站管理員。</footer>
+<footer>本站只顯示新聞標題、自動生成總結及原文連結，版權屬原媒體所有。總結由程式根據報道內容整理生成，可能有誤，請以原文為準。<br>如需更正或移除內容，請聯絡網站管理員。</footer>
 
 <script src="data/news.js"></script>
 <script src="data/map_news.js"></script>
@@ -225,9 +226,9 @@ function card(i){
       <span>${fmt(i.first_seen)}</span>${i.sources.length>1?`<span>${i.sources.length} 個來源</span>`:""}</div>
     <h2>${esc(i.title)}</h2>
     ${i.summary && i.summary.trim()!==i.title.trim() ? `<div class="sum">${esc(i.summary)}</div>` : ""}
+    <div class="src">${srcs}</div>
     ${i.management_note && !i.management_note.startsWith("資料不足") ? `<div class="note">管理提示：${esc(i.management_note)}</div>`:""}
-    
-    <div class="src">${srcs}</div></article>`;
+    </article>`;
 }
 function trend(items){
   const count = f => { const m = {}; items.forEach(i => f(i).forEach(k => m[k]=(m[k]||0)+1));

@@ -6575,5 +6575,155 @@
     "summary_method": "rule",
     "status": "published",
     "updated": "2026-12-31T04:14:24.220820+00:00"
+  },
+  {
+    "id": "c4bc8710b081",
+    "title": "水曱甴",
+    "description": "",
+    "first_seen": "2026-12-01T07:02:59+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "水曱甴",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BVVVJY25iUmtqSENOWURZT05ZTTNOWl9tS2lTaUhjN2ZYNVoyYTROdUtpRHNhVXo4WEhWbVZ4ZkhPdjd6X1hGbmVFUnItTWdvU1djV1BGM1J5N21zM1VvMEtBUWxfTmFOYnZUeko2RkQ?oc=5",
+        "media": "am730",
+        "published": "2026-12-03T23:00:22+00:00",
+        "tier": "media"
+      },
+      {
+        "title": "東張西望報料｜科大食堂連環爆衛生風波 繼老鼠曱甴螺絲後再有膠紙加料 - 東張+",
+        "url": "https://news.google.com/rss/articles/CBMinwRBVV95cUxOUFhmOFFNZGY4Yjh5RGJQN2o1eFJMbGkyYzV3Wm9yeEZQeXlfVHJhWXF2TnNSX20wVjh3SW1vWnhHbVgwbFcwQmZmcG04cjdvSHNuZkJPY1BwN2tLam05bGgteHFfbUdWbVBjaGd3LVVhcUw0d21XR0xnTjVVaHlnc0VWNnVyaHBvTjlQYUgxSThHMGtkc2lMX1ZZeHVuOHo2ZXh6eTI5ei1NY2toRm10OHNZZUhORkhpcm56ZEx0VnpKTUNySDQ2ZEF4Uk5CSkd5T1ZhVXJKRzBvWFYwdFBZN21WNlNWY1JwSF9Ua1AxVzhZanJuZUdFZXd1aEZkT2UtNnpnS1BKbV81d0l1ZmxKUGxEYWFHU2x2ZFJ1ZWJWZm1aZC1PSXowcndGaHZuZEJlcGVwN3JvcFpkdXV1UnlOMGVmclJfQmhndUc3Z2JKMlRHbG9Qa0NQUDZRZ0ZZenN2ZGZUOFBROEF6el9YSktMVTBSdXFPUkFtS0Z3U0JPU0JVd2dtdDhGdThabTZPeHFNbk5kMi1fUkxhZ1JMN0FGVUo4WU5ZV29oLXdJR0NYUnl3cVdhLXctVEhvMk9UVFhOXzg1bW5qNy1ZQWlDVmZGT3ZJTlFBVzkxRnd6bkJicXBUekZOcjB3NFdNM096QXlmX1JlaGRyVWlvWHRlS3psZEpqZE9KbzRyZGdPOHZ1Y0tlWEQ2UlBWVl82cXlibjQ?oc=5",
+        "media": "myTV SUPER",
+        "published": "2026-12-01T07:02:59+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": null,
+    "categories": [
+      "蟑螂及室內害蟲"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "報道指，水曱甴。該報道來源為am730、myTV SUPER，涉及蟑螂及室內害蟲議題，具體經過及跟進見原文。事件共獲2個來源報道。",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "fallback",
+    "status": "published",
+    "updated": "2026-12-31T07:47:48.271436+00:00"
+  },
+  {
+    "id": "aa5775bf4383",
+    "title": "東張西望跟進｜黃大仙下邨米奇飛簷走壁 街坊警告小心老鼠：瞓覺記得關窗 - 東張+",
+    "description": "",
+    "first_seen": "2026-12-01T08:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "東張西望跟進｜黃大仙下邨米奇飛簷走壁 街坊警告小心老鼠：瞓覺記得關窗 - 東張+",
+        "url": "https://news.google.com/rss/articles/CBMioARBVV95cUxQZGpKY0UtRUxxZ21PMWdPU1JxM1QxN2JEQjB2dlNsUGlyWHQ0Q2VBekNPMEd4MFE2NE5KUjQ1WjRLcTgtRjNBRVZ5aklrQnA0Y3hmX1AzSjhHbFVpUlVEU3Y2aXRVTnkydGx1NWlPbW1kYk1XMUxlYkpwcjd5ZW9FUndqYTdnbHlkTmY0UzJoeVJMQ1pjNFpwanU1TVdBVDFOVGdVdFpJUGRhNDFXOGVvTnFmWG0tTzdoUnJFTEdfUkZRN01CVVprcXhJVEw5Q3hELWF5aXBhd09jd2N4bzFNQ21GTWdxVVdnY1BZVkZIYXRUQ3JBeWktZ3E0LVV4WXNDSFVCdG9PRVVHMjJiWmFzTGpoQVd2b1ZyOUgtNnBCQm1zbXdTczEwUmNFd1hvLTBkbWdJWWRnQ3ZwV2xfaUI3NDlfejRrU3Y1Wk9GemdDc0E5MnczUmlZNlRybnNCSXZHaTJjQWdkY0xveE50bFB5aEFJQ0lBVmdVOS1xZkFiRkF5Si1rQ0V1SE5pMlk0eWJ6VlBVR1BHQWUyYVZUY2pmVUpNVWFsQ0F1dFZ4WmJUS0xNNTJfTEh4clBYMldSdHdPckhSMEFiOThraFFRZFk2cUpHeks1T3RZbFlZaTlfLThkVFQ3R1VDc1l2aVZUbDJYT0VxUWFOMEI3Q3hScTJGTWl4bmtKR2lOeEVtcGFaREhhdkRDM2JucW91SW1zcTRM?oc=5",
+        "media": "myTV SUPER",
+        "published": "2026-12-01T08:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 5,
+    "topic": null,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [
+      "黃大仙"
+    ],
+    "priority": "中",
+    "priority_reason": "警告",
+    "summary": "報道指，東張西望跟進｜黃大仙下邨米奇飛簷走壁，街坊警告小心老鼠：瞓覺記得關窗。該報道來源為myTV SUPER，涉及黃大仙的鼠患議題，具體經過及跟進見原文。",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "fallback",
+    "status": "published",
+    "updated": "2026-12-31T08:06:06.344138+00:00",
+    "summary_retry_after": "2027-01-01T08:06:06.344138+00:00"
+  },
+  {
+    "id": "d715adde1ad9",
+    "title": "黃大仙下邨老鼠爬水管入屋 街坊「咩窗都唔敢開」",
+    "description": "",
+    "first_seen": "2026-12-01T08:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "黃大仙下邨老鼠爬水管入屋 街坊「咩窗都唔敢開」",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWXRZaW9ZdHRIaGNBVXdtOFdZcF9OcUxQSWFWRjRCcFRrV0VXTEU0c2ItQnk0QjQyZW1GVVZkV0dJWWhfUFc5aC1FY3pQTFlNRXVDc0lXVUwyWERNOXU5LTVIRlRvVUtiYm91WFdxQnZ0VHdtN1FtSkV3V3VtUnpmYTZZNlI4d0FVaU01VU1LbEJ6bHFMYlZybWQzSlhkTm10WFg3aTZIOUpSRXZ2RUF2VG5pd2NSLW1xazFkZWdGM2VCLXVjQnlXR3RWdFl3WjlkM2Q1QzMzT0h2VXBwSVhHVDY4WQ?oc=5",
+        "media": "on.cc東網",
+        "published": "2026-12-01T08:00:00+00:00",
+        "tier": "media"
+      },
+      {
+        "title": "黃大仙下邨老鼠爬水渠跳窗入屋 網民驚呼：嚇死人！",
+        "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPc05wVG9aSkwycWZZaHNRQlN4eXlrcVRvYS1OeVM1ZlpXZktnYnQ1ODc4eVFjRVUybVBxWXV5bVA3a1p6cXJ3NkMySFJYZXhvVEdad3VSZ1VFRC1fVlczWnZRNmV6bXNCaXJUbHVjU3FGLXdUWGZvbW9Odm10MnpMQTBKTXZHcEloQTlnSzkya3BiWEVJYzFwNFowZWdabW0wSUNwRmRSUHU1cW9OZmJ1SjhKbk5sVWhhdm5wVjRJaHVwTTNkRGRUeFZJOUlFcmcydC1BRkR0cUFUNjVEaFJFSXRKa21BZEF6UmJ0bnd0NW95ZTJOSzJVdlhwSWlQcjVOal9BV3QzMFpONUUwN2R6cjNVakJDMVRkTV8zbHVSSVNyU0RzOThRZVRCbDk3VjUyQzI4cm1falpWVXJ4dVdmQVN0amhlQXNOaWc1OGhheFI?oc=5",
+        "media": "TVB",
+        "published": "2026-12-01T01:31:21+00:00",
+        "tier": "media"
+      },
+      {
+        "title": "黃大仙下邨老鼠爬水管入屋 街坊「咩窗都唔敢開」",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSmx6b0g0Z2lpQVNJRnlLYnVpS3c4OHZaZnA2ZDRrTnJtazkzVVpDMGViWXNsNlBNcHRiTFlyWVlNRGpUOExvckM4b3dhdHpDWFNkN1dEV1pKMUJaV1JPZ1ZNb1dKUjNyRW5kYi02VzZLLWlEVjA2cWl4N01UWjRhODB6Y29aYnhpVER3?oc=5",
+        "media": "on.cc東網",
+        "published": "2026-12-01T00:45:13+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 5,
+    "topic": null,
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [
+      "黃大仙"
+    ],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "summary": "報道指，黃大仙下邨老鼠爬水管入屋，街坊「咩窗都唔敢開」。該報道來源為on.cc東網、TVB，涉及黃大仙的鼠患議題，具體經過及跟進見原文。",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "fallback",
+    "status": "published",
+    "updated": "2026-12-31T08:06:06.344138+00:00",
+    "summary_retry_after": "2027-01-01T08:06:06.344138+00:00"
+  },
+  {
+    "id": "1995dd7ee9f1",
+    "title": "黃大仙下邨老鼠沿外牆水渠 極速爬行潛入開窗單位 網民：瞓覺記得關好窗",
+    "description": "",
+    "first_seen": "2026-12-01T08:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "黃大仙下邨老鼠沿外牆水渠 極速爬行潛入開窗單位 網民：瞓覺記得關好窗",
+        "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxONzdGNERCdXp4MklNc01WQTZGb0VZQmVOUHJGeXQ4SzJrT3dzVHo0N08tZDFGOWZyeEpha3dHQWo1MUJqdlB3TG9RMEtDei1EcHJNamRsbERRTzNZRTR0OVFqTEdyR0JSdDdnbVZwdm1yMEZFU0tOWnR3X0IwenlKaDR5OG52V2owMy1saGJPb1FwRUFNbWszRFVsOVI5VGFFanIzTzR5RmdVT3IzdndWTFhtVnRTSmNELW1BZmU3ZE11WGlqOVo2eFVWLUlXNjlMajZ5VGptMnFlLTRoTDNrQ3BYckprRjlPRVlpVjNNUHoteWxDNm5hdUtfNk9mUVJWWlNockFteEhXNDZCNkE1RkFlTE54VWJrSER4X1IzLXZuLW9sT0hnTDlZcDl3WEwwblM4WFlmaXU4elU3VEk0YkVZeVJxV1ZLR2Q3QkdQVzJEUC1tdWJBREkxVDlJWXhmaWhSQzd2YUFsLWNCZDJmam41TDNUeDRvdGZDMGJ0RjFJWHgtUmMxNmNpdDRJUWpldWRQblppQlR2dy1CMnhUZ1ByemwxT3FZQWRSVUI0eF9WNHBpVzRvLWVfMA?oc=5",
+        "media": "TVB",
+        "published": "2026-12-01T08:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 5,
+    "topic": "鼠患",
+    "categories": [
+      "鼠患"
+    ],
+    "districts": [
+      "黃大仙"
+    ],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "status": "published",
+    "summary": "報道指，黃大仙下邨老鼠沿外牆水渠，極速爬行潛入開窗單位，網民：瞓覺記得關好窗。該報道來源為TVB，涉及黃大仙的鼠患議題，具體經過及跟進見原文。",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "fallback",
+    "updated": "2026-12-31T08:06:06.344138+00:00",
+    "summary_retry_after": "2027-01-01T08:06:06.344138+00:00"
   }
 ]

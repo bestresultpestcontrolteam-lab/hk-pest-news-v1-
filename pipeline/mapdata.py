@@ -5,7 +5,7 @@ import json
 import re
 import urllib.parse
 import urllib.request
-from . import classify as C, dedupe as D, fetch
+from . import classify as C, dedupe as D, fetch, summarize as S
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -195,36 +195,10 @@ def _fetch_text(url, timeout=8):
     return re.sub(r"\s+", " ", html.unescape(text)).strip()
 
 
-def _decode_google_news(url, timeout=8):
-    """Google News RSS 連結解碼為原文連結（batchexecute）；失敗回傳空字串。"""
-    try:
-        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-        with urllib.request.urlopen(req, timeout=timeout) as r:
-            page = r.read(800000).decode("utf-8", "ignore")
-        sg = re.search(r'data-n-a-sg="([^"]+)"', page).group(1)
-        ts = re.search(r'data-n-a-ts="([^"]+)"', page).group(1)
-        aid = url.split("/articles/")[1].split("?")[0]
-        inner = (f'["garturlreq",[["en-US","en-US",["FINANCE_TOP_INDICES","WEB_TEST_1_0_0"],'
-                 f'null,null,1,1,"US:en",null,180,null,null,null,null,null,0,null,null,'
-                 f'[1608992183,723341000]],"en-US","US",1,[2,3,4,8],1,0,"655000234",0,0,null,0],'
-                 f'"{aid}",{ts},"{sg}"]')
-        data = urllib.parse.urlencode({"f.req": json.dumps([[["Fbv4je", inner]]])}).encode()
-        req2 = urllib.request.Request(
-            "https://news.google.com/_/DotsSplashUi/data/batchexecute", data=data,
-            headers={"User-Agent": "Mozilla/5.0",
-                     "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8"})
-        with urllib.request.urlopen(req2, timeout=timeout) as r:
-            resp = r.read().decode("utf-8", "ignore")
-        m = re.search(r'https?://[^"\\ ]+', resp.split("garturlres")[-1])
-        return m.group(0) if m else ""
-    except Exception:
-        return ""
-
-
 def fetch_body_text(item, timeout=8):
     """開啟原文抽取內文：直接連結優先，Google News 連結先解碼。失敗回傳空字串。"""
     for u in [s.get("url", "") for s in item.get("sources", []) if s.get("url")]:
-        target = _decode_google_news(u, timeout) if "news.google.com" in u else u
+        target = fetch.decode_google_news(u, timeout) if "news.google.com" in u else u
         if not target:
             continue
         try:
@@ -421,6 +395,30 @@ def update_map_data(published_items, now=None, search=True):
         if (e.get("summary") or "").strip() == (e.get("title") or "").strip():
             e["summary"] = ""
         e["report_count"] = len(e.get("sources", [])) or e.get("report_count", 1)
+    # 地圖詳情與新聞列表同步 2 至 3 句總結：先以新聞事件總結覆蓋，
+    # 既有／商場搜尋標記缺總結者即場生成並保存，之後每輪只補新增者
+    by_id = {i.get("id"): i for i in published_items}
+    enriched = 0
+    for e in items:
+        src_item = by_id.get(e.get("id"))
+        if src_item and S.is_adequate(src_item.get("summary"), e.get("title", "")):
+            e["summary"] = src_item["summary"]
+            e["summary_method"] = src_item.get("summary_method", "")
+            e["summary_version"] = src_item.get("summary_version")
+        elif (not S.is_adequate(e.get("summary"), e.get("title", ""))
+              or (e.get("summary_method") == "fallback"
+                  and ((e.get("summary_retry_after") or "") <= now.isoformat()
+                       or e.get("summary_version") != S.SUMMARY_VERSION))) and enriched < 90:
+            ev = dict(e)
+            ev.setdefault("districts", [e["location_name"]] if e.get("location_name") else [])
+            ev.setdefault("categories", ["鼠患"])
+            res = S.summarize(ev, log=lambda *a: None)
+            e["summary"] = res["summary"]
+            e["summary_method"] = res.get("summary_method", "")
+            e["summary_version"] = S.SUMMARY_VERSION
+            e["summary_retry_after"] = (now + timedelta(hours=24)).isoformat() \
+                if e["summary_method"] == "fallback" else None
+            enriched += 1
     items.sort(key=lambda e: e["date"], reverse=True)
     payload = {"generated": now.isoformat(), "radius_m": cfg.get("radius_m", 300),
                "retention_days": cfg.get("retention_days", 365),

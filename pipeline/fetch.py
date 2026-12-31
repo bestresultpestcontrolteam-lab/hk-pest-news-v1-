@@ -113,3 +113,78 @@ def fetch_all(sources, log=print):
             errors.append({"source": src["id"], "error": str(e)})
         time.sleep(4)  # 禮貌間隔，減少 429
     return out, errors
+
+
+# ---------- 原文抽取（供摘要及地圖正文定位共用） ----------
+import json as _json
+
+BROWSER_UA = "Mozilla/5.0 (compatible; HKPestIntelBot/1.0)"
+
+
+def fetch_url_text(url, timeout=10):
+    req = urllib.request.Request(url, headers={"User-Agent": BROWSER_UA})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        raw = r.read(900000)
+    return raw.decode("utf-8", "ignore")
+
+
+def decode_google_news(url, timeout=8):
+    """Google News RSS 連結解碼為原文連結（batchexecute）；失敗回傳空字串。"""
+    try:
+        page = fetch_url_text(url, timeout)
+        sg = re.search(r'data-n-a-sg="([^"]+)"', page).group(1)
+        ts = re.search(r'data-n-a-ts="([^"]+)"', page).group(1)
+        aid = url.split("/articles/")[1].split("?")[0]
+        inner = (f'["garturlreq",[["en-US","en-US",["FINANCE_TOP_INDICES","WEB_TEST_1_0_0"],'
+                 f'null,null,1,1,"US:en",null,180,null,null,null,null,null,0,null,null,'
+                 f'[1608992183,723341000]],"en-US","US",1,[2,3,4,8],1,0,"655000234",0,0,null,0],'
+                 f'"{aid}",{ts},"{sg}"]')
+        data = urllib.parse.urlencode({"f.req": _json.dumps([[["Fbv4je", inner]]])}).encode()
+        req2 = urllib.request.Request(
+            "https://news.google.com/_/DotsSplashUi/data/batchexecute", data=data,
+            headers={"User-Agent": "Mozilla/5.0",
+                     "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8"})
+        with urllib.request.urlopen(req2, timeout=timeout) as r:
+            resp = r.read().decode("utf-8", "ignore")
+        m = re.search(r'https?://[^"\\ ]+', resp.split("garturlres")[-1])
+        return m.group(0) if m else ""
+    except Exception:
+        return ""
+
+
+def extract_paragraphs(page_html):
+    """由原文 HTML 抽取描述及正文段落，清洗導航／廣告／相關新聞等雜訊。"""
+    out = []
+    for pat in (r'<meta[^>]+(?:name|property)=["\'](?:description|og:description)["\'][^>]+content=["\']([^"\']+)["\']',
+                r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:name|property)=["\'](?:description|og:description)["\']'):
+        for m in re.finditer(pat, page_html, flags=re.I):
+            out.append(strip_html(m.group(1)))
+    for m in re.finditer(r'<script[^>]+type=["\']application/ld\+json["\'][^>]*>(.*?)</script>',
+                         page_html, flags=re.S | re.I):
+        try:
+            data = _json.loads(m.group(1))
+        except Exception:
+            continue
+        stack = [data]
+        while stack:
+            cur = stack.pop()
+            if isinstance(cur, dict):
+                for k in ("articleBody", "description"):
+                    if isinstance(cur.get(k), str) and len(cur[k]) > 30:
+                        out.append(strip_html(cur[k]))
+                stack.extend(cur.values())
+            elif isinstance(cur, list):
+                stack.extend(cur)
+    body = re.sub(r"<script.*?</script>|<style.*?</style>|<nav.*?</nav>|<header.*?</header>|"
+                  r"<footer.*?</footer>|<aside.*?</aside>", " ", page_html, flags=re.S | re.I)
+    for m in re.finditer(r"<p[^>]*>(.*?)</p>", body, flags=re.S | re.I):
+        t = strip_html(m.group(1))
+        if len(t) >= 20:
+            out.append(t)
+    seen, cleaned = set(), []
+    for t in out:
+        t = re.sub(r"\s+", " ", t).strip()
+        if t and t not in seen:
+            seen.add(t)
+            cleaned.append(t)
+    return cleaned

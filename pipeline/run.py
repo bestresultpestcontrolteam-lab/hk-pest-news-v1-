@@ -97,29 +97,10 @@ def main():
     events, added, merged = D.merge(kept, events, rules["dedupe_similarity"], rules["dedupe_window_hours"])
     print(f"3. 去重：新事件 {added} 個，合併重複報道 {merged} 則")
 
-    # 4+5. 分類 + 摘要（只處理新增／有更新的事件）
+    # 4. 每次重新分類全部事件（規則改咗會即時套用到舊新聞）；非蟲害新聞剔除
     review_media = os.getenv("REVIEW_MEDIA", "false").lower() == "true"
-    n_sum = 0
-    for e in events:
-        if not e.get("needs_resummary"):
-            continue
-        C.classify(e, rules)
-        e.update(S.summarize(e))
-        e.setdefault("status", "published" if (e["tier"] == "official" or not review_media) else "draft")
-        e["updated"] = now.isoformat()
-        e["needs_resummary"] = False
-        n_sum += 1
-    print(f"4-5. 分類及摘要：{n_sum} 個事件")
-
-    # 4b. 每次重新分類全部事件（規則改咗會即時套用到舊新聞）；非蟲害新聞剔除
     removed = 0
     for e in events:
-        # 既有摘要如只是重複標題（連來源數尾註），改為只列來源數或留空
-        s = (e.get("summary") or "").strip()
-        core = s.split("（共 ")[0].strip() if "（共 " in s else s
-        if core == (e.get("title") or "").strip():
-            n = len(e.get("sources", []))
-            e["summary"] = f"共 {n} 個來源報道" if n > 1 else ""
         C.classify(e, rules)
         if not e["categories"]:
             if e.get("status") != "excluded":
@@ -127,7 +108,36 @@ def main():
             e["status"] = "excluded"
         elif e.get("status") == "excluded":
             e["status"] = "published"
-    print(f"4b. 剔除非蟲害新聞：{removed} 個")
+        e.setdefault("status", "published" if (e["tier"] == "official" or not review_media) else "draft")
+    print(f"4. 分類：剔除非蟲害新聞 {removed} 個")
+
+    # 5. 每則已發布新聞標題下 2 至 3 句總結：新增／有更新，或既有總結
+    # 空白、只列來源數、重複標題、句數／字數不足者即場補齊並保存，
+    # 之後每輪只處理新增事件，不重複抓取原文
+    n_sum = 0
+    methods = {}
+    for e in events:
+        if e.get("status") != "published":
+            continue
+        retry_due = (e.get("summary_method") == "fallback"
+                     and ((e.get("summary_retry_after") or "") <= now.isoformat()
+                          or e.get("summary_version") != S.SUMMARY_VERSION))
+        if not e.get("needs_resummary") and not retry_due \
+                and S.is_adequate(e.get("summary"), e.get("title", "")):
+            continue
+        note = e.get("management_note")
+        e.update(S.summarize(e))
+        if note and not note.startswith("資料不足"):
+            e["management_note"] = note
+        e["updated"] = now.isoformat()
+        e["needs_resummary"] = False
+        # 後備總結（原文未能取得）24 小時後重試，令自動更新有機會以原文總結取代
+        e["summary_version"] = S.SUMMARY_VERSION
+        e["summary_retry_after"] = (now + timedelta(hours=24)).isoformat() \
+            if e.get("summary_method") == "fallback" else None
+        methods[e.get("summary_method", "?")] = methods.get(e.get("summary_method", "?"), 0) + 1
+        n_sum += 1
+    print(f"5. 總結：生成／補齊 {n_sum} 個事件 {methods}")
 
     # 6. 存檔：超過 30 日移入 archive
     keep_after = now - timedelta(days=KEEP_DAYS)
@@ -140,7 +150,7 @@ def main():
     active.sort(key=lambda e: e["first_seen"], reverse=True)
     save_json(DATA / "events.json", active)
 
-    pub = [{k: e.get(k) for k in ("id", "title", "summary", "management_note", "categories", "priority",
+    pub = [{k: e.get(k) for k in ("id", "title", "summary", "summary_method", "management_note", "categories", "priority",
                                   "priority_reason", "districts", "first_seen", "tier", "sources")}
            for e in active if e.get("status") == "published"]
     payload = {"generated": now.isoformat(), "count": len(pub), "items": pub}
