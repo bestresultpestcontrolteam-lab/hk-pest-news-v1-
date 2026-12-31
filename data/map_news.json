@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T17:54:11.223526+00:00",
+  "generated": "2026-12-31T23:35:27.636706+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -70,13 +70,13 @@
       "lng": 114.25161
     }
   ],
-  "count": 58,
+  "count": 59,
   "hk_stats": {
     "rat_items": 74,
-    "located_title": 40,
-    "located_body": 0,
-    "body_tried": 0,
-    "body_ok": 0,
+    "located_title": 39,
+    "located_body": 1,
+    "body_tried": 1,
+    "body_ok": 1,
     "unlocated": 29,
     "non_hk": 5
   },
@@ -133,6 +133,7 @@
     "865f1a8b3a91",
     "86e2020f27ee",
     "89c33e7e8e92",
+    "8d257412b828",
     "8e0ee0e058c4",
     "8ef8aca90851",
     "8feca6a4c9b3",
@@ -584,6 +585,33 @@
       ],
       "report_count": 1,
       "summary_method": "fallback",
+      "summary_version": null
+    },
+    {
+      "key": "hk|8d257412b828|尖沙咀",
+      "id": "8d257412b828",
+      "type": "sighting",
+      "scope": "hk",
+      "mall_id": null,
+      "mall_name": "尖沙咀",
+      "location_name": "尖沙咀",
+      "lat": 22.298,
+      "lng": 114.172,
+      "matched_keyword": "尖沙咀",
+      "located_via": "body",
+      "title": "馬場密探048｜落飛黨得手 「老鼠斑」被大咬",
+      "summary": "剛周日沈集成憑「小鳥天堂」捧走香港一哩錦標，今晚練者繼續攻勢，在第三場勝出「老鼠斑」，此馬之前在港九戰未嘗一勝，但賽前被落飛黨看好。該報道來源為星島頭條，涉及鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
+      "date": "2026-12-16T08:00:00+00:00",
+      "media": "星島頭條",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNX1lhMFhnblc2TndCV3k5VElDc0dsLU9RaVZaLTI5ZXBIWklqVVk1ckJYOHAzcmE2X25qWEhZUFYtdkNpVjl6YXBxM1llTV9FLW5kU1dqZjNfQWxtVHBqRFp1T0dLa3MzTXk2amF2eFR0eXpGZ1l5VkhxUVpJVDN2TlIxV1JTZHJxV0pER1Z0ckkwX293MkRnX0Q0bXllUkN6dENhUHJBQkMtWUEzdFdiZUJ2S2pNMUs1N3ZaV2lYYVFCUmR3cnUyVGFyd3pLTVdNRS1uOUthb0l0SDRaNkRWUkQ0NW10Yzg1LU83eDE0NUZVWTFiYTl3TmFxYWEwVGpiRUNkU2dJM3JJd29OLW9jTWdDTmtTd1BVa3c?oc=5",
+      "sources": [
+        {
+          "media": "星島頭條",
+          "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNX1lhMFhnblc2TndCV3k5VElDc0dsLU9RaVZaLTI5ZXBIWklqVVk1ckJYOHAzcmE2X25qWEhZUFYtdkNpVjl6YXBxM1llTV9FLW5kU1dqZjNfQWxtVHBqRFp1T0dLa3MzTXk2amF2eFR0eXpGZ1l5VkhxUVpJVDN2TlIxV1JTZHJxV0pER1Z0ckkwX293MkRnX0Q0bXllUkN6dENhUHJBQkMtWUEzdFdiZUJ2S2pNMUs1N3ZaV2lYYVFCUmR3cnUyVGFyd3pLTVdNRS1uOUthb0l0SDRaNkRWUkQ0NW10Yzg1LU83eDE0NUZVWTFiYTl3TmFxYWEwVGpiRUNkU2dJM3JJd29OLW9jTWdDTmtTd1BVa3c?oc=5"
+        }
+      ],
+      "report_count": 1,
+      "summary_method": "body",
       "summary_version": null
     },
     {
@@ -1263,7 +1291,7 @@
       "matched_keyword": "黃大仙",
       "located_via": "title",
       "title": "黃大仙老鼠爬管潛單位 求自保門窗緊閉",
-      "summary": "黃大仙老鼠爬管潛單位。求自保門窗緊閉。該報道來源為東方日報，涉及黃大仙的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
+      "summary": "外界批評政府滅鼠不力，多處地方先後有老鼠出沒，令居民深受困擾。前晚網上流傳一段影片，片中所見一隻老鼠在黃大仙下邨一大廈外牆水管向上攀爬，其後更沿水管竄入一單位內。",
       "date": "2026-12-01T19:47:19+00:00",
       "media": "東方日報",
       "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNOHFONDBTRGJJREhxaGw3LV92TUl2R1lxTW9KOGNDdTZQSGpYeE5OUkJ1MFJya09ybERJbUVPdmhEMHRFQVNNVG9vNHNJUXQ2dThzY0p1b04wS1FiU2l2X0JqUDlQYk9GckxIYXZESTE5XzExU2ZaZ0dhUGJISjdZaldnbVUzS1lucGlZNldmd19NRVQ1RjJWbldUMlhGbXVkZVJtcHctQk9jdkFGMGVGbGwyVzNFLXdMblJfRG51OU5EVjZZOXJ4b3RBaVVISEttTjJpS3pFdjd4SEtIWkd5Q05NVXN6WHNwamlUeTB6d2Z1Y0sxckFhOGUybDJMS05xcU5MbEhFdUNueHNSUzJRcXl1MTJsMV9mbXlkX0xRdXZRMW9BODJjNzNZRzIyM0VxY2YyV2NxTHpLYjgwTTNPQ3hBX1VCREs0LUd3SlR2bkRTRFVZWGM2WFdzZ0x3NjhYR1MxSEtpTm43dVpTYmtPMQ?oc=5",
@@ -1274,8 +1302,9 @@
         }
       ],
       "report_count": 1,
-      "summary_method": "fallback",
-      "summary_version": null
+      "summary_method": "body",
+      "summary_version": 3,
+      "summary_retry_after": null
     },
     {
       "key": "hk|0165a10a6a49|黃大仙下邨",
