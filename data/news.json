@@ -1,12 +1,60 @@
 {
-  "generated": "2027-01-01T06:50:51.309979+00:00",
-  "count": 122,
+  "generated": "2027-01-01T16:40:49.919944+00:00",
+  "count": 120,
   "items": [
+    {
+      "id": "07da24c033e5",
+      "title": "盧偉國履新樓宇維修局主席：審慎制訂預審名單驅逐「老鼠屎」",
+      "summary": "樓宇維修支援及服務局董事局今日正式就任，主席盧偉國出席電台節目時表示，將盡快展開工作，現正招聘行政總裁，預計本月內會召開第一次董事局會議。該報道來源為香港01，涉及鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
+      "summary_method": "bing",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2027-01-01T09:30:04+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "盧偉國履新樓宇維修局主席：審慎制訂預審名單驅逐「老鼠屎」",
+          "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxQd3JJZkwtbVV2bE5ORzU3WUQ0NDlRcGRLOUVVYWlMUTBUSDUxc0JOOWlCODdKNXVuRGtuZnJ4X0tjQ2NIMTE4TlIyckJrVTREQlJtSzVxSHYxYkx5emZuTEdPd1IyNjhVZEhZdkR1ZXRXRUxON3FwOTJlRzZHd0YxYi1tU3ZoOWdYbjlySnFWaXE3OWhxaV9kbXRoT0hUMmlkMmdSMDVGa0ZNSFlqVU9kSFQxRkhuWFJvWHMycVZKTEpfRVh0Q2lzb3A5cVJqUklQRVBCM01IaGdaNzhwd3VyVzJaa0o3dnc3SlpGTjZRdkdrMUc5Y2hEUVY2MVpjNHZiMVJ6RVFGTWpXM1ZSYUpaSlRMQWF2N005SjlORnFCOE9KVF9uSTZzcmY4TTdZakVDZTk3MVlzcVFtZUZVUjZHcjBMaHZ6UzhaZmpGX05nT0M2Z1ZteTBvTzBQMEgwX3RLRkVHVGJ0dDFUN05tMWV1aVZUT2NLd3dpclBqUXBXYXFCYVUtM3JKakhvMjQ?oc=5",
+          "media": "香港01",
+          "published": "2027-01-01T09:30:04+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "d3f869c07444",
+      "title": "增4宗外地傳入登革熱 2026年共錄55宗",
+      "summary": "衞生署衞生防護中心今日(1月1日)公布，上月25日至31日錄得5宗外地傳入的登革熱感染個案，病人於潛伏期內到過泰國(3宗)。本港在2026年累計錄得55宗登革熱個案，包括53宗外地傳入及2宗本地感染個案。",
+      "summary_method": "bing",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病"
+      ],
+      "priority": "高",
+      "priority_reason": "登革熱",
+      "districts": [],
+      "first_seen": "2027-01-01T07:33:19+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "增4宗外地傳入登革熱 2026年共錄55宗",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU055SFo3QW0zZExiUzJTVFhVSE1rem15NmREd2NBVmE5Q0gtR2VsMm04YmRnZFZtM2otczZVTl81SEF4WWh2RnFaVTNyaUxacVRDc1IxazVaWXFBMXNwWGRLTF9TdV9qa2FJTGQ3N0xSMEtCMkgwemNlSTRaX2RUbk5Qd3R1SlZ6dXhR?oc=5",
+          "media": "on.cc東網",
+          "published": "2027-01-01T07:33:19+00:00",
+          "tier": "media"
+        }
+      ]
+    },
     {
       "id": "d720574da8e2",
       "title": "本港錄5宗外地傳入登革熱個案 患者曾到泰國、越南、馬爾代夫",
-      "summary": "本港錄得5宗外地傳入的登革熱感染個案，3名病人潛伏期內到過泰國，另外兩人曾分別到過馬爾代夫和越南。本港去年累計錄得55宗登革熱個案，當中53宗為外地傳入。",
-      "summary_method": "body",
+      "summary": "本港錄得5宗外地傳入的登革熱感染個案，3名病人潛伏期內到過泰國，另外兩人曾分別到過馬爾代夫和越南。衞生防護中心表示，越南近月正爆發登革熱，去年錄得超過20萬宗個案；孟加拉國、柬埔寨、印度、印尼、馬來西亞及斯里蘭卡分別錄得超過10萬宗個案。",
+      "summary_method": "bing",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "蚊患及病媒疾病"
@@ -23,13 +71,20 @@
           "media": "香港電台新聞網",
           "published": "2027-01-01T06:42:00+00:00",
           "tier": "media"
+        },
+        {
+          "title": "新增5 宗外地傳入登革熱患者曾赴泰國越南馬爾代夫",
+          "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxPOHZpUDZOZ1Z6ektXcTZzWHVSUm1CSVlnYklyd2ZyVURoblpWS192bGxPNGRtUW8zMU1jckdsLURYeFZPOTR0WkdoOGEway1qd1drU2ZROFp1S3gwU19GWjhUcGttdG1RSkdkYXBRNmFKbDBlM19mSkp2S0dlcU1KRnRkMVVTdUdiVkoxTzdPYWFJaUszWEp3OGlyTVlGVTQ5SlNIM1RtSm9YaDhPQmFxVlg4bnY3NDRLczRJSVRFdm5meWJNdWJrNGJuc2JlUjhSb09IdVU1STByRmZZUTQzeHdGcVJYMnZVSktEYzhERWRKYlB2RlhWczVFMEV2OElaSFZNb0E1Vkx0UVpRQ040N3pncy1SVkRoNWlLeVZrRUJNa2NQc05EZ3l3UzZzTFgzdVdaY1Q0dUtyU21HbVBJUlVJU2FzUzJFdk5QelhzWm8zOE5uOFJGLUJoS2I4eWtSck03blFXQzZtNHZrdHdTZw?oc=5",
+          "media": "巴士的報",
+          "published": "2027-01-01T07:46:20+00:00",
+          "tier": "media"
         }
       ]
     },
     {
       "id": "6aa86878d6d8",
       "title": "Health Authorities Warn of Dengue and Chikungunya Risks Amid Travel Season and Favorable Mosquito Conditions",
-      "summary": "From December 25, 2026, to yesterday (December 31, 2026), the CHP recor。Preventive measures to be taken by the public。",
+      "summary": "apply on exposed skin and clothing;。The first case involved a 47-year-old Mainland male passenger arrived i。",
       "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
@@ -44,6 +99,13 @@
         {
           "title": "Health Authorities Warn of Dengue and Chikungunya Risks Amid Travel Season and Favorable Mosquito Conditions",
           "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOOGY0N0V5eDROY2w3NzVlX0s4Y0t5RjA3RVRvQ3VscFZKeTlfRGNoSjZiMWxYUXRqN2ZzN015d0QxczJaaUdYb2RNdVBIMDVBTVRoZDhRVEhKOGVQRHBSRnFiWjlWYzloQlN3bm5JeGFySFVKeXltSm5jai1aZ1RaRTNQcVBSalhwSUd2MllTdTZGRndoYjZTOE1KUDFDOURuNGxhcFhjUEFBeTIwa3lFdGN1TW1hNmR2SURpQTUwOGxTMEZzWGNSc0ZwT29iX2xCU1JSc1FCNWNub0ptbkFKeFA5M1Y2eWdCNmQyLTdtZ2JDdw?oc=5",
+          "media": "巴士的報",
+          "published": "2027-01-01T06:00:00+00:00",
+          "tier": "media"
+        },
+        {
+          "title": "CHP Warns of Dengue and Chikungunya Risks Amid Travel Season and Favorable Mosquito Conditions",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNckxHbVFkaXY3M1dHbUhhLWV1OEJRR29taDNrbzRSRm1fOVJJNVdPcnJpNl9CSjhGbC1HTl93QU9WOXI1RHF2WW9RMkZMUFl6QXo4WnpuUFEtZGNCT1pKTGRyZUVIdHhKSlJOak1IbVFibE1mTk00ZE1OdkRXUldJbG9XTzg1c2JHbmp3Z2R0Mlplem96T3NzbkIzUk9EZ0dDZUJFS1k1M3ZtZUJmSk9tTUpkdXpZZ3hRWHh6UFFoQVZYTFRRS3RrWnRqMEpXM3d4Z3VtMVAtVXRIbC1tYkxF?oc=5",
           "media": "巴士的報",
           "published": "2027-01-01T06:00:00+00:00",
           "tier": "media"
@@ -417,8 +479,8 @@
     {
       "id": "111c17fc880d",
       "title": "除夕過澳門小心！單日增2宗登革熱 新濠影滙等9處列滅蚊範圍",
-      "summary": "除夕過澳門小心，單日增2宗登革熱。新濠影滙等9處列滅蚊範圍。該報道來源為香港01，涉及蚊患及病媒疾病議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
+      "summary": "澳門衛生局於12月28日通報，單日新增兩宗輸入性登革熱個案，兩名患者發病前均曾身處菲律賓，目前在鏡湖醫院留醫。當局已列明9個風險地點，將於太子花城麗亮閣、新濠影滙、鏡湖醫院、科大醫院及多間酒店周邊100米範圍展開防範性滅蚊。",
+      "summary_method": "bing",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "蚊患及病媒疾病"
@@ -489,8 +551,8 @@
     {
       "id": "411fa2ca2ce1",
       "title": "東張西望報料｜天瑞街市老鼠大搖大擺現身 寒流下米奇照出巡惹衞生關注 - 東張+",
-      "summary": "東張西望報料｜天瑞街市老鼠大搖大擺現身。寒流下米奇照出巡惹衞生關注。該報道來源為myTV SUPER，涉及鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
+      "summary": "街市是市民每日購買蔬菜、水果及其他新鮮食品的地方，若有老鼠出沒，難免令人擔心環境衞生。張先生認為，今次反映街市鼠患問題值得留意，尤其街市內有大量食物及貨物，若清潔及防鼠措施不足，便可能為老鼠提供食物來源及藏身地方。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -650,8 +712,8 @@
     {
       "id": "e361d5278c64",
       "title": "一線搜查｜網購「曱甴粉」當蛋白粉爆紅？ 部分列明野生原料 專家警告反阻吸收兼增患病風險",
-      "summary": "一線搜查｜網購「曱甴粉」當蛋白粉爆紅，部分列明野生原料。專家警告反阻吸收兼增患病風險。該報道來源為i-CABLE，涉及蟑螂及室內害蟲議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
+      "summary": "有年輕市民直言曾在網上見到相關試食影片，但認為畫面「有啲核突」，對進食曱甴感到抗拒；不過亦有市民表示，若然是由人工飼養且食安受到嚴格規管。即使「曱甴粉」含有蛋白質，但能否真正幫助健身人士增肌？",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "蟑螂及室內害蟲"
@@ -726,8 +788,8 @@
     {
       "id": "ab8a5b920d6e",
       "title": "【直擊食環滅鼠】「獵鼠隊」油尖出動 11個月捉逾2萬隻 香港文匯報記者直擊 多處黑點撒餌「引鼠入甕」",
-      "summary": "【直擊食環滅鼠】「獵鼠隊」油尖出動11個月捉逾2萬隻。香港文匯報記者直擊。該報道來源為香港文匯報，涉及鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
+      "summary": "防鼠滅鼠不能單靠政府部門，市民及商戶出分力事半功倍，陳家俊建議必須從源頭入手，市民大眾針對老鼠「食、住、行」三大生活條件加以杜絕：第一。同時，署方聯同不同政府部門、大廈管理方及居民協作，包括聯絡路政署修復破損路面及更換更密的雨水渠蓋。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -960,8 +1022,8 @@
     {
       "id": "1a12a1d5ff35",
       "title": "捕鼠能手",
-      "summary": "報道指，捕鼠能手。該報道來源為am730，涉及鼠患議題，具體經過、涉事地點及後續跟進見原文連結。讀者可按原文連結查閱詳情。",
-      "summary_method": "fallback",
+      "summary": "am730乃香港公信力第一的免費報紙，報道時事、財經、地產、科技、體育、旅遊、飲食等本港及外國新聞，讓廣大讀者獲得客觀持平的專業網上新聞。該報道來源為am730，涉及鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -1058,8 +1120,8 @@
     {
       "id": "4b7cf9a143e0",
       "title": "白紋伊蚊監察",
-      "summary": "報道指，白紋伊蚊監察。該報道來源為am730，涉及蚊患及病媒疾病議題，具體經過、涉事地點及後續跟進見原文連結。讀者可按原文連結查閱詳情。",
-      "summary_method": "fallback",
+      "summary": "am730乃香港公信力第一的免費報紙，報道時事、財經、地產、科技、體育、旅遊、飲食等本港及外國新聞，讓廣大讀者獲得客觀持平的專業網上新聞。該報道來源為am730，涉及蚊患及病媒疾病議題，具體經過、涉事地點及後續跟進見原文連結。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "蚊患及病媒疾病"
@@ -1082,8 +1144,8 @@
     {
       "id": "894180a8fa05",
       "title": "食環署聯同五部門整治大圍後巷鼠患",
-      "summary": "報道指，食環署聯同五部門整治大圍後巷鼠患。該報道來源為巴士的報，涉及沙田的鼠患、政府政策及執法議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
+      "summary": "食環署表示，署方綜合大數據分析及前線情報，鎖定區內重點後巷加強深度清潔，在食肆附近加放鼠籠和鼠餌，夜間亦派員在老鼠最活躍時段放置捕鼠器。署方聯同當區區議員和關愛隊巡視後巷，向商戶派發宣傳單張，提醒妥善處理垃圾和廚餘。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患",
@@ -1242,8 +1304,8 @@
     {
       "id": "458d2c3f98ed",
       "title": "借外婆狸花貓滅鼠 老人為看毛孩苦學視訊連線 網笑：貓才是親生",
-      "summary": "借外婆狸花貓滅鼠。老人為看毛孩苦學視訊連線。該報道來源為香港01，涉及鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
+      "summary": "前段時間女子家裏老鼠氾濫，思來想去打算問外婆借小貓回來抓鼠，等把鼠患解決就送還給外婆。好在小貓工作能力很強，沒過多久家裏再也看不到老鼠的影子，外婆一聽說不用小貓繼續駐守邊疆，立馬來到女子家想接回寶貝小貓。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -1342,8 +1404,8 @@
     {
       "id": "23b46b91b57d",
       "title": "蚊蟲叮咬｜10歲被蚊咬少年左腳腫到畸形慘變「象腿」脊椎彎曲揭染寄生蟲集資百萬醫藥費去旅行小心- 東張+",
-      "summary": "報道指，蚊蟲叮咬｜10歲被蚊咬少年左腳腫到畸形慘變「象腿」脊椎彎曲揭染寄生蟲集資百萬醫藥費去旅行小心。該報道來源為myTV SUPER，涉及蚊患及病媒疾病議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
+      "summary": "蚊子被稱為「世界上最致命的動物」，每年因瘧疾、登革熱和西尼羅河病毒等疾病導致超過70萬人死亡。登革熱在美國也出現反彈，2024年的病例數比平均值高出359%。家居滅蟲｜夏季蚊蟲多家務達人教用肉桂蚊子果蠅從此消失DIY驅蚊噴霧只需4樣材料。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "蚊患及病媒疾病"
@@ -1406,8 +1468,8 @@
     {
       "id": "334bb104f7fe",
       "title": "九龍城廣場鼠患｜食環署增設鼠餌盒等 老鼠依然橫行無忌",
-      "summary": "九龍城廣場鼠患｜食環署增設鼠餌盒等。老鼠依然橫行無忌。該報道來源為香港01，涉及九龍城的鼠患、政府政策及執法議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
+      "summary": "繼網民昨日（16日）在社交媒體上載老鼠橫行後，《香港01》讀者今日（17日）凌晨再在九龍城廣場旁邊的橫巷目擊鼠蹤，部份老鼠無視老鼠籠。現場可見食環署已張貼通告提醒市民小心捕鼠器，同時增設鼠餌盒及捕鼠籠，已經活捉5隻老鼠。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患",
@@ -1433,8 +1495,8 @@
     {
       "id": "85652efdefed",
       "title": "東張西望跟進｜九龍城老鼠橫生霸垃圾堆食環火速派員巡查：將持續跟進及覆檢- 東張+",
-      "summary": "報道指，東張西望跟進｜九龍城老鼠橫生霸垃圾堆食環火速派員巡查：將持續跟進及覆檢。該報道來源為myTV SUPER，涉及九龍城的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
+      "summary": "食環署發言人指，得悉事涉地點有鼠蹤後，已於12月16日即時派員巡查事涉大廈、附近一帶及商場，並擴大排查範圍至周邊食肆。發言人又表示，已派員到事涉地點及附近一帶公眾地方巡查，並在該處一帶的公眾地方加強潔淨服務、放置有毒鼠餌和防控鼠患工作。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -1534,8 +1596,8 @@
     {
       "id": "30e1a6790a6b",
       "title": "東張西望報料｜鼠患禁之不絕九龍城老鼠橫生霸垃圾堆街坊斥旁若無人- 東張+",
-      "summary": "報道指，東張西望報料｜鼠患禁之不絕九龍城老鼠橫生霸垃圾堆街坊斥旁若無人。該報道來源為myTV SUPER，涉及九龍城的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
+      "summary": "最搶眼的是，垃圾袋上竟有老鼠出沒！尤其九龍城一帶商舖及食肆林立，街頭出現鼠蹤，難免令途人關注。W小姐今次希望透過《東張》反映事件，促請有關方面留意九龍城廣場附近的垃圾堆放及鼠患情況，亦希望相關部門加強巡查及清潔。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -1616,8 +1678,8 @@
     {
       "id": "af36b2b372b5",
       "title": "安徽婦因瑣事怨恨鄰居 煮食油「摻老鼠藥」致1死1傷 終判囚10年",
-      "summary": "安徽婦因瑣事怨恨鄰居。煮食油「摻老鼠藥」致1死1傷。該報道來源為香港01，涉及鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
+      "summary": "鄰居夫婦食用該油烹調的飯菜後雙雙中毒，最終釀成1死1傷慘劇。2025年8月下旬，陳女特意前往商店購入含有「溴敵隆」成分的液體老鼠藥。至同年8月22日左右，陳女看準任女家中廚房無人之際，隔窗將其中1支老鼠藥倒進任女廚房的煮食油內。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -1724,8 +1786,8 @@
     {
       "id": "23a36fe86c23",
       "title": "一線搜查｜綠置居宏緻苑入伙兩月爆嚴重鼠患 專家揭毗鄰工地、環保斗成兩大元兇",
-      "summary": "一線搜查｜綠置居宏緻苑入伙兩月爆嚴重鼠患。專家揭毗鄰工地、環保斗成兩大元兇。該報道來源為i-CABLE，涉及鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
+      "summary": "當區區議員聯同蟲害控制專家到場視察後，指出屋苑內的環保斗及毗鄰的工地是鼠患源頭，促請當局加強滅鼠行動。蟲害控制專家鄭國鏗隨節目組到現場視察，並檢視居民拍下的老鼠片段後指出，現場至少有兩種不同品種的老鼠出沒。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -1748,8 +1810,8 @@
     {
       "id": "64daaaacb489",
       "title": "遊日訂房必查！日本即時床蝨地圖繁中介面教學 附入房自保貼士",
-      "summary": "遊日訂房必查，日本即時床蝨地圖繁中介面教學。附入房自保貼士。該報道來源為香港01，涉及蟑螂及室內害蟲議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
+      "summary": "在Google 追蹤《香港01》 遊日訂房必查！對此，香港衞生防護中心與食環署均明確表示，現時並無證據顯示床蝨會傳播疾病。綜合香港衞生防護中心與食物環境衞生署《防治臭蟲（木蝨）》指引，港人遊日由出發到回港可按以下3階段防範：。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "蟑螂及室內害蟲"
@@ -1799,8 +1861,8 @@
     {
       "id": "63374c2a4a73",
       "title": "有片｜港鐵屯馬綫驚現鼠蹤 網民：咁恐怖",
-      "summary": "有片｜港鐵屯馬綫驚現鼠蹤。網民：咁恐怖。該報道來源為星島頭條，涉及鼠患議題，具體經過、涉事地點及後續跟進見原文連結，讀者可按連結查閱完整報道。",
-      "summary_method": "fallback",
+      "summary": "事件惹來網民熱議，有網民打趣指：「趕緊返迪士尼」、「一秒變迪士尼線（綫）」。不過，亦有網民認為鼠患問題嚴重，批評「食環處（署）hea做」，又直言：「屯馬老鼠真的很嚇人」、「甘（咁）恐怖，地鐵入面有！",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -1823,8 +1885,8 @@
     {
       "id": "a259cfb492b5",
       "title": "泰本年累逾4萬登革熱病例",
-      "summary": "報道指，泰本年累逾4萬登革熱病例。該報道來源為東方日報、on.cc東網，涉及蚊患及病媒疾病議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
+      "summary": "泰國公共衞生部疾病控制廳上周六公布，該國由1月1日至12月9日累計報告逾4.1萬宗確診登革熱病例，錄得56宗死亡個案。縱使多地已進入旱季，疫情仍須持續警惕，全國近期平均每周新增約1,300宗病例。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "蚊患及病媒疾病"
@@ -1854,8 +1916,8 @@
     {
       "id": "89c33e7e8e92",
       "title": "巡19間處所提10宗檢控 兩屋苑一商場昨晚捉5活鼠",
-      "summary": "巡19間處所提10宗檢控。兩屋苑一商場昨晚捉5活鼠。該報道來源為on.cc東網，涉及鼠患、政府政策及執法議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
+      "summary": "因應近日出現今年第五宗大鼠戊型肝炎個案，​食物環境衞生署今日(13日)繼續在患者曾到訪的食物業處所採取防鼠措施及執法行動。該報道來源為on.cc東網，涉及鼠患、政府政策及執法議題，具體經過、涉事地點及後續跟進見原文連結。",
+      "summary_method": "bing",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患",
@@ -1927,8 +1989,8 @@
     {
       "id": "2dbceb6ceaa7",
       "title": "大鼠戊型肝炎｜食環署再訪柴灣食肆 累計提16檢控 捕獲多五隻活鼠",
-      "summary": "大鼠戊型肝炎｜食環署再訪柴灣食肆。累計提16檢控。該報道來源為i-CABLE、明報新聞網，涉及東區的鼠患、政府政策及執法議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
+      "summary": "柴灣一名女人早前感染大鼠戊型肝炎，食環署繼續在患者到訪的食肆採取防治鼠患措施，並擴大執法行動。署方日前放置的90個老鼠籠，至今共捕獲五隻活鼠，會考慮向有關處所負責人提出檢控，又呼籲區內處所負責人及居民共同做好防鼠工作。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患",
@@ -1988,8 +2050,8 @@
     {
       "id": "665cd48619fc",
       "title": "《後會友期》︱張萌廣東食魚生染肝吸蟲 醫生：勿信驅蟲妙招",
-      "summary": "《後會友期》︱張萌廣東食魚生染肝吸蟲。醫生：勿信驅蟲妙招。該報道來源為星島頭條，涉及技術及藥劑議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
+      "summary": "內地女星張萌11日自爆因進食廣東「生醃」，感染肝吸蟲發高燒兩周，消息成為網上熱搜。網民從張萌的賬號發現，她一個月前，曾發與另一女星孟子義在廣東品嚐「生魚料理」和「生醃」食物，令粉絲紛紛擔心孟子義也可能染上肝吸蟲。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "技術及藥劑"
@@ -2036,8 +2098,8 @@
     {
       "id": "369063e2c2af",
       "title": "六旬婦染大鼠戊肝 曾訪柴灣4食肆均現鼠跡",
-      "summary": "六旬婦染大鼠戊肝。曾訪柴灣4食肆均現鼠跡。該報道來源為香港文匯報，涉及東區的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
+      "summary": "香港文匯報訊衞生署衞生防護中心昨日表示，正調查一宗人類感染大鼠戊型肝炎的個案。食環署到該個案人士曾到訪的4間食肆均發現鼠跡，並向其中兩間食物業處所負責人提出檢控。調查人員在其所住樓宇的垃圾房，柴灣活動範圍及曾到訪的4間食肆均發現鼠跡。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -2062,8 +2124,8 @@
     {
       "id": "9743ae320122",
       "title": "老鼠結伴夜繽紛 街頭覓食唔怕人",
-      "summary": "老鼠結伴夜繽紛。街頭覓食唔怕人。該報道來源為東方日報，涉及鼠患議題，具體經過、涉事地點及後續跟進見原文連結，讀者可按連結查閱完整報道。",
-      "summary_method": "fallback",
+      "summary": "本港鼠患猖獗，入夜更肆無忌憚！有市民在深夜拍到一隻體形肥大的老鼠，在鬧市行人路垃圾堆旁大搖大擺搵食，完全不怕人，還與同伴一齊出沒，場面令人毛骨悚然。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -2086,8 +2148,8 @@
     {
       "id": "417d7aa601e0",
       "title": "大鼠戊型肝炎｜病人潛伏期曾到柴灣兩商場 商家稱遇「天降老鼠」",
-      "summary": "大鼠戊型肝炎｜病人潛伏期曾到柴灣兩商場。商家稱遇「天降老鼠」。該報道來源為香港01，涉及東區的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
+      "summary": "其中一間涉事食肆表示，由於老鼠經常在商場後巷出沒，需要頻密滅鼠以作預防。亞參餐廳職員表示，公司每個月安排滅鼠兩次，另外商場也會額外進行滅鼠工作，又指在商場範圍內未見過老鼠蹤影，但商場外圍偶有出現。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -2136,8 +2198,8 @@
     {
       "id": "cce144c5235b",
       "title": "大鼠戊型肝炎｜柴灣64歲女中招 曾訪環翠、新翠商場四食及屋苑垃圾房肆現鼠蹤",
-      "summary": "大鼠戊型肝炎｜柴灣64歲女中招。曾訪環翠、新翠商場四食及屋苑垃圾房肆現鼠蹤。該報道來源為i-CABLE，涉及東區的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
+      "summary": "柴灣一名64歲女子感染大鼠戊型肝炎，是今年第五宗個案，她到訪過的多個處所都有鼠蹤。衞生防護中心和食環署在患者曾到訪的環翠商場和新翠商場內四間食肆，以及在她樂翠臺居所的垃圾房內，都有發現鼠蹤，不排除病人因此受感染。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -2186,8 +2248,8 @@
     {
       "id": "6f11d25042a4",
       "title": "「明廚亮灶」變老鼠直播 深圳外賣廚房無人煮 數分鐘後竟已出餐",
-      "summary": "「明廚亮灶」變老鼠直播。深圳外賣廚房無人煮。該報道來源為i-CABLE，涉及鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
+      "summary": "劉先生即時向商家反映，對方雖允諾退款，卻未有即時清洗廚具，直至他發訊息提醒，店員才在鏡頭前清理。推行「明廚亮灶」的原意，是讓食肆透過直播公開廚房運作以接受公眾監督，惟今次不但照不亮廚房，更變成直播老鼠橫行爐頭。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -2210,8 +2272,8 @@
     {
       "id": "5b00942047bc",
       "title": "64歲女子染大鼠戊型肝炎 為今年第五宗 曾訪四間柴灣食肆現鼠跡",
-      "summary": "64歲女子染大鼠戊型肝炎。為今年第五宗。該報道來源為香港01、明報新聞網，涉及東區的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
+      "summary": "本港出現今年第五宗大鼠戊型肝炎個案，一名有長期病患的64歲女子確診感染大鼠戊型肝炎，病人早前留院治療，本月初已出院。中心指，未能排除病人是透過進食或接觸上述食肆內被老鼠污染的食物或環境而受到感染，為審慎起見，已發信全港醫生通知有關個案。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -2250,8 +2312,8 @@
     {
       "id": "d30ff6224587",
       "title": "行人路擺多袋垃圾變老鼠飯堂 兩鼠出沒覓食 狂奔竄往店舖｜有片",
-      "summary": "行人路擺多袋垃圾變老鼠飯堂。兩鼠出沒覓食。該報道來源為香港01，涉及鼠患議題，具體經過、涉事地點及後續跟進見原文連結，讀者可按連結查閱完整報道。",
-      "summary_method": "fallback",
+      "summary": "老鼠一般晝伏夜出，市民亦可透過鼠糞、鼠洞、咬痕及擦跡等，判斷附近是否有鼠患。人類亦可能透過接觸受老鼠排泄物污染的物件、食物或食水，感染大鼠戊型肝炎。市民如發現公眾地方有鼠患，可致電1823向食環署反映。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -2274,8 +2336,8 @@
     {
       "id": "4e77db494b4c",
       "title": "無懼途人老鼠深夜現身行人路 垃圾堆旁覓食",
-      "summary": "無懼途人老鼠深夜現身行人路。垃圾堆旁覓食。該報道來源為on.cc東網，涉及鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
+      "summary": "本港鼠患猖獗，入夜更肆無忌憚！有市民深夜拍到一隻體形肥大嘅老鼠，在鬧市行人路垃圾堆旁大搖大擺搵食，完全唔怕人，還與同伴一。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -2298,8 +2360,8 @@
     {
       "id": "aa2677f3113b",
       "title": "國泰航空台北返港航班疑有床蝨咬乘客 國泰指檢查沒發現蟲害跡象",
-      "summary": "國泰航空台北返港航班疑有床蝨咬乘客。國泰指檢查沒發現蟲害跡象。該報道來源為香港01，涉及蟑螂及室內害蟲議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
+      "summary": "國泰航空回應《香港01》指，曾接獲乘客在航班上疑似被昆蟲叮咬的報告，其後已進行詳細檢查，並未發現任何床蝨或蟲害跡象，但慎防起見。有網民周四（10日）發文稱，早前乘搭國泰航空時，曾向空服員多取一個枕頭，結果發現枕頭上有床蝨，手背慘被叮咬。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "蟑螂及室內害蟲"
@@ -2322,8 +2384,8 @@
     {
       "id": "f9db177b0445",
       "title": "衞生署過去一周錄得兩宗外地傳入登革熱個案 兩人曾到越南",
-      "summary": "衞生署過去一周錄得兩宗外地傳入登革熱個案。兩人曾到越南。該報道來源為香港電台新聞網，涉及蚊患及病媒疾病、政府政策及執法議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
+      "summary": "衞生署過去一周錄得兩宗外地傳入的登革熱感染個案，兩名病人於潛伏期內均曾到過越南。本港今年暫時累計錄得49宗登革熱個案，包括47宗外地傳入及兩宗本地感染個案。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "蚊患及病媒疾病",
@@ -2347,8 +2409,8 @@
     {
       "id": "d078674904d8",
       "title": "再錄兩宗傳入登革熱 患者均曾到訪越南",
-      "summary": "再錄兩宗傳入登革熱。患者均曾到訪越南。該報道來源為on.cc東網，涉及蚊患及病媒疾病議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
+      "summary": "截至昨日(10日)的過去一周，衞生署衞生防護中心錄得2宗外地傳入的登革熱感染個案，兩名病人於潛伏期內均曾到過越南。該報道來源為on.cc東網，涉及蚊患及病媒疾病議題，具體經過、涉事地點及後續跟進見原文連結。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "蚊患及病媒疾病"
@@ -2403,8 +2465,8 @@
     {
       "id": "22bef33f6531",
       "title": "衞生署一周接獲兩宗登革熱輸入個案 患者潛伏期曾訪越南",
-      "summary": "衞生署一周接獲兩宗登革熱輸入個案。患者潛伏期曾訪越南。該報道來源為巴士的報，涉及蚊患及病媒疾病、政府政策及執法議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
+      "summary": "今年累計49宗個案，包括47宗輸入及2宗本地感染，市民外遊慎防蚊患，返港後如有發燒皮疹應盡快求醫。本港過去一周新增兩宗外地傳入的登革熱感染個案，兩名病人在潛伏期內均曾前往越南，有關情況由衞生署錄得。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "蚊患及病媒疾病",
@@ -2428,8 +2490,8 @@
     {
       "id": "744ae9b94a38",
       "title": "東莞老鼠「擰開瓶蓋」偷吃零食影片瘋傳 網友笑瘋：該送牠去上學",
-      "summary": "東莞老鼠「擰開瓶蓋」偷吃零食影片瘋傳。網友笑瘋：該送牠去上學。該報道來源為香港01，涉及鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
+      "summary": "桌子上有一瓶鷹嘴豆零食，晚上蓋好，第二天早上蓋子居然打開了，萬萬沒想到是老鼠，歷經半個月才將牠成功捕獲。無獨有偶，據南方網今年8月報道，一男子用黏鼠板在食物四周佈置了一圈陷阱，準備伏擊老鼠。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -2452,8 +2514,8 @@
     {
       "id": "e76eeefb0241",
       "title": "每日雜誌｜美景樓搭棚3年未拆疑發霉鬆散危危乎業主歎大維修後滲水鼠患加劇憂被追收10萬工程費",
-      "summary": "報道指，每日雜誌｜美景樓搭棚3年未拆疑發霉鬆散危危乎業主歎大維修後滲水鼠患加劇憂被追收10萬工程費。該報道來源為星島頭條，涉及鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
+      "summary": "有市民憂慮長期懸掛的竹棚鬆散發霉構成隱患，記者到場發現現場僅拆去約一半棚架。多名住戶反映，大維修後反令滲水問題加劇，更引致蟲鼠為患，需額外自費善後，並憂慮日後每戶被追收約10萬元工程費。她透露，目前業主正集中收集意見，擬將該樓業權賣給財團。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -2476,8 +2538,8 @@
     {
       "id": "91b190879463",
       "title": "網傳國泰航班有床蝨 網民紛爆中招經歷 即睇防蝨自保手冊",
-      "summary": "網傳國泰航班有床蝨。網民紛爆中招經歷。該報道來源為星島頭條，涉及蟑螂及室內害蟲議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
+      "summary": "有網民在社交平台發文，指自己在乘坐國泰航班時要求拿多一個枕頭，竟在枕頭發現有床蝨，並附上手背被叮咬的相片。在接獲報告後，國泰進行詳細檢查，並未發現任何床蝨或蟲害跡象。國泰航空表示，十分重視機艙環境衛生，定期為航機進行清潔及蟲害防治處理。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "蟑螂及室內害蟲"
@@ -2567,8 +2629,8 @@
     {
       "id": "f7bfa04f9567",
       "title": "蕩失路亂竄 老鼠仔搵窿捐",
-      "summary": "蕩失路亂竄。老鼠仔搵窿捐。該報道來源為東方日報，涉及鼠患議題，具體經過、涉事地點及後續跟進見原文連結，讀者可按連結查閱完整報道。",
-      "summary_method": "fallback",
+      "summary": "前日網上流傳一段影片，拍到一隻黑鼆鼆的小老鼠，在旺角鬧市「出巡」。從影片可見，事發在晚上的通菜街，街上人來人往，燈火通明。一隻身形細小的老鼠突然在行人路一個黑色去水渠蓋上「搵窿捐」，牠張大眼四圍張望，其後在渠蓋上面爬來爬去像迷了路。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -2591,8 +2653,8 @@
     {
       "id": "24dcfd0f4597",
       "title": "東張西望跟進｜炮台山姨姨徒手擒鼠 夾住老鼠全過程一覽 街坊睇到拍爛手掌 - 東張+",
-      "summary": "東張西望跟進｜炮台山姨姨徒手擒鼠。夾住老鼠全過程一覽。該報道來源為myTV SUPER，涉及鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
+      "summary": "鼠患問題一直是香港街坊日常話題，不過炮台山近日出現的主角，不是老鼠，而是一位出手快狠準的「滅鼠姨姨」。《東張+》接獲市民報料，指日前在炮台山街頭目擊一場真人版「民間滅鼠行動」。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -2615,8 +2677,8 @@
     {
       "id": "616c97f253a0",
       "title": "港女搭飛機驚見枕頭藏床蝨！手背慘被叮咬多名網民曾中招惹回家：無再去過旅行附外遊防蝨+處理方法- 東張+",
-      "summary": "報道指，港女搭飛機驚見枕頭藏床蝨！手背慘被叮咬多名網民曾中招惹回家：無再去過旅行附外遊防蝨+處理方法。該報道來源為myTV SUPER，涉及蟑螂及室內害蟲議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
+      "summary": "【外遊/注意/搭飛機/枕頭/床蝨/網民/旅行/處理】一名自稱居住英國的香港女生在Threads發帖，表示早前搭乘飛機，向空服員多取一個枕頭。於發現床蝨處如家具，牆壁或地面隙縫噴灑具殘留性的除害劑。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "蟑螂及室內害蟲"
@@ -2639,8 +2701,8 @@
     {
       "id": "85b05c3fe501",
       "title": "東張西望報料｜金魚街驚現「老鼠BB」周圍走 街坊：細細隻仲令人心寒 - 東張+",
-      "summary": "東張西望報料｜金魚街驚現「老鼠BB」周圍走。街坊：細細隻仲令人心寒。該報道來源為myTV SUPER，涉及鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
+      "summary": "不過近日有街坊發現，街頭主角似乎不再只是金魚和小動物，而是一隻在路邊四處亂竄的「老鼠BB」。雖然今次主角只是一隻幼鼠，但有街坊表示，相比起成年老鼠，突然見到一隻細細隻的「老鼠BB」在腳邊衝出來，反而更令人嚇一跳。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -2714,8 +2776,8 @@
     {
       "id": "f7947964ae7e",
       "title": "旺角鬧市小老鼠出沒 爬渠蓋徘徊 兩女途人一微笑一驚訝｜有片",
-      "summary": "旺角鬧市小老鼠出沒。爬渠蓋徘徊。該報道來源為香港01，涉及油尖旺的鼠患議題，具體經過、涉事地點及後續跟進見原文連結，讀者可按連結查閱完整報道。",
-      "summary_method": "fallback",
+      "summary": "Threads昨晚（8日）流傳鼠蹤影片，可見現場是旺角通菜街弼街行人路，晚上人來人往，一隻身形細小的老鼠在上址一個渠蓋上東張西望，不時爬來爬去。該報道來源為香港01，涉及油尖旺的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -2740,8 +2802,8 @@
     {
       "id": "ca9edf4b76bc",
       "title": "群鼠日間鐵皮圍板內出沒 雙腳站立摷手推車覓食 網民嘆：老鼠橫行｜有片",
-      "summary": "群鼠日間鐵皮圍板內出沒。雙腳站立摷手推車覓食。該報道來源為星島頭條，涉及鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
+      "summary": "本港鼠患問題再引起關注，網上流傳一段老鼠出沒的片段及相片，拍到多隻老鼠在日間聚集於鐵皮圍板附近，部分更走到垃圾堆及手推車旁活動。相片則拍到至少4隻老鼠同時現身，附近有多個垃圾袋、紙皮箱及雜物堆積，地面亦見有垃圾碎屑。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -2764,8 +2826,8 @@
     {
       "id": "e920152911a9",
       "title": "白晝街頭「老鼠橫行」 圍板垃圾堆成溫床",
-      "summary": "報道指，白晝街頭「老鼠橫行」圍板垃圾堆成溫床。該報道來源為on.cc東網，涉及鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
+      "summary": "網上昨日(8日)流傳多張相片及一段影片，顯示至少4隻老鼠在光天化日下出沒，引發網民對衞生情況的關注。該報道來源為on.cc東網，涉及鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -2864,8 +2926,8 @@
     {
       "id": "33fe793ee942",
       "title": "東張西望報料｜九巴曱甴防不勝防290A小強陪坐車乘客：嚇到全程唔敢瞓- 東張+",
-      "summary": "報道指，東張西望報料｜九巴曱甴防不勝防290A小強陪坐車乘客：嚇到全程唔敢瞓。該報道來源為myTV SUPER，涉及蟑螂及室內害蟲議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
+      "summary": "《東張+》最新接獲觀眾報料，指日前乘搭九巴290A往將軍澳期間，發現車廂內有曱甴出沒，更剛巧出現在印有「保持車廂清潔」標語附近，場面相當諷刺。畫面中，一隻啡黃色小型曱甴停留在車窗邊框與扶手接駁位置附近，旁邊正貼有提醒乘客保持清潔的圓形告示。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "蟑螂及室內害蟲"
@@ -2912,8 +2974,8 @@
     {
       "id": "42fa74ee5032",
       "title": "美狠母獨留6童在家被捕 雪櫃遭上鎖不給吃喝 屋內曱甴遍地亂爬",
-      "summary": "美狠母獨留6童在家被捕。雪櫃遭上鎖不給吃喝。該報道來源為香港01，涉及蟑螂及室內害蟲議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
+      "summary": "佛羅里達州一名38歲母親涉嫌將6名年幼子女獨自留在家中，甚至將雪櫃與櫥櫃上鎖，限制孩子取得食物和飲用水。根據警方提交的刑事起訴事證文件，警員進屋後發現，屋內環境相當髒亂，不僅地板上有蟑螂，臥室與浴室的衛生狀況也令人憂心。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "蟑螂及室內害蟲"
@@ -2936,8 +2998,8 @@
     {
       "id": "be60265fa995",
       "title": "東張西望跟進｜小西灣廣場疑出現鼠蹤 食環署：向一間涉違規食物業處所提檢控 - 東張+",
-      "summary": "東張西望跟進｜小西灣廣場疑出現鼠蹤。食環署：向一間涉違規食物業處所提檢控。該報道來源為myTV SUPER，涉及東區的鼠患、政府政策及執法議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
+      "summary": "《東張+》早前接獲市民報料，指小西灣廣場內出現鼠蹤，更被拍到在商場通道範圍公然出沒。食環署其後就事件表示，十分關注有關小西灣廣場懷疑出現鼠蹤的報道，上周五（12月3日）已隨即派員巡查涉事商場及商場內的食物業處所。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患",
@@ -3110,8 +3172,8 @@
     {
       "id": "11eefd9f0671",
       "title": "CHP Reports Dengue and Chikungunya Cases; Public Urged to Prevent Mosquito Bites",
-      "summary": "報道指，CHPReportsDengueandChikungunyaCases;PublicUrgedtoPreventMosquitoBites。該報道來源為巴士的報，涉及蚊患及病媒疾病議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
+      "summary": "From November 27 to yesterday (December 3), the CHP recorded three impo。Preventive measures to be taken by the public。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "蚊患及病媒疾病"
@@ -3232,107 +3294,6 @@
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05UTREZFdzOXFJUVhGRkpaR29UYmVMbndaTmFvQ0JoOHpIRzNlaVRTb1VKcXN0ZGRZNzlabmpMOG9VVnR2Y0EzREcyam5DdlRKTTBxN3N6VHZ1ZUdMMlVlanNtU2t4b3JaUl9saXkxNllFbTE1WFhB?oc=5",
           "media": "香港文匯報",
           "published": "2026-12-03T07:40:07+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "b86bbb39b806",
-      "title": "立法會主席、民政及文化體育和衞生事務委員會主席就前廳交流會的發言（只有中文）（附圖）",
-      "summary": "我也感謝各位議員有準備和積極發言，分享他們在社區收集到的意見。這次交流會分兩組討論，第一個是地區治理方面，議員經常落區，將市民反映的意見直接向司局長反映。我們有十七位議員表達了在精神健康方面的關注、意見和建議。",
-      "summary_method": "description",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患",
-        "政府政策及執法"
-      ],
-      "priority": "中",
-      "priority_reason": "防治、清潔",
-      "districts": [],
-      "first_seen": "2026-12-02T10:45:00+00:00",
-      "tier": "official",
-      "sources": [
-        {
-          "title": "立法會主席、民政及文化體育和衞生事務委員會主席就前廳交流會的發言（只有中文）（附圖）",
-          "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200637.htm",
-          "media": "政府新聞公報 RSS",
-          "published": "2026-12-02T10:45:00+00:00",
-          "tier": "official"
-        }
-      ]
-    },
-    {
-      "id": "b09312af3c4b",
-      "title": "政務司副司長主持地區治理專組第十四次會議（附圖）",
-      "summary": "卓永興表示：「在『領導委員會』及『專組』的統籌和指揮下，各部門制定的政策措施進展良好、落實有序。兩個高層委員會會繼續在中央層面主動識別市民關注的地區問題，並督導各部門制定具體應對方案，透過跨部門協作着力解決各項民生事宜，進一步增進市民福祉。",
-      "summary_method": "description",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [
-        "中西區"
-      ],
-      "first_seen": "2026-12-02T08:52:00+00:00",
-      "tier": "official",
-      "sources": [
-        {
-          "title": "政務司副司長主持地區治理專組第十四次會議（附圖）",
-          "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200408.htm",
-          "media": "政府新聞公報 RSS",
-          "published": "2026-12-02T08:52:00+00:00",
-          "tier": "official"
-        }
-      ]
-    },
-    {
-      "id": "b3a40203b5ad",
-      "title": "東張西望報料｜小西灣廣場淪米奇樂園 老鼠商場橫行無忌 街坊：好猖狂 - 東張+",
-      "summary": "東張西望報料｜小西灣廣場淪米奇樂園。老鼠商場橫行無忌。該報道來源為myTV SUPER，涉及東區的鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患"
-      ],
-      "priority": "高",
-      "priority_reason": "商場、廣場",
-      "districts": [
-        "東區"
-      ],
-      "first_seen": "2026-12-02T08:00:00+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "東張西望報料｜小西灣廣場淪米奇樂園 老鼠商場橫行無忌 街坊：好猖狂 - 東張+",
-          "url": "https://news.google.com/rss/articles/CBMiigRBVV95cUxPQ0tBd09UQnRYUV9lTk1rMy16enN4cDRWRkJHdjNZUjR1ZWdFX0FWWE93TTAwMjN6VGFEREZrazZUcl85S0pRVU9TaHhLdTBLU0ZMTlpFeVdqUmhoTFlZTTZfWjFaTGFOa2dUTTl4SGRYZjRpQlhGYW1uZllQVkZyZDJ1NnkyN0pJRUg4aTU1XzQ3WWJTaWZCdVVuMFBCZzg2bDRqaXpwSFZrUUtScXBGdGw4UzNaSG1xVUNTaUljT2ZIY2dMcGlmdGRWTTI5eDBuR21TeG9OVDA4RlB1LXVqeTZRQmRXazZaT0UwYlp0b0ppU3hOUWRVVVpKNTNZOGZCb1lPMFM4RVJGd0l6XzhkSmh1anBKSkEyUGh2R250TFViWnFfbjNiWDZGaWhlT2wzcm4wdDduMDBVQ1JvTFAzTkVMLVU4TzNHMl9YU0sxaVYxSnVab092NWcxNUVlRmtkNFppb2xWYkdFdzFtSXlWSGh2UExpVy01d0VESngwWXZfcW5uN3BGQXVCNGZnQ3psY2FOaHBJLWV6QVhGMEkwMkh1bmVsX29Pbm0tOWRYc1dHRHU0MVJvSHlWYmtRc2laamxvTkFGLTdsMkt4Q0x3bUNZZkJYODd1OE1xTGlqQUVpazlpYXRuRlcxYURTb2lkU1ZjeXhURHBoX09LOW5YQnNkeE5yLTlqbnc?oc=5",
-          "media": "myTV SUPER",
-          "published": "2026-12-02T08:00:00+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "340c81e0e700",
-      "title": "海港花園連環爆竊鼠患 區議員約部門現場跟進",
-      "summary": "海港花園連環爆竊鼠患。區議員約部門現場跟進。該報道來源為BP大平台，涉及鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "鼠患"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [],
-      "first_seen": "2026-12-02T08:00:00+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "海港花園連環爆竊鼠患 區議員約部門現場跟進",
-          "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNNEhiUnM1UXJvUlhYc3FNSU1oWUZ4TVVoeWhYN0xJa3FIYkdndDlzRklINlVqWktBcHhjb0xpVmRwbE5QMHZWM2Y4LV9zQ2p2MVRISGFGNXNCa2kwNFlvVkFhOTlZbzVkQjJaY29wMHJXQTB0ZTVWRml1anFRUDg1X2JRa0xxcUo1Y3Y1WEFweTZFMmhoSXN4RjU1RnZQQl9KWmRZaG02Ujg1OGl5N05SUGNZb1ZrTlZ1TUYzRXo3eDF2NjlQTkNBU2dzSk42ek0yYVdxNnBZMkp6cFdOVGp5VmhXWUFXUERyZTJYODg1MFpaNzV3UkdRb045TkFtbzlkcWQyS2pjYjROT013dHV6NnRwN0lWczlfQVpyNnAydHdyczB1bHVwSnN1ZFFvOEU3MHY2Wkh1ZzFERThiWjBOQXVsN2s5VzZPZHVQSU9od3lBS1E?oc=5",
-          "media": "BP大平台",
-          "published": "2026-12-02T08:00:00+00:00",
           "tier": "media"
         }
       ]

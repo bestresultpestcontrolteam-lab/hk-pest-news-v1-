@@ -1,6 +1,13 @@
-# 香港蟲害管理新聞每日摘要（2027-01-01）
+# 香港蟲害管理新聞每日摘要（2027-01-02）
 
-過去24小時共 6 個事件；高關注 2 個。
+過去24小時共 7 個事件；高關注 3 個。
+
+## 【高】本港錄5宗外地傳入登革熱個案 患者曾到泰國、越南、馬爾代夫
+- 類別：蚊患及病媒疾病；地區：未註明
+- 摘要：本港錄得5宗外地傳入的登革熱感染個案，3名病人潛伏期內到過泰國，另外兩人曾分別到過馬爾代夫和越南。衞生防護中心表示，越南近月正爆發登革熱，去年錄得超過20萬宗個案；孟加拉國、柬埔寨、印度、印尼、馬來西亞及斯里蘭卡分別錄得超過10萬宗個案。
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[香港電台新聞網](https://news.google.com/rss/articles/CBMib0FVX3lxTFB5N0x5cDlXZ1JxVy1lRHE3LWlmV3pLdmlrNk5jTi1ydlE3bDA0SVF5QVhlY21XbTZXWElKam12TWduZl9IV3hSdnQ3TUJOaVBkbm40RnRFd3dpQTlxTDhQYXNRZV9XUk92eXMxRTJYUQ?oc=5)；[巴士的報](https://news.google.com/rss/articles/CBMi8AJBVV95cUxPOHZpUDZOZ1Z6ektXcTZzWHVSUm1CSVlnYklyd2ZyVURoblpWS192bGxPNGRtUW8zMU1jckdsLURYeFZPOTR0WkdoOGEway1qd1drU2ZROFp1S3gwU19GWjhUcGttdG1RSkdkYXBRNmFKbDBlM19mSkp2S0dlcU1KRnRkMVVTdUdiVkoxTzdPYWFJaUszWEp3OGlyTVlGVTQ5SlNIM1RtSm9YaDhPQmFxVlg4bnY3NDRLczRJSVRFdm5meWJNdWJrNGJuc2JlUjhSb09IdVU1STByRmZZUTQzeHdGcVJYMnZVSktEYzhERWRKYlB2RlhWczVFMEV2OElaSFZNb0E1Vkx0UVpRQ040N3pncy1SVkRoNWlLeVZrRUJNa2NQc05EZ3l3UzZzTFgzdVdaY1Q0dUtyU21HbVBJUlVJU2FzUzJFdk5QelhzWm8zOE5uOFJGLUJoS2I4eWtSck03blFXQzZtNHZrdHdTZw?oc=5)
 
 ## 【高】蚊傳疾病登革熱和基孔肯雅熱的最新情況
 - 類別：蚊患及病媒疾病、政府政策及執法；地區：未註明
@@ -9,19 +16,26 @@
 - 狀態：已發布
 - 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202701/01/P2026123100577.htm)；[www.info.gov.hk](https://news.google.com/rss/articles/CBMickFVX3lxTE5Kc1NPaTZnVi1UYVIyMFpVQ2JGQy1nbjVaN01ub2N5aVlYRDZxT01qQ1RiSVRPeGtPbE1KYVhyd1llcWZKQ2xnaFplaGJDTUpyVmlkeG42emZyTllYNFpYaXdYbEZaXzFoNXIxYnNFNS1YZw?oc=5)
 
-## 【高】本港錄5宗外地傳入登革熱個案 患者曾到泰國、越南、馬爾代夫
+## 【高】增4宗外地傳入登革熱 2026年共錄55宗
 - 類別：蚊患及病媒疾病；地區：未註明
-- 摘要：本港錄得5宗外地傳入的登革熱感染個案，3名病人潛伏期內到過泰國，另外兩人曾分別到過馬爾代夫和越南。本港去年累計錄得55宗登革熱個案，當中53宗為外地傳入。
+- 摘要：衞生署衞生防護中心今日(1月1日)公布，上月25日至31日錄得5宗外地傳入的登革熱感染個案，病人於潛伏期內到過泰國(3宗)。本港在2026年累計錄得55宗登革熱個案，包括53宗外地傳入及2宗本地感染個案。
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
-- 來源：[香港電台新聞網](https://news.google.com/rss/articles/CBMib0FVX3lxTFB5N0x5cDlXZ1JxVy1lRHE3LWlmV3pLdmlrNk5jTi1ydlE3bDA0SVF5QVhlY21XbTZXWElKam12TWduZl9IV3hSdnQ3TUJOaVBkbm40RnRFd3dpQTlxTDhQYXNRZV9XUk92eXMxRTJYUQ?oc=5)
+- 來源：[on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU055SFo3QW0zZExiUzJTVFhVSE1rem15NmREd2NBVmE5Q0gtR2VsMm04YmRnZFZtM2otczZVTl81SEF4WWh2RnFaVTNyaUxacVRDc1IxazVaWXFBMXNwWGRLTF9TdV9qa2FJTGQ3N0xSMEtCMkgwemNlSTRaX2RUbk5Qd3R1SlZ6dXhR?oc=5)
 
 ## 【低】Health Authorities Warn of Dengue and Chikungunya Risks Amid Travel Season and Favorable Mosquito Conditions
 - 類別：蚊患及病媒疾病；地區：未註明
-- 摘要：From December 25, 2026, to yesterday (December 31, 2026), the CHP recor。Preventive measures to be taken by the public。
+- 摘要：apply on exposed skin and clothing;。The first case involved a 47-year-old Mainland male passenger arrived i。
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
-- 來源：[巴士的報](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOOGY0N0V5eDROY2w3NzVlX0s4Y0t5RjA3RVRvQ3VscFZKeTlfRGNoSjZiMWxYUXRqN2ZzN015d0QxczJaaUdYb2RNdVBIMDVBTVRoZDhRVEhKOGVQRHBSRnFiWjlWYzloQlN3bm5JeGFySFVKeXltSm5jai1aZ1RaRTNQcVBSalhwSUd2MllTdTZGRndoYjZTOE1KUDFDOURuNGxhcFhjUEFBeTIwa3lFdGN1TW1hNmR2SURpQTUwOGxTMEZzWGNSc0ZwT29iX2xCU1JSc1FCNWNub0ptbkFKeFA5M1Y2eWdCNmQyLTdtZ2JDdw?oc=5)
+- 來源：[巴士的報](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOOGY0N0V5eDROY2w3NzVlX0s4Y0t5RjA3RVRvQ3VscFZKeTlfRGNoSjZiMWxYUXRqN2ZzN015d0QxczJaaUdYb2RNdVBIMDVBTVRoZDhRVEhKOGVQRHBSRnFiWjlWYzloQlN3bm5JeGFySFVKeXltSm5jai1aZ1RaRTNQcVBSalhwSUd2MllTdTZGRndoYjZTOE1KUDFDOURuNGxhcFhjUEFBeTIwa3lFdGN1TW1hNmR2SURpQTUwOGxTMEZzWGNSc0ZwT29iX2xCU1JSc1FCNWNub0ptbkFKeFA5M1Y2eWdCNmQyLTdtZ2JDdw?oc=5)；[巴士的報](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNckxHbVFkaXY3M1dHbUhhLWV1OEJRR29taDNrbzRSRm1fOVJJNVdPcnJpNl9CSjhGbC1HTl93QU9WOXI1RHF2WW9RMkZMUFl6QXo4WnpuUFEtZGNCT1pKTGRyZUVIdHhKSlJOak1IbVFibE1mTk00ZE1OdkRXUldJbG9XTzg1c2JHbmp3Z2R0Mlplem96T3NzbkIzUk9EZ0dDZUJFS1k1M3ZtZUJmSk9tTUpkdXpZZ3hRWHh6UFFoQVZYTFRRS3RrWnRqMEpXM3d4Z3VtMVAtVXRIbC1tYkxF?oc=5)
+
+## 【低】盧偉國履新樓宇維修局主席：審慎制訂預審名單驅逐「老鼠屎」
+- 類別：鼠患；地區：未註明
+- 摘要：樓宇維修支援及服務局董事局今日正式就任，主席盧偉國出席電台節目時表示，將盡快展開工作，現正招聘行政總裁，預計本月內會召開第一次董事局會議。該報道來源為香港01，涉及鼠患議題，具體經過、涉事地點及後續跟進見原文連結。
+- 管理提示：資料不足，請參閱原文
+- 狀態：已發布
+- 來源：[香港01](https://news.google.com/rss/articles/CBMijANBVV95cUxQd3JJZkwtbVV2bE5ORzU3WUQ0NDlRcGRLOUVVYWlMUTBUSDUxc0JOOWlCODdKNXVuRGtuZnJ4X0tjQ2NIMTE4TlIyckJrVTREQlJtSzVxSHYxYkx5emZuTEdPd1IyNjhVZEhZdkR1ZXRXRUxON3FwOTJlRzZHd0YxYi1tU3ZoOWdYbjlySnFWaXE3OWhxaV9kbXRoT0hUMmlkMmdSMDVGa0ZNSFlqVU9kSFQxRkhuWFJvWHMycVZKTEpfRVh0Q2lzb3A5cVJqUklQRVBCM01IaGdaNzhwd3VyVzJaa0o3dnc3SlpGTjZRdkdrMUc5Y2hEUVY2MVpjNHZiMVJ6RVFGTWpXM1ZSYUpaSlRMQWF2N005SjlORnFCOE9KVF9uSTZzcmY4TTdZakVDZTk3MVlzcVFtZUZVUjZHcjBMaHZ6UzhaZmpGX05nT0M2Z1ZteTBvTzBQMEgwX3RLRkVHVGJ0dDFUN05tMWV1aVZUT2NLd3dpclBqUXBXYXFCYVUtM3JKakhvMjQ?oc=5)
 
 ## 【低】樓宇維修支援及服務局董事局履職 盧偉國：會審慎預審、剔除「老鼠屎」
 - 類別：鼠患；地區：未註明
@@ -36,10 +50,3 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[BP大平台](https://news.google.com/rss/articles/CBMi6wJBVV95cUxNVjFxNXh1Vkpma1ZyalNrcUk3S3puXy1Ka2NFbE9aa0V5NWtXLUo1c28yZ3A0am1JcWNhclNRZ0NGbVd5RldOcG9WT3RvdGVUY0hwQXJpSVdlWERLdlZ1MnNzTmd0dDFlTUprbk1TNktyS0lTSVI4V0x0Z2toZkNBaUxlUkRmOUtDRExiTUtmYzJpTlc5TXJVMmNJU3hzb1B6NUJpQUxWMU9oTkRERzR5WmYwZ054LUo1Vm44VS1tVVQxZU9iYjAzVURaZ3d5X0d5R2VYT002RnRYaGxGY1lwQnhnX3ZNdGNYQnZMQ1BmckRLaEFfVHAwaW5UVWJFc3RoWlIxQ2FZeVBRVldyM0RiSEI1MURHbTVjU05TU0hnMjA0MDZrcklEQ1RYY3BkVW9UVHY4amhxLTNHOFF3dEFabXh3WVR6WGhwV3dvb015eVJ3NmxwaG1Ed3FzMkFyamM1VjNPZ2ZOWW1RQ2M?oc=5)
-
-## 【低】美國女童餵烏鴉意外獲「回禮」 竟引鼠患遭鄰居入稟 終限餵8年
-- 類別：鼠患；地區：未註明
-- 摘要：美國西雅圖發生1宗因長期餵飼野生動物而引發的鄰里糾紛。然而，這段人鳥互動因吸引大批烏鴉聚集、引發排泄物及鼠患問題，最終演變成鄰里衝突；該家庭先後接獲衛生部門違規通知及鄰居入稟控告。
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[香港01](https://news.google.com/rss/articles/CBMipwNBVV95cUxOVEtVRWQ4ZkJaMzIyUVM3WmVyejlqcVpTeHJ5dkFTZ0xmaG5BN0lpa3pqRE1BTzVseEhIVzk1M2dNMjlRdm1oMnJST2Y2T29laGxQbEhhcFZfNTV0MTJ3cElNbUhpbVhyeHJyR3lSbVl5VEpkZGpIeFY0SGg2a1d3MndNQTZoVzdDcTBzZ041X1FmbXNVZ1hDWTFSeEdoWGtDaDdTa01tR19jaWZlNDd4Z1dSTGNiWjFBcm5WMEZMYjNOaEZkMnRtaWdxMmJ6OWppWUd3TkE5Y05Eb25mWjBLNGc5VlB5c0VMQ3V6VjV6RzdUdzVSZk1MVkotY2xMY3dUdnVjdDlsVkhRS3A4bUJiamhfcy00QnR2ZnhnU1BGYXdjVkdmWS1weGJTT3Vrdno5Q1VxZklMLWxqNXRZdG5iVlNQUUtIQkVDTllXNDJDRnliajQtZmJuVWpGT0k2TFUxMkFMUnZpZVJCNXRqbTVZZTd6LTZwSFpQTVNTcllvUS0wRlhFanZRT2pPbDN3VXA3ZGpHaW9UZjV4d0lkaU5EbkZXRXpLYk0?oc=5)
