@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T23:35:27.636706+00:00",
+  "generated": "2027-01-01T06:50:51.309979+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -70,18 +70,19 @@
       "lng": 114.25161
     }
   ],
-  "count": 59,
+  "count": 61,
   "hk_stats": {
-    "rat_items": 74,
-    "located_title": 39,
-    "located_body": 1,
-    "body_tried": 1,
-    "body_ok": 1,
-    "unlocated": 29,
+    "rat_items": 79,
+    "located_title": 41,
+    "located_body": 2,
+    "body_tried": 5,
+    "body_ok": 2,
+    "unlocated": 31,
     "non_hk": 5
   },
   "body_checked": [
     "05878e8014bf",
+    "08dcd8fb3227",
     "0eb8c5ccc24a",
     "0f259d8db1c5",
     "11679b8b62dd",
@@ -90,6 +91,7 @@
     "23a36fe86c23",
     "24dcfd0f4597",
     "25a64cdbb0bd",
+    "26d03ed837ad",
     "286f152ed275",
     "2bb2466e4655",
     "2dcadbaa897a",
@@ -107,6 +109,7 @@
     "42f67783577c",
     "458d2c3f98ed",
     "4720f0d035e0",
+    "47aa3c1111ad",
     "48b443ed6710",
     "49bd27e65802",
     "4dc8d532d98b",
@@ -118,6 +121,7 @@
     "5a8f981ab74d",
     "5dc8ad6548d6",
     "63374c2a4a73",
+    "63d677719b6b",
     "6989afe4870a",
     "69b2049ed0eb",
     "6b5234e38b72",
@@ -142,6 +146,7 @@
     "9743ae320122",
     "97b3b66a16cb",
     "98b5ec108e8d",
+    "99cba7d02875",
     "99cc484dca2b",
     "9cc00ea87c44",
     "a374a7a0cc2d",
@@ -176,6 +181,33 @@
   ],
   "items": [
     {
+      "key": "hk|63d677719b6b|杏花邨",
+      "id": "63d677719b6b",
+      "type": "sighting",
+      "scope": "hk",
+      "mall_id": null,
+      "mall_name": "杏花邨",
+      "location_name": "杏花邨",
+      "lat": 22.276,
+      "lng": 114.24,
+      "matched_keyword": "杏花邨",
+      "located_via": "body",
+      "title": "樓宇維修支援及服務局董事局履職 盧偉國：會審慎預審、剔除「老鼠屎」",
+      "summary": "宏福苑大火後，政府改革樓宇維修制度，成立樓宇維修支援及服務局，董事局主席盧偉國正式就任。樓宇維修支援及服務局董事局主席盧偉國：「香港的工程建造質素一向都很好，但無奈真的出現了一些壞分子、『老鼠屎』，特別是圍標情況去到這麼嚴重。",
+      "date": "2027-01-01T04:25:37+00:00",
+      "media": "i-CABLE",
+      "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPVzcybEE2OFRsN3NzRzh1VDBHdTNlX3p4U1dybW9xMktpVjBuTi1mWnNOVWF4YVNKNUJaeGVlZ1dwNGM3R3o4QUxPbG9DOWl6RkhXNzd6MHpNaWRsYTEzTHFjZnhTV2lrUWxTT0tCSE5lOEkzLWE1Y3IzdzhYUUlQT0d6aFlFazNNUDdLS2dyTWlOTlB5VGZrNmVGbWVJMGt3a2NsOGpRUHNFNTQtYWdMNHBZcjlvcWFGZUt4N01yaFNTY25RVGZrSWhIVnY1YTZ2WWF2R18wUUt2UjFlLWtyLXJJRy1KN2s4ODBVMnJyLTdqbkRQbzZEOGJPTjBqUjQ5TWRaRHBVaENvQjdpNDN3SFB4NzRLOTR3REtlVjlhWkZLRWRxUEZJeDZUVXhZQlF4aGRNNGpKMXVFdTRLcGE2MC1CTnFGZk90STF3UUdZcUhlYVNfLVpKaWhZVUJpeTBLLUJzTDZmcUFQQQ?oc=5",
+      "sources": [
+        {
+          "media": "i-CABLE",
+          "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPVzcybEE2OFRsN3NzRzh1VDBHdTNlX3p4U1dybW9xMktpVjBuTi1mWnNOVWF4YVNKNUJaeGVlZ1dwNGM3R3o4QUxPbG9DOWl6RkhXNzd6MHpNaWRsYTEzTHFjZnhTV2lrUWxTT0tCSE5lOEkzLWE1Y3IzdzhYUUlQT0d6aFlFazNNUDdLS2dyTWlOTlB5VGZrNmVGbWVJMGt3a2NsOGpRUHNFNTQtYWdMNHBZcjlvcWFGZUt4N01yaFNTY25RVGZrSWhIVnY1YTZ2WWF2R18wUUt2UjFlLWtyLXJJRy1KN2s4ODBVMnJyLTdqbkRQbzZEOGJPTjBqUjQ5TWRaRHBVaENvQjdpNDN3SFB4NzRLOTR3REtlVjlhWkZLRWRxUEZJeDZUVXhZQlF4aGRNNGpKMXVFdTRLcGE2MC1CTnFGZk90STF3UUdZcUhlYVNfLVpKaWhZVUJpeTBLLUJzTDZmcUFQQQ?oc=5"
+        }
+      ],
+      "report_count": 1,
+      "summary_method": "bing",
+      "summary_version": null
+    },
+    {
       "key": "hk|865f1a8b3a91|東區",
       "id": "865f1a8b3a91",
       "type": "inspection",
@@ -196,9 +228,17 @@
         {
           "media": "BP大平台",
           "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPeHRsRnZrVWI1b3ZuZEpaRF9ocDk5RTgzUHhuNThrNEJWTHNNaVhqUmZhNTRaOTU5M3FGcm1qNEtaMnNwcnRtQkFQQkswcDcyM1VuNmpMQndPM3RnTWFPZnNNX3ZYMndXcU5OUGh2QTE4d2dBa3FKTWk3dVpLR2o2REtFdllHRnB0RE5ITk9RMjR5MXZzdVZSRHRSVEpDeDk2ZFkyd1E1VUdaMExlTlRxTTNfSFk5LTNLY2VERjU4UGluVzNuSFFWaXU0c2VzRnlxTW9Ec3BNNnMwVVhON1dXdHBEd2R4aDFOLXczalROR0tHajZrRmZENlVBTWRET1pyWGQ3RVJLUkJ6dWRyNTY5MEdkQ0VxcWNSMS1DM0tBejJObHRqOWVPNGJhczgyLTBmY0FyU3BPZURZWklzbEx1OHFFTFp5Q2loQzZLb0xKOEM2SzQ0aTFPRUQ1QVhHM1ZSRDhpeTFrSnZvYXM?oc=5"
+        },
+        {
+          "media": "BP大平台",
+          "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQUXFYR1NzODRKWDFYcUh5b0JIc2VZM3hMZEVZb1NBb3hhS0JTUXdnME1zQ0RnQVRkWjk2YzJzWFRzZzY3VC1obkVsU3E3RWx0eW40TjhmRlM2QjY2ek9kWjJCVEp0MGswc1MyVlZuZFk5a1R3N3pDSXlzNTZQSTF6cWk0b1FFNVZGbWRyXzRIb2U0WHB0YllpZ2lEMzU0Ylp5MFRyTGMwNjdTYVFNcFV0TGxya2NpRG5VcmJlUDM5bTJpUk5IYTVBRHM4Z3JadWNucDN0ZkZLX2lOcmx2dlBlRFRINV9TRGZ3TTQ1ay1nODJPNkhlLW40TnJmajh3cnUyLUljVE9GWUl5N1o3aXNEcHFqZlRNenBlWnl4R3BLZVJ4ZE1EYnota3RZTGF2aU5rNkVNaE5vRGl0SjNXM0txZmZ0N3BXUQ?oc=5"
+        },
+        {
+          "media": "BP大平台",
+          "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxNVjFxNXh1Vkpma1ZyalNrcUk3S3puXy1Ka2NFbE9aa0V5NWtXLUo1c28yZ3A0am1JcWNhclNRZ0NGbVd5RldOcG9WT3RvdGVUY0hwQXJpSVdlWERLdlZ1MnNzTmd0dDFlTUprbk1TNktyS0lTSVI4V0x0Z2toZkNBaUxlUkRmOUtDRExiTUtmYzJpTlc5TXJVMmNJU3hzb1B6NUJpQUxWMU9oTkRERzR5WmYwZ054LUo1Vm44VS1tVVQxZU9iYjAzVURaZ3d5X0d5R2VYT002RnRYaGxGY1lwQnhnX3ZNdGNYQnZMQ1BmckRLaEFfVHAwaW5UVWJFc3RoWlIxQ2FZeVBRVldyM0RiSEI1MURHbTVjU05TU0hnMjA0MDZrcklEQ1RYY3BkVW9UVHY4amhxLTNHOFF3dEFabXh3WVR6WGhwV3dvb015eVJ3NmxwaG1Ed3FzMkFyamM1VjNPZ2ZOWW1RQ2M?oc=5"
         }
       ],
-      "report_count": 1,
+      "report_count": 3,
       "summary_method": "fallback",
       "summary_version": null
     },
@@ -503,6 +543,33 @@
       ],
       "report_count": 1,
       "summary_method": "fallback",
+      "summary_version": null
+    },
+    {
+      "key": "hk|47aa3c1111ad|灣仔區",
+      "id": "47aa3c1111ad",
+      "type": "sighting",
+      "scope": "hk",
+      "mall_id": null,
+      "mall_name": "灣仔區",
+      "location_name": "灣仔區",
+      "lat": 22.277,
+      "lng": 114.173,
+      "matched_keyword": "灣仔",
+      "located_via": "body",
+      "title": "十大中文金曲｜泳兒入行20年獲頒「優秀流行歌手大獎」 決心擺脫柔弱望操出「老鼠仔」",
+      "summary": "」表示因《季候風》近期大熱所以才挑選。我好感恩每年都有新歌，公司都好努力幫我宣傳。」問到有什麼想試的事，她坦言想唱多些快歌，還說：「好想操fit自己，因為我長期都俾人覺得好柔弱，我想操到有啲『老鼠仔』，有啲腹肌。",
+      "date": "2026-12-21T08:00:00+00:00",
+      "media": "星島頭條",
+      "url": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxNWnp1UUFFSXBEUDBOXzJwbElHdVZkRkdybk83aS1ITFYzdVpsaEl3VlZWN1l2cWowUkk1ZEV5Ql82a2V3LWw4NEtNeGs0NFBVam5JT2dfcWp6S0g0MTVoYzZZRTBPNjNObUFLcEVzQUJNQWRHdFBoUDdCTkNjaTZHWE9RU2VLR3FXMkN0TGRtYmFILXNfcEQyU2F4ZjV1Nlh0eEY3ckE4SGVIc3U4RjNsaXNpM2JpVUtpM2tCS015WDRTVm1tWkpQRVM0TGJKU24ya1NjZ0s5dTFja2tkTWJRejQwbnp2eVBuWTlTOEZSYlVadkRIaHgxYzhleDNxSERlOURKSzVhMzBGV2w3Zi1WaTFVWkNJUjNwMXRJdDhNS2gwLUhZTTR1UUhQWEVhbHNKTndYelNQT0s4ZXlVQk8wWEwxYXNxbGk0dlI2TC1Yb3BUMlA2ckpER21FVGd1aGNOZjBJV3JoNFhTWkdlTERnZHZ1TlpXSS10VzBrSUFEc3dreXkzc0R6MnF5WlZhRDR2U0Yta3NSWW0yOTRlWm5GT0R6R3F2MmZuV2Q4cGF4Zzc0ZmFQWmdncFdwRTNIS1FyMjl2OWIyTy03TFctSG5UZHQwUVpyWFlLT2JwcGhONWZVMmJlT0RYczdn?oc=5",
+      "sources": [
+        {
+          "media": "星島頭條",
+          "url": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxNWnp1UUFFSXBEUDBOXzJwbElHdVZkRkdybk83aS1ITFYzdVpsaEl3VlZWN1l2cWowUkk1ZEV5Ql82a2V3LWw4NEtNeGs0NFBVam5JT2dfcWp6S0g0MTVoYzZZRTBPNjNObUFLcEVzQUJNQWRHdFBoUDdCTkNjaTZHWE9RU2VLR3FXMkN0TGRtYmFILXNfcEQyU2F4ZjV1Nlh0eEY3ckE4SGVIc3U4RjNsaXNpM2JpVUtpM2tCS015WDRTVm1tWkpQRVM0TGJKU24ya1NjZ0s5dTFja2tkTWJRejQwbnp2eVBuWTlTOEZSYlVadkRIaHgxYzhleDNxSERlOURKSzVhMzBGV2w3Zi1WaTFVWkNJUjNwMXRJdDhNS2gwLUhZTTR1UUhQWEVhbHNKTndYelNQT0s4ZXlVQk8wWEwxYXNxbGk0dlI2TC1Yb3BUMlA2ckpER21FVGd1aGNOZjBJV3JoNFhTWkdlTERnZHZ1TlpXSS10VzBrSUFEc3dreXkzc0R6MnF5WlZhRDR2U0Yta3NSWW0yOTRlWm5GT0R6R3F2MmZuV2Q4cGF4Zzc0ZmFQWmdncFdwRTNIS1FyMjl2OWIyTy03TFctSG5UZHQwUVpyWFlLT2JwcGhONWZVMmJlT0RYczdn?oc=5"
+        }
+      ],
+      "report_count": 1,
+      "summary_method": "body",
       "summary_version": null
     },
     {
@@ -818,7 +885,7 @@
       "matched_keyword": "環翠商場",
       "located_via": "body",
       "title": "巡19間處所提10宗檢控 兩屋苑一商場昨晚捉5活鼠",
-      "summary": "因應近日出現今年第五宗大鼠戊型肝炎個案，​食物環境衞生署今日(13日)繼續在患者曾到訪的食物業處所採取防鼠措施及執法行動。該報道來源為on.cc東網，涉及鼠患、政府政策及執法議題，具體經過、涉事地點及後續跟進見原文連結。",
+      "summary": "巡19間處所提10宗檢控。兩屋苑一商場昨晚捉5活鼠。該報道來源為on.cc東網，涉及鼠患、政府政策及執法議題，具體經過、涉事地點及後續跟進見原文連結。",
       "date": "2026-12-13T19:54:12+00:00",
       "media": "on.cc東網",
       "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQZk5QVWppeW53VHhMbkIwczQ4Y2N5RnNJUVUwVTBPRDBXSU44V2FOS25XejBsQUVIYmRMZ1RIUHlUWHpvTU5lTnkyWGE0RFdiZHA5UTdHaVluVUpadXVnalBJSWFrQU5OeTFSTG1yeGRHbkJWMWdBTm5kc3I1ZHVPVENrSkt3SEU0QzhnQnltd00xbDZPanNOZ2tWWWN5OEJ1LVJTYU56azVCVjU1eF9VRDctNHF5b0tFVmFxOEQxeU1BZF8wWjJtTjJtWXNSRW9OMElMNFBwREtEY3lXSUM1T2prTFFJbXpyR1RDNXRBckwzbmh1YTFoTjY1Y2V3dkE4UW43bmJFdVlOSUVYZWpPZnpuZ2NhcnBpbFNxUlNEcjdadExHUmNuWnNuRF9EZG9mX0NLcFpnWUlsMUhrMzl6bmdR?oc=5",
@@ -829,7 +896,7 @@
         }
       ],
       "report_count": 1,
-      "summary_method": "bing",
+      "summary_method": "fallback",
       "summary_version": null,
       "summary_retry_after": null
     },

@@ -1,7 +1,138 @@
 {
-  "generated": "2026-12-31T23:35:27.636706+00:00",
-  "count": 115,
+  "generated": "2027-01-01T06:50:51.309979+00:00",
+  "count": 122,
   "items": [
+    {
+      "id": "d720574da8e2",
+      "title": "本港錄5宗外地傳入登革熱個案 患者曾到泰國、越南、馬爾代夫",
+      "summary": "本港錄得5宗外地傳入的登革熱感染個案，3名病人潛伏期內到過泰國，另外兩人曾分別到過馬爾代夫和越南。本港去年累計錄得55宗登革熱個案，當中53宗為外地傳入。",
+      "summary_method": "body",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病"
+      ],
+      "priority": "高",
+      "priority_reason": "登革熱",
+      "districts": [],
+      "first_seen": "2027-01-01T06:42:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "本港錄5宗外地傳入登革熱個案 患者曾到泰國、越南、馬爾代夫",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5N0x5cDlXZ1JxVy1lRHE3LWlmV3pLdmlrNk5jTi1ydlE3bDA0SVF5QVhlY21XbTZXWElKam12TWduZl9IV3hSdnQ3TUJOaVBkbm40RnRFd3dpQTlxTDhQYXNRZV9XUk92eXMxRTJYUQ?oc=5",
+          "media": "香港電台新聞網",
+          "published": "2027-01-01T06:42:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "6aa86878d6d8",
+      "title": "Health Authorities Warn of Dengue and Chikungunya Risks Amid Travel Season and Favorable Mosquito Conditions",
+      "summary": "From December 25, 2026, to yesterday (December 31, 2026), the CHP recor。Preventive measures to be taken by the public。",
+      "summary_method": "body",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2027-01-01T06:00:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "Health Authorities Warn of Dengue and Chikungunya Risks Amid Travel Season and Favorable Mosquito Conditions",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOOGY0N0V5eDROY2w3NzVlX0s4Y0t5RjA3RVRvQ3VscFZKeTlfRGNoSjZiMWxYUXRqN2ZzN015d0QxczJaaUdYb2RNdVBIMDVBTVRoZDhRVEhKOGVQRHBSRnFiWjlWYzloQlN3bm5JeGFySFVKeXltSm5jai1aZ1RaRTNQcVBSalhwSUd2MllTdTZGRndoYjZTOE1KUDFDOURuNGxhcFhjUEFBeTIwa3lFdGN1TW1hNmR2SURpQTUwOGxTMEZzWGNSc0ZwT29iX2xCU1JSc1FCNWNub0ptbkFKeFA5M1Y2eWdCNmQyLTdtZ2JDdw?oc=5",
+          "media": "巴士的報",
+          "published": "2027-01-01T06:00:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "8d99d1709ab0",
+      "title": "蚊傳疾病登革熱和基孔肯雅熱的最新情況",
+      "summary": "衞生署衞生防護中心（中心）今日（一月一日）公布登革熱和基孔肯雅熱的最新情況。​​食物環境衞生署（食環署）呼籲市民繼續提高警覺及攜手合作，及早於家居及其他環境採取防蚊及滅蚊措施，包括視察家居及附近環境。",
+      "summary_method": "description",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "蚊患及病媒疾病",
+        "政府政策及執法"
+      ],
+      "priority": "高",
+      "priority_reason": "登革熱、基孔肯雅熱、本地個案",
+      "districts": [],
+      "first_seen": "2027-01-01T06:00:00+00:00",
+      "tier": "official",
+      "sources": [
+        {
+          "title": "蚊傳疾病登革熱和基孔肯雅熱的最新情況",
+          "url": "https://www.info.gov.hk/gia/general/202701/01/P2026123100577.htm",
+          "media": "政府新聞公報 RSS",
+          "published": "2027-01-01T06:00:00+00:00",
+          "tier": "official"
+        },
+        {
+          "title": "蚊傳疾病登革熱和基孔肯雅熱的最新情況",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Kc1NPaTZnVi1UYVIyMFpVQ2JGQy1nbjVaN01ub2N5aVlYRDZxT01qQ1RiSVRPeGtPbE1KYVhyd1llcWZKQ2xnaFplaGJDTUpyVmlkeG42emZyTllYNFpYaXdYbEZaXzFoNXIxYnNFNS1YZw?oc=5",
+          "media": "www.info.gov.hk",
+          "published": "2027-01-01T06:10:24+00:00",
+          "tier": "official"
+        }
+      ]
+    },
+    {
+      "id": "63d677719b6b",
+      "title": "樓宇維修支援及服務局董事局履職 盧偉國：會審慎預審、剔除「老鼠屎」",
+      "summary": "宏福苑大火後，政府改革樓宇維修制度，成立樓宇維修支援及服務局，董事局主席盧偉國正式就任。樓宇維修支援及服務局董事局主席盧偉國：「香港的工程建造質素一向都很好，但無奈真的出現了一些壞分子、『老鼠屎』，特別是圍標情況去到這麼嚴重。",
+      "summary_method": "bing",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2027-01-01T04:25:37+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "樓宇維修支援及服務局董事局履職 盧偉國：會審慎預審、剔除「老鼠屎」",
+          "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPVzcybEE2OFRsN3NzRzh1VDBHdTNlX3p4U1dybW9xMktpVjBuTi1mWnNOVWF4YVNKNUJaeGVlZ1dwNGM3R3o4QUxPbG9DOWl6RkhXNzd6MHpNaWRsYTEzTHFjZnhTV2lrUWxTT0tCSE5lOEkzLWE1Y3IzdzhYUUlQT0d6aFlFazNNUDdLS2dyTWlOTlB5VGZrNmVGbWVJMGt3a2NsOGpRUHNFNTQtYWdMNHBZcjlvcWFGZUt4N01yaFNTY25RVGZrSWhIVnY1YTZ2WWF2R18wUUt2UjFlLWtyLXJJRy1KN2s4ODBVMnJyLTdqbkRQbzZEOGJPTjBqUjQ5TWRaRHBVaENvQjdpNDN3SFB4NzRLOTR3REtlVjlhWkZLRWRxUEZJeDZUVXhZQlF4aGRNNGpKMXVFdTRLcGE2MC1CTnFGZk90STF3UUdZcUhlYVNfLVpKaWhZVUJpeTBLLUJzTDZmcUFQQQ?oc=5",
+          "media": "i-CABLE",
+          "published": "2027-01-01T04:25:37+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "99cba7d02875",
+      "title": "東區食環署到街市樓上大廈指導防鼠 籲商戶收檔妥善收好物品",
+      "summary": "東區食環署到街市樓上大廈指導防鼠。籲商戶收檔妥善收好物品。該報道來源為BP大平台，涉及東區的鼠患、政府政策及執法議題，具體經過、涉事地點及後續跟進見原文連結。",
+      "summary_method": "fallback",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患",
+        "政府政策及執法"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [
+        "東區"
+      ],
+      "first_seen": "2027-01-01T02:02:14+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "東區食環署到街市樓上大廈指導防鼠 籲商戶收檔妥善收好物品",
+          "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxNVjFxNXh1Vkpma1ZyalNrcUk3S3puXy1Ka2NFbE9aa0V5NWtXLUo1c28yZ3A0am1JcWNhclNRZ0NGbVd5RldOcG9WT3RvdGVUY0hwQXJpSVdlWERLdlZ1MnNzTmd0dDFlTUprbk1TNktyS0lTSVI4V0x0Z2toZkNBaUxlUkRmOUtDRExiTUtmYzJpTlc5TXJVMmNJU3hzb1B6NUJpQUxWMU9oTkRERzR5WmYwZ054LUo1Vm44VS1tVVQxZU9iYjAzVURaZ3d5X0d5R2VYT002RnRYaGxGY1lwQnhnX3ZNdGNYQnZMQ1BmckRLaEFfVHAwaW5UVWJFc3RoWlIxQ2FZeVBRVldyM0RiSEI1MURHbTVjU05TU0hnMjA0MDZrcklEQ1RYY3BkVW9UVHY4amhxLTNHOFF3dEFabXh3WVR6WGhwV3dvb015eVJ3NmxwaG1Ed3FzMkFyamM1VjNPZ2ZOWW1RQ2M?oc=5",
+          "media": "BP大平台",
+          "published": "2027-01-01T02:02:14+00:00",
+          "tier": "media"
+        }
+      ]
+    },
     {
       "id": "6304d09d5c2d",
       "title": "美國女童餵烏鴉意外獲「回禮」 竟引鼠患遭鄰居入稟 終限餵8年",
@@ -22,6 +153,57 @@
           "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxOVEtVRWQ4ZkJaMzIyUVM3WmVyejlqcVpTeHJ5dkFTZ0xmaG5BN0lpa3pqRE1BTzVseEhIVzk1M2dNMjlRdm1oMnJST2Y2T29laGxQbEhhcFZfNTV0MTJ3cElNbUhpbVhyeHJyR3lSbVl5VEpkZGpIeFY0SGg2a1d3MndNQTZoVzdDcTBzZ041X1FmbXNVZ1hDWTFSeEdoWGtDaDdTa01tR19jaWZlNDd4Z1dSTGNiWjFBcm5WMEZMYjNOaEZkMnRtaWdxMmJ6OWppWUd3TkE5Y05Eb25mWjBLNGc5VlB5c0VMQ3V6VjV6RzdUdzVSZk1MVkotY2xMY3dUdnVjdDlsVkhRS3A4bUJiamhfcy00QnR2ZnhnU1BGYXdjVkdmWS1weGJTT3Vrdno5Q1VxZklMLWxqNXRZdG5iVlNQUUtIQkVDTllXNDJDRnliajQtZmJuVWpGT0k2TFUxMkFMUnZpZVJCNXRqbTVZZTd6LTZwSFpQTVNTcllvUS0wRlhFanZRT2pPbDN3VXA3ZGpHaW9UZjV4d0lkaU5EbkZXRXpLYk0?oc=5",
           "media": "香港01",
           "published": "2026-12-31T07:02:22+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "26d03ed837ad",
+      "title": "東區地委會聯同議員及食環署柴灣宣傳防鼠",
+      "summary": "報道指，東區地委會聯同議員及食環署柴灣宣傳防鼠。該報道來源為BP大平台，涉及東區的鼠患、政府政策及執法議題，具體經過、涉事地點及後續跟進見原文連結。",
+      "summary_method": "fallback",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患",
+        "政府政策及執法"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [
+        "東區"
+      ],
+      "first_seen": "2026-12-31T06:23:28+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "東區地委會聯同議員及食環署柴灣宣傳防鼠",
+          "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQUXFYR1NzODRKWDFYcUh5b0JIc2VZM3hMZEVZb1NBb3hhS0JTUXdnME1zQ0RnQVRkWjk2YzJzWFRzZzY3VC1obkVsU3E3RWx0eW40TjhmRlM2QjY2ek9kWjJCVEp0MGswc1MyVlZuZFk5a1R3N3pDSXlzNTZQSTF6cWk0b1FFNVZGbWRyXzRIb2U0WHB0YllpZ2lEMzU0Ylp5MFRyTGMwNjdTYVFNcFV0TGxya2NpRG5VcmJlUDM5bTJpUk5IYTVBRHM4Z3JadWNucDN0ZkZLX2lOcmx2dlBlRFRINV9TRGZ3TTQ1ay1nODJPNkhlLW40TnJmajh3cnUyLUljVE9GWUl5N1o3aXNEcHFqZlRNenBlWnl4R3BLZVJ4ZE1EYnota3RZTGF2aU5rNkVNaE5vRGl0SjNXM0txZmZ0N3BXUQ?oc=5",
+          "media": "BP大平台",
+          "published": "2026-12-31T06:23:28+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "08dcd8fb3227",
+      "title": "張偉楠與房屋署跟進華富邨鼠患 建議加設擋鼠板",
+      "summary": "張偉楠與房屋署跟進華富邨鼠患。建議加設擋鼠板。該報道來源為BP大平台，涉及鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
+      "summary_method": "fallback",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-31T03:16:04+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "張偉楠與房屋署跟進華富邨鼠患 建議加設擋鼠板",
+          "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOZ3QzOUxXNE5uWF80S3Zsc2hKdFhEWXl3SFVQel9ldm1vaW9lYnBpc19iQVhnWnRDNHFqR21rNDN6UmtnazRYNnlzSG1PVHZldTB3UXdrR0tfaHp2UFdTcklmMFFSclVUczA4RXNGWEZ1MU4yREFiTWQ2eHBneFV5c2VqNHVmWHkyMW9mNUVwZGRvdTI2QnBoOXE0eXdBckR2NlFVRlRtaWJSbjlMczVtbkJidWhPT1U0TTRXbzVXUDJwalhyVjRROHRuZjJrOUZlMmZvcm4tUVZTOGNrNkk4YU1rUnEwODZXWkNIZE5tMGlwSFZJRm9raTRHRFU5elZhWWh6cDVyT2pkMUluUVJqOWYtNkV6czdMREwtaFpsQ0NTOWhzcjd3Undiek80MjZOT05hd0tEZjF1QWZyNGlZbXBmRWZiRHV3a1NqbHFYamhvNFYzNEE0S21ITVprQVk?oc=5",
+          "media": "BP大平台",
+          "published": "2026-12-31T03:16:04+00:00",
           "tier": "media"
         }
       ]
@@ -800,6 +982,30 @@
       ]
     },
     {
+      "id": "47aa3c1111ad",
+      "title": "十大中文金曲｜泳兒入行20年獲頒「優秀流行歌手大獎」 決心擺脫柔弱望操出「老鼠仔」",
+      "summary": "」表示因《季候風》近期大熱所以才挑選。我好感恩每年都有新歌，公司都好努力幫我宣傳。」問到有什麼想試的事，她坦言想唱多些快歌，還說：「好想操fit自己，因為我長期都俾人覺得好柔弱，我想操到有啲『老鼠仔』，有啲腹肌。",
+      "summary_method": "body",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-21T08:00:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "十大中文金曲｜泳兒入行20年獲頒「優秀流行歌手大獎」 決心擺脫柔弱望操出「老鼠仔」",
+          "url": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxNWnp1UUFFSXBEUDBOXzJwbElHdVZkRkdybk83aS1ITFYzdVpsaEl3VlZWN1l2cWowUkk1ZEV5Ql82a2V3LWw4NEtNeGs0NFBVam5JT2dfcWp6S0g0MTVoYzZZRTBPNjNObUFLcEVzQUJNQWRHdFBoUDdCTkNjaTZHWE9RU2VLR3FXMkN0TGRtYmFILXNfcEQyU2F4ZjV1Nlh0eEY3ckE4SGVIc3U4RjNsaXNpM2JpVUtpM2tCS015WDRTVm1tWkpQRVM0TGJKU24ya1NjZ0s5dTFja2tkTWJRejQwbnp2eVBuWTlTOEZSYlVadkRIaHgxYzhleDNxSERlOURKSzVhMzBGV2w3Zi1WaTFVWkNJUjNwMXRJdDhNS2gwLUhZTTR1UUhQWEVhbHNKTndYelNQT0s4ZXlVQk8wWEwxYXNxbGk0dlI2TC1Yb3BUMlA2ckpER21FVGd1aGNOZjBJV3JoNFhTWkdlTERnZHZ1TlpXSS10VzBrSUFEc3dreXkzc0R6MnF5WlZhRDR2U0Yta3NSWW0yOTRlWm5GT0R6R3F2MmZuV2Q4cGF4Zzc0ZmFQWmdncFdwRTNIS1FyMjl2OWIyTy03TFctSG5UZHQwUVpyWFlLT2JwcGhONWZVMmJlT0RYczdn?oc=5",
+          "media": "星島頭條",
+          "published": "2026-12-21T08:00:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
       "id": "e06cf63e9ae9",
       "title": "東張西望｜神秘男深夜餵鴿惹鼠患 街坊每晚窗邊蒐證與餵鴿男對峙",
       "summary": "李先生受訪時表示，自己晚上偶爾會過來抽煙，因而留意到樓下公園的異樣：「有晚我就發現到有個戴口罩、周圍望嘅男人，咁我就留意佢一陣之後呢。」他指首次發現對方是在3月底，8月起最頻密，至12月仍未停止，每日凌晨約一時半至二時半都會遊遍整個公園。",
@@ -1060,8 +1266,8 @@
     {
       "id": "7aedb924d25e",
       "title": "科學滅鼠追蹤剿「大本營」 跨部門片區防治",
-      "summary": "食環署署長袁旭健表示，署方正進一步調整滅鼠策略，採取短線快速應變、長線科學治理的雙軌模式，除了迅速處理市民反映的鼠患問題。該報道來源為星島頭條，涉及鼠患議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "bing",
+      "summary": "食環署署長袁旭健表示，署方正進一步調整滅鼠策略，採取短線快速應變、長線科學治理的雙軌模式，除了迅速處理市民反映的鼠患問題。有情報即跟進提升應變速度袁旭健指出，無論是市民舉報、傳媒報道，還是前線人員巡查發現的鼠患情況，都是有價值的行動情報。",
+      "summary_method": "body",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患"
@@ -1648,8 +1854,8 @@
     {
       "id": "89c33e7e8e92",
       "title": "巡19間處所提10宗檢控 兩屋苑一商場昨晚捉5活鼠",
-      "summary": "因應近日出現今年第五宗大鼠戊型肝炎個案，​食物環境衞生署今日(13日)繼續在患者曾到訪的食物業處所採取防鼠措施及執法行動。該報道來源為on.cc東網，涉及鼠患、政府政策及執法議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "bing",
+      "summary": "巡19間處所提10宗檢控。兩屋苑一商場昨晚捉5活鼠。該報道來源為on.cc東網，涉及鼠患、政府政策及執法議題，具體經過、涉事地點及後續跟進見原文連結。",
+      "summary_method": "fallback",
       "management_note": "資料不足，請參閱原文",
       "categories": [
         "鼠患",
@@ -3127,30 +3333,6 @@
           "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNNEhiUnM1UXJvUlhYc3FNSU1oWUZ4TVVoeWhYN0xJa3FIYkdndDlzRklINlVqWktBcHhjb0xpVmRwbE5QMHZWM2Y4LV9zQ2p2MVRISGFGNXNCa2kwNFlvVkFhOTlZbzVkQjJaY29wMHJXQTB0ZTVWRml1anFRUDg1X2JRa0xxcUo1Y3Y1WEFweTZFMmhoSXN4RjU1RnZQQl9KWmRZaG02Ujg1OGl5N05SUGNZb1ZrTlZ1TUYzRXo3eDF2NjlQTkNBU2dzSk42ek0yYVdxNnBZMkp6cFdOVGp5VmhXWUFXUERyZTJYODg1MFpaNzV3UkdRb045TkFtbzlkcWQyS2pjYjROT013dHV6NnRwN0lWczlfQVpyNnAydHdyczB1bHVwSnN1ZFFvOEU3MHY2Wkh1ZzFERThiWjBOQXVsN2s5VzZPZHVQSU9od3lBS1E?oc=5",
           "media": "BP大平台",
           "published": "2026-12-02T08:00:00+00:00",
-          "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "b574ba2bab55",
-      "title": "國家藥監局將驅蚊酯納入化妝品禁用原料目錄 新增三項准用染髮劑",
-      "summary": "國家藥監局將驅蚊酯納入化妝品禁用原料目錄。新增三項准用染髮劑。該報道來源為Now 新聞，涉及技術及藥劑議題，具體經過、涉事地點及後續跟進見原文連結。",
-      "summary_method": "fallback",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "技術及藥劑"
-      ],
-      "priority": "低",
-      "priority_reason": "一般資訊",
-      "districts": [],
-      "first_seen": "2026-12-02T02:28:23+00:00",
-      "tier": "media",
-      "sources": [
-        {
-          "title": "國家藥監局將驅蚊酯納入化妝品禁用原料目錄 新增三項准用染髮劑",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5b2JfZmxfSFhZNjV4SkNTNFJfb0otSUdwZGtEMjBqenN6VFdFM25Nd2hyT1cxdUtNaG83Vkt0dXFidkRJT1M1YzdfV3pINnloM2NhLVBXRFI4ZkZ5UEo3a20tMzZpUHlycXFKQUY5SQ?oc=5",
-          "media": "Now 新聞",
-          "published": "2026-12-02T02:28:23+00:00",
           "tier": "media"
         }
       ]
