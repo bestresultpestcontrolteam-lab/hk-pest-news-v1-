@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T16:40:49.919944+00:00",
+  "generated": "2027-01-01T23:35:25.737461+00:00",
   "radius_m": 300,
   "retention_days": 365,
   "malls": [
@@ -72,12 +72,12 @@
   ],
   "count": 61,
   "hk_stats": {
-    "rat_items": 77,
+    "rat_items": 78,
     "located_title": 40,
-    "located_body": 1,
+    "located_body": 0,
     "body_tried": 1,
-    "body_ok": 1,
-    "unlocated": 31,
+    "body_ok": 0,
+    "unlocated": 33,
     "non_hk": 5
   },
   "body_checked": [
@@ -105,6 +105,7 @@
     "340c81e0e700",
     "36cd4f43d7ab",
     "38e702a3065d",
+    "3d20b4f87bd4",
     "3f4db167cf35",
     "411fa2ca2ce1",
     "42f67783577c",
@@ -264,13 +265,9 @@
         {
           "media": "BP大平台",
           "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxOd1Rvak5tbUQxRkszQmlUbnJ1NlVlN2RjMnJuSXVRNVBFMDM5RUIyd1ZCTk1mRFpXalJMenoybU81WXY1U2VnNC03UG0xdE5tNmNmbFpkQTZFb212VWhWRHI1ZE5lbUhMc0dLOE9SNm5zSXNDMkNDV2huUnBONlFhMDZCTFMtemNwYzVjREhvNVo3d3RDUHYtMTlVSlhqSWc2VnNvdzA4LVVIdV83TExick5mc3NfN29VMHlUcXhhYWVDVXhvU0pmMENPSzhOOGQyUDB1ZW1zYUhjcy0xVWhwUnRkaWZrcGVtdFBnUW9wZ3doUEtEaDR0LWR2YzB4RlplYXl6MGpSVmFCMUZra2EtM05QQndEbmE1eHBxM1NUUXo5SjZXWXJMU2lCSnNIV2N2S250ejB0VzVnb2hyUHFDb2xidkdOb2JKNGFfLTJmcnpUT0djVXZhS2RBRTZ5WW9MSXE1Z0wxQzBhUlU?oc=5"
-        },
-        {
-          "media": "香港01",
-          "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxQd3JJZkwtbVV2bE5ORzU3WUQ0NDlRcGRLOUVVYWlMUTBUSDUxc0JOOWlCODdKNXVuRGtuZnJ4X0tjQ2NIMTE4TlIyckJrVTREQlJtSzVxSHYxYkx5emZuTEdPd1IyNjhVZEhZdkR1ZXRXRUxON3FwOTJlRzZHd0YxYi1tU3ZoOWdYbjlySnFWaXE3OWhxaV9kbXRoT0hUMmlkMmdSMDVGa0ZNSFlqVU9kSFQxRkhuWFJvWHMycVZKTEpfRVh0Q2lzb3A5cVJqUklQRVBCM01IaGdaNzhwd3VyVzJaa0o3dnc3SlpGTjZRdkdrMUc5Y2hEUVY2MVpjNHZiMVJ6RVFGTWpXM1ZSYUpaSlRMQWF2N005SjlORnFCOE9KVF9uSTZzcmY4TTdZakVDZTk3MVlzcVFtZUZVUjZHcjBMaHZ6UzhaZmpGX05nT0M2Z1ZteTBvTzBQMEgwX3RLRkVHVGJ0dDFUN05tMWV1aVZUT2NLd3dpclBqUXBXYXFCYVUtM3JKakhvMjQ?oc=5"
         }
       ],
-      "report_count": 2,
+      "report_count": 1,
       "summary_method": "fallback",
       "summary_version": null
     },
@@ -2008,7 +2005,7 @@
     {
       "key": "fe9df43bd198|olympian-city-1",
       "id": "fe9df43bd198",
-      "type": "sighting",
+      "type": "inspection",
       "mall_id": "olympian-city-1",
       "mall_name": "奧海城一期",
       "lat": 22.31803,
@@ -2079,7 +2076,7 @@
     {
       "key": "fe9df43bd198|olympian-city-2",
       "id": "fe9df43bd198",
-      "type": "sighting",
+      "type": "inspection",
       "mall_id": "olympian-city-2",
       "mall_name": "奧海城二期",
       "lat": 22.3172,
@@ -2150,7 +2147,7 @@
     {
       "key": "fe9df43bd198|olympian-city-3",
       "id": "fe9df43bd198",
-      "type": "sighting",
+      "type": "inspection",
       "mall_id": "olympian-city-3",
       "mall_name": "奧海城三期",
       "lat": 22.31578,

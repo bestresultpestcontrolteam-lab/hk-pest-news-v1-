@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T16:40:49.919944+00:00",
+  "generated": "2027-01-01T23:35:25.737461+00:00",
   "count": 120,
   "items": [
     {
@@ -38,7 +38,7 @@
       "priority": "高",
       "priority_reason": "登革熱",
       "districts": [],
-      "first_seen": "2027-01-01T07:33:19+00:00",
+      "first_seen": "2027-01-01T06:42:00+00:00",
       "tier": "media",
       "sources": [
         {
@@ -47,24 +47,7 @@
           "media": "on.cc東網",
           "published": "2027-01-01T07:33:19+00:00",
           "tier": "media"
-        }
-      ]
-    },
-    {
-      "id": "d720574da8e2",
-      "title": "本港錄5宗外地傳入登革熱個案 患者曾到泰國、越南、馬爾代夫",
-      "summary": "本港錄得5宗外地傳入的登革熱感染個案，3名病人潛伏期內到過泰國，另外兩人曾分別到過馬爾代夫和越南。衞生防護中心表示，越南近月正爆發登革熱，去年錄得超過20萬宗個案；孟加拉國、柬埔寨、印度、印尼、馬來西亞及斯里蘭卡分別錄得超過10萬宗個案。",
-      "summary_method": "bing",
-      "management_note": "資料不足，請參閱原文",
-      "categories": [
-        "蚊患及病媒疾病"
-      ],
-      "priority": "高",
-      "priority_reason": "登革熱",
-      "districts": [],
-      "first_seen": "2027-01-01T06:42:00+00:00",
-      "tier": "media",
-      "sources": [
+        },
         {
           "title": "本港錄5宗外地傳入登革熱個案 患者曾到泰國、越南、馬爾代夫",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5N0x5cDlXZ1JxVy1lRHE3LWlmV3pLdmlrNk5jTi1ydlE3bDA0SVF5QVhlY21XbTZXWElKam12TWduZl9IV3hSdnQ3TUJOaVBkbm40RnRFd3dpQTlxTDhQYXNRZV9XUk92eXMxRTJYUQ?oc=5",
@@ -2482,6 +2465,32 @@
           "title": "衞生署一周接獲兩宗登革熱輸入個案 患者潛伏期曾訪越南",
           "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxQR2wzVnU2SU5nUE9BX3ZXWGc3OWdJOGVLbk1saXExQVNSWlVSMXVTb3BRWlhYWUxJM2ROQV9IQVJpYmQ0MUc0MjkzVjRLM3F3eXhjZ3RVNHFYajZYUkRCM2luN0ZtTTd3S3p6X0Z6cjFRbVl3ODdCYzRVellIelh1N2dISWtia082TTRuSDJMeThNQXF1VXpidlZfZ3hhZUF5bTUwUG5qUVZNV3RwOTF5SVlFbmhoenpWa2VPNmkzYzVPZXV3Z00tUHRZcEhOYTM5NXc0SG1qTHRnelVhMFVhNThqQW1uXzlfM0NTa2lCMUlQc3RpN3M4ZGJ5c2NqUXV5WURDdm9WX1pxUkJXSnNVY01UOUFMckhNMjlEVm5YLUg3VVRCQkE4d0F1NkpkNlB5ZGZURU5iU25COUVyVTBkVHBWNk0yWnF4OVdrc1k3TkVoU2o2NVVHZXc4clJ1V2M1cC00STBuZHRWcUcxNThJ?oc=5",
           "media": "巴士的報",
+          "published": "2026-12-11T08:00:00+00:00",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "3d20b4f87bd4",
+      "title": "覃碧華聯同食環署視察海盈邨 商討防蚊滅鼠措施",
+      "summary": "覃碧華聯同食環署視察海盈邨。商討防蚊滅鼠措施。該報道來源為BP大平台，涉及鼠患、蚊患及病媒疾病、政府政策及執法議題，具體經過、涉事地點及後續跟進見原文連結。",
+      "summary_method": "fallback",
+      "management_note": "資料不足，請參閱原文",
+      "categories": [
+        "鼠患",
+        "蚊患及病媒疾病",
+        "政府政策及執法"
+      ],
+      "priority": "低",
+      "priority_reason": "一般資訊",
+      "districts": [],
+      "first_seen": "2026-12-11T08:00:00+00:00",
+      "tier": "media",
+      "sources": [
+        {
+          "title": "覃碧華聯同食環署視察海盈邨 商討防蚊滅鼠措施",
+          "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNMEtZdXZiVzI1bGVFNktPa0NlX05faEExQXJtUVdxM0ItLW1DVkV1RENoc2pmSE9MU0hJWGZIZmE3dUpmSFVfNTEtNEl1WHZ0LUlpSG85bk1FX0RMVm9VSC1sS3NoaG5jVzFoV1BsMXRKblN5YUN6WUdaRUNpREJ5MkU5TjlKcGlWczhHU1hHZ2pZRVlVSHlPV0RNX3lFeWNYYklUTzRrWjRNY2txaVdHYTBPVlNHeEk4ZXhYMWJpbU8xaHlTNWFVX0x4NklJNVhHM21wT09aWGN6V28tQ3FXNTVqcmxveWRSWVlSX2MzdVpUck93dDJXQk9RRmhuX2lTOFJnSGZTVUp5V1dkVkJiRm05UllRUUtSR3pwME5lYmZiU2twY1dlcTVSaFFDOXpQZll4eFNTUlVKdjVucGg5VjhraEViamhqT0xUT0N3aG95bnhjLVowNDRaUFlqTzg?oc=5",
+          "media": "BP大平台",
           "published": "2026-12-11T08:00:00+00:00",
           "tier": "media"
         }

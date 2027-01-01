@@ -1,13 +1,13 @@
 # 香港蟲害管理新聞每日摘要（2027-01-02）
 
-過去24小時共 7 個事件；高關注 3 個。
+過去24小時共 6 個事件；高關注 2 個。
 
-## 【高】本港錄5宗外地傳入登革熱個案 患者曾到泰國、越南、馬爾代夫
+## 【高】增4宗外地傳入登革熱 2026年共錄55宗
 - 類別：蚊患及病媒疾病；地區：未註明
-- 摘要：本港錄得5宗外地傳入的登革熱感染個案，3名病人潛伏期內到過泰國，另外兩人曾分別到過馬爾代夫和越南。衞生防護中心表示，越南近月正爆發登革熱，去年錄得超過20萬宗個案；孟加拉國、柬埔寨、印度、印尼、馬來西亞及斯里蘭卡分別錄得超過10萬宗個案。
+- 摘要：衞生署衞生防護中心今日(1月1日)公布，上月25日至31日錄得5宗外地傳入的登革熱感染個案，病人於潛伏期內到過泰國(3宗)。本港在2026年累計錄得55宗登革熱個案，包括53宗外地傳入及2宗本地感染個案。
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
-- 來源：[香港電台新聞網](https://news.google.com/rss/articles/CBMib0FVX3lxTFB5N0x5cDlXZ1JxVy1lRHE3LWlmV3pLdmlrNk5jTi1ydlE3bDA0SVF5QVhlY21XbTZXWElKam12TWduZl9IV3hSdnQ3TUJOaVBkbm40RnRFd3dpQTlxTDhQYXNRZV9XUk92eXMxRTJYUQ?oc=5)；[巴士的報](https://news.google.com/rss/articles/CBMi8AJBVV95cUxPOHZpUDZOZ1Z6ektXcTZzWHVSUm1CSVlnYklyd2ZyVURoblpWS192bGxPNGRtUW8zMU1jckdsLURYeFZPOTR0WkdoOGEway1qd1drU2ZROFp1S3gwU19GWjhUcGttdG1RSkdkYXBRNmFKbDBlM19mSkp2S0dlcU1KRnRkMVVTdUdiVkoxTzdPYWFJaUszWEp3OGlyTVlGVTQ5SlNIM1RtSm9YaDhPQmFxVlg4bnY3NDRLczRJSVRFdm5meWJNdWJrNGJuc2JlUjhSb09IdVU1STByRmZZUTQzeHdGcVJYMnZVSktEYzhERWRKYlB2RlhWczVFMEV2OElaSFZNb0E1Vkx0UVpRQ040N3pncy1SVkRoNWlLeVZrRUJNa2NQc05EZ3l3UzZzTFgzdVdaY1Q0dUtyU21HbVBJUlVJU2FzUzJFdk5QelhzWm8zOE5uOFJGLUJoS2I4eWtSck03blFXQzZtNHZrdHdTZw?oc=5)
+- 來源：[on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU055SFo3QW0zZExiUzJTVFhVSE1rem15NmREd2NBVmE5Q0gtR2VsMm04YmRnZFZtM2otczZVTl81SEF4WWh2RnFaVTNyaUxacVRDc1IxazVaWXFBMXNwWGRLTF9TdV9qa2FJTGQ3N0xSMEtCMkgwemNlSTRaX2RUbk5Qd3R1SlZ6dXhR?oc=5)；[香港電台新聞網](https://news.google.com/rss/articles/CBMib0FVX3lxTFB5N0x5cDlXZ1JxVy1lRHE3LWlmV3pLdmlrNk5jTi1ydlE3bDA0SVF5QVhlY21XbTZXWElKam12TWduZl9IV3hSdnQ3TUJOaVBkbm40RnRFd3dpQTlxTDhQYXNRZV9XUk92eXMxRTJYUQ?oc=5)；[巴士的報](https://news.google.com/rss/articles/CBMi8AJBVV95cUxPOHZpUDZOZ1Z6ektXcTZzWHVSUm1CSVlnYklyd2ZyVURoblpWS192bGxPNGRtUW8zMU1jckdsLURYeFZPOTR0WkdoOGEway1qd1drU2ZROFp1S3gwU19GWjhUcGttdG1RSkdkYXBRNmFKbDBlM19mSkp2S0dlcU1KRnRkMVVTdUdiVkoxTzdPYWFJaUszWEp3OGlyTVlGVTQ5SlNIM1RtSm9YaDhPQmFxVlg4bnY3NDRLczRJSVRFdm5meWJNdWJrNGJuc2JlUjhSb09IdVU1STByRmZZUTQzeHdGcVJYMnZVSktEYzhERWRKYlB2RlhWczVFMEV2OElaSFZNb0E1Vkx0UVpRQ040N3pncy1SVkRoNWlLeVZrRUJNa2NQc05EZ3l3UzZzTFgzdVdaY1Q0dUtyU21HbVBJUlVJU2FzUzJFdk5QelhzWm8zOE5uOFJGLUJoS2I4eWtSck03blFXQzZtNHZrdHdTZw?oc=5)
 
 ## 【高】蚊傳疾病登革熱和基孔肯雅熱的最新情況
 - 類別：蚊患及病媒疾病、政府政策及執法；地區：未註明
@@ -15,13 +15,6 @@
 - 管理提示：資料不足，請參閱原文
 - 狀態：已發布
 - 來源：[政府新聞公報 RSS](https://www.info.gov.hk/gia/general/202701/01/P2026123100577.htm)；[www.info.gov.hk](https://news.google.com/rss/articles/CBMickFVX3lxTE5Kc1NPaTZnVi1UYVIyMFpVQ2JGQy1nbjVaN01ub2N5aVlYRDZxT01qQ1RiSVRPeGtPbE1KYVhyd1llcWZKQ2xnaFplaGJDTUpyVmlkeG42emZyTllYNFpYaXdYbEZaXzFoNXIxYnNFNS1YZw?oc=5)
-
-## 【高】增4宗外地傳入登革熱 2026年共錄55宗
-- 類別：蚊患及病媒疾病；地區：未註明
-- 摘要：衞生署衞生防護中心今日(1月1日)公布，上月25日至31日錄得5宗外地傳入的登革熱感染個案，病人於潛伏期內到過泰國(3宗)。本港在2026年累計錄得55宗登革熱個案，包括53宗外地傳入及2宗本地感染個案。
-- 管理提示：資料不足，請參閱原文
-- 狀態：已發布
-- 來源：[on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU055SFo3QW0zZExiUzJTVFhVSE1rem15NmREd2NBVmE5Q0gtR2VsMm04YmRnZFZtM2otczZVTl81SEF4WWh2RnFaVTNyaUxacVRDc1IxazVaWXFBMXNwWGRLTF9TdV9qa2FJTGQ3N0xSMEtCMkgwemNlSTRaX2RUbk5Qd3R1SlZ6dXhR?oc=5)
 
 ## 【低】Health Authorities Warn of Dengue and Chikungunya Risks Amid Travel Season and Favorable Mosquito Conditions
 - 類別：蚊患及病媒疾病；地區：未註明

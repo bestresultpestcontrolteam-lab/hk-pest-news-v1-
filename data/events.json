@@ -35,7 +35,7 @@
     "id": "d3f869c07444",
     "title": "增4宗外地傳入登革熱 2026年共錄55宗",
     "description": "",
-    "first_seen": "2027-01-01T07:33:19+00:00",
+    "first_seen": "2027-01-01T06:42:00+00:00",
     "tier": "media",
     "sources": [
       {
@@ -44,32 +44,7 @@
         "media": "on.cc東網",
         "published": "2027-01-01T07:33:19+00:00",
         "tier": "media"
-      }
-    ],
-    "needs_resummary": false,
-    "relevance": 3,
-    "topic": "蚊患及病媒疾病",
-    "categories": [
-      "蚊患及病媒疾病"
-    ],
-    "districts": [],
-    "priority": "高",
-    "priority_reason": "登革熱",
-    "status": "published",
-    "summary": "衞生署衞生防護中心今日(1月1日)公布，上月25日至31日錄得5宗外地傳入的登革熱感染個案，病人於潛伏期內到過泰國(3宗)。本港在2026年累計錄得55宗登革熱個案，包括53宗外地傳入及2宗本地感染個案。",
-    "management_note": "資料不足，請參閱原文",
-    "summary_method": "bing",
-    "updated": "2027-01-01T16:40:49.919944+00:00",
-    "summary_version": 3,
-    "summary_retry_after": null
-  },
-  {
-    "id": "d720574da8e2",
-    "title": "本港錄5宗外地傳入登革熱個案 患者曾到泰國、越南、馬爾代夫",
-    "description": "",
-    "first_seen": "2027-01-01T06:42:00+00:00",
-    "tier": "media",
-    "sources": [
+      },
       {
         "title": "本港錄5宗外地傳入登革熱個案 患者曾到泰國、越南、馬爾代夫",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5N0x5cDlXZ1JxVy1lRHE3LWlmV3pLdmlrNk5jTi1ydlE3bDA0SVF5QVhlY21XbTZXWElKam12TWduZl9IV3hSdnQ3TUJOaVBkbm40RnRFd3dpQTlxTDhQYXNRZV9XUk92eXMxRTJYUQ?oc=5",
@@ -95,10 +70,10 @@
     "priority": "高",
     "priority_reason": "登革熱",
     "status": "published",
-    "summary": "本港錄得5宗外地傳入的登革熱感染個案，3名病人潛伏期內到過泰國，另外兩人曾分別到過馬爾代夫和越南。衞生防護中心表示，越南近月正爆發登革熱，去年錄得超過20萬宗個案；孟加拉國、柬埔寨、印度、印尼、馬來西亞及斯里蘭卡分別錄得超過10萬宗個案。",
+    "summary": "衞生署衞生防護中心今日(1月1日)公布，上月25日至31日錄得5宗外地傳入的登革熱感染個案，病人於潛伏期內到過泰國(3宗)。本港在2026年累計錄得55宗登革熱個案，包括53宗外地傳入及2宗本地感染個案。",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "bing",
-    "updated": "2027-01-01T16:40:49.919944+00:00",
+    "updated": "2027-01-01T23:35:25.737461+00:00",
     "summary_version": 3,
     "summary_retry_after": null
   },
@@ -177,7 +152,7 @@
     "summary": "衞生署衞生防護中心（中心）今日（一月一日）公布登革熱和基孔肯雅熱的最新情況。​​食物環境衞生署（食環署）呼籲市民繼續提高警覺及攜手合作，及早於家居及其他環境採取防蚊及滅蚊措施，包括視察家居及附近環境。",
     "management_note": "資料不足，請參閱原文",
     "summary_method": "description",
-    "updated": "2027-01-01T16:40:49.919944+00:00",
+    "updated": "2027-01-01T23:35:25.737461+00:00",
     "summary_version": 3,
     "summary_retry_after": null
   },
@@ -933,7 +908,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "bing",
     "status": "published",
-    "updated": "2027-01-01T16:40:49.919944+00:00",
+    "updated": "2027-01-01T23:35:25.737461+00:00",
     "summary_retry_after": null,
     "summary_version": 3
   },
@@ -1343,7 +1318,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "bing",
     "status": "published",
-    "updated": "2027-01-01T16:40:49.919944+00:00",
+    "updated": "2027-01-01T23:35:25.737461+00:00",
     "summary_retry_after": null,
     "summary_version": 3
   },
@@ -1507,7 +1482,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "bing",
     "status": "published",
-    "updated": "2027-01-01T16:40:49.919944+00:00",
+    "updated": "2027-01-01T23:35:25.737461+00:00",
     "summary_version": 3,
     "summary_retry_after": null
   },
@@ -1701,7 +1676,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "body",
     "status": "published",
-    "updated": "2027-01-01T16:40:49.919944+00:00",
+    "updated": "2027-01-01T23:35:25.737461+00:00",
     "summary_retry_after": null,
     "summary_version": 3
   },
@@ -2022,7 +1997,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "body",
     "status": "published",
-    "updated": "2027-01-01T16:40:49.919944+00:00",
+    "updated": "2027-01-01T23:35:25.737461+00:00",
     "summary_retry_after": null,
     "summary_version": 3
   },
@@ -2585,7 +2560,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "body",
     "status": "published",
-    "updated": "2027-01-01T16:40:49.919944+00:00",
+    "updated": "2027-01-01T23:35:25.737461+00:00",
     "summary_retry_after": null,
     "summary_version": 3
   },
@@ -2786,7 +2761,7 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "bing",
     "status": "published",
-    "updated": "2027-01-01T16:40:49.919944+00:00",
+    "updated": "2027-01-01T23:35:25.737461+00:00",
     "summary_retry_after": null,
     "summary_version": 3
   },
@@ -2842,9 +2817,9 @@
     "management_note": "資料不足，請參閱原文",
     "summary_method": "fallback",
     "status": "published",
-    "updated": "2026-12-31T17:54:11.223526+00:00",
+    "updated": "2027-01-01T23:35:25.737461+00:00",
     "summary_version": 3,
-    "summary_retry_after": "2027-01-01T17:54:11.223526+00:00"
+    "summary_retry_after": "2027-01-02T23:35:25.737461+00:00"
   },
   {
     "id": "2dbceb6ceaa7",
@@ -3520,6 +3495,40 @@
     "updated": "2027-01-01T16:40:49.919944+00:00",
     "summary_retry_after": null,
     "summary_version": 3
+  },
+  {
+    "id": "3d20b4f87bd4",
+    "title": "覃碧華聯同食環署視察海盈邨 商討防蚊滅鼠措施",
+    "description": "",
+    "first_seen": "2026-12-11T08:00:00+00:00",
+    "tier": "media",
+    "sources": [
+      {
+        "title": "覃碧華聯同食環署視察海盈邨 商討防蚊滅鼠措施",
+        "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNMEtZdXZiVzI1bGVFNktPa0NlX05faEExQXJtUVdxM0ItLW1DVkV1RENoc2pmSE9MU0hJWGZIZmE3dUpmSFVfNTEtNEl1WHZ0LUlpSG85bk1FX0RMVm9VSC1sS3NoaG5jVzFoV1BsMXRKblN5YUN6WUdaRUNpREJ5MkU5TjlKcGlWczhHU1hHZ2pZRVlVSHlPV0RNX3lFeWNYYklUTzRrWjRNY2txaVdHYTBPVlNHeEk4ZXhYMWJpbU8xaHlTNWFVX0x4NklJNVhHM21wT09aWGN6V28tQ3FXNTVqcmxveWRSWVlSX2MzdVpUck93dDJXQk9RRmhuX2lTOFJnSGZTVUp5V1dkVkJiRm05UllRUUtSR3pwME5lYmZiU2twY1dlcTVSaFFDOXpQZll4eFNTUlVKdjVucGg5VjhraEViamhqT0xUT0N3aG95bnhjLVowNDRaUFlqTzg?oc=5",
+        "media": "BP大平台",
+        "published": "2026-12-11T08:00:00+00:00",
+        "tier": "media"
+      }
+    ],
+    "needs_resummary": false,
+    "relevance": 3,
+    "topic": null,
+    "categories": [
+      "鼠患",
+      "蚊患及病媒疾病",
+      "政府政策及執法"
+    ],
+    "districts": [],
+    "priority": "低",
+    "priority_reason": "一般資訊",
+    "status": "published",
+    "summary": "覃碧華聯同食環署視察海盈邨。商討防蚊滅鼠措施。該報道來源為BP大平台，涉及鼠患、蚊患及病媒疾病、政府政策及執法議題，具體經過、涉事地點及後續跟進見原文連結。",
+    "management_note": "資料不足，請參閱原文",
+    "summary_method": "fallback",
+    "updated": "2027-01-01T23:35:25.737461+00:00",
+    "summary_version": 3,
+    "summary_retry_after": "2027-01-02T23:35:25.737461+00:00"
   },
   {
     "id": "744ae9b94a38",
